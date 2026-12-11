@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 5: CAC BAI TOAN TONG TI</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 5: CAC BAI TOAN TONG TI</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><u><strong>CHUYÊN ĐỀ 5 - TỔNG VÀ TỈ</strong></u></p>
+<p class="align-justify"><u>Bài tập 1.</u> Tổng của hai số bằng số lớn nhất của số có hai chữ số. Tỉ số của hai số đó là 2/7.  Tìm hai số đó.</p>
+<p class="align-justify"> Nhận xét</p>
+<p class="align-justify"> - Bài toán dạng tìm hai số khi biết tổng và tỉ số của hai số</p>
+<p class="align-justify">-  Dự kiện bài thuộc dạng ẩn tổng  suy ra trước khi giải bài theo các bước cơ bản phải tiến hành lập luận để tìm tổng</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Bước 1. Đưa về dạng cơ bản</p>
+<p class="align-justify">&emsp;-Số lớn nhất của số có hai chữ số là 99. Vậy tổng hai số là 99</p>
+<p class="align-justify ascii-diagram">Bước 2. Vẽ sơ đồ</p>
+<p class="align-justify ascii-diagram">&emsp;Số thứ nhất:        |-----|-----|                                                 99</p>
+<p class="align-justify ascii-diagram">&emsp;Số thứ hai:          |-----|-----|-----|-----|-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">Bước 3.       Số phần bằng nhau là: 2 + 7 = 9</p>
+<p class="align-justify">Bước 4.       Số bé là: (99 : 9) x 2 = 22</p>
+<p class="align-justify">                               Số lớn là: 99 : 9 x 7 = 77</p>
+<p class="align-justify">Bước 5. Đáp số: 22; 77</p>
+<p class="align-justify"><u>Bài tập 2.</u> Một hình chữ nhật có chu vi là 400m, chiều rộng bằng 2/3 chiều dài. Tìm diện tích hình chữ nhật đó.</p>
+<p class="align-justify">Nhận xét</p>
+<p class="align-justify">- Bài toán dạng tìm hai số khi biết tổng và tỉ số của hai số. Chiều dài là số lớn, chiều rộng là số bé, tổng là nửa chu vi.</p>
+<p class="align-justify">-  Dự kiện bài thuộc dạng ẩn tổng nên trước khi giải bài theo các bước cơ bản phải tiến hành lập luận để tìm tổng</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Bước 1. Đưa về dạng cơ bản</p>
+<p class="align-justify">           Nửa chu vi hình chữ nhật là: 400 : 2 = 200 (m)</p>
+<p class="align-justify ascii-diagram">Bước 2. Vẽ sơ đồ</p>
+<p class="align-justify ascii-diagram">Số thứ nhất:         |-----|-----|                  200m          </p>
+<p class="align-justify ascii-diagram">Sỗ thứ hai:           |-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">Bước 3. Số phần bằng nhau là: 2 + 3 = 5 (phần)</p>
+<p class="align-justify">Bước 4. Chiều rộng hình chữ nhật là: 200 : 5 x 2 = 80 (m)</p>
+<p class="align-justify">                     Chiều dài hình chữ nhật  là: 200 – 80 = 120(m)</p>
+<p class="align-justify">          Hoặc: Chiều dài hình chữ nhật là: 200 : 5 x 3 = 120 (m)</p>
+<p class="align-justify">                   Diện tích hình chữ nhật là: 120 x 80 = 9600 (m<sup>2</sup>)</p>
+<p class="align-justify">Bước 5: Đáp số: 9600m<sup>2</sup></p>
+<p class="align-justify"><u>Bài tập 3.</u> Một khúc gỗ dài 48m được cắt thành hai khúc nhỏ, khúc thứ hai dài gấp 5 lần khúc thứ nhất. Hỏi mỗi khúc dài bao nhiêu mét?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">Theo bài ta có sơ đồ:</p>
+<p class="align-justify ascii-diagram">Số thứ nhất:        |-----|         </p>
+<div class="doc-textbox"><p>48m</p></div>
+<p class="align-justify ascii-diagram">&emsp;Sỗ thứ hai:          |-----|-----|-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">&emsp;Tổng số phần bằng nhau là: 1 + 5 = 6 (phần)</p>
+<p class="align-justify">&emsp;Khúc thứ nhất dài là: 48 : 6 x 1 = 8(m)</p>
+<p class="align-justify">&emsp;Khúc thứ hai dài là: 8 x 5 = 40(m)</p>
+<p class="align-justify">Đáp số:   8m; 40m</p>
+<p class="align-justify"><u>Bài tập 4.</u> Tổng của hai số là 42. Tìm hai số đó, biết rằng nếu số lớn giảm 6 lần thì được số bé.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">          Số lớn giảm đi 6 lần số bé suy ra số lớn gấp 6 lần số bé</p>
+<p class="align-justify ascii-diagram">Ta có sơ đồ</p>
+<p class="align-justify ascii-diagram">          Số bé:                  |-----|</p>
+<p class="align-justify ascii-diagram">          Sỗ lớn:                 |-----|-----|-----|-----|-----|-----|          42</p>
+<p class="align-justify ascii-diagram">Số phần bằng nhau là: 1 + 6 = 7 (phần)</p>
+<p class="align-justify">Số bé: 42 : 7 x 1 = 6</p>
+<p class="align-justify">Số lớn: 6 x 6 = 36</p>
+<p class="align-justify">Đáp số:   6; 36</p>
+<p class="align-justify"><u>Bài tập 5:</u> Tổng của hai số là 105. Tỉ số của hai số đó là 2/5. Tìm hai số đó?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">Theo bài ta có sơ đồ:</p>
+<p class="align-justify ascii-diagram">                   Số bé:                |-----|-----|                                  105</p>
+<p class="align-justify ascii-diagram">                   Số lớn:               |-----|-----|-----|-----|-----|</p>
+<p class="align-justify ascii-diagram"> Tổng số phần bằng nhau là: 2 + 5 = 7 (phần)</p>
+<p class="align-justify">Số bé là: 105 : 7 x 2 = 30</p>
+<p class="align-justify">Số lớn là: 105 – 30 = 75</p>
+<p class="align-justify">Đáp số :   30, 75</p>
+<p class="align-justify"><u>Bài tập 6:</u> Minh và Mai có 55 quyển vở. Số vở của Minh bằng 2/3 số vở của Mai. Hỏi mỗi bạn có bao nhiêu quyển vở</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">Theo bài ta có sơ đồ</p>
+<p class="align-justify ascii-diagram">Số vở của Minh:  |-----|-----|                      </p>
+<div class="doc-textbox"><p>55 quyển</p></div>
+<p class="align-justify ascii-diagram">Số vở của Mai:    |-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">Tổng số phần bằng nhau là: 2 + 3 = 5 (phần)</p>
+<p class="align-justify">Số vở của Minh là: 55 : 5 x 2 = 22 (quyển vở)</p>
+<p class="align-justify">Số vở của Mai là : 55 : 5 x 3 = 33 (quyển vở)</p>
+<p class="align-justify">   Đáp số : Minh: 22 quyển vở, Mai : 33 quyển vở</p>
+<p class="align-justify"><u>Bài tập 7:</u> Tổng của hai số là 315. Tỉ của hai số là 2/7. Tìm hai số đó.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">Sơ đồ đoạn thẳng</p>
+<p class="align-justify ascii-diagram">               Số lớn: |-----|-----|                                                315</p>
+<p class="align-justify ascii-diagram">               Số bé:  |-----|-----|-----|-----|-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">Tổng số phần bằng nhau là: 2 + 7 = 9 (phần)</p>
+<p class="align-justify">Số bé là: 315 : 9 x 2 = 70</p>
+<p class="align-justify">Số lớn là: 315 – 70 = 245</p>
+<p class="align-justify">Đáp số :      Số bé: 70; Số lớn: 245</p>
+<p class="align-justify"><u>Bài tập 8:</u> Hai kho chứa 125 tấn thóc. Số thóc ở kho thứ nhất bằng 3/2 số thóc ở kho thứ 2. Hỏi mỗi kho chứa bao nhiêu tấn thóc?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">Sơ đồ đoạn thẳng:</p>
+<p class="align-justify ascii-diagram">            Kho thứ nhất: |-----|-----|-----|            125 tấn</p>
+<p class="align-justify ascii-diagram">            Kho thứ hai:   |-----|-----|</p>
+<p class="align-justify ascii-diagram">Tổng số phần bằng nhau là: 3 + 2 = 5 (phần)</p>
+<p class="align-justify">Số tấn thóc kho thứ nhất có là: 125 : 5 x 3 = 75 (tấn)</p>
+<p class="align-justify">Số tấn thóc kho thứ hai có là: 125 : 5 x 2 = 50 (tấn)</p>
+<p class="align-justify">Đáp số:     Kho thứ nhất : 75 (tấn); Kho thứ hai : 50 (tấn)</p>
+<p><strong>BÀI TẬP TỰ LUYỆN</strong></p>
+<p class="align-justify"><em><strong>Dạng 1: Cho biết cả tổng lẫn tỉ số của hai số.</strong></em></p>
+<p class="align-justify">1- Tìm hai số có tổng là 80 và tỉ số của chúng là 3 : 5.</p>
+<p class="align-justify">2 - Hai thùng dầu chứa tổng cộng 126 lít. Biết số dầu ở thùng thứ nhất bằng 5/2 số dầu ở thùng thứ hai. Hỏi mỗi thùng có bao nhiêu lít dầu?</p>
+<p class="align-justify">3- Hai lớp 4A và 4B trồng được 204 cây. Biết lớp 4A có 32 học sinh, lớp 4B có 36 học sinh, mỗi học sinh đều trồng được số cây bằng nhau. Hỏi mỗi lớp trồng được bao nhiêu cây?</p>
+<p class="align-justify"><em><strong>Dạng 2: Cho biết tổng nhưng dấu tỉ số của chúng.</strong></em></p>
+<p class="align-justify">1- Khối 5 có tổng cộng 147 học sinh, tính ra cứ 4 học sinh nam thì có 3 học sinh nữ. Hỏi khối lớp 5 có bao nhiêu học sinh nam, bao nhiêu học sinh nữ ?</p>
+<p class="align-justify">2 - Dũng chia 64 viên bi cho Hùng và Mạnh. Cứ mỗi lần chia cho Hùng 3 viên thì lại chia cho Mạnh 5 viên bi. Hỏi Dũng đã chia cho Hùng bao nhiêu vien bi, cho Mạnh bao nhiêu viên bi?</p>
+<p class="align-justify"> 3 - Hồng và Loan mua tất cả 40 quyển vở. Biết rằng 3 lần số vở của Hồng thì bằng 2 lần số vở của Loan. Hỏi mỗi bạn mua bao nhiêu quyển vở?</p>
+<p class="align-justify">4 - Tổng số tuổi hiện nay của hai ông cháu là 65 tuổi. Biết tuổi cháu bao nhiêu tháng thì tuổi ông bấy nhiêu năm. Tính số tuổi hiện nay của mỗi người.</p>
+<p class="align-justify">5 - Tìm hai số có tổng là 480. Biết nếu lấy số lớn chia cho số bé thì được thương là 5.</p>
+<p class="align-justify">6 - Tìm hai số có tổng là 900. Biết nếu lấy số lớn chia cho số bé thì được thương là 3 và số dư là 4.</p>
+<p class="align-justify">7 - Tìm hai số có tổng là 129. Biết nếu lấy số lớn chia cho số bé thì được thương là 6 và số dư là 3.</p>
+<p class="align-justify"> 8- Tìm hai số có tổng là 295. Biết nếu lấy số lớn chia cho số bé thì được thương là 8 và số dư là 7.</p>
+<p class="align-justify">9 - Tìm hai số a, b biết rằng khi chia a cho b thì được thương là 5 dư 2 và tổng của chúng là 44.</p>
+<p class="align-justify">10 - Tìm hai số có tổng là 715. Biết rằng nếu thêm một chữ số 0 vào bên phải số bé thì được số lớn. </p>
+<p class="align-justify">11- Tìm hai số có tổng là 177. Nếu bớt số thứ nhất đi 17 đơn vị và thêm vào số thứ hai 25 đơn vị thì số thứ nhất sẽ bằng <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ hai.</p>
+<p class="align-justify"><em><strong>Dạng 3: Cho biết tỉ số nhưng dấu tổng.</strong></em> </p>
+<p class="align-justify">1- Tổng 2 số là số lớn nhất có 3 chữ số. Tỉ số của chúng là <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />. Tìm mỗi số.</p>
+<p class="align-justify">2 - Hiện nay tuổi bố gấp 4 lần tuổi con. Biết rằng 5 năm nữa thì tổng số tuổi của hai bố con là 55 tuổi. Hỏi hiện nay bố bao nhiêu tuổi? Con bao nhiêu tuổi?</p>
+<p class="align-justify"> 3- Hiện nay tuổi con bằng <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số tuổi mẹ. Biết rằng 5 năm trước thì tổng số tuổi của hai mẹ con là 35 tuổi. Hỏi hiện nay bố bao nhiêu tuổi ? Con bao nhiêu tuổi ?</p>
+<p class="align-justify">4 - Trên một bãi cỏ người ta đếm được 112 cái chân vừa trâu vừa bò. Biết số bò bằng <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số trâu. Hỏi có bao nhiêu con bò, bao nhiêu con trâu ?</p>
+<p class="align-justify">5 - Trên một bãi cỏ người ta đếm được 112 cái chân vừa gà vừa chó. Biết số chân gà bằng <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số chân chó. Hỏi có bao nhiêu con gà, bao nhiêu con chó?</p>
+<p class="align-justify">6 - Hiện nay trung bình cộng số tuổi của bố và Lan là 21 tuổi. Biết số tuổi của Lan bằng <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tuổi của bố. Tính số tuổi của mỗi người. </p>
+<p class="align-justify">7 - Minh đố Hạnh: &quot; Thời gian từ đầu ngày đến giờ bằng <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thời gian từ bây giờ đến hết ngày. Đố bạn bây giờ là mấy giờ? &quot;. Em hãy giúp Hạnh giải đáp câu đố của Minh.</p>
+<p class="align-justify">8- Tìm hai số biết rằng số thứ nhất bằng <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ hai. Nếu lấy số thứ nhất cộng với số thứ hai rồi cộng với tổng của chúng thì được 168. </p>
+<p class="align-justify">9 - Tìm hai số biết số thứ nhất bằng <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ hai. Biết rằng nếu bớt ở số thứ nhất đi 28 đơn vị thì được tổng mới là 357.</p>
+<p class="align-justify">10 - Tìm hai số biết số thứ nhất bằng <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ hai. Biết rằng nếu thêm vào số thứ hai 28 đơn vị thì được tổng mới là 357.</p>
+<p class="align-justify"> 11- Tìm hai số biết số thứ nhất bằng <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số thứ hai. Biết rằng nếu bớt ở số thứ nhất đi 28 đơn vị và thêm vào số thứ hai là 35 đơn vị thì được tổng mới là 357.</p>
+<p class="align-justify">12 - Bác Ba nuôi cả gà và vịt tổng cộng 80 con. Bác Ba đã bán hết 10 con gà và 7 con vịt nên còn lại số gà bằng <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số vịt. Hỏi lúc chưa bán, bác Ba có bao nhiêu con gà, bao nhiêu con vịt?</p>
+<p class="align-justify"> 13- Một nông trại có tổng số gà và vịt là 600 con. sau khi bán đi 33 con gà và 7 con vịt thì số vịt còn lại bằng <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số gà. Hỏi sau khi bán, nông trại còn lại bao nhiêu con gà, bao nhiêu con vịt?</p>
+<p class="align-justify"><em><strong>Dạng 4: Dấu cả tổng lẫn tỉ số.</strong></em></p>
+<p class="align-justify">Tìm hai số có TBC bằng 92 và thương của chúng bằng 3.</p>
+<p class="align-center"><span style="color:#ff0000"><strong>HƯỚNG DẪN – GỢI Ý – ĐÁP ÁN</strong></span></p>
+<p class="align-justify"><em><strong>Dạng 1: Cho biết cả tổng lẫn tỉ số của hai số.</strong></em></p>
+<p class="align-justify">Tìm hai số có tổng là 80 và tỉ số của chúng là 3 : 5.</p>
+<p class="align-justify">HƯỚNG DẪN:</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 3 + 5 = 8 (phần)</p>
+<p class="align-justify">&emsp;Số bé là: 80 : 8 x 3 = 30</p>
+<p class="align-justify">&emsp;Số lớn là: 80 – 30 = 50</p>
+<p class="align-justify"> Hai thùng dầu chứa tổng cộng 126 lít. Biết số dầu ở thùng thứ nhất bằng 5/2 số dầu ở thùng thứ hai. Hỏi mỗi thùng có bao nhiêu lít dầu?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 5 + 2 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số dầu ở thùng thứ nhất là: 126 : 7 x 5 = 90 (l)</p>
+<p class="align-justify">&emsp;Số dầu ở thùng thứ hai là: 126 – 90 = 36 (l)</p>
+<p class="align-justify">Hai lớp 4A và 4B trồng được 204 cây. Biết lớp 4A có 32 học sinh, lớp 4B có 36 học sinh, mỗi học sinh đều trồng được số cây bằng nhau. Hỏi mỗi lớp trồng được bao nhiêu cây?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng số học sinh ở 2 lớp là: 32 + 36 = 68 (học sinh)</p>
+<p class="align-justify">&emsp;Lớp 4A trồng được số cây là: 204 : 68 x 32 = 96 (cây)</p>
+<p class="align-justify">&emsp;Lớp 4B trồng được số cây là: 204 – 96 = 108 (cây)</p>
+<p class="align-justify"><em><strong>Dạng 2: Cho biết tổng nhưng dấu tỉ số của chúng.</strong></em></p>
+<p class="align-justify">Khối 5 có tổng cộng 147 học sinh, tính ra cứ 4 học sinh nam thì có 3 học sinh nữ. Hỏi khối lớp 5 có bao nhiêu học sinh nam, bao nhiêu học sinh nữ?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Coi số học sinh nam là 4 phần thì số học sinh nữ là 3 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 4 + 3 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số học sinh nam của khối 5 là: 147 : 7 x 4 = 84 (học sinh)</p>
+<p class="align-justify">&emsp;Số học sinh nữ của khối 5 là: 147 – 84 = 63 (học sinh)</p>
+<p class="align-justify"> Dũng chia 64 viên bi cho Hùng và Mạnh. Cứ mỗi lần chia cho Hùng 3 viên thì lại chia cho Mạnh 5 viên bi. Hỏi Dũng đã chia cho Hùng bao nhiêu viên bi, cho Mạnh bao nhiêu viên bi?</p>
+<p class="align-justify">Hd: </p>
+<p class="align-justify">&emsp;Tổng số bi  mỗi lần chia là: 3 + 5 = 8 (viên)</p>
+<p class="align-justify">&emsp;Dũng chia cho Hùng số bi là: 64 : 8 x 3 = 24 (viên)</p>
+<p class="align-justify">&emsp;Dũng chia cho Mạnh số bi là: 64 – 24 = 40 (viên)</p>
+<p class="align-justify">Hồng và Loan mua tất cả 40 quyển vở. Biết rằng 3 lần số vở của Hồng thì bằng 2 lần số vở của Loan. Hỏi mỗi bạn mua bao nhiêu quyển vở?</p>
+<p class="align-justify">Hd: </p>
+<p class="align-justify">&emsp;Coi số vở của Hồng là 2 phần thì số vở của Loan là 3 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 2 + 3 = 5 (phần)</p>
+<p class="align-justify">&emsp;Hồng mua số vở là: 40 : 5 x 2 = 16 (quyển)</p>
+<p class="align-justify">&emsp;Loan mua số vở là: 40 – 16 = 24 (quyển)</p>
+<p class="align-justify">Tổng số tuổi hiện nay của hai ông cháu là 65 tuổi. Biết tuổi cháu bao nhiêu tháng thì tuổi ông bấy nhiêu năm. Tính số tuổi hiện nay của mỗi người.</p>
+<p class="align-justify">Hd: </p>
+<p class="align-justify">&emsp;1 năm có 12 tháng, cứ cháu được thêm 1 tháng thì ông được thêm 12 tháng. Tuổi ông gấp 12 lần tuổi cháu</p>
+<p class="align-justify">&emsp;Coi tuổi cháu là 1 phần thì tuổi ông là 12 phần.</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 1 + 12 = 13 (phần)</p>
+<p class="align-justify">&emsp;Tuổi cháu hiện nay là: 65 : 13 x 1 = 5 (tuổi)</p>
+<p class="align-justify">&emsp;Tuổi ông hiện nay là: 65 – 5 = 60 (tuổi)</p>
+<p class="align-justify">Tìm hai số có tổng là 480. Biết nếu lấy số lớn chia cho số bé thì được thương là 5.</p>
+<p class="align-justify">Hd :</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 5 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là : 1 + 5 = 6 (phần)</p>
+<p class="align-justify">&emsp;Số bé là : 480 : 6 x 1 = 80</p>
+<p class="align-justify">&emsp;Số lớn là : 480 – 80 = 400&emsp;</p>
+<p class="align-justify">Tìm hai số có tổng là 900. Biết nếu lấy số lớn chia cho số bé thì được thương là 3 và số dư là 4.</p>
+<p class="align-justify">Hd :</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 3 phần + 4 đơn vị.</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là : 1 + 3 = 4 (phần)</p>
+<p class="align-justify">&emsp;Số bé là : (900 – 4) : 4 x 1= 224</p>
+<p class="align-justify">&emsp;Số lớn là : 900 – 224 = 676</p>
+<p class="align-justify">Tìm hai số có tổng là 129. Biết nếu lấy số lớn chia cho số bé thì được thương là 6 và số dư là 3.</p>
+<p class="align-justify">Hd :</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 6 phần + 3 đơn vị.</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là : 1 + 6 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số bé là : (129 - 3 ) : 7 x 1= 18</p>
+<p class="align-justify">&emsp;Số lớn là : 129 – 18 = 111 </p>
+<p class="align-justify">Tìm hai số có tổng là 295. Biết nếu lấy số lớn chia cho số bé thì được thương là 8 và số dư là 7.</p>
+<p class="align-justify">Hd :</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 8 phần + 7 đơn vị.</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là : 1 + 8 = 9 (phần)</p>
+<p class="align-justify">&emsp;Số bé là : (295 - 7) : 9 x 1= 32</p>
+<p class="align-justify">&emsp;Số lớn là : 295 - 32 = 263</p>
+<p class="align-justify">Tìm hai số a, b biết rằng khi chia a cho b thì được thương là 5 dư 2 và tổng của chúng là 44.</p>
+<p class="align-justify">Hd :</p>
+<p class="align-justify">&emsp;Coi số b là 1 phần thì số a là 5 phần + 2 đơn vị.</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là : 1 + 5 = 6 (phần)</p>
+<p class="align-justify">&emsp;Số b là : (44 - 2) : 6 x 1= 7</p>
+<p class="align-justify">&emsp;Số a là : 44 - 7 = 37</p>
+<p class="align-justify">Tìm hai số có tổng là 715. Biết rằng nếu thêm một chữ số 0 vào bên phải số bé thì được số lớn. </p>
+<p class="align-justify">Hd :</p>
+<p class="align-justify">&emsp;Nếu thêm 1 chữ số 0 vào bền phải số bé ta được số lớn suy ra số lớn gấp 10 lần số bé.</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 10 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là : 1 + 10 = 11 (phần)</p>
+<p class="align-justify">&emsp;Số bé là : 715 : 11 x 1 = 65</p>
+<p class="align-justify">&emsp;Số lớn là : 65 x 10 = 650</p>
+<p class="align-justify">Tìm hai số có tổng là 177. Nếu bớt số thứ nhất đi 17 đơn vị và thêm vào số thứ hai 25 đơn vị thì số thứ nhất sẽ bằng 2/3 số thứ hai.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng của hai số lúc sau là: 177 – 17 + 25 = 185</p>
+<p class="align-justify">&emsp;Coi số thứ nhất lúc sau là 2 phần thì số thứ hai lúc sau là 3 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là : 2 + 3 = 5 (phần)</p>
+<p class="align-justify">&emsp;Số thứ nhất là : 185 : 5 x 2 = 74</p>
+<p class="align-justify">&emsp;Số thứ hai là : 185 – 74 = 111</p>
+<p class="align-justify"><em><strong>Dạng 3: Cho biết tỉ số nhưng dấu tổng.</strong></em> </p>
+<p class="align-justify">Tổng 2 số là số lớn nhất có 3 chữ số. Tỉ số của chúng là 4/5. Tìm mỗi số.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Tổng hai số là: 999</p>
+<p class="align-justify">Coi số bé là 4 phần thì số lớn là 5 phần</p>
+<p class="align-justify">Tổng số phần bằng nhau là: 4 + 5 = 9 (phần)</p>
+<p class="align-justify">Số bé là: 999 : 9 x 4 = 444</p>
+<p class="align-justify">Số lớn là: 999 – 444 = 555</p>
+<p class="align-justify">Hiện nay tuổi bố gấp 4 lần tuổi con. Biết rằng 5 năm nữa thì tổng số tuổi của hai bố con là 55 tuổi. Hỏi hiện nay bố bao nhiêu tuổi? Con bao nhiêu tuổi?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng số tuổi của hai bố con hiện nay là: 55 – 5 x 2 = 45 (tuổi)</p>
+<p class="align-justify">Coi tuổi con là 1 phần thì tuổi bố là 4 phần</p>
+<p class="align-justify">Tổng số phần bằng nhau là: 4 + 1 = 5 (phần)</p>
+<p class="align-justify">Tuổi con là: 45 : 5 x 1 = 9 (tuổi)</p>
+<p class="align-justify">Tuổi bố là: 45 – 9 = 36 (tuổi)</p>
+<p class="align-justify">Hiện nay tuổi con bằng 2/7 số tuổi mẹ. Biết rằng 5 năm trước thì tổng số tuổi của hai mẹ con là 35 tuổi. Hỏi hiện nay bố bao nhiêu tuổi? Con bao nhiêu tuổi?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng số tuổi hai mẹ con hiện nay là: 35 + 5 x 2 = 45 (tuổi)</p>
+<p class="align-justify">Coi tuổi con là 2 phần thì tuổi mẹ là 7 phần</p>
+<p class="align-justify">Tổng số phần bằng nhau là: 2 + 7 = 9 (phần)</p>
+<p class="align-justify">Tuổi con là: 45 : 9 x 2 = 10 (tuổi)</p>
+<p class="align-justify">Tuổi mẹ là: 45 – 10 = 35 (tuổi)</p>
+<p class="align-justify">Trên một bãi cỏ người ta đếm được 112 cái chân vừa trâu vừa bò. Biết số bò bằng 3/4 số trâu. Hỏi có bao nhiêu con bò, bao nhiêu con trâu?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng số trâu và bò là: 112 : 4 = 28 (con)</p>
+<p class="align-justify">&emsp;Coi số bò là 3 phần thì số trâu là 4 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 3 + 4 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số bò là: 28 : 7 x 3 = 12 (con)</p>
+<p class="align-justify">&emsp;Số trâu là: 28 – 12 = 16 (con)</p>
+<p class="align-justify">Trên một bãi cỏ người ta đếm được 112 cái chân vừa gà vừa chó. Biết số chân gà bằng 5/2 số chân chó. Hỏi có bao nhiêu con gà, bao nhiêu con chó?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Coi số chân gà là 5 phần thì số chân chó là 2 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 5 + 2 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số chân là: 112 : 7 x 5 = 80 (chân)</p>
+<p class="align-justify">&emsp;Số con gà là: 80 : 2 = 40 (con)</p>
+<p class="align-justify">&emsp;Số con chó là: (112 – 80) : 4 = 8 (con)</p>
+<p class="align-justify">Hiện nay trung bình cộng số tuổi của bố và Lan là 21 tuổi. Biết số tuổi của Lan bằng 1/5 số tuổi của bố. Tính số tuổi của mỗi người. </p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng số tuổi của Lan và bố là: 21 x 2 = 42 (tuổi)</p>
+<p class="align-justify">&emsp;Coi tuổi Lan là 1 phần thì tuổi bố là 5 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 1 + 5 = 6 (phần)</p>
+<p class="align-justify">&emsp;Tuổi Lan là: 42 : 6 x 1 = 7 (tuổi)</p>
+<p class="align-justify">&emsp;Tuổi bố là: 42 – 7 = 35 (tuổi)</p>
+<p class="align-justify">Minh đố Hạnh: &quot;Thời gian từ đầu ngày đến giờ bằng 3/5 thời gian từ bây giờ đến hết ngày. Đố bạn bây giờ là mấy giờ? &quot;. Em hãy giúp Hạnh giải đáp câu đố của Minh.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Thời gian 1 ngày là 24 giờ</p>
+<p class="align-justify">&emsp;Coi số thời gian từ đầu ngày đến giờ là 3 phần thì thời gian từ giừ đến hết ngày là  5 phần.</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 3 + 5 = 8 (phần)</p>
+<p class="align-justify">&emsp;Bây giờ là: 24 : 8 x 3 = 9 (giờ)</p>
+<p class="align-justify">Tìm hai số biết rằng số thứ nhất bằng 2/5 số thứ hai. Nếu lấy số thứ nhất cộng với số thứ hai rồi cộng với tổng của chúng thì được 168. </p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Tổng hai số là: 168 : 2 = 84</p>
+<p class="align-justify">&emsp;Coi số thứ nhất là 2 phần thì số thứ hai là 5 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 2 + 5 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số thứ nhất là: 84 : 7 x 2 = 24</p>
+<p class="align-justify">&emsp;Số thứ hai là: 84 – 24 = 60</p>
+<p class="align-justify">Tìm hai số biết số thứ nhất bằng 3/4 số thứ hai. Biết rằng nếu bớt ở số thứ nhất đi 28 đơn vị thì được tổng mới là 357.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Tổng 2 số là: 357 + 28 = 385</p>
+<p class="align-justify">&emsp;Coi số thứ nhất là 3 phần thì số thứ hai là 4 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 3 + 4 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số thứ nhất là: 385 : 7 x 3  = 165</p>
+<p class="align-justify">&emsp;Số thứ hai là: 385 – 165 = 220</p>
+<p class="align-justify">Tìm hai số biết số thứ nhất bằng 3/4 số thứ hai. Biết rằng nếu thêm vào số thứ hai 28 đơn vị thì được tổng mới là 357.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Tổng 2 số là: 357 - 28 = 329</p>
+<p class="align-justify">&emsp;Coi số thứ nhất là 3 phần thì số thứ hai là 4 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 3 + 4 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số thứ nhất là: 329 : 7 x 3  = 141</p>
+<p class="align-justify">&emsp;Số thứ hai là: 329 – 141 = 188</p>
+<p class="align-justify">Tìm hai số biết số thứ nhất bằng 3/4 số thứ hai. Biết rằng nếu bớt ở số thứ nhất đi 28 đơn vị và thêm vào số thứ hai là 35 đơn vị thì được tổng mới là 357.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Tổng 2 số là: 357 + 28 – 35 = 350</p>
+<p class="align-justify">&emsp;Coi số thứ nhất là 3 phần thì số thứ hai là 4 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 3 + 4 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số thứ nhất là: 350 : 7 x 3  = 150</p>
+<p class="align-justify">&emsp;Số thứ hai là: 350 – 150 = 200</p>
+<p class="align-justify">Bác Ba nuôi cả gà và vịt tổng cộng 80 con. Bác Ba đã bán hết 10 con gà và 7 con vịt nên còn lại số gà bằng 2/5 số vịt. Hỏi lúc chưa bán, bác Ba có bao nhiêu con gà, bao nhiêu con vịt?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;tổng số gà và vịt sau khi bán là: 80 – 10 – 7 = 63 (con)</p>
+<p class="align-justify">&emsp;coi số gà là 2 phần thì số vịt là 5 phần</p>
+<p class="align-justify">&emsp;tổng số phần bằng nhau là: 2 + 5 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số gà sau khi bán là: 63 : 7 x 2= 18 (con)</p>
+<p class="align-justify">&emsp;Số gà lúc đầu là: 18 + 10 = 28 (con)</p>
+<p class="align-justify">&emsp;Số vịt lúc đầu là: 80 – 28 = 52 (con)</p>
+<p class="align-justify">Một nông trại có tổng số gà và vịt là 600 con. sau khi bán đi 33 con gà và 7 con vịt thì số vịt còn lại bằng 2/5 số gà. Hỏi sau khi bán, nông trại còn lại bao nhiêu con gà, bao nhiêu con vịt?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;tổng số gà và vịt sau khi bán là: 600 – 33 – 7 = 560 (con)</p>
+<p class="align-justify">&emsp;coi số gà là 2 phần thì số vịt là 5 phần</p>
+<p class="align-justify">&emsp;tổng số phần bằng nhau là: 2 + 5 = 7 (phần)</p>
+<p class="align-justify">&emsp;Số gà sau khi bán là: 560 : 7 x 2= 160 (con)</p>
+<p class="align-justify">&emsp;Số vịt sau khi bán là: 560 – 160 = 400  (con)</p>
+<p class="align-justify"><em><strong>Dạng 4: Dấu cả tổng lẫn tỉ số.</strong></em></p>
+<p class="align-justify">Tìm hai số có TBC bằng 92 và thương của chúng bằng 3.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Tổng hai số là: 92 x 2 = 184</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 3 phần</p>
+<p class="align-justify">&emsp;Tổng số phần bằng nhau là: 1 + 3 = 4 (phần)</p>
+<p class="align-justify">&emsp;Số bé là: 184 : 4 x 1= 46</p>
+<p class="align-justify">&emsp;Số lớn là: 184 – 46 = 138</p>
+<p>Bài 11 số đó đo chiều rộng ta được số đo chiều dài. Tính diện tích hình chữ nhật đó?: Một hình chữ nhật có chu vi là 320cm. Biết nếu viết thêm chữ số 1 vào bên trái <br />Hướng dẫn </p>
+<p>Nửa chu vi: 320 : 2 = 160 (cm)</p>
+<p>Chiều dài là số có 3 chữ số, chiều rộng có 2 chữ số.<em>(nếu chiều rộng có 1 chữ số thì khi thêm chữ số 1 vào bên trái sẽ có dạng 1*. Nửa chu vi sẽ là số có 2 chữ số).</em></p>
+<p>Khi thêm vào bên trái số có 2 chữ số một chữ số 1 thì số đó thêm 100 đơn vị.</p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Dài:    |----------|------100------|</p>
+<p class="ascii-diagram">Rộng: |----------|                               <br />Chiều rộng là:  (160-100):2= 30 (cm)<br />Chiều dài:   160 – 30 =  130 (cm)<br />Diện tích hình chữ nhật;  130 x 30 = 3900 (cm<sup>2</sup>)<br />Đáp số:   <strong>3900 cm</strong><strong><sup>2</sup></strong>.<br /><br /></p>
+<hr class="page-break" />
+<p class="align-center"><strong>BÀI TẬP TỔNG HỢP</strong></p>
+<p><strong>Bài 1:</strong> Biết tổng 2 số là 425. Biết <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ nhất bằng 0,75 số thứ hai. Tìm 2 số đó.<br /><strong>Bài 2:</strong> Ba khúc vải dài tổng cộng 145 m. Biết rằng khúc vài thứ nhất bằng 8/9 khúc vải thứ hai, khúc vài thứ hai bằng 3/4 khúc vài thứ ba. Hỏi khúc vài thứ nhất dài bao nhiêu mét?<br /><strong>Bài 3</strong>: Khối lớp Năm của một trường Tiểu học có 120 học sinh. Sơ kết học kỳ I vừa qua, khối lớp Năm có số học sinh trung bình bằng 2/3 số học sinh khá, số học sinh khá bằng 3/4 số học sinh giỏi, còn lại là học sinh yếu. Tính số học sinh mỗi loại, biết số học sinh yếu có trong khoảng từ 1 đến 5 em.<br /><strong>Bài 4:</strong> Hiệu hai số thập phân là 22,2.Khi cộng hai số thập phân đó với nhau, bạn Lý dã dịch nhầm dấu phẩy của số bé sang trái 1 chữ số nên tổng tìm được là 92,93.Tìm tổng đúng của hai số thập phân đó.<br /><strong>Bài 5:</strong> Một lớp học có 50 em. Biết rằng tổng của 2/5 số học sinh nam và 3/4 số học sinh nữ là 27 em. Hỏi lớp học đó có bao nhiêu học sinh nữ ? Bao nhiêu học sinh nam ?<br /><strong>Bài 6:</strong> Cho 3 số có tổng bằng 321,95. Biết nếu đem số thứ nhất nhân với 3; số thứ hai nhân với 4; số thứ ba nhân với 5 thì được 3 kết quả bằng nhau. Tìm số thứ ba.</p>
+<p><strong>Bài 7:</strong> Hiện nay tuổi anh hơn 2 lần tuổi em là 2 tuổi. Biết đến khi tuổi em bằng tuổi anh hiện nay thì lúc đó tổng số tuổi của hai anh em là 36 tuổi. Tính tuổi anh hiện nay.</p>
+<p><strong>Bài 8:</strong> Cả ba tấm vải dài 117m. Nếu cắt bớt 3/7 tấm vải xanh, 1/7tấm vải đỏ, 1/3 tấm vải trắng thì phần còn lại của ba tấm vải dài bằng nhau. Tính chiều dài mỗi tấm vải.<br /><strong>Bài 9:</strong> Kho thứ 1 hơn kho thứ 2 là 4 tấn 5 tạ sắt. Người ta bán đi 1/3 số sắt ở kho thứ 1 và 1/4 số sắt ở kho thứ 2 thì số sắt còn lại ở 2 kho bằng nhau. Hỏi trước khi bán, mỗi kho có bao nhiêu tạ sắt?</p>
+<p><strong>Bài 10:</strong> Tổng của 3 số bằng 615. Biết số thứ hai hơn số thứ nhất 30 đơn vị nhưng lại kém số thứ ba 15 đơn vị. Tìm 3 số đó.<br /><strong>Bài 11:</strong> Tổng của 2 số bằng 222. Biết rằng nếu cùng thêm vào mỗi số 9 đơn vị thì số lớn sẽ gấp đôi số bé. Tìm số lớn.<br /><strong>Bài 12:</strong>  Tổng của 2 số bằng 274. Biết nếu cùng bớt mỗi số đi 8 đơn vị thì số lớn sẽ gấp đôi số bé. Tìm số lớn.<br /><strong>Bài 13:</strong> Tổng của hai số bằng 78293 số lớn trong hai số đó có chữ số hàng đơn vị là 5 chữ số hàng chục là 1 chữ số hàng trăm là 2. nếu ta gạch bỏ các chữ số đó đi thì ta được chính số bé. Tìm hai số đó?<br /><strong>Bài 14:</strong> An đọc 1 quyển truyện 200 trang. Biết 2 lần số trang An đã đọc bằng 3 lần số trang chưa đọc.<br />Vậy số trang quyển truyện An đọc là.....trang.<br /><strong>Bài 15:</strong> Tổng hai số bằng 486. Tìm số bé, biết nếu viết thêm chữ số 3 vào bên trái số bé ta được số lớn?<br /><strong>Bài 16:</strong> Trung bình cộng của ba số là 156. Số thứ nhất hơn số thứ hai 57 đơn vị và gấp 3 lần số thứ 3. Tìm ba số đó ?<br /><strong>Bài 17:</strong> Tổng của hai số là 6926, nếu xóa chữ số 7 ở hàng đơn vị của số lớn thì được số bé, Tìm hai số?<br /><strong>Bài 18:</strong> Tổng 2 số tự nhiên bằng 321 Lấy số lớn chia số bé được thương 3 dư 5. Tìm 2 số đó?<br /><strong>Bài 19:</strong> Ba tấm vải dài 105 m. Nếu cắt đi 1/9 tấm vải thứ nhất, 3/7 tấm vải thứ hai và 1/3 tấm vải thứ ba thì phần còn lại của ba tấm vải bằng nhau. Hỏi lúc đầu mỗi tấm vải dài bao nhiêu mét ?<br /><strong>Bài 20:</strong> Có 2 can dầu chứa tất cả 150 lít.Nếu chuyển 15 lít từ can thứ nhất sang can thứ hai thì số dầu trong can thứ hai gấp đôi số dầu trong can thứ nhất.Vậy lúc đầu can thứ hai chứa bao nhiêu lít dầu.</p>
+<p><strong>Bài 21:</strong>  Cho 3 số có tổng bằng 181,66 . Biết nếu đem số thứ nhất nhân với 2; số thứ hai nhân với 3; số thứ ba nhân với 5 ta được ba kết quả bằng nhau. Vậy số thứ hai là </p>
+<p><strong>Bài 22:</strong> Tìm 2 số có tổng bằng 109,8 và biết số bé bằng 80% số lớn. </p>
+<p><strong>Bài 23:</strong>  Cho hai số có tổng bằng 74,7 và biết nếu đem số thứ nhất nhân với 5; số thứ hai nhân với 4 thì được hai kết quả bằng nhau.</p>
+<p>Vậy số thứ hai là ……………</p>
+<p><strong>Bài 24:</strong>  Tổng 2 số là 946. Số thứ nhất là số tròn chục và nếu xóa đi chữ số 0 trên cùng của số thứ nhất thì được số thứ hai. Tìm 2 số đó</p>
+<p><strong>Bài 25:</strong> Tổng của 2 số tự nhiên bằng 368. Tìm số lớn biết, nếu cùng bớt mỗi số đi 9 đơn vị thì số bé bằng 2/3 số lớn.</p>
+<p><strong>Bài 26:</strong> Tìm hai số biết tổng của chúng bằng 426 số lớn chia số bé được thương bằng 2 và không có dư<br /><strong>Bài 27:</strong> Tổng 3 số là 1329.Biết 2/3 số 1 =4/5 số 2,6/7 số 2=8/9 số 3.Tìm 3 số đó.<br /><strong>Bài 28:</strong>  Tìm 2 số sao cho 3/2 số lớn bằng 9/4 số bé và tổng hai số là 10.<br /><strong>Bài 29:</strong> Tổng của ba số bằng 24000. Hãy tìm  3 số đó , biết rằng 2/3 số thứ nhất vừa bằng 0,5 số thứ hai, vừa bằng 2/5 số thứ ba</p>
+<p><strong>Bài 30:</strong> Cho 3 số thập phân A,B,C có tổng là 332,556. Nếu chuyển dấu phẩy của số A sang bên trái một chữ số thì được số C.Nếu chuyển dấu phẩy của số A sang bên phải một chữ số thì được số B. Tìm số A</p>
+<p><strong>Bài 31:</strong> Hai người chia nhau 425 nghìn. Sau khi người thứ nhất tiêu 1/6 số tiền của mình, người thứ hai tiêu 1/7 số tiền của mình thì người thứ hai hơn người thứ nhất 60 nghìn. hỏi lúc đầu mỗi người có bao nhiêu tiền?<br /><strong>Bài 32:</strong> Ngày xuân 3 bạn: Huệ, Hằng, Mai đi trồng cây. Biết rằng tổng số cây của 3 bạn trồng được là 17 cây. Số cây của 2 bạn Huệ và Hằng trồng được nhiều hơn Mai trồng là 3 cây. Số cây của Huệ trồng được bằng 2/3 số cây của Hằng. Em hãy tính xem mỗi bạn trồng được bao nhiêu cây?<br /><strong>Bài 33:</strong> Dũng có 48 viên bi gồm 3 loại: bi xanh, bi đỏ và bi vàng. Số bi xanh bằng tổng số bi đỏ và bi vàng, số bi xanh cộng số bi đỏ gấp 5 lần số bi vàng. Hỏi mỗi loại có bao nhiêu viên bi?<br /><strong>Bài 34:</strong> Trong một khu vườn, người ta trồng tổng cộng 120 cây gồm 3 loại: cam, chanh và xoài. Biết số cam bằng 2/3 tổng số chanh và xoài, số xoài bằng 1/5 tổng số chanh và số cam. Hỏi mỗi lại có bao nhiêu cây?<br /><strong>Bài 35:</strong> Có ba lớp trồng cây được tất cả là 230 cây. Tìm số cây của mỗi lớp trồng được. Biết cứ lớp 4A trồng được 3 cây thì lớp 4B trồng được 2 cây, lớp 4B trồng được 3 cây thì lớp 4C trồng được 4 cây. </p>
+<p><strong>Bài 36:</strong> Tìm ba số <em>x,</em>y,z biết <em>x</em> + y + z = 350 và <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <em>x </em>= <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x y = <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x z</p>
+<p><strong>Bài 37</strong>: An và Hùng có 82000 đồng. Sau khi An mua hết <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của mình và Hùng mua hết <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của mình thì số tiền còn lại của Hùng nhiều hơn số tiền còn lại của An 6000 đồng. Tính số tiền lúc đầu của mỗi người?</p>
+<p><strong>Bài 38:</strong> Một người mua 10 quả trứng gà và 5 quả trứng vịt hết tất cả 33000 đồng. Tính giá tiền mỗi quả trứng gà và mỗi quả trứng vịt, biết rằng tiền mua 5 quả trứng gà nhiều hơn 2 quả trứng vịt là 7500 đồng.</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p><strong>Bài 1:</strong> Biết tổng 2 số là 425. Biết <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ nhất bằng 0,75 số thứ hai. Tìm 2 số đó.<br />Hướng dẫn <br />0,75 = <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />       (số thứ hai)<br /><img src="./media/img-0023.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />                (số thứ nhất)<br />Số thứ nhất có 9 phần số thứ hai có 8 phần.<br />Số I:     |___|___|___|___|___|___|___|___|___|           Tổng 425<br />Số II:    |___|___|___|___|___|___|___|___|<br /><br />Tổng số phần bằng nhau:  8 + 9 = 17 (phần)<br />Giá trị 1 phần :  425 : 17 =  25<br />Số thứ nhất:      25 x 9 = <strong>225</strong><br />Số thứ hai:      25 x 8 = <strong>200</strong><br /><br /><strong>Bài 2:</strong> Ba khúc vải dài tổng cộng 145 m. Biết rằng khúc vài thứ nhất bằng 8/9 khúc vải thứ hai, khúc vài thứ hai bằng 3/4 khúc vài thứ ba. Hỏi khúc vài thứ nhất dài bao nhiêu mét?<br />Hướng dẫn                                                                    <br /><em>Khúc 2 bằng </em><img src="./media/img-0025.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" /><em> hay </em><img src="./media/img-0026.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" /><em> khúc 3.</em><br /><em>Vậy khúc 3 có 12 phần, khúc 2 có 9 phấn và khúc 1 có 8 phấn.</em><br /><em>Tổng số phần bằng nhau:       8+9+12= 29 (phần)</em><br /><em>Khúc 1:     145 : 29 x 8 = </em><em><strong>40</strong></em><em>(m)</em><br /><em>Khúc 2:     145 : 29 x 9 = </em><em><strong>45</strong></em><em>(m)</em><br /><em>Khúc 3:     145 : 29 x 12 = </em><em><strong>60</strong></em><em>(m)</em> <br /><br />Bài 3:<br />    Khối lớp Năm của một trường Tiểu học có 120 học sinh. Sơ kết học kỳ I vừa qua, khối lớp Năm có số học sinh trung bình bằng 2/3 số học sinh khá, số học sinh khá bằng 3/4 số học sinh giỏi, còn lại là học sinh yếu. Tính số học sinh mỗi loại, biết số học sinh yếu có trong khoảng từ 1 đến 5 em.<br /><em> </em>Hướng dẫn <em>                                                                          </em><br />Theo tỉ lệ này cho ta thấy: HS giỏi có 4 phần, HS khá có 3 phần; HS trung bình có 2 phần.<br />Tổng số phần bằng nhau của 3 loại này: 2 + 3 + 4 = 9 (phần)<br />Giá trị 1 phần và số dư chính là HS YẾU:   120 : 9 = 13 (học sinh) _dư 3 (HS yếu &lt;5)<br />HS trung bình:  13 x 2 = 26 (hs TB)<br />HS khá:             13 x 3 = 39 (hs khá)<br />HS giỏi:             13 x 4 = 52 (hs giỏi)<br />Đáp số:   <strong>Yếu 3 hs ; TB 26 hs ; Khá 39 hs ; Giỏi 52 hs </strong><br /><br />Bài 4:<br />        Hiệu hai số thập phân là 22,2.Khi cộng hai số thập phân đó với nhau, bạn Lý dã dịch nhầm dấu phẩy của số bé sang trái 1 chữ số nên tổng tìm được là 92,93.Tìm tổng đúng của hai số thập phân đó.<br />Hướng dẫn                                                                                                          </p>
+<p><u><strong>Cách 1</strong></u><strong>:</strong></p>
+<p>Goi 2 số là a và b</p>
+<p> a - b = 22,2               (1)</p>
+<p>a + <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 92,93       (2)</p>
+<p>Lấy (2) trừ (1)</p>
+<p>b + <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 70,73</p>
+<p><img src="./media/img-0029.png" alt="" class="inline-eq" style="width:27.8pt;height:26.2pt;" />= 70,73</p>
+<p>b = 70,73 x 10 : 11 = 64,3</p>
+<p>a = 64,3 + 22,2 = 86,5</p>
+<p>Tổng đúng là: 64,3 + 86,5 = <strong>150,8</strong></p>
+<p><u><strong>Cách 2</strong></u><strong>:</strong></p>
+<p>Do dịch chuyển dấu phẩy sang trái 1 chữ số thì số đó giảm đi 10 lần.<br />Số lớn:    |________________________|..22,2..|<br />Số bé:     |<strong>__</strong>|__|__|__|__|__|__ |__|__|__|<br />Đã giảm số bé 10 lần<br />Số lớn:    |________________________|..22,2..|<br />Số bé:     |<strong>__</strong>|                                                                 Tổng 92,93<br />Tổng số phần bằng nhau: 10 + 1 = 11 (phần)<br />Số bé là:    (92,93-22,2) : 11 x10 = 64,3<br />Số lớn:  64,3 + 22,2 = 86,5<br />Tổng đúng:     86,5 + 64,3 = <strong>150,8</strong> <br /><br />Bài 5:<br />        Một lớp học có 50 em. Biết rằng tổng của 2/5 số học sinh nam và 3/4 số học sinh nữ là 27 em. Hỏi lớp học đó có bao nhiêu học sinh nữ ? Bao nhiêu học sinh nam ?<br /> Hướng dẫn                                                                                                    <br />            <u>Cách 1</u>:<br />Trong 50 HS, số HS nam chia hết cho 5 và số HS nữ chia hết cho 4.<br />Có 2 trường hợp:<br />*.10 HS nam và 40 HS nữ<br />2/5 hs nam = 10 x 2/5 = 4 (nam)<br />3/4 hs nữ    =  40 x 3/4 = 30 (nữ)<br />Tổng = 4 + 30 = 34 (<em>loại</em>)<br />*.30 hs nam và 20 hs nữ<br />2/5 hs nam = 30 x 2/5 = 12(nam)<br />3/4 hs nữ    =  20 x 3/4 = 15 (nữ)<br />Tổng = 12 + 15 = 27 (<em><strong>chọn</strong></em>)<br />Đáp số: <strong>30 hs nam và 20 hs nữ.</strong></p>
+<p><br />Bài 6:<br />        Cho 3 số có tổng bằng 321,95. Biết nếu đem số thứ nhất nhân với 3; số thứ hai nhân với 4; số thứ ba nhân với 5 thì được 3 kết quả bằng nhau. Tìm số thứ ba.<br />Hướng dẫn                                                              </p>
+<p>Ta thấy 3x4x5=60.</p>
+<p>Nếu mỗi tích chia làm 60 phần thì: số thứ nhất có 60:3=20(phần); số thứ hai có 60:4=15(phần); số thứ ba có 60:5=12(phần).</p>
+<p>Tổng số phần bằng nhau: 20+15+12= 47 (phần)</p>
+<p>Giá trị 1 phần;  321,95 : 47 = 6,85.</p>
+<p>Số thứ ba là: 6,85 x 12 = 82,2</p>
+<p>Đáp số:  <strong>82,2</strong></p>
+<p>Bài 7: </p>
+<p>Hiện nay tuổi anh hơn 2 lần tuổi em là 2 tuổi. Biết đến khi tuổi em bằng tuổi anh hiện nay thì lúc đó tổng số tuổi của hai anh em là 36 tuổi. Tính tuổi anh hiện nay.</p>
+<p>Hướng dẫn </p>
+<p>Hiện nay</p>
+<p>Tuổi anh:  |__________|__________|…2t…|</p>
+<p>Tuổi em:   |__________|</p>
+<p>Tuổi em bằng tuổi anh hiện nay:</p>
+<p>Tuổi anh:  |__________|__________|…2t…|__________|…2t…|</p>
+<p>Tuổi em:   |__________|__________|…2t…|                                         <em>  36 tuổi</em></p>
+<p>Xem tuổi em hiện nay là 1 phần thì lúc này tuổi anh có 3 phần và 4 tuổi, tuổi em có 2 phần và 2 tuổi:</p>
+<p>Tổng số phần bằng nhau: 3 + 2 = 5 (phần)</p>
+<p>Tuổi em hiện nay: (36 – 4 – 2) : 5 = 6 (tuổi)</p>
+<p>Tuổi anh hiện nay:  6 x 2 + 2 = 14 (tuổi)</p>
+<p>Đáp số:  <strong>14 tuổi</strong></p>
+<p>Bài 8: </p>
+<p>    Cả ba tấm vải dài 117m. Nếu cắt bớt 3/7 tấm vải xanh, 1/7tấm vải đỏ, 1/3 tấm vải trắng thì phần còn lại của ba tấm vải dài bằng nhau. Tính chiều dài mỗi tấm vải.</p>
+<p>Hướng dẫn                                                </p>
+<p>- Phân số chỉ số vải còn lại của vải xanh là: 1 - 3/7 = 4/7 = 12/21</p>
+<p>- Phân số chỉ số vải còn lại của vải đỏ là: 1 - 1/7 = 6/7 = 12/14</p>
+<p>- Phân số chỉ số vải còn lại của vải trắng là: 1 - 1/3 = 2/3 = 12/18</p>
+<p>Như vậy tấm vải xanh 21 phần; vải đỏ 14 phần; vải trắng 18 phần</p>
+<p>- Tổng số phần bằng nhau là: 21 + 14 + 18 = 53 (phần)</p>
+<p>- Tấm vải xanh dài: (117 : 53) x 21 = <strong>2457/53 (m)</strong></p>
+<p>- Tấm vải đỏ dài: (117 : 53) x 14 = <strong>1638/53 (m)</strong></p>
+<p>- Tấm vải trắng dài: (117 : 53) x 18 = <strong>2106/53 (m)</strong></p>
+<p><br />Bài 9:<br />        Kho thứ 1 hơn kho thứ 2 là 4 tấn 5 tạ sắt. Người ta bán đi 1/3 số sắt ở kho thứ 1 và 1/4 số sắt ở kho thứ 2 thì số sắt còn lại ở 2 kho bằng nhau. Hỏi trước khi bán, mỗi kho có bao nhiêu tạ sắt?<br />Hướng dẫn <br />4 tấn 5 tạ= 45 tạ<br />Số sắt còn lại:<br />Kho thứ nhất 1-1/3=2/3= 6/9 (kho 1) ;<br />Kho thứ hai  1-1/4=3/4 = 6/8 (kho 2)<br />Xem kho thứ nhất là 9 phần thì thì kho thứ hai có 8 phần.<br />Hiệu số phần bằng nhau:   9 - 8 = 1 (phần)<br />1 phần chính bằng 45 tạ.<br />Số sắt kho 1:    45 x 9 = 405 (tạ)<br />Số sắt kho 2:    45 x 8 = 360 (tạ)<br />Đáp số:  <strong>Kho 1  405 tạ  ;  Kho 2  360 tạ</strong>. </p>
+<p class="ascii-diagram">Bài 10:<br />        Tổng của 3 số bằng 615. Biết số thứ hai hơn số thứ nhất 30 đơn vị nhưng lại kém số thứ ba 15 đơn vị. Tìm 3 số đó.<br />Hướng dẫn <br />Sơ đồ tóm tắt:<br />Số thứ nhất:      |---------------|<br />Số thứ hai:        |---------------|---30----|               Tổng 3 số 615<br />Số thứ ba:         |---------------|----------|--15-|<br />Số thứ ba hơn số thứ nhất:  30 + 15 = 45<br />Ba lần số thứ nhất:  615 – (30 + 45) = 540<br />Số thứ nhất:   540 : 3 = 180<br />Sốp thứ hai:   180 + 30 = 210<br />Số thứ ba:      210 + 15 = 225<br />Đáp số:  <strong>180 ; 210 ; 225</strong> </p>
+<p class="ascii-diagram"><br />Bài 11:<br />        Tổng của 2 số bằng 222. Biết rằng nếu cùng thêm vào mỗi số 9 đơn vị thì số lớn sẽ gấp đôi số bé. Tìm số lớn.<br />Hướng dẫn <br />Cùng thêm vào mỗi số 9 đơn vị thì tổng mới sẽ là:  222 + 9 x 2 = 240<br />Sơ đồ:<br />Số lớn:          |---------|---------|<br />Số bé:           |---------|                        Tổng 2 số  240<br />Tổng số phần bằng nhau:  2 + 1 = 3 (phần)<br />Giá trị mỗi phần:   240 : 3 = 80<br />Số lớn khi đã thêm vào 9 đơn vị:   80 x 2 = 160<br />Số cần tìm:   160 – 9 = 151<br />Đáp số:  <strong>151</strong> </p>
+<p class="ascii-diagram"><br />Bài 12:<br />        Tổng của 2 số bằng 274. Biết nếu cùng bớt mỗi số đi 8 đơn vị thì số lớn sẽ gấp đôi số bé. Tìm số lớn.<br />Hướng dẫn <br />Cùng bớt ở mỗi số 8 đơn vị thì tổng sẽ còn:  274 – 8 x 2 = 258<br />Ta có sơ đồ sau khi bớt:<br />Số lớn:             |----------|-----------|<br />Số bé:              |----------|                         Tổng 2 số:  258<br />Tổng số phần bằng nhau:  2 + 1 = 3 (phần)<br />Số lớn sau khi bớt:    258 : 3 x 2 = 172<br />Số cần tìm:  172 + 8 = 180<br />Đáp số:  <strong>180</strong> </p>
+<p class="ascii-diagram"><br />Bài 13: </p>
+<p>        Tổng của hai số bằng 78293 số lớn trong hai số đó có chữ số hàng đơn vị là 5 chữ số hàng chục là 1 chữ số hàng trăm là 2. nếu ta gạch bỏ các chữ số đó đi thì ta được chính số bé. Tìm hai số đó?</p>
+<p>Hướng dẫn </p>
+<p>Số lớn là số có 5 chữ số có dạng **215 <em>(không thể 6 chữ số và cũng không thể có 4 chữ số)</em>.</p>
+<p>Gạch bỏ các chữ số đó đi thì ta được chính số bé nên số lớn gấp 1000 lần số bé và thêm 215 đơn vị.</p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Số lớn:            |---|---|…….…..|---|   215 đơn vị</p>
+<p class="ascii-diagram">                                   1000 phần</p>
+<p class="ascii-diagram">Số bé:             |---|                                                               Tổng 2 số:  78293</p>
+<p class="ascii-diagram">Tổng số phần bằng nhau: 1000 + 1 = 1001 (phần)</p>
+<p>Số bé là:   (78293 – 215) : 1001 = <strong>78</strong></p>
+<p>Số lớn là:  <strong>78215</strong>   <em>(hoặc  78293 – 78 = 78215)</em></p>
+<p><br />Bài 14:<br />        An đọc 1 quyển truyện 200 trang.<br />Biết 2 lần số trang An đã đọc bằng 3 lần số trang chưa đọc.<br />Vậy số trang quyển truyện An đọc là.....trang.<br />Hướng dẫn <br />2 lần số trang An đã đọc bằng 3 lần số trang chưa đọc, như vậy nếu số trang chia làm 3x2=6 (phần) thì:<br />Số trang A đã đọc có:      6 : 2 = 3 (phần)<br />Số trang An chưa đọc là:  6 : 3 = 2 (phần)<br />Tổng số phần bằng nhau:      3 + 2 = 5 (phần)<br />Số trang An đã đọc là:      200 : 5 x 3 = 120 (trang)<br />Đáp số:   <strong>120 trang</strong> </p>
+<p><br />Bài 15:<br />        Tổng hai số bằng 486. Tìm số bé, biết nếu viết thêm chữ số 3 vào bên trái số bé ta được số lớn?<br />Hướng dẫn <br />Số bé là số có 2 chữ số. Vì nếu là 1 chữ số thì thêm bên trái chữ số 3 sẽ được số bé hơn 100. Tổng 2 số bé hơn 100 sẽ nhỏ hơn 486. </p>
+<p>Vậy khi viết thêm bên trái số có 2 chữ số một chữ số 3 thì số bé mới sẽ lớn hơn 300 đơn vị. (3**)</p>
+<p>Hai lần số lớn là::   486 + 300 = 786</p>
+<p>Số lớn là:   786 : 2 = 393</p>
+<p>Số bé là:  486 – 393 = 93</p>
+<p class="ascii-diagram">Đáp số:  <strong>93</strong></p>
+<p class="ascii-diagram"><br />Bài 16:<br />        Trung bình cộng của ba số là 156. Số thứ nhất hơn số thứ hai 57 đơn vị và gấp 3 lần số thứ 3. Tìm ba số đó ?<br />Hướng dẫn <br />Tổng 3 số là:   156 x 3 = 468<br />Giả sử ta thêm vào số thứ hai 57 đơn vị sẽ bằng số thứ nhất và cũng gấp 3 lần số thứ ba. Lúc này tổng mới sẽ là:    468 + 57 = 525<br />Tổng số phần bằng nhau:  3+3+1 = 7 (phần)<br />Số thứ ba là:    525 : 7 = 75<br />Số thứ nhất:    75 x 3 =  225<br />Số thứ hai:    225 – 57 = 168<br />Đáp số:  <strong>75 ; 168 và 225</strong><br /><br />Bài 17:<br />        Tổng của hai số là 6926, nếu xóa chữ số 7 ở hàng đơn vị của số lớn thì được số bé, Tìm hai số?<br />Hướng dẫn <br />Nếu xóa chữ số 7 ở hàng đơn vị của số lớn thì được số bé thì số lớn gấp 10 lần số bé và thêm 7 đơn vị. Như vậy ta bớt đi 7 đơn vị ở số lớn thì tổng sẽ còn:  <strong>6926</strong> – 7 = 6919<br />Ta có sơ đồ lúc này:<br />Số lớn:    |---|---|---|---|---|---|---|---|---|---|<br />Số bé:     |---|                                                   Tổng 2 số 6919<br />Tổng số phần bằng nhau:  10 + 1 = 11 (phần)<br />Số bé là:   6919 : 11 = 629<br />Số lớn là:  6926 – 629 = 6297<br />Đáp số:  <strong>629 và 6297</strong><br /><br />Bài 18:<br />        Tổng 2 số tự nhiên bằng 321 Lấy số lớn chia số bé được thương 3 dư 5. Tìm 2 số đó?<br />số lớn là:....<br />số bé là:....<br />Hướng dẫn <br />Lấy số lớn chia số bé được thương 3 dư 5, như vậy bớt ở số lớn đi 5 đơn vị thì số lớn sẽ gấp 3 lần số bé. Lúc này tổng sẽ là:  321 – 5 = 316.<br />Ta có sơ đồ:<br />Số lớn: |-----|-----|-----|<br />Số bé:              |-----|                     Tổng  316<br />Tổng số phần bằng nhau:   3 + 1 = 4 (phần)<br />Số bé là:   316 : 4 = 79<br />Sơ lớn là:  321 – 79 = 242<br />Đáp số:   <strong>79 và  242</strong><br /><br />Bài 19:<br />        Ba tấm vải dài 105 m. Nếu cắt đi 1/9 tấm vải thứ nhất, 3/7 tấm vải thứ hai và 1/3 tấm vải thứ ba thì phần còn lại của ba tấm vải bằng nhau. Hỏi lúc đầu mỗi tấm vải dài bao nhiêu mét ?<br />Hướng dẫn <br />Phân số chỉ số phần còn lại của các tấm vải là:<br />Thứ nhất:          1-1/9 = 8/9 (nhất)<br />Thứ hai:            1-3/7=4/7=8/14 (hai)<br />Thứ ba:            1-1/3=2/3=8/12 (ba)<br />Như vậy nếu tấm vải thứ nhất có 9 phấn thì tấm vải thứ hai có 14 phần và tấm vải thứ ba có 12 phần.<br />Tổng số phần bằng nhau:  9+14+12= 35 (phần)<br />Chiều dài tấm vải thứ nhất:  105 : 35 x 9 = 27 (m)<br />Chiều dài tấm vải thứ hai:    105 : 35 x 14 = 42 (m)<br />Chiều dài tấm vải thứ ba:     105 : 35 x 12= 36 (m)<br />Đáp số:  <strong>27m  ;  42m  ;  36m</strong><br /><br />Bài 20:<br />        Có 2 can dầu chứa tất cả 150 lít.Nếu chuyển 15 lít từ can thứ nhất sang can thứ hai thì số dầu trong can thứ hai gấp đôi số dầu trong can thứ nhất.Vậy lúc đầu can thứ hai chứa bao nhiêu lít dầu.<br />Hướng dẫn <br />Chuyển 15 lít từ can thứ nhất sang can thứ hai thì tổng số dầu cũng không thay đổi. </p>
+<p class="ascii-diagram">Ta có sơ đồ lúc này:</p>
+<p class="ascii-diagram">Can I:   |-----|</p>
+<p class="ascii-diagram">Can II:  |-----|-----|            Tổng 150 lít</p>
+<p class="ascii-diagram">Tổng số phần bằng nhau:2 +1 = 3 (phần)</p>
+<p>Số dầu trong can thứ nhất:150 : 3 + 15 = 65 (lít)</p>
+<p>Số dầu trong can thứ hai:150 - 65 = 85 (lit)</p>
+<p>Đáp số:  <strong>85 lít</strong></p>
+<p>Bài 21: </p>
+<p>        Cho 3 số có tổng bằng 181,66 . Biết nếu đem số thứ nhất nhân với 2; số thứ hai nhân với 3; số thứ ba nhân với 5 ta được ba kết quả bằng nhau. Vậy số thứ hai là </p>
+<p>Hướng dẫn </p>
+<p>Ta xem 3 số bằng nhau được chia làm: 2x3x5= 30 (phần)</p>
+<p>Thì số thứ nhất được chia làm: 30 : 2 = 15 (phần)</p>
+<p>Số thứ hai được chia làm: 30 : 3 = 10 (phần)</p>
+<p>Số thứ ba được chia làm: 30 : 5 = 6 (phần)</p>
+<p>Tổng số phần bằng nhau:  15+10+6 = 31 (phần)</p>
+<p>Số thứ hai là:  181,66 : 31 x 10 = 58,6</p>
+<p>Đáp số:  <strong>58,6</strong></p>
+<p>Bài 22:  </p>
+<p>        Tìm 2 số có tổng bằng 109,8 và biết số bé bằng 80% số lớn. </p>
+<p>Hướng dẫn </p>
+<p>Ta thấy: 80%= 8/10</p>
+<p>Số bé có 8 phần thì số lớn có 10 phần.</p>
+<p>Tổng số phần bằng nhau:  10+8=18 (phần)</p>
+<p>Số bé là: 109,8/18*8 = 48,8</p>
+<p>Số lớn là:  109,8 – 48,8 = 61</p>
+<p>Đáp số:  <strong>48,8</strong> và <strong>61</strong></p>
+<p>Bài 23:  Cho hai số có tổng bằng 74,7 và biết nếu đem số thứ nhất nhân với 5; số thứ hai nhân với 4 thì được hai kết quả bằng nhau.</p>
+<p>Vậy số thứ hai là ……………</p>
+<p>HƯỚNG DẪN </p>
+<p>Số thứ nhất bằng 4/5 số thứ hai.</p>
+<p>Tổng số phần bằng nhau:  4 + 5 = 9 (phần)</p>
+<p>Giá trị 1 phần:   74,7 : 9 = 8,3</p>
+<p>Số thứ hai là:  8,3 x 5 = 41,5</p>
+<p>Đáp số:   <strong>41,5</strong></p>
+<p>Bài 24:  Tổng 2 số là 946. Số thứ nhất là số tròn chục và nếu xóa đi chữ số 0 trên cùng của số thứ nhất thì được số thứ hai. Tìm 2 số đó</p>
+<p>Hướng dẫn </p>
+<p>Số thứ nhất gấp 10 lần số thứ hai.</p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Thứ nhất:      |---|---|---|---|---|---|---|---|---|---|</p>
+<p class="ascii-diagram">Thứ hai:        |---|                                                 Tổng 946</p>
+<p class="ascii-diagram">Tổng số phần bằng nhau:  10 + 1 = 11 (phần)</p>
+<p>Số thứ hai là:  946 : 11 = 86</p>
+<p>Số thứ nhất là:  86 x 10 = 860</p>
+<p>Đáp số:   <strong>860 và 86</strong></p>
+<p>Bài 25:  </p>
+<p>        Tổng của 2 số tự nhiên bằng 368. Tìm số lớn biết, nếu cùng bớt mỗi số đi 9 đơn vị thì số bé bằng 2/3 số lớn.</p>
+<p>Hướng dẫn </p>
+<p>Cùng bớt đi mỗi số 9 đơn vị thì tổng sẽ còn: 368 – 9x2 = 350</p>
+<p>Tổng số phần bằng nha:  2 + 3 = 5 (phần)</p>
+<p>Số lớn là:  350 : 5 x 3 = 210</p>
+<p>Bài 26:  </p>
+<p>        Tìm hai số biết tổng của chúng bằng 426 số lớn chia số bé được thương bằng 2 và không có dư</p>
+<p>Hướng dẫn </p>
+<p>Tổng số phần bằng nhau: 1+2= 3 (phần)</p>
+<p>Số bé;  426 : 3 = 142</p>
+<p>Số lớn:  426 – 142 = 284</p>
+<p><br />Bài 27: <br />        Tổng 3 số là 1329.Biết 2/3 số 1 =4/5 số 2,6/7 số 2=8/9 số 3.Tìm 3 số đó.<br />Hướng dẫn <br />2/3 = 4/6<br />Số thứ nhất có 6 phần thì số thứ hai có 5 phần.<br />24/28 (6/7) số thứ hai bằng 24/27 (8/9) số thứ ba.<br />Số thứ hai có 28 phần thì số thứ ba có 27 phần.<br />Như vậy nếu số thứ hai có 5 phần thì số thưa ba có:<br />5 : 28 x 27 = 135/28 (phần)<br />Tổng số phần bằng nhau: 6 + 5 + 135/28 = 443/28<br />Số thứ nhất:   1329 : 443/28 x 6 = <strong>504</strong><br />Số thứ hai :    1329 : 443/28 x 5 = <strong>420</strong><br />Số thứ ba :     1329 : 443/28 x 135/28 = <strong>405</strong><br /><br />Bài 28: <br />        Tìm 2 số sao cho 3/2 số lớn bằng 9/4 số bé và tổng hai số là 10.<br />Hướng dẫn <br />3/2 số lớn = 9/4 số bé hay 9/6 số lớn = 9/4 số bé<br />Số lớn có 6 phần thì số bé có 4 phần.<br />Tổng số phần bằng nhau:  6 + 4 = 10 (phần)<br />Số lớn:    10 : 10 x 6 = 6<br />Số bé:  10 – 6 = 4<br />Đáp số:  <strong>6 và 4</strong> <br />Bài 29: </p>
+<p>        Tổng của ba số bằng 24000. Hãy tìm  3 số đó , biết rằng 2/3 số thứ nhất vừa bằng 0,5 số thứ hai, vừa bằng 2/5 số thứ ba</p>
+<p>Hướng dẫn </p>
+<p>Ta thấy:  0,5 = 1/2 = 2/4</p>
+<p>2/3 số thứ nhất bằng 2/4 số thứ hai và bằng 2/5 số thứ ba. Cho ta biết số thứ nhất có 3 phần, số thứ hai có 4 phần, số thứ ba có 5 phần.</p>
+<p>Tổng số phần bằng nhau:   3 + 4 + 5 = 12 (phần)</p>
+<p>Giá trị 1 phần là:  24 000 : 12 = 2000</p>
+<p>Số thứ nhất:  2000 x 3 = <strong>6000</strong></p>
+<p>Số thứ hai:    2000 x 4 = <strong>8000</strong></p>
+<p>Số thứ bà:     2000 x 5 = <strong>10 000</strong></p>
+<p>Bài 30: </p>
+<p>        Cho 3 số thập phân A,B,C có tổng là 332,556. Nếu chuyển dấu phẩy của số A sang bên trái một chữ số thì được số C.Nếu chuyển dấu phẩy của số A sang bên phải một chữ số thì được số B. Tìm số A</p>
+<p>Hướng dẫn </p>
+<p>Số A gấp 10 lần số C, số B gấp 10 lần số A. Vậy số B gấp 10 x 10 = 100 (lần) số C</p>
+<p>Ta có:    A + B + C = 332,556</p>
+<p>Thay A và B bằng C ta được:</p>
+<p>10.C + 100.C + C = 332,556</p>
+<p>111 x C = 332,556</p>
+<p>Số C là :    332,556 : 111 = <strong>2,996</strong></p>
+<p>Số B là :  2,996 x 100 = <strong>299,6</strong></p>
+<p>Số A là :  2,996 x 10 = <strong>29,96</strong></p>
+<p>Bài 31: </p>
+<p>        Hai người chia nhau 425 nghìn. Sau khi người thứ nhất tiêu 1/6 số tiền của mình, người thứ hai tiêu 1/7 số tiền của mình thì người thứ hai hơn người thứ nhất 60 nghìn. hỏi lúc đầu mỗi người có bao nhiêu tiền?</p>
+<p>Hướng dẫn </p>
+<p>Phân số chỉ số tiền người I còn lại:  1 – 1/6 = 5/6 (I)    = 30/36 (I)</p>
+<p>Phân số chỉ số tiền người II còn lại:  1 – 1/7 = 6/7 (II) = 30/35 (II)</p>
+<p>Mỗi phần còn lại của người thứ II hơn người thứ I.</p>
+<p>60 : 30 = 2 (nghìn)</p>
+<p>Tỉ số của tiền người thứ II so với người thứ I là 35/36 thì tiền của người thứ II phải giảm đi: 2 x 35 = 70 (nghìn)</p>
+<p>Lúc đó tổng số tiền còn: 425 – 70 = 355 (nghìn)</p>
+<p>Tổng số phần bằng nhau: 35 + 36 = 71 (phần)</p>
+<p>Giá trị 1 phần là: 355 : 71 = 5 (nghìn)</p>
+<p>Số tiền của người thứ I là: 5 x 36 = 180 (nghìn)</p>
+<p>Số tiền người thứ II là: 425 – 180 = 245 (nghìn)</p>
+<p>Đáp số:  <strong>Người I:  180 000 đồng.</strong></p>
+<p><strong>             Người II:  245000 đồng.</strong></p>
+<p><br />Bài 32:<br />        Ngày xuân 3 bạn: Huệ, Hằng, Mai đi trồng cây. Biết rằng tổng số cây của 3 bạn trồng được là 17 cây. Số cây của 2 bạn Huệ và Hằng trồng được nhiều hơn Mai trồng là 3 cây. Số cây của Huệ trồng được bằng 2/3 số cây của Hằng. Em hãy tính xem mỗi bạn trồng được bao nhiêu cây?<br /><br />Tổng số cây của Huệ và Hằng trồng được: (17 + 3) : 2 = 10 (cây)<br />Tổng số phần bằng nhau: 2 + 3 = 5 (phần)<br />Giá trị 1 phần: 10 : 5 = 2 (phần)<br />Số cây của Huệ trồng: 2 x 2 = 4 (cây)<br />Số cây của Hằng trồng: 10 – 4 = 6 (cây)<br />Số cây của Mai trồng: 17 – 10 = 7 (cây)<br />Đáp số : <strong>Mai 7 cây ; Huệ 4 cây ; Hằng 6 cây.</strong><br /><br />Bài 33:<br />        Dũng có 48 viên bi gồm 3 loại: bi xanh, bi đỏ và bi vàng. Số bi xanh bằng tổng số bi đỏ và bi vàng, số bi xanh cộng số bi đỏ gấp 5 lần số bi vàng. Hỏi mỗi loại có bao nhiêu viên bi?<br />Hướng dẫn <br />Số bi xanh là: 48 : 2 = 24 (bi xanh)<br />Tổng số phần bằng nhau : 1 + 5 = 6 (phần)<br />Số bi vàng là : 48 : 6 = 8 (bi vàng)<br />Số bi đỏ là : 48 – (24 + 8) = 16 (bi đỏ)<br />Đáp số :  <strong>Xanh 24 bi ; Vàng 8 bi ; Đỏ 16 bi.</strong><br /><br />Bài 34:<br />        Trong một khu vườn, người ta trồng tổng cộng 120 cây gồm 3 loại: cam, chanh và xoài. Biết số cam bằng 2/3 tổng số chanh và xoài, số xoài bằng 1/5 tổng số chanh và số cam. Hỏi mỗi lại có bao nhiêu cây?<br />Hướng dẫn <br />Tổng số phần bằng nhau: 2 + 3 = 5 (phần)<br />Số cây cam là: 120 : 5 x 2 = 48 (cây cam)<br />Tổng số phần bằng nhau : 1 + 5 = 6 (phần)<br />Số cây xoài là : 120 : 6 = 20 (cây xoài)<br />Số cây chanh là : 120 – (48 + 20) = 52 (chanh)<br />Đáp số: <strong> cam 48; xoài 20; chanh 52</strong></p>
+<p>Bài 35: Có ba lớp trồng cây được tất cả là 230 cây. Tìm số cây của mỗi lớp trồng được. Biết cứ lớp 4A trồng được 3 cây thì lớp 4B trồng được 2 cây, lớp 4B trồng được 3 cây thì lớp 4C trồng được 4 cây. </p>
+<p>Hướng dẫn </p>
+<p>Tỉ số cây của 4A và 4B là <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0031.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Tỉ số cây của 4B và 4C là <img src="./media/img-0032.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> = <img src="./media/img-0033.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /></p>
+<p>Vậy số cây của lớp 4B có 6 phần thì lớp 4A có 9 phần, lớp 4C có 8 phần.</p>
+<p>Tổng số phần bằng nhau: 9 + 6 + 8 = 23 (phần)</p>
+<p>Giá tị 1 phần là : 230 : 23 = 10 (cây) </p>
+<p>Số cây lớp 4A là : 10 x 9 = 90 (cây)</p>
+<p>Số cây lớp 4B là : 10 x 6 = 60 (cây)</p>
+<p>Số cây lớp 4C là : 10 x 8 = 80 (cây)</p>
+<p>Đáp số : <strong>4A: 90 cây ; 4B: 60 cây ; 4C: 80 cây.</strong></p>
+<p>Bài 36: Tìm ba số <em>x,</em>y,z biết <em>x</em> + y + z = 350 và <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <em>x </em>= <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x y = <img src="./media/img-0036.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x z</p>
+<p>Hướng dẫn</p>
+<p>&emsp;<img src="./media/img-0037.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <em>x </em>= <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x y = <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x z hay <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x <em>x </em>= <img src="./media/img-0041.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x y = <img src="./media/img-0042.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x z</p>
+<p>Nếu x có 21 phần bằng nhau thì y có 22 phần và z có 27 phần.</p>
+<p>Tổng số phần bằng nhau là: 21 + 22 + 27 = 70 (phần)</p>
+<p>Giá trị 1 phần là: 350 : 70 = 5</p>
+<p>Vậy:</p>
+<p>x = 5 x 21 = <strong>105</strong></p>
+<p>y = 5 x 22 = <strong>110</strong></p>
+<p>z = 5 x 27 = <strong>135</strong></p>
+<p>Bài 37: An và Hùng có 82000 đồng. Sau khi An mua hết <img src="./media/img-0043.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của mình và Hùng mua hết <img src="./media/img-0044.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của mình thì số tiền còn lại của Hùng nhiều hơn số tiền còn lại của An 6000 đồng. Tính số tiền lúc đầu của mỗi người?</p>
+<p>Hướng dẫn </p>
+<p>Phân số chỉ số tiền còn lại của An là: 1 – <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> = <img src="./media/img-0046.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> (An)</p>
+<p>Phân số chỉ số tiền còn lại của Hùng là: 1 –  <img src="./media/img-0047.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> =  <img src="./media/img-0048.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> (Hùng)</p>
+<p><img src="./media/img-0049.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" />của Hùng nhiều hơn <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> của An là 6000 đồng. Vậy <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> của Hùng nhiều hơn  <img src="./media/img-0052.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" />của An là:&emsp;&emsp;&emsp;6000 : 3 = 2000 (đồng)</p>
+<p>Mỗi phần bằng nhau trong số tiền của Hùng giảm đi 2000 đồng thì tổng số tiền của Hùng sẽ giảm đi: &emsp;2000 x 5 = 10000 (đồng)</p>
+<p>Tổng số tiền của hai người còn lại: 82000 – 10000 = 72000 (đồng)</p>
+<p>Lúc này tiền của Hùng có 5 phần thì tiền của An có 7 phần bằng nhau.</p>
+<p>Tổng số phần bằng nhau: 5 + 7 = 12 (phần)</p>
+<p>Giá trị mỗi phần: 72000 : 12 = 6000 (đồng)</p>
+<p>Số tiền của An là: 6000 x 7 = 42000 (đồng)</p>
+<p>Số tiền của Hùng là: 82000 – 42000 = 40000 (đồng)</p>
+<p>Đáp số :    <strong>An :   42000 đồng</strong></p>
+<p><strong>             Hùng :   40000 đồng.</strong></p>
+<p>Bài 38: Một người mua 10 quả trứng gà và 5 quả trứng vịt hết tất cả 33000 đồng. Tính giá tiền mỗi quả trứng gà và mỗi quả trứng vịt, biết rằng tiền mua 5 quả trứng gà nhiều hơn 2 quả trứng vịt là 7500 đồng.</p>
+<p>Hướng dẫn </p>
+<p>Tiền 5 quả trứng gà nhiều hơn tiền 2 quả trứng vịt là 7500 đồng </p>
+<p>Hay <img src="./media/img-0053.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> số tiền trứng gà nhiều hơn <img src="./media/img-0054.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> số tiền trứng vịt là 7500 đồng.</p>
+<p>Vậy <img src="./media/img-0055.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> số tiền trứng gà nhiều hơn <img src="./media/img-0056.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> tiền trứng vịt là:</p>
+<p>7500 : 2 = 3750 (đồng)</p>
+<p>Nếu mỗi <img src="./media/img-0057.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> số tiền trứng gà bớt đi 3750 đồng thì số tiền trứng gà sẽ giảm đi:&emsp;&emsp;&emsp;3750 x 4 = 15000 (đồng)</p>
+<p>Lúc này tổng số tiền 10 trứng gà và 5 trứng vịt sẽ còn:</p>
+<p>33000 – 15000 = 18000 (đồng)</p>
+<p>Và xem số tiền trứng gà có 4 phần thì số tiền trứng vịt sẽ có 5 phần bằng nhau.</p>
+<p>Tổng số phần bằng nhau: 4 + 5 = 9 (phần)</p>
+<p>Số tiền 5 quả trứng vịt là: 18000 : 9 x 5 = 10 000 (đồng)</p>
+<p>Số tiền 1 quả trứng vịt là: 10000 : 5 = 2000 (đồng)</p>
+<p>Số tiền 10 quả trứng gà là: 33000 – 10000 = 23000 (đồng)</p>
+<p>Số tiền 1 quả trứng gà là: 23000 : 10 = 2300 (đồng)</p>
+<p>Đáp số:   </p>
+<p> &emsp;<strong>Trứng gà:  2300 đồng</strong></p>
+<p><strong>          </strong>&emsp;<strong>Trứng vịt:  2000 đồng</strong></p>
+    </main>
+  </article>
+</body>
+</html>

@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 16: CAC BAI TOAN CHUYEN DONG</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 16: CAC BAI TOAN CHUYEN DONG</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center">CHUYÊN ĐỀ 16. CHUYỂN ĐỘNG</p>
+<p><strong>Bài 1: </strong>Một tàu tuần tiểu có vận tốc 40 km/giờ, được lệnh tiến hành trinh sát phía trước hạm đội theo phương tiến của hạm đội và quay về hạm đội sau 3 giờ. Biết vận tốc của hạm đội đi được 24 km/giờ. Hỏi tàu tuần tiểu đó từ khi bắt đầu đi được khoảng cách bao xa để trở về hạm đội đúng thời gian quy định?</p>
+<p><strong>Bài 2:</strong> Hiện là 12 giờ. Sau bao lâu 2 kim đồng hồ sẽ trùng nhau?</p>
+<p><strong>Bài 3:</strong> Bính đi từ A đến B. Nửa quãng đường đầu Bính đi với vận tốc 60 km/giờ. Nửa quãng đường còn lại Bính đi với vận tốc 30 km/giờ. Tính vận tốc trung bình của Bính trên suốt quãng đường AB.<br /><strong>Bài 4:</strong><em><strong> </strong></em>An ngồi làm bài lúc hơn 2 giờ một chút. Khi An làm bài xong thì thấy  2 kim đồng hồ đã đổi chỗ cho nhau. Lúc này hơn 3 giờ. Hỏi An làm bài hết bao nhiêu phút?</p>
+<p><strong>Bài 5:</strong> Toán vui<br />            Một con Chó đuổi 1 con Thỏ ở cách xa 17 bước của Chó. Con Thỏ ở cách hang của nó 80 bước của Thỏ. Khi Thỏ chạy được 3 bước thì Chó chạy được 1 bước. Một bước của Chó bằng 8 bước của Thỏ. Hỏi Chó có bắt được Thỏ không? <br /><strong>Bài 6:</strong> An đi từ A đến B mất 4 giờ, Bình đi từ B về A mất 5 giờ. Biết rằng nếu An và Bình cùng xuất phát cùng một lúc thì sau 2 giờ 30 phút hai người cách nhau 20 km. Tính độ dài quãng đường AB. </p>
+<p><strong>Bài 7:</strong> Bây giờ là 3 giờ.Hỏi sau ít nhất là bao nhiêu giờ nữa thì kim giờ và kim phút sẽ trùng nhau?</p>
+<p><strong>Bài 8:</strong> Lúc 6 giờ một người xuất phát đi từ A đến B với vận tốc 30km/h, sau 30 phút một người khác đi từ B về A với vận tốc 40km/h. Biết họ gặp nhau luc 8h30 phút. Tính độ dài quãng đường AB?</p>
+<p><strong>Bài 9:</strong> Hai vận động viên đua xe đạp đường trường 10 vòng quanh một cái hồ hình tròn có chu vi 10km. Vận tốc trung bình của người thứ nhất là 32km/giờ; vận tốc của người thứ hai là 35km/giờ. Hỏi sau 2 giờ hai người cách nhau bao xa?</p>
+<p>Bài 10:  (dòng nước)<br />        Một ca nô đi xuôi dòng từ bến A đến bến B mất 2 giờ; đi ngược dòng từ bến B đến bến A mất 3 giờ. Biết vận tốc giữa khi đi xuôi dòng và khi đi ngược dòng là 95km/giờ. Tính độ dài quãng đường AB?</p>
+<p>Bài 11:   <em>(dòng nước)</em><br />        Một ca nô đi xuôi dòng từ bến A đến bến B mất 2 giờ; đi ngược dòng từ bến B đến bến A mất 3 giờ. Biết vận tốc dòng nước là 10km/giờ. Tính chiều dài quãng đường AB?</p>
+<p>Bài 12:<em>(dòng nước)</em> <em> </em>Một canô đi từ A về B hết 3 giờ và đi từ B về A hết 4 giờ. Biết vận tốc dòng nước là 4km/giờ. Tính quãng đường AB?</p>
+<p><strong>Bài 13:</strong> Một ô tô đi từ A đến B với vận tốc 60 km/giờ, lúc từ B về A ô tô đi với vận tốc 40km/giờ. Tính vận tốc trung bình ô tô đã đi trên cả quãng đường?</p>
+<p><strong>Bài 14:</strong> Lúc 5 giờ 15 phút, một ô tô chở hàng từ tỉnh A đến tỉnh B với vận tốc 55km/giờ. Đến 8 giờ 51 phút thì ô tô đến tỉnh B. Sau khi trả hàng cho tỉnh B hết 45 phút, ô tô quay về A với vận tố 60km/giờ. Hỏi ôtô quay về đến A lúc mấy giờ?</p>
+<p><strong>Bài 15:</strong> <em>(dòng nước)</em></p>
+<p>        Một ca nô đi xuôi dòng từ A đến B với vận tốc 50km/giờ. Đi ngược dòng từ B đến A  với vận tốc 40km/giờ. Biết tổng thời gian cả đi lẫn về là 3,6 giờ? Tính độ dài quãng đường AB?</p>
+<p><strong>Bài 16:</strong> <em>(dòng nước)</em></p>
+<p>        Một ca nô đi xuôi dòng từ A đến B với vận tốc 50km/giờ. Đi ngược dòng từ B đến A  với vận tốc 40km/giờ. Biết thời gian đi xuôi dòng ít hơn thời gian đi ngược dòng là 30 phút? Tính độ dài quãng đường AB?</p>
+<p><strong>Bài 17:</strong> Một người đi từ A đến B với vận tốc 30km/giờ. Khi đi từ B đến A người đó đi với vận tốc 50km/giờ. Tính vận tốc trung bình mà người đó đã đi trên cả quãng đường lúc đi lẫn lúc về?</p>
+<p>Bài 18:  Một người đi từ A đến B với vận tốc 40km/giờ. Sau đó 30 phút một người khác cũng đi từ A đến B và đi với vận tốc 50km/giờ. Biết 2 người đến B cùng một lúc. Tính  quãng đường AB?</p>
+<p>Bài 19: Một người đang ở A dự định đi đến B lúc 10h15’. Người đó nhẫm tính nếu đi với vận tốc 30km/h thì đến B lúc 10h30’ nếu đi với vận tốc 45km/h thì đến B lúc 10h. Tính quãng đường AB.</p>
+<p>Bài 20: Lúc 6 giờ một người xuất phát đi từ A đến B với vận tốc 30 km/giờ. Sau đó 30 phút một người khác đi từ B về A với vận tốc 35 km/giờ. Hỏi họ gặp nhau lúc mấy giờ biết quãng đường AB dài 145 km.</p>
+<p>Bài 21: Anh Việt đi từ A đến B với vận tốc 44km/giờ mất 2 giờ 30 phút. Anh Nam đi từ A đến B mất 2 giờ 45 phút. Tính vận tốc anh Nam đã đi từ A đến B.</p>
+<p>Bài 22: Hàng ngày, mỗi buổi chiều sau khi tan học 15 phút Nam đều được mẹ đón ở cổng trường và hai mẹ con về đến nhà lúc 5 giờ 30 phút chiều. Chiều nay tan học, Nam đã gọi điện thoại xin phép mẹ cho đi bộ về cùng bạn rồi mẹ đón dọc đường. Trên đường đi đón Nam, mẹ gặp Nam và hai mẹ con đã về đến nhà lúc 5 giờ 20 phút chiều. Hãy cho biết thời gian từ lúc Nam tan học đến khi gặp mẹ là bao nhiêu phút?</p>
+<p><strong>Bài 23:</strong>  Một xe máy đi từ A đến B với vận tốc 40km/giờ. Cùng lúc đó một xe máy khác và một ô tô đi từ B về A,vận tốc xe máy là 30km/giờ và vận tốc ô tô là 50km/giờ. Hãy cho biết khi khoảng cách từ ô tô đến hai xe máy bằng nhau thì ô tô đã đi được bao nhiêu ki–lô–mét, biết quãng đường AB dài 198km?</p>
+<p><strong>Bài 24:</strong> Chuyển động ngược chiều </p>
+<p>        Đoạn đường AB dài 250km, 1 người xuất phát từ A lúc 7 giờ với vận tốc 60km/giờ , một người xuất phát từ B lúc 7 giờ 30 với vận tốc 50km/giờ. Hỏi sau bao lâu thì 2 người gặp nhau.</p>
+<p><strong>Bài 25:</strong><br />        Trên quãng đường AB dài 220 km có một điểm C cách A là 20km. Lúc 6 giờ một ô tô đi từ A với vận tốc 50km/giờ, một ô tô đi từ C với vận tốc 40km/giờ, cùng đi về B. Hỏi lúc mấy giờ thì xe đi từ A vượt qua xe đi từ C và đến điểm D cách đều xe C và điểm B? Quãng đường AD dài bao nhiêu?</p>
+<p><strong>Bài 26:</strong> Quãng đường AB dài 96km. Cùng một lúc, xe ô tô đi từ A và xe gắn máy đi từ B, chạy ngược chiều, gặp nhau cách A là 64km. Nếu xe gắn máy đi trước 45 phút thì hai xe gặp nhau cách A 52km. Tính vận tốc mỗi xe.</p>
+<p><strong>Bài 27:</strong> Một ô tô đi từ A đến B, nếu đi với vận tốc 50km/giờ thì đến B chậm mất 2 giờ so với dự định. Nếu đi với vận tốc 60km/giờ thì đến B sớm hơn 1 giờ so với dự định. Tính quãng đường AB.</p>
+<p><strong>Bài 28:</strong> Một xe máy đi từ A đến B với vận tốc 40 km/giờ, sau đó quay về A với vận tốc 30 km/giờ. Thời gian về hơn thời gian đi là 40 phút. Tính quãng đường AB.</p>
+<p><strong>Bài 29:</strong>  Đồng hồ<br />1.Bây giờ là 3 giờ. Hỏi sau ít nhất bao lâu thì kim giờ và kim phút vuông góc nhau? Thẳng hàng?<br />2.Bây giờ là 6 giờ. Hỏi sau ít nhất bao lâu thì kim giờ và kim phút vuông góc nhau? Thẳng hàng?<br />3.Bây giờ là 9 giờ. Hỏi sau ít nhất bao lâu thì kim giờ và kim phút vuông góc nhau? Thẳng hàng?</p>
+<p><strong>Bài 30:</strong> Người ta dùng ô tô, máy kéo và xe đạp để chuyển hàng từ A đến B. Để đến B cùng một lúc, xe đạp đã đi trước máy kéo 20 phút, còn ô tô đi sau máy kéo 10 phút. Tính vận tốc máy kéo và quãng đường AB, biết rằng vận tốc ô tô là 36km/giờ, vận tốc xe đạp là 12 km/giờ.</p>
+<p><strong>Bài 31:</strong> Quãng đường AB dài 100km, cùng một lúc, xe ô tô đi từ A và xe máy đi từ B. Nếu đi ngược chiều, hai xe sẽ gặp nhau sau 1 giờ 15 phút. Nếu đi cùng chiều, ô tô đuối theo xe máy thì sẽ gặp nhau sau 5 giờ. Tính vận tốc xe ô tô, xe máy.</p>
+<p><strong>Bài 32:</strong> Trên quãng đường AB, ô tô đi từ A và xe máy đi từ B. Ô tô đi từ A đến B mất 1 giờ, xe máy đi từ B đến A mất 3 giờ. <br />            a)Nếu đi cùng chiều, ô tô đuối theo xe máy thì sẽ gặp nhau sau bao nhiêu thời gian?<br />            b)Nếu đi ngược chiều thì 2 xe gặp nhau sau bao nhiêu thời gian?<br /></p>
+<p><strong>Bài 33:</strong> Một người rời thành phố, đi bộ hết 6 giờ và đi ngựa hết 5 giờ thì cách xa thành phố 80km. Lần sau người đó rời thành phố đi ngựa hết 11 giờ, rồi đi bộ quay về thành phố hết 6 giờ thì lúc đó còn cách thành phố 64km. Hãy tính xem khi đi ngựa, người đó đi được mấy kilômét trong 1 giờ? <br /></p>
+<p><strong>Bài 34:</strong> Một người đi xe đạp trong 1 giờ 30 phút. Để tính quãng đường đã đi, người đó lấy vận tốc nhân với 1,30 và với cách tính đó thì quãng đường đã sai mất 2,4 km. Tính vận tốc của người đó.<br /></p>
+<p><strong>Bài 35:</strong><br />        Một ô tô đi từ A đến B, nếu đi với vận tốc 50km/giờ thì đến B chậm mất 2 giờ so với dự định. Nếu đi với vận tốc 60km/giờ thì đến B sớm hơn 1 giờ so với dự định. Tính quãng đường AB.</p>
+<p><strong>Bài 36:</strong><br />        Quãng đường AB dài 96km. Cùng một lúc, xe ô tô đi từ A và xe gắn máy đi từ B, chạy ngược chiều, gặp nhau cách A là 64km. Nếu xe gắn máy đi trước 45 phút thì hai xe gặp nhau cách A 52km. Tính vận tốc mỗi xe.</p>
+<p class="align-center"><img src="./media/img-0001.png" alt="" class="block-fig" /></p>
+<p><strong>Bài 37:</strong>   Dòng nước<br />        Một chiếc thuyền đi ngược dòng từ bến A đến bến B rồi trở về A . Thời gian đi ngược dòng hết 4 giờ và đi xuôi dòng hết 3 giờ . Hỏi một cụm bèo trôi từ  B đến A hết bao nhiêu thời gian?<br /><strong>Bài 38:</strong>   Đồng hồ<br />        Bây giờ là 2 giờ đúng sau ít nhất bao lâu nữa kim giờ và kim phút tạo thành 1 góc = 180 độ?<br /></p>
+<p><strong>Bài 39:</strong><br />        Trên quãng đường AB dài 220 km có một điểm C cách A là 20km. Lúc 6 giờ một ô tô đi từ A với vận tốc 50km/giờ, một ô tô đi từ C với vận tốc 40km/giờ, cùng đi về B. Hỏi lúc mấy giờ thì xe đi từ A vượt qua xe đi từ C và đến điểm D cách đều xe C và điểm B? Quãng đường AD dài bao nhiêu?</p>
+<p>Bài 40:    <strong>Bao nhiêu giờ ?</strong></p>
+<p class="align-center"><em>Khi đi gặp nước ngược dòng</em><br /><em>Khó khăn đến bến mất tong tám giờ</em><br /><em>Khi về từ lúc xuống đò</em><br /><em>Đến khi cập bến bốn giờ nhẹ veo</em><br /><em>Hỏi rằng riêng một khóm bèo</em><br /><em>Bao nhiêu giờ để trôi theo ta về ?</em></p>
+<p>Bài 41:<br />        Hai người khởi hành cùng 1 lúc, một người từ A, một người từ B thì sau 8 giờ sẽ gặp nhau. Nhưng sau khi đi dược 5 giờ thì người đi từ A hỏng xe phải dừng lại sửa. Người thứ hai phải đi tiếp 9 giờ nữa mới gặp người đi từ A. Hỏi nếu mỗi người đi một mình thì phải bao nhiêu lâu mới đi hết quãng đường AB.<br /></p>
+<p>Bài 42:<br />        Lúc 7 giờ một xe máy và một xe ô tô khách cùng xuất phát đi từ A đến B với vận tốc của xe máy 36km/giờ, vận tốc ô tô là 54km/giờ. Sau 30 phút một xe ô tô con cũng xuất phát từ A đi cùng đường đến B. Biết đúng lúc 9 giờ trên đườn đi xe ô tô con ở chính giữa xe máy và xe khách. Tính vận tốc của xe ô tô con.</p>
+<p>Bài 44:              </p>
+<p>        Một người đi từ A đến B với vận tốc 4km/giờ và dự tính đến B lúc 11giờ 45 phút. Đi được <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quãng đường AB thì người đó đi tiếp đến B với vận tốc 3km/ giờ nên đến B lúc 12 giờ cùng ngày. Tính quãng đương AB</p>
+<p>Bài 45:              </p>
+<p>        Hai bạn An và Bình cùng một lúc rời nhà của mình đi đến nhà nhau. Họ gặp nhau tại một điểm cách nhà An 50m. Biết rằng An từ nhà mình đến nhà Bình mất 12 phút còn Bình đi đến nhà An chì mất 10 phút. Hãy tính quãng đường giữa hai nhà bạn.</p>
+<p>Bài 46:              </p>
+<p>        Hai tỉnh A và B cách nhau 120km. Lúc 7 giờ hằng ngày có 1 ô tô đi từ A đến B và  1 ô tô đi từ B đến A, hai ô tô gặp nhau nhau lúc 8 giờ 20 phút. Hôm nay ô tô đi từ A khởi hành chậm hơn 18 phút nên 2 ô tô gặp nhau lúc 8 giờ 30 phút. Tính vận tốc của mỗi ô tô.</p>
+<p>Bài 47:              </p>
+<p>        Cùng một lúc ô tô đi từ A, xe máy đi từ B ngược chiều nhau đến C ở giữa A và B. C cách A 300km và cách B 260km. Vận tốc của ô tô là 60 km/h. Vận tốc của xe máy là 35 km/h. Hỏi sau bao lâu thì:<br />a, Ô tô và xe máy cùng cách C một khoảng như nhau.<br />b, Khoảng cách từ xe máy đén C xa gấp đôi khoảng cách từ ô tô đến C.<br /></p>
+<p><br />Bài 48:              </p>
+<p>        1 ca nô xuôi dòng từ A đến B mất 2h, ngược dòng B về A mất 3h. Hỏi nếu nước không chảy thì ca nô đi từ A đến B hết mấy giờ? Vận tốc nước không đổi, ca nô hoạt động bình thường.</p>
+<p>Bài 49: Đi qua đoạn đường AD thì phải qua 3 đoạn đường AB, BC, CD. Đi từ A đến D mất 3 giờ và D về A mất 2 giờ 45 phút.Tính quãng đường AD, biết rằng vận tóc khi lên dốc là 10km/giờ, bằng phẳng là 12km/giờ, xuống dốc là 15km/giờ.</p>
+<p class="align-center"><img src="./media/img-0003.png" alt="" class="block-fig" /></p>
+<p><strong>Bài 50:</strong> <strong>Một người đi quãng đường AB gồm đoạn AC và CB. Lúc đi, vận tốc trên AC là 12km/h, vận tốc trên CB là 8 km/h, hết 3 giờ 30 phút. Lúc về, vận tốc trên BC là 30 km/h, vận tốc trên CA là 20 km/h hết 1 giờ 36 phút. Tính quãng đường AB.</strong></p>
+<div class="doc-svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="355.0 -27.0 6322.0 1812.0" width="421" height="121"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker></defs><rect x="5760.0" y="153.0" width="737.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="6128.5" y="404.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">3g30’</text><rect x="2430.0" y="416.0" width="424.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="2642.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">D</text><rect x="4160.0" y="416.0" width="406.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="4363.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">C</text><rect x="4420.0" y="476.0" width="823.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="4831.5" y="727.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">8km/h</text><rect x="1077.0" y="416.0" width="924.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="1539.0" y="667.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">12km/h</text><rect x="5895.0" y="416.0" width="408.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="6099.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">B</text><rect x="630.0" y="416.0" width="416.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="838.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">A</text><rect x="3195.0" y="691.0" width="742.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="3566.0" y="942.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">12km</text><line x1="4500.0" y1="880.0" x2="5040.0" y2="880.0" stroke="#0F172A" stroke-width="15.8" marker-end="url(#arr)"/><line x1="4425.0" y1="832.0" x2="4425.0" y2="1115.0" stroke="#0F172A" stroke-width="15.8"/><line x1="2670.0" y1="841.0" x2="2670.0" y2="1124.0" stroke="#0F172A" stroke-width="15.8"/><line x1="6180.0" y1="832.0" x2="6180.0" y2="1115.0" stroke="#0F172A" stroke-width="15.8"/><line x1="1035.0" y1="880.0" x2="1755.0" y2="880.0" stroke="#0F172A" stroke-width="15.8" marker-end="url(#arr)"/><line x1="900.0" y1="832.0" x2="900.0" y2="1115.0" stroke="#0F172A" stroke-width="15.8"/><rect x="535.0" y="1194.0" width="737.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="903.5" y="1445.3" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">1g36’</text><rect x="5175.0" y="1208.0" width="924.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="5637.0" y="1459.3" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">30km/h</text><rect x="3630.0" y="1208.0" width="924.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="4092.0" y="1459.3" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">20km/h</text><line x1="900.0" y1="1056.0" x2="6172.0" y2="1056.0" stroke="#0F172A" stroke-width="15.8"/><line x1="3780.0" y1="1274.0" x2="4350.0" y2="1274.0" stroke="#0F172A" stroke-width="15.8" marker-start="url(#arr)"/><line x1="5220.0" y1="1274.0" x2="5940.0" y2="1274.0" stroke="#0F172A" stroke-width="15.8" marker-start="url(#arr)"/></svg></div>
+<p><strong>Bài 51:</strong> Hai ô tô cùng khởi hành một lúc từ A để đến B với vận tốc theo thứ tự là 45 km/h và 60 km/h. Biết ô tô thứ hai đến B trước ô tô thứ nhất 40 phút. Quãng đường AB dài bao nhiêu km?</p>
+<p><strong>Bài 52: </strong>Một khúc gỗ dài trôi dọc song song với bờ sông. Bé Minh chạy trên bờ dọc theo khúc gỗ, bé chạy từ đầu này của khúc gỗ đến đầu kia của khúc gỗ rồi lại chạy ngược lại đầu này. Khi chạy xuôi theo hướng trôi của khúc gỗ, bé chạy hết 15 bước. Và khi chạy theo hướng ngược lại thì bé chạy hết 10 bước. Hỏi khúc gỗ dài bao nhiêu mét, biết rằng mỗi bước chạy của bé Minh dài 30 cm và bé chạy với vận tốc không đổi?</p>
+<p><strong>Bài 53:</strong> Mỗi ngày An đạp xe đi học lúc 6 giờ 25 phút để đến trường lúc 7 giờ kém 5 phút. Hôm nay đi được 250m An quên tập nên đạp xe về lấy và đến trường chậm hơn 5 phút. Hãy cho biết để đến trường đúng như mọi ngày thì An phải đi với vận tốc bao nhiêu km/giờ?</p>
+<p>Bài 54:<br />        Một xe tải chạy từ A đến B mất 4 giờ trong khi đó một xe con chạy từ B đến A mất 5,5 giờ. Nếu hai xe đó khởi hành cùng một lúc thì sau thời gian bao lâu hai xe đó gặp nhau?</p>
+<p>Bài 55:<br />        Một xe gắn máy phải đi từ A đến B trong 6 giờ. Nếu xe tăng vận tốc thêm mỗi giờ thêm 10,5km thì đi hết quãng đường đó chỉ mất 5 giờ. Tính vận tốc của xe đó.</p>
+<p><br />Bài 56:<br />        Quãng đường  AB gồm hai đoạn một đoạn lên dốc và một đoạn xuống dốc lúc 7 giờ một ô tô đi từ A để đén B nghỉ tại B 1 giờ rồi trở về đến A lúc 16 giờ biết vận tốc ô tô khi lên dốc là 30 km/giờ vận tốc ô tô khi xuống dốc là 50 km/giờ hỏi quãng đường ô tô đi từ A đến B dài bao nhiêu km?</p>
+<p>Bài 57: Một ca nô đi xuôi dòng từ địa điểm A đến địa điểm B hết 1 giờ 45 phút và ngược dòng từ B về A hết 2 giờ. Biết vận tốc dòng nước là 3km/giờ. Vận tốc riêng của ca nô là bao nhiêu km/giờ.</p>
+<p>Bài 58: Một người đi xe máy đi từ A đến B với vận tốc 30 km/giờ. Lúc đi từ B về A, người đó đi với vận tốc 40km/giờ. Do đó thời gian khi về ít hơn thời gian khi đi 45 phút. Vậy độ dài quãng đường AB là bao nhiêu?</p>
+<p>Bài 59: Một người đi xe máy từ A đén B với vận tốc 30km/h, 20 phút sau người thứ hai cũng đi từ A đến B với vận tốc 36km/h và đến B sau người thứ nhất 5 phút. Chiều dài quãng đường AB là?</p>
+<p>Bài 60:  Một người đi xe máy đi từ A đến B với vận tốc 30 km/giờ. Lúc đi từ B về A, người đó đi với vận tốc 40km/giờ. Do đó thời gian khi về ít hơn thời gian khi đi 45 phút. Vậy độ dài quãng đường AB là bao nhiêu?</p>
+<p>Bài 61: Một xe máy A đi từ A đến B với vận tốc 40 km/h. Cùng lúc đó xe máy B và một ô tô đi từ B về A biết vận tốc xe máyB là 30 km/h, vận tốc ô tô là 50 km/h. Hãy cho biết khoảng cách từ ô tô đến 2 xe máy bằng nhau thì ô tô đã đi được bao nhiêu kilomet? Biết quãng đường AB là 198km.</p>
+<p>Bài 62: Trên quãng đường AB dài 348km, người thứ nhất đi từ A đến B, người thứ hai đi từ B đến A. Vận tốc người thứ nhất so với vận tốc người thứ hai bằng 3:5. Đến lúc gặp nhau, thời gian người thứ nhất đi so với thời gian người thứ hai đi là 3:4. Tính quãng đường mỗi người đã đi từ lúc khởi hành đến lúc gặp nhau?<br /></p>
+<hr class="page-break" />
+<p class="align-center">HƯỚNG DẪN GIẢI</p>
+<p><strong>Bài 1: </strong>Một tàu tuần tiểu có vận tốc 40 km/giờ, được lệnh tiến hành trinh sát phía trước hạm đội theo phương tiến của hạm đội và quay về hạm đội sau 3 giờ. Biết vận tốc của hạm đội đi được 24 km/giờ. Hỏi tàu tuần tiểu đó từ khi bắt đầu đi được khoảng cách bao xa để trở về hạm đội đúng thời gian quy định?<br />Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0004.png" alt="" class="block-fig" /></p>
+<p>    Tổng quãng đường của tàu tuần tiểu và hạm đội đi gấp 2 lần khoảng cách cần thiết của tàu tuần tiểu phải đi.<br />    Tổng vận tốc của tàu tuần tiểu và hạm đội:    40 + 24 = 64 (km/giờ)<br />    Hai lần khoảng cách đó là:                     64 x 3 = 192 (km)<br />    Khoảng cách của tàu tuần tiểu phải đi là:      192 : 2 = 96 (km)<br />Đáp số:             96 km.<br /><br /><strong>Bài 2:</strong> Hiện là 12 giờ. Sau bao lâu 2 kim đồng hồ sẽ trùng nhau?<br />Hướng dẫn <br />    Mặt tròn đồng hồ được chia làm 12 khoảng theo trụ số. Mỗi giờ kim giờ chỉ chạy được đúng 1 khoảng, kim phút chạy đúng 12 khoảng.<br />    Ta xem như kim giờ chạy trước kim phút đúng 1 vòng            </p>
+<p><em>(12 khoảng. Vì 2 kim gặp nhau tại số 12)</em>.<br />    Hiệu số vận tốc của kim phút và kim giờ là:    12 - 1 = 11 (khoảng/giờ)<br />    Thời gian để 2 kim đồng hồ chập nhau lần kế tiếp:        12 : 11 =  1<img src="./media/img-0005.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  (giờ)    </p>
+<p><em>(hơn 1 giờ 5 phút 27 giây)</em><br />        Đáp số:    1<img src="./media/img-0006.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  (giờ)  <br /><strong>Bài 3:</strong> Bính đi từ A đến B. Nửa quãng đường đầu Bính đi với vận tốc 60 km/giờ. Nửa quãng đường còn lại Bính đi với vận tốc 30 km/giờ. Tính vận tốc trung bình của Bính trên suốt quãng đường AB.<br />Hướng dẫn <br />    Giả sử quãng đường AB dài 120km. Nửa quãng đường AB là: 120 : 2 = 60 (km)<br />    Thời gian đi nửa quãng đường đầu:    60 : 60 = 1 (giờ)<br />    Thời gian đi nửa quãng đường sau:    60 : 30 = 2 (giờ)<br />    Tổng thời gian đi hết quãng đường:        1 + 2 = 3 (giờ)<br />    Vận tốc trung bình của Bính trên suốt quãng đường:    120 : 3 = 40 (km/giờ)<br />Đáp số:   40 km/giờ<br /><br /><strong>Bài 4:</strong><em><strong> </strong></em>An ngồi làm bài lúc hơn 2 giờ một chút. Khi An làm bài xong thì thấy  2 kim đồng hồ đã đổi chỗ cho nhau. Lúc này hơn 3 giờ. Hỏi An làm bài hết bao nhiêu phút?<br />Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0007.png" alt="" class="block-fig" /></p>
+<p>Qua hình chiếc đồng hồ cho ta thấy TỔNG QUÃNG ĐƯỜNG của 2 kim đúng 1 vong đồng hồ (có 12 khoảng)<br />Vận tốc: Kim giờ mỗi giờ chạy 12 khoảng; kim giờ mỗi giờ chạy 1 khoảng.<br />Tổng vận tốc của 2 kim:     12 + 1 = 13 (khoảng giờ)<br />Thời gian 2 kim đổi chỗ cho nhau:        12 : 13 =  55 <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />(phút)         <em> </em></p>
+<p><strong>Bài 5:</strong> Toán vui<br />            Một con Chó đuổi 1 con Thỏ ở cách xa 17 bước của Chó. Con Thỏ ở cách hang của nó 80 bước của Thỏ. Khi Thỏ chạy được 3 bước thì Chó chạy được 1 bước. Một bước của Chó bằng 8 bước của Thỏ. Hỏi Chó có bắt được Thỏ không? <br />Hướng dẫn <br /><em>  80 bước của thỏ bằng số bước của chó là : 80 : 8 = 10  ( bước chó)</em><br /><em>           Chó ở cách hang thỏ số bước là :  17 + 10 = 27 ( bước)</em><br /><em>            Để đến hang thỏ thì chó phải chạy số bước tính bằng bước thỏ là :</em><br /><em>                                                                      27 x 3 = 81 ( bước thỏ)</em><br /><em>           Mà thỏ ở cách hang của nó 80 bước  thỏ nên thỏ đã đến trước 1 bước và vào hang. Vì vậy chó không bắt được thỏ.</em><br /><br /><strong>Bài 6:</strong> An đi từ A đến B mất 4 giờ, Bình đi từ B về A mất 5 giờ. Biết rằng nếu An và Bình cùng xuất phát cùng một lúc thì sau 2 giờ 30 phút hai người cách nhau 20 km. Tính độ dài quãng đường AB. </p>
+<p>Hướng dẫn </p>
+<p>Mỗi giờ An đi được <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />quãng đường; Bình đi được <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quãng đường.<br />Mỗi giờ cả 2 người đi được:  <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  = <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  (quãng đường)<br />2 giờ 30 phút (2,5 giờ) cả 2 người đi được: <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />   x 2,5 = <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (quãng đường)<br />            <em>(đã qua mặt nhau)</em><br />Phân số chỉ 20 km:      <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> - 1 = <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (quãng đường)<br />Quãng đường AB là:       20 : 5 x 40 = <strong>160 (km)</strong></p>
+<p><strong>Bài 7:</strong> Bây giờ là 3 giờ.Hỏi sau ít nhất là bao nhiêu giờ nữa thì kim giờ và kim phút sẽ trùng nhau?</p>
+<p>Hướng dẫn </p>
+<p>Dạng 2 chuyển động cùng chiều.<br />Vận tốc kim phút 12 khoảng /giờ<br />Vận tốc kim giờ 1  khoảng/giờ<br />Lúc 3 giờ, kim phút ở sau kim giờ 3 khoảng<br />Hiệu vận tốc 2 kim là   12 – 1 = 11 (khoảng/g)<br />Thời gian kim phút trùng kim giờ là:   3 : 1  = <strong>3/11 (giờ)</strong></p>
+<p><strong>Bài 8:</strong> Lúc 6 giờ một người xuất phát đi từ A đến B với vận tốc 30km/h, sau 30 phút một người khác đi từ B về A với vận tốc 40km/h. Biết họ gặp nhau luc 8h30 phút. Tính độ dài quãng đường AB?</p>
+<p>Hướng dẫn </p>
+<p><em>Sau 30 phút thì người đi từ A đi được:  30 : 2 = 15 (km)</em><br /><em>Lúc này 2 người cùng xuất phát lúc 6g30ph. </em></p>
+<p><em>Tổng vận tộc 2 người là: 30 + 40 = 70 (km)</em></p>
+<p><em> Thời gian để 2 người gặp nhau là: 8h30 – 6h30 = 2 (giờ)</em></p>
+<p><em>Quãng đường dài là: 70 x 2 = 140 (km)</em></p>
+<p><strong>Bài 9:</strong> Hai vận động viên đua xe đạp đường trường 10 vòng quanh một cái hồ hình tròn có chu vi 10km. Vận tốc trung bình của người thứ nhất là 32km/giờ; vận tốc của người thứ hai là 35km/giờ. Hỏi sau 2 giờ hai người cách nhau bao xa?<br />Hướng dẫn </p>
+<p><em>Sau 2 giờ người thứ nhất đi được:  32 x 2 = 64 (km)</em><br /><em>Sau 2 giờ người thứ hai đi được:  35 x 2 = 70 (km)</em><br /><em>Ta thấy sau 2 giờ người thứ hai đi vừa đúng 7 vòng về đến điểm xuất phát (do 70 hết cho 10); người thứ nhất vừa qua điểm xuất phát 6 vòng và thêm 4km (64 – (10x6) = 4(km)).</em><br /><em>            Như vậy 2 người cách nhau 4 km.</em></p>
+<p>Bài 10:  (dòng nước)<br />        Một ca nô đi xuôi dòng từ bến A đến bến B mất 2 giờ; đi ngược dòng từ bến B đến bến A mất 3 giờ. Biết vận tốc giữa khi đi xuôi dòng và khi đi ngược dòng là 95km/giờ. Tính độ dài quãng đường AB?<br />Hướng dẫn</p>
+<p><em>Hiểu là tổng vận tốc đi xuôi dòng và đi ngược dòng là 95km/giờ.</em><br /><em>Cùng quãng đường thì thời gian tỉ lệ nghịch với vận tốc.</em><br /><em>Tỉ số vận tốc giữa xuôi dòng và ngược dòng là:  </em><img src="./media/img-0018.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><em>.</em><br /><em>Vận tốc xuôi dòng là:    95 : (3 + 2) x 3 = 57 (km/giờ)</em><br /><em>Quãng đường AB là:  57 x 2 = </em><em><strong>114 (km)</strong></em></p>
+<p>Bài 11:   <em>(dòng nước)</em><br />        Một ca nô đi xuôi dòng từ bến A đến bến B mất 2 giờ; đi ngược dòng từ bến B đến bến A mất 3 giờ. Biết vận tốc dòng nước là 10km/giờ. Tính chiều dài quãng đường AB?<br />Hướng dẫn </p>
+<p><em>Gọi V</em><em><sub>X</sub></em><em> là vận tốc xuôi dòng và V</em><em><sub>N</sub></em><em> là vận tốc ngược dòng.</em><br /><em>Hiệu vận tốc:   V</em><em><sub>X </sub></em><em>– V</em><em><sub>N</sub></em><em> = 10 x 2 = 20 (km/giờ)</em><br /><em>Cùng quãng đường thì thời gian tỉ lệ nghịch với vận tốc.</em><br /><em>Tỉ số vận tốc giữa xuôi dòng và ngược dòng là:  </em><img src="./media/img-0019.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br /><em>Vận tốc xuôi dòng là:  20 : (3 - 2) x 3 = 60 (km/giờ)</em><br /><em>Quãng đường AB là:   60 x 2 = </em><em><strong>120 (km)</strong></em> </p>
+<p>Bài 12:<em>(dòng nước)</em> <em> </em>Một canô đi từ A về B hết 3 giờ và đi từ B về A hết 4 giờ. Biết vận tốc dòng nước là 4km/giờ. Tính quãng đường AB?</p>
+<p>Hướng dẫn </p>
+<p class="ascii-diagram">Cùng quãng đường thì vận tốc tỉ lệ ngịch với thời gian.</p>
+<p class="ascii-diagram">Gọi V<sub>x</sub> là vận tốc xuôi dòng và V<sub>n</sub> là vận tốc ngược dòng.<br />Ta có: <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:11.2pt;height:28.5pt;" /> = <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br />Vận tốc xuôi dòng hơn vận tốc ngược dòng:  4 x 2 = 8 (km/giờ)<br /><em>(vận tốc xuôi dòng hơn vận tốc ngược dòng 2 lần vận tốc dòng nước)</em>.<br />V<sub>x</sub>:       |------|------|------|------|<br />V<sub>n</sub>:       |------|------|------|---8-<br /><br />Vận tốc xuôi dòng:   8 x 4 = 32 (km/giờ)<br />Quãng đường AB:   32 x 3 = <strong>96 (km)</strong> </p>
+<p class="ascii-diagram"><strong>Bài 13:</strong> Một ô tô đi từ A đến B với vận tốc 60 km/giờ, lúc từ B về A ô tô đi với vận tốc 40km/giờ. Tính vận tốc trung bình ô tô đã đi trên cả quãng đường?<br />Hướng dẫn </p>
+<p>Giả sử quãng đường dài 120 km <br />Thời gian đi từ A đến B:  120 : 60 = 2 (giờ)<br />Thời gian đi từ B đến A:  120 : 40 = 3 (giờ)<br />Tổng thời gian cả đi lẫn về:  2 + 3 = 5 (giờ)<br />Vận tốc trung bình cả đi lần về:   120 x 2 : (3 + 2) = <strong>48 (km/giờ)</strong> </p>
+<p><strong>Bài 14:</strong> Lúc 5 giờ 15 phút, một ô tô chở hàng từ tỉnh A đến tỉnh B với vận tốc 55km/giờ. Đến 8 giờ 51 phút thì ô tô đến tỉnh B. Sau khi trả hàng cho tỉnh B hết 45 phút, ô tô quay về A với vận tố 60km/giờ. Hỏi ôtô quay về đến A lúc mấy giờ?<br />Hướng dẫn </p>
+<p>Thời gian ô tô đi từ A đến B là: </p>
+<p class="align-center">8 giờ 51 phút - 5 giờ 15 phút = 3 giờ 36 phút = 3,6 (giờ)</p>
+<p>Quãng đường AB là: 55 x 3,6 = 198 km</p>
+<p>Thời gian Ô tô quay về từ B về A là: 198 : 60 = 3,3 (giờ) = 3 giờ 18 phút</p>
+<p>Ô tô quay về đến A lúc: 8 giờ 51 + 45 phút + 3 giờ 18 phút = <strong>12 giờ 54 phút</strong></p>
+<p><strong>Đáp số: 12 giờ 54 phút</strong></p>
+<p><strong>Bài 15:</strong> <em>(dòng nước)</em></p>
+<p>        Một ca nô đi xuôi dòng từ A đến B với vận tốc 50km/giờ. Đi ngược dòng từ B đến A  với vận tốc 40km/giờ. Biết tổng thời gian cả đi lẫn về là 3,6 giờ? Tính độ dài quãng đường AB?</p>
+<p>Hướng dẫn </p>
+<p>Cùng quãng đường thì vận tốc tỉ lệ nghịc với thời gian:</p>
+<p>Tỉ lệ thời gian của xuôi và ngược dòng:   <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Thời gian xuôi dòng:   3,6: (4 + 5) x 4 = 1,6 (giờ)</p>
+<p>Quãng đường AB:   50 x 1,6 = 80 <strong>(km)</strong></p>
+<p><strong>Bài 16:</strong> <em>(dòng nước)</em></p>
+<p>        Một ca nô đi xuôi dòng từ A đến B với vận tốc 50km/giờ. Đi ngược dòng từ B đến A  với vận tốc 40km/giờ. Biết thời gian đi xuôi dòng ít hơn thời gian đi ngược dòng là 30 phút? Tính độ dài quãng đường AB?</p>
+<p>Hướng dẫn </p>
+<p>30 phút = 0,5 giờ</p>
+<p><em>Giả sử có 2 ca nô cùng khởi hành một lúc thì khi ca nô đi xuôi dòng đến B thì ca nô ngược dòng còn cách A:  40 x 0,5 = 20 (km)</em></p>
+<p><em>Hiệu vận tốc xuôi và ngược dòng:  50 – 40 = 10 (km/giờ)</em></p>
+<p><em>Thời gian ca nô xuôi dòng hết quãng AB    20 : 10 = 2 (giờ)</em></p>
+<p><em>Quãng đường AB:   50 x 2 = </em><em><strong>100 (km)</strong></em></p>
+<p>Bài 17: Một người đi từ A đến B với vận tốc 30km/giờ. Khi đi từ B đến A người đó đi với vận tốc 50km/giờ. Tính vận tốc trung bình mà người đó đã đi trên cả quãng đường lúc đi lẫn lúc về?</p>
+<p>Hướng dẫn </p>
+<p>Giả sử quãng đường đó dài 150 km.</p>
+<p>Thời gian từ A đến B:  150 : 30 = 5 (giờ)</p>
+<p>Thời gian từ B đến A:  150 : 50 = 3 (giờ)</p>
+<p>Vận tốc trung bình cả đi lẫn về: 150 x 2 : (5 + 3) = <strong>37,5 (km/giờ)</strong></p>
+<p>Bài 18:  Một người đi từ A đến B với vận tốc 40km/giờ. Sau đó 30 phút một người khác cũng đi từ A đến B và đi với vận tốc 50km/giờ. Biết 2 người đến B cùng một lúc. Tính  quãng đường AB?</p>
+<p>Hướng dẫn </p>
+<p>Sau 30 phút (0,5 giờ) người thứ nhất đi được: 40 x 0,5 = 20 (km)</p>
+<p>Hiệu vận tốc là:  50 – 40 = 10 (km/giờ)</p>
+<p>Thời gian thời thứ hai đuổi kịp: 20 : 10 = 2 (giờ)</p>
+<p>Quãng đường AB:  50 x 2 = <strong>100 (km)</strong></p>
+<p><br />Bài 19: Một người đang ở A dự định đi đến B lúc 10h15’. Người đó nhẫm tính nếu đi với vận tốc 30km/h thì đến B lúc 10h30’ nếu đi với vận tốc 45km/h thì đến B lúc 10h. Tính quãng đường AB.<br />Hướng dẫn </p>
+<p>Ta có: 10h30&#x27; – 10h = 30’ = <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> giờ<br />Nếu người đó cũng đi với vận tốc 30 km/giờ thì 10 giờ sẽ còn cách B:<br />30 x <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 15 (km)<br />Hiệu vận tốc:   45 – 30 = 15 (km/giờ)<br />Thời gian đã đi: 15 : 15 = 1 (giờ)<br />Quãng đường AB:  45 x 1 = <strong>45 (km)</strong> </p>
+<p>Bài 20: Lúc 6 giờ một người xuất phát đi từ A đến B với vận tốc 30 km/giờ. Sau đó 30 phút một người khác đi từ B về A với vận tốc 35 km/giờ. Hỏi họ gặp nhau lúc mấy giờ biết quãng đường AB dài 145 km.<br />Hướng dẫn </p>
+<p>Sau 30 phút (0,5 giờ) người thứ nhất đi được:   30 x 0,5 = 15 (km)<br />Tổng vận tộc:     30 + 35 = 65 (km/giờ)<br />Thời gian người thứ hai đi đến gặp người thứ nhất:<br />(145 – 15) : 65 = 2 (giờ)<br />Thời điển hai người gặp nhau:<br />6 giờ + 30 phút + 2 giờ = <strong>8 giờ 30 phút.</strong> </p>
+<p>Bài 21: Anh Việt đi từ A đến B với vận tốc 44km/giờ mất 2 giờ 30 phút. Anh Nam đi từ A đến B mất 2 giờ 45 phút. Tính vận tốc anh Nam đã đi từ A đến B.<br />Hướng dẫn </p>
+<p>2 giờ 30&#x27; = 2,5 giờ      ;   2 giờ 45&#x27; = 2,75 giờ</p>
+<p>Quãng đường AB:     44 x 2,5 =  110  ( km)<br />Vận tốc anh Nam đi từ A đến B:   110 : 2,75  = <strong>40 (km/giờ)</strong></p>
+<p>Bài 22: Hàng ngày, mỗi buổi chiều sau khi tan học 15 phút Nam đều được mẹ đón ở cổng trường và hai mẹ con về đến nhà lúc 5 giờ 30 phút chiều. Chiều nay tan học, Nam đã gọi điện thoại xin phép mẹ cho đi bộ về cùng bạn rồi mẹ đón dọc đường. Trên đường đi đón Nam, mẹ gặp Nam và hai mẹ con đã về đến nhà lúc 5 giờ 20 phút chiều. Hãy cho biết thời gian từ lúc Nam tan học đến khi gặp mẹ là bao nhiêu phút?<br />Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0026.png" alt="" class="block-fig" /></p>
+<p>Khi gặp Nam nếu mẹ chạy tiếp tục đến trường để trở lại đúng địa điểm đó thì mất:&emsp;&emsp;&emsp;5h30’ – 5h20’ = 10 phút<br />Nếu chỉ đi dến trường thì mất: 10’ : 2 = 5 phút                               </p>
+<p>Vậy khi gặp mẹ thì Nam đã đi hết thời gian từ lúc tan trường:</p>
+<p>15 phút – 5 phút = 10 phút</p>
+<p>Đáp số:  <strong>10 phút</strong></p>
+<p>Bài 23:  Một xe máy đi từ A đến B với vận tốc 40km/giờ. Cùng lúc đó một xe máy khác và một ô tô đi từ B về A,vận tốc xe máy là 30km/giờ và vận tốc ô tô là 50km/giờ. Hãy cho biết khi khoảng cách từ ô tô đến hai xe máy bằng nhau thì ô tô đã đi được bao nhiêu ki–lô–mét, biết quãng đường AB dài 198km?</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0027.png" alt="" class="block-fig" /></p>
+<p><u>Cách 1</u>:</p>
+<p>Gọi K là điểm chính giữa AB thì cách A và B:  198 : 2 = 99 (km)</p>
+<p>Mỗi giờ thì điểm K sẽ di chuyển về phía B để cách đều 2 xe:</p>
+<p class="align-center">(40 – 30) : 2 = 5 (km)</p>
+<p>Thời gian để ô tô đến điểm chính giữa 2 xe:<em>(Thời gian ô tô gặp điểm K)</em>.</p>
+<p class="align-center">99 : (5 + 50) = 1,8 (giờ)</p>
+<p>Quãng đường ô tô đã đi được: 50 x 1,8 = 90 (km)</p>
+<p>Đáp số:  <strong>90 km</strong></p>
+<p><u><em>Thử lại</em></u><em>:</em></p>
+<p><em>Xe A:  40 x 1,8 = 72 (km)</em></p>
+<p><em>Xe B:  30 x 1,8 = 54 (km)</em></p>
+<p><em>Ô tô:    50 x 1,8 = 90 (km)</em></p>
+<p><em>Ô tô cách xe B:  90 – 54 = </em><em><strong>36 (km)</strong></em></p>
+<p><em>Ô tô cách xa A:  198 – (72+90) = </em><em><strong>36 (km)</strong></em></p>
+<p><u>Cách 2</u></p>
+<p>Gọi thời gian để 3 xe đi từ khi khởi hành đến lúc đạt yêu cầu đề bài là t. Ta có:</p>
+<p>- Quãng đường xe ô tô Cách xe máy đi từ  B là: (50 - 30) x t = 20 x t</p>
+<p>- Quãng đường xe ô tô Cách xe máy đi từ  A là: 198 - (50 + 40) x t = 198 - 90 x t</p>
+<p>Theo bài ra ta lại có: 20 x t = 198 - 90 x t</p>
+<p>=&gt; 110 x t = 198</p>
+<p>=&gt; t = 1,8 (giờ)</p>
+<p>Vậy khi đó ô tô đi được là: 50  x 1,8 = 90 (km)</p>
+<p>Đáp số: <strong>90 km</strong></p>
+<p>Bài 24: Chuyển động ngược chiều </p>
+<p>        Đoạn đường AB dài 250km, 1 người xuất phát từ A lúc 7 giờ với vận tốc 60km/giờ , một người xuất phát từ B lúc 7 giờ 30 với vận tốc 50km/giờ. Hỏi sau bao lâu thì 2 người gặp nhau.</p>
+<p>Hướng dẫn </p>
+<p>Khi người đi từ B xuất phát thì người đi từ A đã đi được quãng đường: </p>
+<p class="align-center">60 x 0,5 = 30 (km)</p>
+<p>Thời gian để hai người gặp nhau là:  (250 - 30 ): ( 60 + 50) = 2 ( giờ)</p>
+<p>Bài 25:<br />        Trên quãng đường AB dài 220 km có một điểm C cách A là 20km. Lúc 6 giờ một ô tô đi từ A với vận tốc 50km/giờ, một ô tô đi từ C với vận tốc 40km/giờ, cùng đi về B. Hỏi lúc mấy giờ thì xe đi từ A vượt qua xe đi từ C và đến điểm D cách đều xe C và điểm B? Quãng đường AD dài bao nhiêu?</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0028.png" alt="" class="block-fig" /></p>
+<p><br />Hiệu vận tốc 2 xe:  50 – 40 = 10 (km/h)<br />Thời gian xe A đuổi kịp xe C là: 20 : 10 = 2 (giờ)<br />Địa điểm K, 2 xe gặp nhau cách A là: 50 x 2 = 100 (km)<br />Và cách B:    220 – 100 = 120 (km)<br />Gọi D là điểm chính giữa KB thì cách K và B là: 120 : 2 = 60 (km)<br />Để điểm D luôn cách đều xe C và B từ lúc này về sau thì phải di chuyển về B với vận tốc là: &emsp;&emsp;40 : 2 = 20 (km/h)<br />Thời gian xe A gặp điểm D để cách đều xe C và B là: 60 : (50 – 20) = 2 (giờ)<br />Xe A đến điểm D lúc: 6 + 2 + 2 = 10 (giờ)<br />Địa điểm xe A đuổi kịp điểm D để cách đều xe C và B cách K: 50 x 2 = 100 (km)<br />Quãng đường AD <em>(AD=AK+KD)</em>: 100 + 100 = 200 (km)<br />Đáp số:    <strong>10 giờ và  200 km</strong><br /><br /><u><em>Thử lại</em></u>:<br />Đi 2+2=4 (giờ) xe A đi được:   50 x 4 = 200 (km)<br />Cách B:   220 – 200 = <em><strong>20 (km)</strong></em><br />Xe C đi được:   40 x 4 = 160 (km)<br />Cách xe A:  200 – (160+20) = <em><strong>20 (km)</strong></em> </p>
+<p>Bài 26: Quãng đường AB dài 96km. Cùng một lúc, xe ô tô đi từ A và xe gắn máy đi từ B, chạy ngược chiều, gặp nhau cách A là 64km. Nếu xe gắn máy đi trước 45 phút thì hai xe gặp nhau cách A 52km. Tính vận tốc mỗi xe.</p>
+<p>Hướng dẫn <br /></p>
+<p class="align-center"><img src="./media/img-0029.png" alt="" class="block-fig" /></p>
+<p><br />Đổi: 45 phút = <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> giờ<br />Nếu khởi hành cùng lúc gặp nhau cách B: 96 -  64 = 32 (km)<br />Tỉ số vận tốc của xe ô tô và xe máy:   64 : 32 = 2  <em>(vận tốc xe ô tô 2 lần vận tốc xe máy)</em>.<br />Xe máy đi trước 45 phút thì đến C, 2 xe gặp nhau ở K.<br />Đoạn KC dài:  52 : 2 = 26 (km)<br />45 phút xe máy chạy được:  96 – (52 + 26) = 18 (km)<br />Vận tốc xe máy: 18 : 3 x 4 = 24 (km/giờ)<br />Vận tốc ô tô:   24 x 2 = 48 (km/giờ)</p>
+<p>Đáp số:  <strong>24 km/giờ</strong> và <strong>48 km/giờ</strong> </p>
+<p><br />Bài 27: Một ô tô đi từ A đến B, nếu đi với vận tốc 50km/giờ thì đến B chậm mất 2 giờ so với dự định. Nếu đi với vận tốc 60km/giờ thì đến B sớm hơn 1 giờ so với dự định. Tính quãng đường AB.</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0031.png" alt="" class="block-fig" /></p>
+<p><br />Hiệu vận tốc:  60 – 50 = 10 (km/h)<br />Thời gian đi từ A đến B theo dự định:  (50 x 2 + 60) : 10 = 16 (giờ)<br />Quãng đường AB: (16 + 2) x 50 = <strong>900 (km)</strong><br /><br /><u><em>Thử lại</em></u><em>:</em><br /><em>50 x 16 = 800 (km)</em><br /><em>60 x 16 = 960 (km) </em></p>
+<p>Bài 28: Một xe máy đi từ A đến B với vận tốc 40 km/giờ, sau đó quay về A với vận tốc 30 km/giờ. Thời gian về hơn thời gian đi là 40 phút. Tính quãng đường AB.</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0032.png" alt="" class="block-fig" /></p>
+<p>Cùng quảng đường thì thời gian tỉ lệ nghịch với vận tốc.<br />Tỉ lệ thời gian giữa đi và về:  30/40 = ¾<br />Mà thời gian đi ít hơn thời gian về là 40 phút.<br />Thời gian đi là:     40 : (4-3) x 3 = 120 (phút) = 2 (giờ)<br />Quảng đường AB:   40 x 2 = <strong>80 (km)</strong><br /><br /><u>Thử lại</u>:<br />Thời gian về:   120 : 3 x 4 = 160 (phút)<br />Quảng đường AB:   30 x 160 : 60 = <strong>80 (km) </strong></p>
+<p><br />Bài 29:  Đồng hồ<br />1.Bây giờ là 3 giờ. Hỏi sau ít nhất bao lâu thì kim giờ và kim phút vuông góc nhau? Thẳng hàng?<br />2.Bây giờ là 6 giờ. Hỏi sau ít nhất bao lâu thì kim giờ và kim phút vuông góc nhau? Thẳng hàng?<br />3.Bây giờ là 9 giờ. Hỏi sau ít nhất bao lâu thì kim giờ và kim phút vuông góc nhau? Thẳng hàng?<br />Hướng dẫn </p>
+<p>Hai kim đồng hồ vuông góc nhau khi chúng cách nhau 3 khoảng cột giờ, thẳng hàng khi chúng cách nhau 6 khoảng cột giờ.</p>
+<p>Hiệu vận tốc của kim phút và kim giờ: 12 – 1 = 11 (khoảng/giờ)</p>
+<p><strong>1-</strong>.*Hiện giờ đang vuông góc, để vuông góc tiếp theo thì kim phút phải chạy hơn kim giờ 6 khoảng cột giờ.<br />Thời gian sẽ là:  6 : 11 = 6/11 (giờ) ~ <strong>32 phút 43 giây</strong><br />*Thẳng hàng thì kim phút phải chạy hơn kim giờ 9 khoảng.<br />Thời gian sẽ là:  9 : 11 = 9/11 (giờ) ~ <strong>49 phút 5 giây</strong><br /><br /><strong>2-</strong>. *Vuông góc thì kim phút phải chạy hơn kim giờ 3 khoảng.<br />Thời gian sẽ là:  3 : 11 = 3/11 (giờ) ~ <strong>16 phút 21 giây</strong><br />Thẳng hàng thì kim phút phải chạy hơn kim giờ 12 khoảng.<br />Thời gian sẽ là:  12 : 11 = 12/11 (giờ) ~ <strong>1 giờ 5 phút 27 giây</strong><br /><br /><strong>3-. </strong>*Vuông góc thì kim phút phải chạy hơn kim giờ 6 khoảng.<br />Thời gian sẽ là:  6 : 11 = 6/11 (giờ) ~ <strong>32 phút 43 giây</strong><br />*Thẳng hàng thì kim phút phải chạy hơn kim giờ 3 khoảng.<br />Thời gian sẽ là:  3 : 11 = 3/11 (giờ) ~ <strong>16 phút 21 giây </strong></p>
+<p>Bài 30: Người ta dùng ô tô, máy kéo và xe đạp để chuyển hàng từ A đến B. Để đến B cùng một lúc, xe đạp đã đi trước máy kéo 20 phút, còn ô tô đi sau máy kéo 10 phút. Tính vận tốc máy kéo và quãng đường AB, biết rằng vận tốc ô tô là 36km/giờ, vận tốc xe đạp là 12 km/giờ.<br />Hướng dẫn </p>
+<p>Để đến cùng lúc thì ô tô phải đi sau xe đạp: </p>
+<p>20 phút + 10 phút = 30 phút = 0,5 giờ<br />Hiệu vận tốc của ô tô và xe đạp: 36 – 12 = 24 (km/giờ)<br />Xe đạp đã đi trước ô tô: 12 x 0,5 = 6 (km)<br />Thời gian ô tô đuổi kịp xe đạp:<em> (Thời gian ô tô đi hết quãng đường AB)</em></p>
+<p>6 : 24 = 15 (phút) = 0,25 (giờ)</p>
+<p>Quãng đường AB là: 36 x 0,25 = 9 (km)<br />Thời gian máy kéo đi hết quãng đường AB là: 10 + 15 = 25 (phút)<br />Vận tốc máy kéo là: 9 : 25 : 60 = 21,6 (km/giờ)<br />Đáp số: <strong>Quãng đường AB:  9 km</strong><br /><strong>            Vận tốc máy kéo:  21,6 km/giờ</strong></p>
+<p class="ascii-diagram"><br />Bài 31: Quãng đường AB dài 100km, cùng một lúc, xe ô tô đi từ A và xe máy đi từ B. Nếu đi ngược chiều, hai xe sẽ gặp nhau sau 1 giờ 15 phút. Nếu đi cùng chiều, ô tô đuối theo xe máy thì sẽ gặp nhau sau 5 giờ. Tính vận tốc xe ô tô, xe máy.<br />Hướng dẫn </p>
+<p class="ascii-diagram">1 giờ 15 phút = 1,25 giờ<br />Tổng vận tốc ô tô và xe máy là:   100 : 1,25 = 80 (km/giờ)<br />Hiệu vận tốc ô tô và xe máy là:    100 : 5 = 20 (km/giờ)<br />Ta có sơ đồ:<br />            Ô tô:                |-----------------------|-----------|<br />            Xe máy            |-----------------------|   20km            80km<br />Vân tốc  xe máy là:    (80 – 20) : 2 = 30 (km/giờ)<br />Vận tốc ô tô là:            80 – 30 = 50 (km/giờ)<br />Đáp số:            V<sub>ô tô</sub>:      <strong>50 km/giờ</strong><br />                        V<sub>xe máy</sub>:  <strong>30 km/giờ</strong></p>
+<p class="ascii-diagram">Bài 32: Trên quãng đường AB, ô tô đi từ A và xe máy đi từ B. Ô tô đi từ A đến B mất 1 giờ, xe máy đi từ B đến A mất 3 giờ. <br />            a)Nếu đi cùng chiều, ô tô đuối theo xe máy thì sẽ gặp nhau sau bao nhiêu thời gian?<br />            b)Nếu đi ngược chiều thì 2 xe gặp nhau sau bao nhiêu thời gian?<br /><br /><strong>Hướng dẫn </strong><br />a) Cùng quãng đường thì vận tốc tỉ lệ nghịch với thời gian nên vận tốc ô tô gấp 3 lần vận tốc xe máy. Như vậy sau 1 giờ ô tô đi hết quãng đường AB thì xe máy đi được <img src="./media/img-0033.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quãng đường AB.</p>
+<p>Hiệu vận tốc của ô tô và vận tốc xe máy: 1 – <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (quãng đường/giờ)<br />Do khoảng cách của ô tô và xe máy là một quãng đường AB nên thời gian ô tô đuổi kịp xe máy là: 1 : <img src="./media/img-0036.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  = <img src="./media/img-0037.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  (giờ) = <strong>1 giờ 30 phút</strong>.</p>
+<p><strong>b)</strong></p>
+<p>Tổng vận tốc của ô tô và xe máy: 1 + <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  = <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  (quãng đường/giờ)<br />Thời gian 2 xe gặp nhau: 1 : <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  = <img src="./media/img-0041.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  (giờ) = <strong>45 phút</strong></p>
+<p>Đáp số:  <strong>1 giờ 30 phút</strong>   và    <strong>45 phút </strong></p>
+<p>Bài 33: Một người rời thành phố, đi bộ hết 6 giờ và đi ngựa hết 5 giờ thì cách xa thành phố 80km. Lần sau người đó rời thành phố đi ngựa hết 11 giờ, rồi đi bộ quay về thành phố hết 6 giờ thì lúc đó còn cách thành phố 64km. Hãy tính xem khi đi ngựa, người đó đi được mấy kilômét trong 1 giờ? <br />Hướng dẫn </p>
+<p><strong>Cách 1:</strong></p>
+<p>Giả sử lần sau người đi xuất phát từ địa điểm cách thành phố 80km của lần trước. Ta có sơ đồ:</p>
+<p class="align-center"><img src="./media/img-0042.png" alt="" class="block-fig" /></p>
+<p><br />Trên sơ đồ ta trừ đi 2 quãng đường đi bộ 6 giờ như nhau.<br />Thời gian đi ngựa:    5 + 11 = 16 (giờ)<br />Quãng đường 16 giờ đi ngựa:     80 + 64 = 144 (km)<br />Một giờ đi ngựa được:        144 : 16 = 9 (km)</p>
+<p>Đáp số:       <strong>9 km</strong><br /><strong>Cách 2:</strong> Giải theo phương pháp khử<br />    Viết tắt đi bộ hết 6 giờ là 6 bộ, đi ngựa hết 5 giờ là 5 ngựa...ta có:<br />      5 ngựa + 6 bộ = 80km<br />    11 ngựa - 6 bộ = 64km<br />Cộng lại ta có: <br />    5 ngựa + 6 bộ + 11 ngựa - 6 bộ = 80 km + 64 km</p>
+<p>    nên 16 ngựa = 144km</p>
+<p>    Trong một giờ ngựa đi được số km là: 144: 16 = <strong>9 (km)</strong></p>
+<p><strong>Cách 3:</strong></p>
+<p>    Lần 1 đi là 80km, trong đó có đi bộ 6 giờ. Lần 2 do có 6 giờ đi bộ ngược lại nên tổng chỉ còn 64km. </p>
+<p>Như vậy thời gian đi ngựa cả 2 lượt là: 5 + 11 = 16 (giờ)</p>
+<p>    Trong 16 giờ ngựa đi được: 80  + 64 = 144 (km)</p>
+<p>    Trong 1 giờ ngựa đi được: 144 : 16 = <strong>9 (km)</strong></p>
+<p><br />Bài 34: Một người đi xe đạp trong 1 giờ 30 phút. Để tính quãng đường đã đi, người đó lấy vận tốc nhân với 1,30 và với cách tính đó thì quãng đường đã sai mất 2,4 km. Tính vận tốc của người đó.<br />Hướng dẫn </p>
+<p>1 giờ 30 phút = 1,5 giờ<br />1,5 giờ hơn 1,3 giờ<br />1,5 – 1,3 = 0,2 (giờ)<br />Quãng đường người đó đã đi   <em>(Vận tốc:  2,4 : 0,2 = 12(km/giờ) _ không cần tính quãng đường)</em><br />2,4 : 0,2 x 1,5 = 18 (km)<br />Vận tốc: 18 : 1,5 = 12 (km/giờ)</p>
+<p>Đáp số: 12 km/giờ <br /></p>
+<p>Bài 35:<br />        Một ô tô đi từ A đến B, nếu đi với vận tốc 50km/giờ thì đến B chậm mất 2 giờ so với dự định. Nếu đi với vận tốc 60km/giờ thì đến B sớm hơn 1 giờ so với dự định. Tính quãng đường AB.</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0043.png" alt="" class="block-fig" /></p>
+<p>Hiệu vận tốc:  60 – 50 = 10 (km/h)<br />Thời gian đi từ A đến B theo dự định:  (50x2+60) : 10 = 16 (giờ)<br />Quãng đường AB: (16+2) x 50 = <strong>900 (km)</strong><br /><br /><em><strong>Thử lại:</strong></em><br />50 x 16 = 800 (km)<br />60 x 16 = 960 (km) </p>
+<p><br />Bài 36:<br />        Quãng đường AB dài 96km. Cùng một lúc, xe ô tô đi từ A và xe gắn máy đi từ B, chạy ngược chiều, gặp nhau cách A là 64km. Nếu xe gắn máy đi trước 45 phút thì hai xe gặp nhau cách A 52km. Tính vận tốc mỗi xe.</p>
+<p class="align-center"><img src="./media/img-0044.png" alt="" class="block-fig" /></p>
+<p>Hướng dẫn </p>
+<p>45phút = 3/4 giờ<br />Nếu khởi hành cùng lúc gặp nhau cách B: 96 - 64= 32 (km)<br />Tỉ số vận tốc của xe ô tô và xe máy:   64 : 32 = 2  <em>(vận tốc xe ô tô 2 lần vận tốc xe máy)</em>.<br />Xe máy đi trước 45 phút thì đến C, 2 xe gặp nhau ở K.<br />Đoạn KC dài:  52 : 2 = 26 (km)<br />45’ xe máy chạy được:  96 – (52 + 26) = 18 (km)<br />Vận tốc xe máy: 18 : 3 x 4 = 24 (km/giờ)<br />Vận tốc ô tô:   24 x 2 = 48 (km/giờ)<br />Đáp số:  <strong>24 km/giờ</strong> và <strong>48 km/giờ</strong> </p>
+<p>Bài 37:   Dòng nước<br />        Một chiếc thuyền đi ngược dòng từ bến A đến bến B rồi trở về A . Thời gian đi ngược dòng hết 4 giờ và đi xuôi dòng hết 3 giờ . Hỏi một cụm bèo trôi từ  B đến A hết bao nhiêu thời gian?<br />Hướng dẫn <br /><u><strong>Cách 1</strong></u><strong>:</strong><br />Môi giờ xuôi dòng thuyền đi được 1/3 khúc sông AB, ngược dòng đi được 1/4 khúc sông AB.<br />2 lần vận tốc cụm bèo (dòng sông):       1/3 - 1/4 = 1/12 (khúc sông)<br />Vận tốc cụm bèo:         1/12 : 2 = 1/24 (khúc sông)<br />Thời gian cụm bèo trôi từ B đấn A là:   1 : 1/24 =  24 (giờ)<br />Đáp số: <strong> 24 giờ.</strong><br /><br /><u><strong>Cách 2</strong></u><strong>:</strong><br />Vận tốc xuôi dòng - vận tốc ngược dòng = 2. vận tốc dòng nước<br />Tỉ số thời gian thuyền xuôi dòng và ngược dòng là: 3/4<br />Trên cùng quãng đường thì vận tốc và thời gian là 2 đại lượng tỉ lệ nghịch nên tỉ số giữa vận tốc xuôi dòng và ngược dòng là: 4/3<br />Ta có sơ đồ:<br />V (xuôi)     |_____|_____|_____|_____|<br />V(ngược)  |_____|_____|_____| 2.V (nước)<br />Nhìn vào sơ đồ ta có:<br />V (xuôi) = 4. 2. V (nước) = 8 V (nước)<br />Vì trên cùng quãng đường thời gian tỉ lệ nghịch với vận tốc<br />Nên thời gian cụm bèo trôi = 8 x thời gian xuôi dòng<br />                                                 = 8 x 3 (giờ) = 24 (giờ)<br /><strong>ĐS: 24 (giờ)</strong> </p>
+<p>Bài 38:   Đồng hồ<br />        Bây giờ là 2 giờ đúng sau ít nhất bao lâu nữa kim giờ và kim phút tạo thành 1 góc = 180 độ?<br />Hướng dẫn </p>
+<p>Hai kim giờ và phút tạo thành góc 180<sup>0</sup> khi 2 kim cách nhau 6 khoảng cột số. Hiện là 2 giờ thì kim phút còn cách kim giờ 2 khoảng cột số, như vậy kim phút phải chạy hơn kim giờ 2 + 6 = 8 (khoảng).</p>
+<p>Mỗi giờ kim phút chạy được 12 khoảng cột số, kim giờ chạy được 1 khoảng cột số.<br />Hiệu vận tốc 2 kim:  12 - 1 = 11 (cột số)<br />Thời gian để kim phút và kim giờ tạo thành một góc 180<sup>0</sup>.<br />8 : 11 = <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:12.0pt;height:26.2pt;" /><strong> (giờ) = </strong><img src="./media/img-0046.png" alt="" class="inline-eq" style="width:18.0pt;height:26.2pt;" /><strong> (phút) ~ 43 phút 38 giây</strong> </p>
+<p><strong>Bài 39:</strong><br />        Trên quãng đường AB dài 220 km có một điểm C cách A là 20km. Lúc 6 giờ một ô tô đi từ A với vận tốc 50km/giờ, một ô tô đi từ C với vận tốc 40km/giờ, cùng đi về B. Hỏi lúc mấy giờ thì xe đi từ A vượt qua xe đi từ C và đến điểm D cách đều xe C và điểm B? Quãng đường AD dài bao nhiêu?</p>
+<p><strong>Gợi ý:</strong> Giả sử vào lúc 6 giờ có một xe thứ ba đi quãng đường EB gấp đôi quãng đường AB với vận tốc gấp đôi xe đi từ A. Vậy thì khoảng cách từ xe thứ ba đến B luôn luôn gấp đôi khoảng cách xe đi từ A đến B.<br />    Vấn đề còn lại là chúng ta tính xe đi từ C gặp xe đi từ E lúc nào thì đó cũng là đáp số của bài toán.</p>
+<p class="align-center"><img src="./media/img-0047.png" alt="" class="block-fig" /></p>
+<p>Quãng đường xe đi từ C đi trước xe đi từ E: 220 + 20 = 240 (km)<br />Hiệu vận tốc: 100 – 40 = 60 (km)<br />Thời gian hai xe đi để gặp nhau: 240 : 60 = 4 (giờ)<br />Hai xe gặp nhau tại điểm K lúc: 6 + 4 = 10 (giờ)<br />Cùng thời gian đó, xe đi từ A đến điểm D là: 50 x 4 = 200 (km)</p>
+<p><strong>Hướng dẫn:</strong></p>
+<p>Giả sử vào lúc 6 giờ có một xe thứ ba đi quãng đường EB gấp đôi quãng đường AB với vận tốc gấp đôi xe đi từ A. Vậy thì khoảng cách từ xe thứ ba đến B luôn luôn gấp đôi khoảng cách xe đi từ A đến B.</p>
+<p>Như vậy xe đi từ C gặp xe đi từ E lúc nào thì đó cũng là đáp số của bài toán.<br />Quãng đường xe đi từ C đi trước xe đi từ E: 220 + 20 = 240 (km)</p>
+<p>Hiệu vận tốc: 100 – 40 = 60 (km)</p>
+<p>Thời gian hai xe đi để gặp nhau: 240 : 60 = 4 (giờ)</p>
+<p>Hai xe gặp nhau tại điểm K lúc: 6 + 4 = 10 (giờ)</p>
+<p>Cùng thời gian đó, xe đi từ A đến điểm D là: 50 x 4 = <strong>200 (km) </strong></p>
+<p><br />Bài 40:    <strong>Bao nhiêu giờ ?</strong></p>
+<p class="align-center"><em>Khi đi gặp nước ngược dòng</em><br /><em>Khó khăn đến bến mất tong tám giờ</em><br /><em>Khi về từ lúc xuống đò</em><br /><em>Đến khi cập bến bốn giờ nhẹ veo</em><br /><em>Hỏi rằng riêng một khóm bèo</em><br /><em>Bao nhiêu giờ để trôi theo ta về ?</em></p>
+<p><strong>Hướng dẫn </strong><br /><em><strong>Cách 1:</strong></em> Vì đò đi ngược dòng đến bến mất 8 giờ nên trong 1 giờ đò đi được 1/8 quãng sông đó. Đò đi xuôi dòng trở về mất 4 giờ nên trong 1 giờ đò đi được 1/4 quãng sông đó. Vận tốc đò xuôi dòng hơn vận tốc đò ngược dòng là : 1/4 - 1/8 = 1/8 (quãng sông đó).<br />Vì hiệu vận tốc đò xuôi dòng và vận tốc đò ngược dòng chính là 2 lần vận tốc dòng nước nên một giờ khóm bèo trôi được là : 1/8 : 2 = 1/16 (quãng sông đó).<br />Thời gian để khóm bèo trôi theo đò về là : 1 : 1/16 = <strong>16 (giờ).</strong><br /><em><strong>Cách 2:</strong></em><em> Tỉ số giữa thời gian đò xuôi dòng và thời gian đò ngược dòng là :4 : 8 = 1/2 Trên cùng một quãng đường thì vận tốc và thời gian của một chuyển động tỉ lệ nghịch với nhau nên tỉ số vận tốc đò xuôi dòng và vận tốc đò ngược dòng là 2. Vận tốc đò xuôi dòng hơn vận tốc đò ngược dòng chính là 2 lần vận tốc dòng nước.</em><br /><em>Ta có sơ đồ :</em></p>
+<p class="align-center"><img src="./media/img-0048.png" alt="" class="inline-eq" style="width:244.7pt;height:38.8pt;" /></p>
+<p><em>Theo sơ đồ ta có vận tốc ngược dòng gấp 2 lần vận tốc dòng nước nên thời gian để cụm bèo trôi theo đò về gấp 2 lần thời gian ngược dòng. Vậy thời gian cụm bèo trôi theo đò về là : 8 x 2 = </em><em><strong>16 (giờ).</strong></em><strong> </strong></p>
+<p><br />Bài 41:<br />        Hai người khởi hành cùng 1 lúc, một người từ A, một người từ B thì sau 8 giờ sẽ gặp nhau. Nhưng sau khi đi dược 5 giờ thì người đi từ A hỏng xe phải dừng lại sửa. Người thứ hai phải đi tiếp 9 giờ nữa mới gặp người đi từ A. Hỏi nếu mỗi người đi một mình thì phải bao nhiêu lâu mới đi hết quãng đường AB.<br />Hướng dẫn </p>
+<p>Sau 5 giờ thì 2 người đã đi được  5/8 quãng đường. </p>
+<p class="align-center">Quãng đường còn lại mà người thứ hai phải đi trong 9 giờ là:</p>
+<p class="align-center">1 – 5/8 = 3/8 (quãng đường)<br />Thời gian người thứ hai đi hết quãng đường AB là:<br />9 : 3 x 8 = 24 (giờ)<br />Sau 8 giờ thì người thứ hai đi được: 8 : 24 = 1/3 (quãng đường)<br />8 giờ người thứ nhất đi được: 1 – 1/3 = 2/3 (quãng đường)<br />Thời gian người thứ nhất đi hết quãng đường AB là:<br />8 : 2 x 3 = 12 (giờ)</p>
+<p>Đáp số:  <strong>12 giờ;  24 giờ</strong></p>
+<p><br />Bài 42:<br />        Lúc 7 giờ một xe máy và một xe ô tô khách cùng xuất phát đi từ A đến B với vận tốc của xe máy 36km/giờ, vận tốc ô tô là 54km/giờ. Sau 30 phút một xe ô tô con cũng xuất phát từ A đi cùng đường đến B. Biết đúng lúc 9 giờ trên đườn đi xe ô tô con ở chính giữa xe máy và xe khách. Tính vận tốc của xe ô tô con.</p>
+<p class="align-center"><img src="./media/img-0049.png" alt="" class="block-fig" /></p>
+<p>Giả sử lúc 7 giờ có thêm một xe A cùng xuất phát với xe máy và ô tô khách có vận tốc bằng trung bình cộng của vận tốc xe máy và ô tô khách:  (36 + 54 ) : 2 = 45 (km/giờ) thì xe A luôn ở giữa 2 xe này. Nên ô tô con ở giữa 2 xe này chính là lúc ô tô con đuổi kịp xe A.</p>
+<p>Sau 30 phút <em>(0,5 giờ) </em>thì xe A đã đi được: 45 x 0,5 = 22,5 (km)</p>
+<p>Thời gian ô tô con đuổi kịp xe A là: 9 – (7+0,5) = 1,5 (giờ) </p>
+<p>Hiệu vận tốc của ô tô con và xe A là: 22,5 : 1,5 = 15 (km/giờ)</p>
+<p>Vận tốc ô tô con là: 45 + 15 = 60 (km/giờ)<br />Đáp số:  <strong>60 km/ giờ.</strong> <br /><br /></p>
+<p>Bài 44:              </p>
+<p>        Một người đi từ A đến B với vận tốc 4km/giờ và dự tính đến B lúc 11giờ 45 phút. Đi được <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quãng đường AB thì người đó đi tiếp đến B với vận tốc 3km/ giờ nên đến B lúc 12 giờ cùng ngày. Tính quãng đương AB</p>
+<p>Hướng dẫn </p>
+<p>Quãng đường đi với vận tốc 3km/giờ: 1 – <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0052.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (quãng đường)</p>
+<p>Thời gian từ 11 giờ 45 phút đến 12 giờ:</p>
+<p class="align-center">12 giờ – 11 giờ 45 phút = 15 phút = 0,25 giờ</p>
+<p class="align-center">Nếu người đó đi với vận tốc 4km/giờ đến 12 giờ thì qua khỏi B:</p>
+<p class="align-center">4 x 0,25 = 1 (km)</p>
+<p class="align-center">Hiệu hai vận tốc: 4 – 3 = 1 (km/giờ)</p>
+<p class="align-center">Thời gian người đó đi với vận tốc 3km/giờ: 1 : 1 = 1 (giờ)</p>
+<p class="align-center"><img src="./media/img-0053.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quãng đường dài: 3 x 1 = 3 (km)</p>
+<p class="align-center">Quãng đường AB dài: 3 x 5 = 15 (km)</p>
+<p>Đáp số:  <strong>15 km</strong><br /><br />Bài 45:              </p>
+<p>        Hai bạn An và Bình cùng một lúc rời nhà của mình đi đến nhà nhau. Họ gặp nhau tại một điểm cách nhà An 50m. Biết rằng An từ nhà mình đến nhà Bình mất 12 phút còn Bình đi đến nhà An chì mất 10 phút. Hãy tính quãng đường giữa hai nhà bạn.</p>
+<p>Hướng dẫn </p>
+<p>An đi mỗi phút được <img src="./media/img-0054.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> quãng đường, Bình đi được <img src="./media/img-0055.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> quãng đường.</p>
+<p>Cùng thời gian thì quãng đường đi được tỉ lệ với vận tốc.</p>
+<p>Quãng đường Bình đi được: 50 : <img src="./media/img-0056.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x <img src="./media/img-0057.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 60 (m)</p>
+<p>Quãng đường giữa nhà hai bạn: 50 + 60 = 110 (m)</p>
+<p>Đáp số:  <strong>110 m</strong></p>
+<p><br />Bài 46:              </p>
+<p>        Hai tỉnh A và B cách nhau 120km. Lúc 7 giờ hằng ngày có 1 ô tô đi từ A đến B và  1 ô tô đi từ B đến A, hai ô tô gặp nhau nhau lúc 8 giờ 20 phút. Hôm nay ô tô đi từ A khởi hành chậm hơn 18 phút nên 2 ô tô gặp nhau lúc 8 giờ 30 phút. Tính vận tốc của mỗi ô tô.</p>
+<p>Hướng dẫn  </p>
+<p>Thời gian 2 ô tô gặp nhau lần đầu: </p>
+<p class="align-center">8 giờ 20 phút – 7 giờ = 1 giờ 20 phút = <img src="./media/img-0058.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> giờ</p>
+<p>Tổng vận tốc 2 ô tô:   120 : <img src="./media/img-0059.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 90 (km/giờ)</p>
+<p>Kể từ 7 giờ 18 phút thì thời gian 2 ô tô gặp nhau lần 2 là:</p>
+<p>8 giờ 30 phút – 7 giờ 18 phút = 1 giờ 12 phút = 1,2 giờ</p>
+<p>18 phút xe từ B đã đi được: 120 – 90 x 1,2 = 12 (km)</p>
+<p>Đổi 18 phút = 0,3 giờ</p>
+<p>Vận tốc ô tô đi từ B là:  12 : 0,3 = 40 (km/giờ)</p>
+<p>Vận tốc ô tô đi từ A là: 90 – 40 = 50 (km/giờ)</p>
+<p>Đáp số:  <strong>40 km/giờ ; 50 km/giờ</strong></p>
+<p><br />Bài 47:              </p>
+<p>        Cùng một lúc ô tô đi từ A, xe máy đi từ B ngược chiều nhau đến C ở giữa A và B. C cách A 300km và cách B 260km. Vận tốc của ô tô là 60 km/h. Vận tốc của xe máy là 35 km/h. Hỏi sau bao lâu thì:<br />a, Ô tô và xe máy cùng cách C một khoảng như nhau.<br />b, Khoảng cách từ xe máy đén C xa gấp đôi khoảng cách từ ô tô đến C.<br />Hướng dẫn <br />a) Quãng đường AC dài hơn BC là:  300 – 260 = 40 (km)</p>
+<p>Hiệu số 2 vận tốc là:  60 – 35 = 25 (km/giờ)</p>
+<p>Thời gian đi để 2 xe cách C một khoảng bằng nhau:  </p>
+<p>40 : 25 = 1,6 (giờ) = 1 giờ 36 phút<br />b)Giả sử đoạn đường AC dài gấp 2 lần và vận tốc ô tô cũng gấp 2 lần thì khi khoảng cách giữa 2 xe với C bằng nhau chính bằng khoảng cách của xe máy (B) đến C gấp 2 lần khoảng cách của ô tô đi với vận tốc bình thường trên đoạn đường AC=300km</p>
+<p>Lúc này quãng đường AC dài hơn BC là:  300 x 2  – 260 = 340 (km)</p>
+<p>Hiệu số 2 vận tốc là:  60 x 2  – 35 = 85 (km/giờ)</p>
+<p>Thời gian để khoảng cách từ xe máy đén C xa gấp đôi khoảng cách từ ô tô đến C với điều kiện bình thường:  340 : 85 = 4 (giờ)<br />Đáp số:  <strong>a)  1 giờ 36 phút  ;  b)  4 giờ</strong><br /><br />Bài 48:              </p>
+<p>        1 ca nô xuôi dòng từ A đến B mất 2h, ngược dòng B về A mất 3h. Hỏi nếu nước không chảy thì ca nô đi từ A đến B hết mấy giờ? Vận tốc nước không đổi, ca nô hoạt động bình thường.</p>
+<p>Hướng dẫn          </p>
+<p>Cùng quãng đường thì vận tốc tỉ lệ nghịch với thời gian.</p>
+<p class="ascii-diagram">Tỉ số vận tốc xuôi và ngược dòng là:  3/2</p>
+<p class="ascii-diagram">V<sub>xuôi</sub>      |------|------|------|</p>
+<p class="ascii-diagram">V<sub>ngược</sub>   |------|------|</p>
+<p class="ascii-diagram">Vận tốc dòng nước:  (3 - 2) : 2 = 0,5 (phần)</p>
+<p>Vận tốc thực của thuyền:    2 + 0,5 = 2,5 (phần)</p>
+<p>Nếu nước không chảy thì thời gian ca nô đi từ A đến B là:</p>
+<p>2 : 2,5 x 3 = 2 giờ 24 phút</p>
+<p>Đáp số:  <strong>2 giờ 24 phút.</strong></p>
+<p><em><strong>Cách khác:</strong></em></p>
+<p>Giả sử khoảng sông AB dài 60km</p>
+<p>Vận tốc lúc xuôi dòng là:  60 : 2 = 30 (km/giờ)</p>
+<p>Vận tốc lúc ngược dòng là:  60 : 3 = 20 (km/giờ)</p>
+<p>Vận tốc dòng nước:  (30-20) : 2 = 5 (km/giờ)</p>
+<p>Vận tốc thực của ca nô:  20 : 5 = 25 (km/giờ)</p>
+<p>Nếu nước không chảy thì thời gian ca nô đi từ A đến B là: </p>
+<p class="align-center">60 : 25 = 2 giờ 24 phút</p>
+<p>Đáp số:  <strong>2 giờ 24 phút</strong></p>
+<p><br />Bài 49: Đi qua đoạn đường AD thì phải qua 3 đoạn đường AB, BC, CD. Đi từ A đến D mất 3 giờ và D về A mất 2 giờ 45 phút.Tính quãng đường AD, biết rằng vận tóc khi lên dốc là 10km/giờ, bằng phẳng là 12km/giờ, xuống dốc là 15km/giờ.</p>
+<p class="align-center"><img src="./media/img-0060.png" alt="" class="block-fig" /></p>
+<p>Hướng dẫn</p>
+<p>Qua hình vẽ ta thấy sau khi đi và về thì tổng quãng đường lên dốc </p>
+<p>và xuống dốc bằng nhau.</p>
+<p>Giả sử tổng quãng đường đi hoặc về đó bằng 30km thì:</p>
+<p>Thời gian lên dốc hết quãng đường là:   30 : 10 = 3 (giờ)</p>
+<p>Thời gian xuống dốc hết quãng đường là:   30 : 15 = 2 (giờ)</p>
+<p>Vận tốc trung bình khi và về với đoạn đường dốc là:</p>
+<p class="align-center">30 x 2 : (3 + 2) = 12 (km/giờ)</p>
+<p>Bằng với vận tốc đi trên đường bằng phẳng với tổng thời gian là:</p>
+<p class="align-center">3 giờ + 2 giờ 45 phút = 5 giờ 45 phút = 5,75 giờ.</p>
+<p>Hai lần quãng đường AD là: 12 x 5,75 = 69 (km)</p>
+<p>Quãng đường AD là: 69 : 2 = 34,5 (km)</p>
+<p>Đáp số:  <strong>34,5 km</strong></p>
+<p><strong>Bài 50:</strong> <strong>Một người đi quãng đường AB gồm đoạn AC và CB. Lúc đi, vận tốc trên AC là 12km/h, vận tốc trên CB là 8 km/h, hết 3 giờ 30 phút. Lúc về, vận tốc trên BC là 30 km/h, vận tốc trên CA là 20 km/h hết 1 giờ 36 phút. Tính quãng đường AB.</strong></p>
+<div class="doc-svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="355.0 -27.0 6322.0 1812.0" width="421" height="121"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker></defs><rect x="5760.0" y="153.0" width="737.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="6128.5" y="404.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">3g30’</text><rect x="2430.0" y="416.0" width="424.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="2642.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">D</text><rect x="4160.0" y="416.0" width="406.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="4363.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">C</text><rect x="4420.0" y="476.0" width="823.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="4831.5" y="727.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">8km/h</text><rect x="1077.0" y="416.0" width="924.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="1539.0" y="667.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">12km/h</text><rect x="5895.0" y="416.0" width="408.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="6099.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">B</text><rect x="630.0" y="416.0" width="416.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="838.0" y="695.9" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">A</text><rect x="3195.0" y="691.0" width="742.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="3566.0" y="942.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">12km</text><line x1="4500.0" y1="880.0" x2="5040.0" y2="880.0" stroke="#0F172A" stroke-width="15.8" marker-end="url(#arr)"/><line x1="4425.0" y1="832.0" x2="4425.0" y2="1115.0" stroke="#0F172A" stroke-width="15.8"/><line x1="2670.0" y1="841.0" x2="2670.0" y2="1124.0" stroke="#0F172A" stroke-width="15.8"/><line x1="6180.0" y1="832.0" x2="6180.0" y2="1115.0" stroke="#0F172A" stroke-width="15.8"/><line x1="1035.0" y1="880.0" x2="1755.0" y2="880.0" stroke="#0F172A" stroke-width="15.8" marker-end="url(#arr)"/><line x1="900.0" y1="832.0" x2="900.0" y2="1115.0" stroke="#0F172A" stroke-width="15.8"/><rect x="535.0" y="1194.0" width="737.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="903.5" y="1445.3" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">1g36’</text><rect x="5175.0" y="1208.0" width="924.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="5637.0" y="1459.3" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">30km/h</text><rect x="3630.0" y="1208.0" width="924.0" height="397.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="14.0"/><text x="4092.0" y="1459.3" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="151" fill="#0F172A">20km/h</text><line x1="900.0" y1="1056.0" x2="6172.0" y2="1056.0" stroke="#0F172A" stroke-width="15.8"/><line x1="3780.0" y1="1274.0" x2="4350.0" y2="1274.0" stroke="#0F172A" stroke-width="15.8" marker-start="url(#arr)"/><line x1="5220.0" y1="1274.0" x2="5940.0" y2="1274.0" stroke="#0F172A" stroke-width="15.8" marker-start="url(#arr)"/></svg></div>
+<p>Hướng dẫn </p>
+<p>Đổi: 3g30’ = 3,5 giờ ; 1g36’ = 3,6 giờ</p>
+<p>Ta thấy: Vận tốc 12 km/h bằng 1,5 lần 8 km/h, vận tốc 30 km/h bằng 1,5 lần 20 km/h.<br />Giả sử 3 giờ 30ph lúc đi, người đó đi với vận tốc 12 km/h thì đi được quãng đường AC + 1,5 CB. Có độ dài là: 12 . 3,5 = 42 (km).          (1)</p>
+<p>Giả sử trong 1h 36p lúc về, người đó đi với vận tốc 30km/h thì đi được quãng đường BC + 1,5 AC. Có độ dài là: 30 x 1,6 = 48 (km)          (2)</p>
+<p>Từ (1) và (2) ta được: AC + 1,5 CB + 6 = BC + 1,5 AC</p>
+<p>0,5 BC + 6 = 0,5 AC</p>
+<p>AC = BC + 12</p>
+<p><em>AC dài hơn CB 12km</em></p>
+<p>Chọn điểm D cách C 12km cho AD = CB và nếu khi đi không đi đoạn DC thì thời gian sẽ là:&emsp;3,5 giờ - (12 : 12) = 2,5 (giờ)</p>
+<p>Do AD = CB nên thời gian tỉ lệ nghịch với vận tốc nên có tỉ lệ là <img src="./media/img-0061.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Thời gian đi đoạn đường AD là: 2,5 : (2+3) x 2 = 1 (giờ)</p>
+<p>Đoạn đường AD là: 12 x 1 = 12 (km)</p>
+<p>Quãng đường AB = AD + DC + CB = 12 + 12 + 12 = 36 (km)</p>
+<p>Đáp số:  <strong>36 km</strong></p>
+<p><strong>Bài 51:</strong> Hai ô tô cùng khởi hành một lúc từ A để đến B với vận tốc theo thứ tự là 45 km/h và 60 km/h. Biết ô tô thứ hai đến B trước ô tô thứ nhất 40 phút. Quãng đường AB dài bao nhiêu km?</p>
+<p>Hướng dẫn </p>
+<p>40 phút = <img src="./media/img-0062.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> giờ.</p>
+<p>Khi ô tô thứ hai đến B thì ô tô thứ nhất còn cách B là:   45 x <img src="./media/img-0063.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= 30 (km)</p>
+<p>Hiệu hai vận tốc là :  60 - 45 = 15 (km/giờ)</p>
+<p>Thời gian ô tô thứ hai đi là:   30 : 15 = 2 (giờ)</p>
+<p>Quãng đường AB dài:  60 x 2 = 120 (km)</p>
+<p>Đáp số:  120km</p>
+<p><strong>Bài 52: </strong>Một khúc gỗ dài trôi dọc song song với bờ sông. Bé Minh chạy trên bờ dọc theo khúc gỗ, bé chạy từ đầu này của khúc gỗ đến đầu kia của khúc gỗ rồi lại chạy ngược lại đầu này. Khi chạy xuôi theo hướng trôi của khúc gỗ, bé chạy hết 15 bước. Và khi chạy theo hướng ngược lại thì bé chạy hết 10 bước. Hỏi khúc gỗ dài bao nhiêu mét, biết rằng mỗi bước chạy của bé Minh dài 30 cm và bé chạy với vận tốc không đổi?</p>
+<div class="doc-svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="540.0 -73.0 7020.0 2208.0" width="468" height="147"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker></defs><line x1="5025.0" y1="1847.0" x2="5745.0" y2="1847.0" stroke="#0F172A" stroke-width="17.6" marker-start="url(#arr)"/><line x1="2340.0" y1="1022.0" x2="5220.0" y2="1022.0" stroke="#0F172A" stroke-width="17.6"/><line x1="2340.0" y1="662.0" x2="3060.0" y2="662.0" stroke="#0F172A" stroke-width="17.6" marker-end="url(#arr)"/><line x1="2880.0" y1="1202.0" x2="5760.0" y2="1202.0" stroke="#0F172A" stroke-width="17.6"/><line x1="2340.0" y1="422.0" x2="5760.0" y2="422.0" stroke="#0F172A" stroke-width="17.6" marker-start="url(#arr)" marker-end="url(#arr)"/><rect x="3495.0" y="107.0" width="962.0" height="360.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="15.6"/><text x="3976.0" y="345.4" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="167" fill="#0F172A">15 bước</text><line x1="3240.0" y1="1565.0" x2="5760.0" y2="1565.0" stroke="#0F172A" stroke-width="17.6" marker-start="url(#arr)" marker-end="url(#arr)"/><rect x="4234.0" y="1595.0" width="962.0" height="360.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="15.6"/><text x="4715.0" y="1833.5" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="167" fill="#0F172A">10 bước</text><line x1="3240.0" y1="1370.0" x2="6120.0" y2="1370.0" stroke="#0F172A" stroke-width="17.6"/><line x1="720.0" y1="842.0" x2="7380.0" y2="842.0" stroke="#0F172A" stroke-width="17.6" marker-end="url(#arr)"/><line x1="2340.0" y1="662.0" x2="2340.0" y2="1730.0" stroke="#0F172A" stroke-width="17.6"/><line x1="5760.0" y1="209.0" x2="5760.0" y2="1805.0" stroke="#0F172A" stroke-width="17.6"/><line x1="5220.0" y1="662.0" x2="5220.0" y2="1202.0" stroke="#0F172A" stroke-width="17.6"/><line x1="3255.0" y1="1010.0" x2="3255.0" y2="1550.0" stroke="#0F172A" stroke-width="17.6"/><line x1="2340.0" y1="1565.0" x2="3195.0" y2="1565.0" stroke="#0F172A" stroke-width="17.6" marker-start="url(#arr)" marker-end="url(#arr)"/></svg></div>
+<p>Hướng dẫn </p>
+<p>Tỉ số thời gian đuổi kịp (<em>chạy xuôi dòng</em>) và thời gian bắt gặp (<em>chạy ngược dòng</em>) là: &emsp;&emsp;&emsp;<img src="./media/img-0064.png" alt="" class="inline-eq" style="width:11.2pt;height:38.2pt;" /> = <img src="./media/img-0065.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /></p>
+<p>Quãng đường Minh đã chạy xuôi dòng:    30 x 15 = 450 (cm)</p>
+<p>Quãng đường Minh chạy ngược dòng:      30 x 10 = 300 (cm)</p>
+<p>Hiệu độ dài 2 lượt chạy bằng tổng quãng đường khúc gỗ trôi trên tổng thời gian:   &emsp;&emsp;&emsp;450 – 300 = 150 (cm)</p>
+<p>Quãng đường và thời gian tỉ lệ thuận với nhau.</p>
+<p>Tổng số phần bằng nhau: 3 + 2 = 5 (phần)</p>
+<p>Quãng đường khúc gỗ trôi với thời gian Minh chạy xuôi dòng.</p>
+<p>150 : 5 x 3 = 90 (cm)</p>
+<p>Khúc gỗ dài: 450 – 90 = 360 (cm)</p>
+<p>Đáp số:   <strong>360cm</strong></p>
+<p><strong>Bài 53:</strong> Mỗi ngày An đạp xe đi học lúc 6 giờ 25 phút để đến trường lúc 7 giờ kém 5 phút. Hôm nay đi được 250m An quên tập nên đạp xe về lấy và đến trường chậm hơn 5 phút. Hãy cho biết để đến trường đúng như mọi ngày thì An phải đi với vận tốc bao nhiêu km/giờ?</p>
+<p>Hướng dẫn </p>
+<div class="doc-svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="330.0 -103.0 7950.0 2163.0" width="530" height="144"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker></defs><rect x="1950.0" y="137.0" width="843.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="17.7"/><text x="2371.5" y="430.1" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="189" fill="#0F172A">250m</text><rect x="510.0" y="77.0" width="1393.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="17.7"/><text x="1206.5" y="370.1" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="189" fill="#0F172A">nhà (6g25’)</text><rect x="6075.0" y="77.0" width="1767.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="17.7"/><text x="6958.5" y="370.1" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="189" fill="#0F172A">trường (6g55’)</text><line x1="1260.0" y1="541.0" x2="3420.0" y2="541.0" stroke="#0F172A" stroke-width="19.9" marker-end="url(#arr)"/><line x1="3375.0" y1="496.0" x2="3375.0" y2="856.0" stroke="#0F172A" stroke-width="19.9"/><line x1="6660.0" y1="496.0" x2="6660.0" y2="856.0" stroke="#0F172A" stroke-width="19.9"/><line x1="1260.0" y1="496.0" x2="1260.0" y2="856.0" stroke="#0F172A" stroke-width="19.9"/><line x1="540.0" y1="720.0" x2="8100.0" y2="720.0" stroke="#0F172A" stroke-width="19.9" marker-end="url(#arr)"/><rect x="6075.0" y="1034.0" width="1730.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="17.7"/><text x="6940.0" y="1327.2" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="189" fill="#0F172A">trường (7 giờ)</text><rect x="862.0" y="1037.0" width="826.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="17.7"/><text x="1275.0" y="1330.2" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="189" fill="#0F172A">6g30’</text><line x1="1260.0" y1="989.0" x2="3420.0" y2="989.0" stroke="#0F172A" stroke-width="19.9" marker-start="url(#arr)"/><line x1="1260.0" y1="1124.0" x2="6660.0" y2="1124.0" stroke="#0F172A" stroke-width="19.9" marker-end="url(#arr)"/><rect x="1106.0" y="1426.0" width="1440.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="17.7"/><text x="1826.0" y="1719.2" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="189" fill="#0F172A">vận tốc mới</text><rect x="6567.0" y="1366.0" width="1232.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="17.7"/><text x="7183.0" y="1659.2" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="189" fill="#0F172A">(6 giờ 55)</text><line x1="1260.0" y1="1516.0" x2="6660.0" y2="1516.0" stroke="#0F172A" stroke-width="19.9" marker-end="url(#arr)"/></svg></div>
+<p>7 giờ kém 5 = 6 giờ 55 phút</p>
+<p>5 phút =<img src="./media/img-0066.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> giờ</p>
+<p><img src="./media/img-0067.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> giờ thì An đi được: 250 x 2 = 500 (m)    </p>
+<p>500m = 0,5km</p>
+<p>Vận tốc An đi học hàng ngày là: 0,5 x 12 = 6 (km/giờ)</p>
+<p>Thời gian An đi học hàng ngày là: 6 giờ 55 phút – 6 giờ 25 phút = 30 phút</p>
+<p>30 phút = 0,5 giờ</p>
+<p>Quãng đường từ nhà đến trường là: 6 x 0,5 = 3 (km)</p>
+<p>Thời gian để đến trường đúng như mọi ngày thì phải đi lần sau là: </p>
+<p>&emsp;&emsp;&emsp;30 – 5 = 25 (phút)</p>
+<p>&emsp;25 phút = <img src="./media/img-0068.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> giờ</p>
+<p>&emsp;Vận tốc đi lượt sau là: 3 : <img src="./media/img-0069.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 7,2 (km/giờ)</p>
+<p>Đáp số:  <strong>7,2km/giờ</strong></p>
+<p>Bài 54:<br />        Một xe tải chạy từ A đến B mất 4 giờ trong khi đó một xe con chạy từ B đến A mất 5,5 giờ. Nếu hai xe đó khởi hành cùng một lúc thì sau thời gian bao lâu hai xe đó gặp nhau?</p>
+<p>Hướng dẫn </p>
+<p>Mỗi giờ xe tải đi được <img src="./media/img-0070.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quãng đường, xe con đi được:  </p>
+<p class="align-center">1 : 5,5 = <img src="./media/img-0071.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> quãng đường.</p>
+<p>Mỗi giờ cả 2 xe đi được:    <img src="./media/img-0072.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0073.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  = <img src="./media/img-0074.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (quãng đường)</p>
+<p>Thời gian 2 xe gặp nhau:   1 : <img src="./media/img-0075.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <strong>2</strong><img src="./media/img-0076.png" alt="" class="inline-eq" style="width:12.0pt;height:26.2pt;" /><strong> (giờ)</strong> ~ <strong>2 giờ 18 phút 56 </strong><br />Bài 55:<br />        Một xe gắn máy phải đi từ A đến B trong 6 giờ. Nếu xe tăng vận tốc thêm mỗi giờ thêm 10,5km thì đi hết quãng đường đó chỉ mất 5 giờ. Tính vận tốc của xe đó.<br />Hướng dẫn</p>
+<p>Nếu không tăng vận tốc thì sau 5 giờ xe gắn máy còn cách B một khoảng đường cũng chính bằng với vận tốc ban đầu: 10,5 x 5 = <strong>52,5 (km/giờ)</strong> </p>
+<p><br />Bài 56:<br />        Quãng đường  AB gồm hai đoạn một đoạn lên dốc và một đoạn xuống dốc lúc 7 giờ một ô tô đi từ A để đén B nghỉ tại B 1 giờ rồi trở về đến A lúc 16 giờ biết vận tốc ô tô khi lên dốc là 30 km/giờ vận tốc ô tô khi xuống dốc là 50 km/giờ hỏi quãng đường ô tô đi từ A đến B dài bao nhiêu km?</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0077.png" alt="" class="inline-eq" style="width:241.0pt;height:53.2pt;" /></p>
+<p><br />Nhìn vào sơ đồ ta thấy:</p>
+<p>Tổng quãng đường lên dốc = Tổng quãng đường xuống dốc = AB</p>
+<p>Nên cùng quãng đường thì vận tốc tỉ lệ nghịch với thời gian.</p>
+<p>Tỉ số vận tốc xuống dốc và lên dốc:   <img src="./media/img-0078.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0079.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Tỉ số thời gian xuống dốc và lên dốc:  <img src="./media/img-0080.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Tổng thời gian đi và về <em>(không kể thời gian nghỉ)</em>.<br /> &emsp;&emsp;&emsp;16 giờ - 7 giờ - 1 giờ = 8 giờ</p>
+<p>Thời gian xuống dốc: 8 : (3 + 5) x 3 = 3 (giờ)</p>
+<p>Quãng đường AB:  50 x 3 = 150 (km)<br />Đáp số:  <strong>150 km.</strong><br /></p>
+<p>Bài 57<br />        Một ca nô đi xuôi dòng từ địa điểm A đến địa điểm B hết 1 giờ 45 phút và ngược dòng từ B về A hết 2 giờ. Biết vận tốc dòng nước là 3km/giờ. Vận tốc riêng của ca nô là bao nhiêu km/giờ.<br />Hướng dẫn </p>
+<p>Cùng quãng đường tốc tỉ lệ nghịch với thời gian.</p>
+<p>Tỉ lệ  của 1 giờ 45 phút và 2 giờ là  7/8</p>
+<p>Tỉ lệ của V<sub>xuôi</sub> và V<sub>ngược</sub> là  8/7</p>
+<p>V_xuôi dòng hơn V_ngược dòng: 3 x 2 = 6 (km/giờ)<em>                     </em></p>
+<p>Vận tốc xuôi dòng:  6 : (8 - 7) x 8 = 48 (km/giờ)</p>
+<p>Vận tốc thực của ca nô:  48 – 3 = 45 (km/giờ)<br />Đáp số:  <strong>45 km/giờ.</strong><br /><br />Bài 58: Một người đi xe máy đi từ A đến B với vận tốc 30 km/giờ. Lúc đi từ B về A, người đó đi với vận tốc 40km/giờ. Do đó thời gian khi về ít hơn thời gian khi đi 45 phút. Vậy độ dài quãng đường AB là bao nhiêu?<br />Hướng dẫn </p>
+<p>45 phút = 0,75 giờ.</p>
+<p>Nếu từ B về A cũng với vận tốc 30km/giờ mà sớm hơn 45 phút thì còn cách A là:&emsp;&emsp;&emsp;&emsp;30 x 0,75 = 22,5 (km)<br /><em>(hoặc nếu đi với vận tốc 40km/giờ thì vượt A. Trường hợp này tìm thời gian để tính với vận tốc 30km/giờ))</em></p>
+<p>Hiệu vận tốc giữa 40km/giờ và 30km/giờ: 40 – 30 = 10 (km/giờ)</p>
+<p>Thời gian đi hết quãng đường AB với vận tốc 40km/giờ: </p>
+<p class="align-center">22,5 : 10 = 2,25 (giờ)</p>
+<p>Quãng đường AB dài: 40 x 2,25 = 90 (km)<br />Đáp số:  <strong>90 km</strong></p>
+<p>Bài 59: Một người đi xe máy từ A đén B với vận tốc 30km/h, 20 phút sau người thứ hai cũng đi từ A đến B với vận tốc 36km/h và đến B sau người thứ nhất 5 phút. Chiều dài quãng đường AB là?<br />Hướng dẫn </p>
+<p>Người thứ hai nếu khởi hành cùng một lúc sẽ đến B trước:</p>
+<p>   20 – 5 = 15 (phút) = 0,25 (giờ)</p>
+<p>Nếu khởi hành cùng lúc mà người thứ nhất đến B thì người thứ hai đã qua khỏi B khoảng cách là:    36 x 0,25 = 9 (km)</p>
+<p>Hiệu vận tốc của 2 người:   36 – 30 = = 6 (km/giờ)</p>
+<p>Thời gian người thứ nhất đi từ A đến B là:   9 : 6 = 1,5 (giờ)</p>
+<p>Quãng đường AB là:   30 x 1,5 = 45 (km)<br />Đáp số:  <strong>45 km</strong> </p>
+<p>Bài 60:  Một người đi xe máy đi từ A đến B với vận tốc 30 km/giờ. Lúc đi từ B về A, người đó đi với vận tốc 40km/giờ. Do đó thời gian khi về ít hơn thời gian khi đi 45 phút. Vậy độ dài quãng đường AB là bao nhiêu?<br />Hướng dẫn </p>
+<p>45 phút = 0,75 giờ.<br />Nếu từ B về A cũng với vận tốc 30km/giờ mà sớm hơn 45 phút thì còn cách A là:&emsp;&emsp;&emsp;30 x 0,75 = 22,5 (km)<br /><em>(hoặc nếu đi với vận tốc 40km/giờ thì vượt A)</em><br />Hiệu vận tốc giữa 40km/giờ và 30km/giờ là: 40 – 30 = 10 (km/giờ)<br />Thời gian đi hết quãng đường AB với vận tốc 40km/giờ:</p>
+<p class="align-center">22,5 : 10 = 2,25 (giờ)<br />Quãng đường AB dài: 40 x 2,25 = 90 (km)</p>
+<p>Đáp số:  <strong>90 km</strong><br />Bài 61: Một xe máy A đi từ A đến B với vận tốc 40 km/h. Cùng lúc đó xe máy B và một ô tô đi từ B về A biết vận tốc xe máyB là 30 km/h, vận tốc ô tô là 50 km/h. Hãy cho biết khoảng cách từ ô tô đến 2 xe máy bằng nhau thì ô tô đã đi được bao nhiêu kilomet? Biết quãng đường AB là 198km.<br />Hướng dẫn </p>
+<p>Mỗi giờ  ô tô cách xe B:  50 – 30 = 20 (km)</p>
+<p>Giả sử tại A có một xe K khác đi với vận tốc 40 + 20 = 60 (km/giờ) thì mỗi giờ xe này cũng cách xe A 20 km</p>
+<p>Lúc ô tô và xe K gặp nhau tức là lúc ô tô cách đều xe A và xe B</p>
+<p>Thời gian ô tô và xe K gặp nhau:  198 : (60 + 50) = 1,8 (giờ)</p>
+<p>Lúc này ô tô đã đi được:  50 x 1,8 = 90 (km)<br />Đáp số:  <strong>90 km</strong></p>
+<p>Bài 62: Trên quãng đường AB dài 348km, người thứ nhất đi từ A đến B, người thứ hai đi từ B đến A. Vận tốc người thứ nhất so với vận tốc người thứ hai bằng 3:5. Đến lúc gặp nhau, thời gian người thứ nhất đi so với thời gian người thứ hai đi là 3:4. Tính quãng đường mỗi người đã đi từ lúc khởi hành đến lúc gặp nhau?<br />Hướng dẫn </p>
+<p>Cùng quãng đường thì vận tốc tỉ lệ nghịch với thời gian.</p>
+<p>Nếu mỗi giờ người thứ nhất đi được <img src="./media/img-0081.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quãng đường thì người thứ hai đi được 1/3 quãng đường.</p>
+<p>Giả sử người thứ nhất đi 3 giờ thì người thứ 2 đi 4 giờ.</p>
+<p>3 giờ thì người thứ nhất đi được:  <img src="./media/img-0082.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x 3 = <img src="./media/img-0083.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (quãng đường)</p>
+<p>4 giờ người thứ hai đi được:  <img src="./media/img-0084.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x 4 = <img src="./media/img-0085.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (quãng đường)</p>
+<p>Tổng quãng đường 2 người đã đi được:  <img src="./media/img-0086.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0087.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0088.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (quãng đường)</p>
+<p>Quãng đường người thứ nhất đã đi được:   348 : <img src="./media/img-0089.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x <img src="./media/img-0090.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 108 (km)</p>
+<p>Quãng đường người thứ hai đã đi được:   348 :<img src="./media/img-0091.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" /> x <img src="./media/img-0092.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  = 240 (km)<br />Đáp số:  <strong>Người thứ nhất:  108 km  </strong><br /><strong>             Người thứ hai:  240 km </strong></p>
+    </main>
+  </article>
+</body>
+</html>

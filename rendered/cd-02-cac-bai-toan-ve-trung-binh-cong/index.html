@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 2: CAC BAI TOAN VE TRUNG BINH CONG</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 2: CAC BAI TOAN VE TRUNG BINH CONG</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ</strong> <strong>2 - TRUNG BÌNH CỘNG</strong></p>
+<p><strong>Bài 1:</strong> Trung bình cộng của 5 số là 162. Số thứ 5 gấp đôi số thứ 4.Số thứ 4 bằng trung bình cộng của 3 số đầu. Tìm số thứ 5.</p>
+<p><strong>Bài 2:</strong> Bạn An đã có một số bài kiểm tra, bạn đó tính rằng : Nếu được thêm ba điểm 10 và ba điểm 9 nữa thì điểm trung bình của tất cả các bài sẽ là 8. Nếu được thêm một điểm 9 và hai điểm 10 nữa thì điểm trung bình của tất cả các bài là 7,5. Hỏi bạn An đã có tất cả mấy bài kiểm tra?</p>
+<p><strong>Bài 3:</strong> Trung bình cộng của n số là 80, biết 1 trong các số đó là 100. Nếu bỏ số 100 thì trung bình cộng các số còn lại là 78. Tìm n.</p>
+<p><strong>Bài 4:</strong> Trung bình cộnng của 7 số là 49. Nếu cộnng thêm 1 vào số đầu tiên, 2 vào số thứ hai, 3 vào số thứ 3, cứ như thế thêm 7 vào số thứ 7 thi trung bình cộng của các số mới là bao nhiêu?</p>
+<p><strong>Bài 5:</strong> Một đội gồm 3 tổ tham gia sửa đường. Tổ 1 sửa được nhiều hơn trung bình cộng số mét đường của cả 3 tổ là 12m. Tổ 2 sửa được nhiều hơn trung bình cộng số mét đường của tổ 2 và tổ 3 là 8m. Tổ 3 sửa được 60m đường. Hỏi cả đội đó sửa được bao nhiêu mét đường?</p>
+<p><strong>Bài 6:</strong> Trung bình cộng của 3 phân số là <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />. Tăng phân số thu nhất lên 3 lần thì trung bình cộng của 3 phân số đó là <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:13.5pt;height:26.2pt;" /> , phân số thứ 2 lớn hơn phân số thứ 3 là <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />. Tìm mỗi phân số?</p>
+<p><strong>Bài 7:</strong>  Tìm số tự nhiên  C biết số C bé hơn trung bình cộng của số C và các số 68,72,99 là 14 đơn vị.</p>
+<p><strong>Bài 8:</strong> Tìm số tự nhiên A, biết số A l<strong>ớn</strong> hơn trung bình cộng của A và các số 38; 45; 67 là 9 đơn vị.</p>
+<p><strong>Bài 9:</strong>   Trung bình cộng tuổi bố, mẹ, Mai và em là 21 tuổi. Nếu không tính tuổi của Mai thì trung bình cộng tuổi của 3 người còn lại là 25 tuổi. Biết mai hơn em bạn ấy 4 tuổi. Vậy, Mai bao nhiêu tuổi........., em Mai bao nhiêu tuổi.........</p>
+<p><strong>Bài 10:</strong> Tìm trung bình cộng của tất cả các số có hai chữ số , mà chia hết cho 4</p>
+<p><strong>Bài 11:</strong> Trung bình cộng của ba số là 50 . Tìm số thứ ba biết rằng nó bằng trung bình cộng của hai số đầu .</p>
+<p><strong>Bài 12:</strong> Xe thứ nhất chở được 40 tấn hàng .xe thứ hai chở 50 tấn hàng. Xe thứ ba chở hơn trung bình cộng 3 xe là 10. Hỏi xe thứ 3 chở bao nhiêu tấn hàng?</p>
+<p><strong>Bài 13:</strong> Trung bình cộng của ba số là 35. Tìm ba số đó biết rằng số thứ nhất gấp đôi số thứ hai, số thứ hai gấp đôi số thứ ba?</p>
+<p><strong>Bài 14:</strong> Trung bình cộng của hai số là số nhỏ nhất có ba chữ số khác nhau. Biết số lớn hơn trung bình cộng của hai số là 24. Tìm số bé.</p>
+<p class="align-justify"><strong>Bài 15:</strong> Tìm trung bình cộng của tất cả các số lẻ liên tiếp từ 15 đến 2011.</p>
+<p class="align-justify"><strong>Bài 16:</strong> Số A ít hơn trung bình cộng của A và 4 số 145; 76; 84 và 69 là 6 đơn vị. Tìm số A.</p>
+<p><strong>Bài 17:</strong> Một cửa hàng, tháng thứ nhất bán được 7tạ hàng, tháng thứ hai bán 7tạ, tháng thứ ba bán 8 tạ, tháng thứ tư bán được hơn trung bình cộng của cả 4 tháng là 2tạ. Tháng thứ tư bán được ……. tạ.    </p>
+<p class="align-justify"><strong>Bài 18:</strong> Tổng của 4 số chẵn liên tiếp bằng 1196. Vậy số bé nhất là số nào?</p>
+<p class="align-justify"><strong>Bài 19:</strong> Cho 10 số lẻ liên tiếp, biết rằng trung bình cộng của chúng bằng 260. Tìm số lớn nhất trong 10 số đó.</p>
+<p class="align-justify"><strong>Bài 20:</strong> Bốn tổ công nhân chuyển hàng vào kho, tổ một chuyển được 18 tấn, tổ hai chuyển được 16 tấn, tổ ba chuyển được 17 tấn. Tổ bốn chuyển được số tấn kém mức trung bình của cả bốn tổ là 6 tấn. Vậy số hàng tổ bốn chuyển được là:…</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p class="ascii-diagram"><strong>Bài 1:</strong> Trung bình cộng của 5 số là 162. Số thứ 5 gấp đôi số thứ 4.Số thứ 4 bằng trung bình cộng của 3 số đầu. Tìm số thứ 5.<br />Hướng dẫn </p>
+<p class="ascii-diagram">Tổng chúng là:    162 x 5 = 810<br />Số thứ 4 bằng trung bình cộng của 3 số đầu có nghĩa là tổng 3 số đầu gấp 3 lần số thứ 4<br />Số 5:                |-------|-------|<br />Số 4:                |-------|                            Tổng 810<br />1+2+3:             |-------|-------|-------|<br />Tổng số phần bằng nhau:       2 + 1 + 3 = 6 (phần)<br />Số thứ 5 là:   810 : 6 x 2 =  <strong>270</strong></p>
+<p class="ascii-diagram">Đáp số: 270</p>
+<p><strong>Bài 2:</strong> Bạn An đã có một số bài kiểm tra, bạn đó tính rằng : Nếu được thêm ba điểm 10 và ba điểm 9 nữa thì điểm trung bình của tất cả các bài sẽ là 8. Nếu được thêm một điểm 9 và hai điểm 10 nữa thì điểm trung bình của tất cả các bài là 7,5. Hỏi bạn An đã có tất cả mấy bài kiểm tra?<br />Hướng dẫn </p>
+<p>Tổng số điểm thêm vào trường hợp 1:  10 x 3 + 9 x 3 = 57 (điểm)<br />Giả sử trường hợp 2 thêm 3 bài 7,5 điểm là cũng thêm đủ 6 bài thì:<br />Tổng số điểm thêm vào trường hợp 2: </p>
+<p class="align-center">10 x 2 + 9 x 1 + 7, 5 x 3 = 51,5 (điểm)</p>
+<p>Trường hợp thứ nhất so với trường hợp thứ 2 thì chênh lệch nhau:</p>
+<p>57 – 51,5 = 5,5 (điểm)</p>
+<p>5,5 điểm là do chênh lệch nhau mỗi bài (8 – 7,5 = 0,5 đ).<br />Số bài thi khi đã thêm vào:   5,5 : 0,5 = 11 (bài)<br />Số bài thi thực tế:  11 – 6 = <strong>5 (bài)</strong></p>
+<p><strong>Đáp số: 5 bài</strong></p>
+<p><strong>Bài 3:</strong> Trung bình cộng của n số là 80, biết 1 trong các số đó là 100. Nếu bỏ số 100 thì trung bình cộng các số còn lại là 78. Tìm n.<br />Hướng dẫn </p>
+<p>100 nhiều hơn TBC của n số là:  100 – 80 = 20</p>
+<p>Do 20 này lấy đi ở các số còn lại nên TBC các số còn lại chỉ còn 78. Nhỏ hơn TBC ban đầu là:&emsp;80 – 78 = 2</p>
+<p>n là:    20 : 2 + 1 = 11 (số)</p>
+<p>Đáp số:   <strong>n = 11</strong></p>
+<p><strong>Bài 4:</strong> Trung bình cộnng của 7 số là 49. Nếu cộnng thêm 1 vào số đầu tiên, 2 vào số thứ hai, 3 vào số thứ 3, cứ như thế thêm 7 vào số thứ 7 thi trung bình cộng của các số mới là bao nhiêu?<br />Hướng dẫn </p>
+<p>Tổng của 7 số là:  49 x 7 = 343<br />Tổng các số từ 1 đến 7 là: (1+7)x7:2= 28<br />Tổng mới là: 343 + 28 = 371<br />Trung bình cộng các số mới là:  371 : 7 = <strong>53</strong> </p>
+<p>Đáp số: 53</p>
+<p><strong>Bài 5:</strong> Một đội gồm 3 tổ tham gia sửa đường. Tổ 1 sửa được nhiều hơn trung bình cộng số mét đường của cả 3 tổ là 12m. Tổ 2 sửa được nhiều hơn trung bình cộng số mét đường của tổ 2 và tổ 3 là 8m. Tổ 3 sửa được 60m đường. Hỏi cả đội đó sửa được bao nhiêu mét đường?<br />Hướng dẫn </p>
+<p>Trung bình cộng của tổ 2 và tổ 3:    60+8 = 68 (m)<br />Tổ 2 sửa được:  68 + 8 = 76 (m)<br />Trung bình cộng cảu cả 3 tổ:  (60 + 76 + 12): 2 =  74 (m)<br />Tổ 1 sửa được:  74 + 12 = 86 (m)<br />Cả ba tổ sửa được:   86 + 76 + 60 =  222 (m)</p>
+<p>Đáp số:  <strong>222 m.</strong> </p>
+<p><strong>Bài 6:</strong> Trung bình cộng của 3 phân số là <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />. Tăng phân số thu nhất lên 3 lần thì trung bình cộng của 3 phân số đó là <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:13.5pt;height:26.2pt;" /> , phân số thứ 2 lớn hơn phân số thứ 3 là <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />. Tìm mỗi phân số?<br />Hướng dẫn </p>
+<p>Tổng của 3 phân số là:  <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x 3 = <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /><br />2 lần phân số thứ nhất:  <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:16.5pt;height:26.2pt;" />x 3 - <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:16.5pt;height:26.2pt;" />= <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:13.5pt;height:26.2pt;" /><br />Phân số thứ nhất:                      <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:16.5pt;height:26.2pt;" />: 2 = <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:13.5pt;height:26.2pt;" />= <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br />Tổng phân số thứ hai và phân số thứ ba:            <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:13.5pt;height:26.2pt;" /> - <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:16.5pt;height:26.2pt;" />= <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:13.5pt;height:26.2pt;" /><br />Phân số thứ ba: (<img src="./media/img-0018.png" alt="" class="inline-eq" style="width:13.5pt;height:26.2pt;" /> - <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) : 2 = <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />= <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br />Phân số thứ hai:            <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:12.0pt;height:26.2pt;" /> = <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Đáp số:   <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><strong>  ;  </strong><img src="./media/img-0026.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> <strong>và  </strong><img src="./media/img-0027.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br /><strong>Bài 7:</strong>  Tìm số tự nhiên  C biết số C bé hơn trung bình cộng của số C và các số 68,72,99 là 14 đơn vị.<br />Hướng dẫn </p>
+<p>Do C bé hơn TBC của 4 số 14 đơn vị nên tổng của 3 số đó bớt đi 14 đơn vị sẽ gấp 3 lần TBC của 4 số.<br />Trung bình cộng của 4 số là:   (68 + 72 + 99 - 14) : 3 = 75<br />Số C là:   75 – 14 = 61</p>
+<p>Đáp số:  <strong>61</strong> <br /><strong>Bài 8:</strong> Tìm số tự nhiên A, biết số A l<strong>ớn</strong> hơn trung bình cộng của A và các số 38; 45; 67 là 9 đơn vị.<br />Hướng dẫn </p>
+<p>Do A lớn hơn trung bình cộng của A và 3 số còn lại 9 đơn vị nên trung bình cộng của cả 4 số là:&emsp;(38 + 45 + 67 + 9) : 3 = 53<br />Số A là:   53 + 9 = <strong>62</strong></p>
+<p>Đáp số: 62</p>
+<p><strong>Bài 9:</strong>   Trung bình cộng tuổi bố, mẹ, Mai và em là 21 tuổi. Nếu không tính tuổi của Mai thì trung bình cộng tuổi của 3 người còn lại là 25 tuổi. Biết mai hơn em bạn ấy 4 tuổi. Vậy, Mai bao nhiêu tuổi........., em Mai bao nhiêu tuổi.........</p>
+<p>Hướng dẫn </p>
+<p>Tổng số tuổi của bố, mẹ, Mai và em là: 21 x 4 = 84 (tuổi)</p>
+<p>Tổng số tuổi của bố, mẹ và em là: 25 x 3 = 75 (tuổi)</p>
+<p>Tuổi của Mai là: 84 - 75 = 9 (tuổi)</p>
+<p>Tuổi của em Mai là: 9 - 4 = 5 (tuổi)</p>
+<p>Đáp số: <strong>Mai 9 tuổi; em Mai: 5 tuổi</strong></p>
+<p><strong>Bài 10:</strong> Tìm trung bình cộng của tất cả các số có hai chữ số , mà chia hết cho 4<br />Hướng dẫn </p>
+<p>Các số có hai chữ số chia hết cho 4 gồm: 12; 16; 20; …….; 92; 96.</p>
+<p>Trung bình cộng của dãy số cách đều bằng với trung bình cộng của số đầu và số cuối của dãy số đó.4</p>
+<p>Trung bình cộng của tất cả các số có hai chữ số, mà chia hết cho 4 là:</p>
+<p class="align-center">(12 + 96) : 2 = 54</p>
+<p class="ascii-diagram">Đáp số:   <strong>54</strong><br /><strong>Bài 11:</strong> Trung bình cộng của ba số là 50 . Tìm số thứ ba biết rằng nó bằng trung bình cộng của hai số đầu .<br />Hướng dẫn </p>
+<p class="ascii-diagram">Tổng của 3 số là:   50 x 3 = 150<br />Số thứ ba bằng trung bình cộng của hai số đầu hay tổng 2 số đầu gấp 2 lần số thứ ba.<br />Tổng 2 số đầu:              |-----|-----|<br />Số thứ ba:                      |-----|                150<br />Tổng số phần bằng nhau:  2 + 1 = 3 (phần)<br />Số thứ ba là:   150 : 3 = 50</p>
+<p class="ascii-diagram">Đáp số:  <strong> 50</strong> <br /><strong>Bài 12:</strong> Xe thứ nhất chở được 40 tấn hàng .xe thứ hai chở 50 tấn hàng. Xe thứ ba chở hơn trung bình cộng 3 xe là 10. Hỏi xe thứ 3 chở bao nhiêu tấn hàng?<br />Hướng dẫn </p>
+<p>Trung bình cộng số tấn hàng của 3 xe là: (40+50+10):2=50 (tấn)<br />Xe thứ ba chở số tấn hàng là: 50+10 = 60 (tấn)</p>
+<p class="ascii-diagram">Đáp số: 60 tấn</p>
+<p class="ascii-diagram"><strong>Bài 13:</strong> Trung bình cộng của ba số là 35. Tìm ba số đó biết rằng số thứ nhất gấp đôi số thứ hai, số thứ hai gấp đôi số thứ ba?<br /><strong>Hướng dẫn </strong><br />Tổng của ba số là : 35 x 3 = 105<br />Ta có sơ đồ sau :<br />Số thứ nhất : |----------------|----------------|----------------|-----------------|<br />Số thứ hai :   |----------------|----------------|                &emsp;&emsp;                  150<br />Số thứ ba :    |----------------|</p>
+<p class="ascii-diagram">Tổng 3 số là:  35 x 3 = 105<br />Xem số thứ ba là 1 phần thì số thứ hai có 1 x 2 = 2 (phần)</p>
+<p>Số thứ nhất có 2 x 2 = 4(phần).<br />Tổng số phần bằng nhau:  1 + 2 + 4 = 7 (phần)<br />Số thứ ba là:  105 : 7 = 15<br />Số thứ hai là:  15 x 2 = 30</p>
+<p>Số thứ ba là:  30 x 2 = 60<br />Đáp số:  <strong>15 ; 30 ; 60</strong><br /><strong>Bài 14:</strong> Trung bình cộng của hai số là số nhỏ nhất có ba chữ số khác nhau. Biết số lớn hơn trung bình cộng của hai số là 24. Tìm số bé.</p>
+<p>Hướng dẫn </p>
+<p class="align-center">&emsp;Trung bình cộng của hai số là: 102 </p>
+<p class="align-center">Số bé là: 102 – 24 = 78</p>
+<p>Đáp số: 78</p>
+<p class="align-justify"><strong>Bài 15:</strong> Tìm trung bình cộng của tất cả các số lẻ liên tiếp từ 15 đến 2011.</p>
+<p>Hướng dẫn</p>
+<p class="align-center">&emsp;Các số lẻ liên tiếp từ 15 đến 2011 là: 15; 17; …; 2011</p>
+<p class="align-center">Đây là dãy số cách đều, áp dụng tính chất của dãy số cách đều, ta có trung bình cộng của tất cả các số lẻ liên tiếp từ 15 đến 2011 là:</p>
+<p class="align-center">(15 + 2011) : 2 = 1013</p>
+<p>Đáp số: 1013</p>
+<p class="align-justify"><strong>Bài 16:</strong> Số A ít hơn trung bình cộng của A và 4 số 145; 76; 84 và 69 là 6 đơn vị. Tìm số A.</p>
+<p>Hướng dẫn</p>
+<p class="align-justify">&emsp;Vì A ít hơn trung bình cộng của A và 4 số 145; 76; 84 và 69 là 6 đơn vị nên các số 145; 76; 84 và 69 phải bù cho A 6 đơn vị.</p>
+<p class="align-justify">&emsp;Trung bình cộng của 5 số là: (145 + 76 + 84 + 69 - 6 ) : 4 = 92</p>
+<p class="align-justify">&emsp;Vậy A là: 92 – 6 = 86</p>
+<p><strong>Bài 17:</strong> Một cửa hàng, tháng thứ nhất bán được 7tạ hàng, tháng thứ hai bán 7tạ, tháng thứ ba bán 8 tạ, tháng thứ tư bán được hơn trung bình cộng của cả 4 tháng là 2tạ. Tháng thứ tư bán được ……. tạ.    </p>
+<p>Hướng dẫn</p>
+<p class="align-center">&emsp;Tháng thứ 4 bán được hơn trung bình cộng của cả 2 tháng là 2 tạ nên tháng thứ 4 sẽ bù cho 3 tháng trước là 2 tạ. Vậy trung bình cộng mỗi tháng bán được số tạ là: (7 + 7 + 8 + 2) : 3 = 8 (tạ)</p>
+<p class="align-center">Tháng thứ 4 bán được số tạ là: 8 + 2 = 10 (tạ)</p>
+<p class="align-justify"><strong>Bài 18:</strong> Tổng của 4 số chẵn liên tiếp bằng 1196. Vậy số bé nhất là số nào?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Trung bình cộng của 4 số là; 1196 : 4 = 299</p>
+<p class="align-justify">&emsp;Số bé nhất là: 299 – (4 – 1) : 2 x 2= 299 – 3 = 296</p>
+<p class="align-justify"><strong>Bài 19:</strong> Cho 10 số lẻ liên tiếp, biết rằng trung bình cộng của chúng bằng 260. Tìm số lớn nhất trong 10 số đó.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Số lớn nhất là: 260 + (10 – 1) : 2 x 2 = 269</p>
+<p class="align-justify"><strong>Bài 20:</strong> Bốn tổ công nhân chuyển hàng vào kho, tổ một chuyển được 18 tấn, tổ hai chuyển được 16 tấn, tổ ba chuyển được 17 tấn. Tổ bốn chuyển được số tấn kém mức trung bình của cả bốn tổ là 6 tấn. Vậy số hàng tổ bốn chuyển được là:…</p>
+<p class="align-justify">Hướng dẫn</p>
+<p>&emsp;Tổ 4 chuyển được số tấn kém mức trung bình cả bốn tổ là 6 tấn nên trung bình cộng của ba tổ còn lại phải bù cho tổ 4 là 6 tấn.</p>
+<p>Trung bình cộng số hàng của 4 tổ là:  (16 + 17 + 18 – 6) : 3 = 15 (tấn)</p>
+<p>Số hàng tổ bốn chuyển được là: 15 – 6 = 9 (tấn)</p>
+<p>&emsp;&emsp;&emsp;Đáp số: 9 tấn</p>
+<p><br /><br /></p>
+    </main>
+  </article>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mã 101 (Toán)</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Mã 101 (Toán)</h1>
+      <span class="doc-banner-meta">Đề Nguyễn Đăng Đạo (2019–2025) • Toán • 2022-2023</span>
+    </header>
+    <main class="doc-content">
+<p><strong>PHẦN 1. TRẮC NGHIỆM (6,0 điểm)</strong></p>
+<div class="doc-textbox"><div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><strong>SỞ GIÁO DỤC VÀ ĐÀO TẠO</strong></p><p class="align-center"><strong>BẮC NINH</strong></p><p class="align-center"><strong>¯¯¯¯¯¯¯¯¯</strong></p></td><td><p class="align-center"><strong>ĐỀ KIỂM TRA NĂNG LỰC VÀO LỚP 6</strong></p><p class="align-center"><strong>TRƯỜNG THCS TRỌNG ĐIỂM NĂM HỌC 2022-2023</strong></p><p class="align-center"><strong>¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯</strong></p></td></tr></table></div>
+<p class="align-center"><strong>Môn thành phần: Toán</strong></p>
+<p class="align-center">Thời gian làm bài: <strong>40 phút</strong> (không kể thời gian phát đề)</p>
+<p class="align-center"><em><strong>Học sinh làm bài trực tiếp trên đề kiểm tra</strong></em></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><strong>Điểm bài kiểm tra</strong></p></td><td><p class="align-center"><strong>Họ, tên và chữ ký</strong></p></td><td><p class="align-center"><strong>Số phách</strong></p></td></tr><tr><td><p class="align-center"><strong>Bằng số</strong></p></td><td><p class="align-center"><strong>Bằng chữ</strong></p></td><td rowspan="2"><p><strong>- Giám khảo số 1:</strong></p><p class="align-center">..................................................</p><p><strong>- Giám khảo số 2:</strong></p><p class="align-center">..................................................</p></td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><strong>MÃ ĐỀ: 101</strong></p></td></tr></table></div></div>
+<div class="doc-textbox"><div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><strong>Họ, tên và chữ ký</strong></p><p><strong>Cán bộ coi kiểm tra số 1:</strong></p><p>.................................................</p><p><strong>Cán bộ coi kiểm tra số 2:</strong></p><p>.................................................</p></td></tr><tr><td><p class="align-center"><strong>Số phách</strong></p></td></tr></table></div>
+<p class="align-center">KIỂM TRA NĂNG LỰC</p>
+<p class="align-center"> VÀO LỚP 6 TRƯỜNG THCS TRỌNG ĐIỂM NĂM HỌC 2022-2023</p>
+<p><strong>Họ và tên học sinh:</strong></p>
+<p>....................................................................................................</p>
+<p><strong>Học sinh trường tiểu học:</strong></p>
+<p>……..…………………………</p>
+<p>……..…………………………</p>
+<p><strong>Số báo danh: </strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td>&nbsp;</td></tr></table></div>
+<p><strong>CHÚ Ý:</strong></p>
+<p class="align-justify">Học sinh phải ghi đầy đủ các mục ở phần trên theo sự hướng dẫn của cán bộ coi kiểm tra.</p>
+<p class="align-justify">Học sinh không được ký tên hay dùng bất cứ ký hiệu gì để đánh dấu bài kiểm tra.</p></div>
+<p class="align-justify"><em><strong>Từ câu 1 đến câu 24 học sinh khoanh vào chữ đặt trước câu trả lời đúng.</strong></em></p>
+<p class="align-justify"><strong>Câu 1. </strong>Một đơn vị bộ đội có số lượng gạo dự trữ đủ để cho 60 người ăn trong 24 ngày. Biết số lượng gạo để cung cấp cho mỗi người ăn trong một ngày là như nhau. Hỏi số lượng gạo đó đủ cho 90 người ăn trong bao nhiêu ngày ?</p>
+<p>&emsp;<strong>A.</strong> 8 ngày<strong>                  B.</strong> 16 ngày<strong>               C.</strong> 12 ngày<strong>              D.</strong> 36 ngày</p>
+<p class="align-justify"><strong>Câu 2. </strong>Hiệu của hai số bằng<strong> </strong><img src="./media/img-0001.png" alt="" class="inline-eq" style="width:12.0pt;height:30.8pt;" /> số bé. Tổng hai số đó bằng 441. Hai số cần tìm là: </p>
+<p>&emsp;<strong>A.</strong> 196 và 245<strong>          B.</strong> 49 và 392<strong>             C.</strong> 147 và 294<strong>         D.</strong> 130 và 311</p>
+<p><strong>Câu 3. </strong>Một hình thang có đáy bé bằng nửa đáy lớn, chiều cao bằng 60% đáy lớn. Nếu đáy lớn có số đo là 12cm thì diện tích hình thang là bao nhiêu ?</p>
+<p>&emsp;<strong>A.</strong> 129,6cm<sup>2</sup><strong>             B.</strong> 64,8cm<strong>                C.</strong> 64,8cm<sup>2 </sup><strong>              D.</strong> 180cm<sup>2</sup></p>
+<p class="align-justify"><strong>Câu 4. </strong>Nhà Mai có hai chị em sinh đôi và một anh trai. Tổng số tuổi của ba anh em là 35 tuổi. Biết rằng tuổi Mai bằng <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:12.0pt;height:30.8pt;" /> tuổi của anh trai. Hỏi Mai bao nhiêu tuổi ?</p>
+<p>&emsp;<strong>A.</strong> 5 tuổi<strong>                   B.</strong> 14 tuổi<strong>                 C.</strong> 7 tuổi&emsp;<strong>                D.</strong> 10 tuổi</p>
+<p class="align-justify"><strong>Câu 5. </strong>5840g bằng bao nhiêu kg ?</p>
+<p>&emsp;<strong>A.</strong> 5,84kg<strong>                 B.</strong> 58,4kg<strong>                 C.</strong> 0,584kg<strong>               D.</strong> 0,0584kg</p>
+<p class="align-justify"><strong>Câu 6. </strong><img src="./media/img-0003.png" alt="" class="inline-eq" style="width:18.8pt;height:30.8pt;" /> gấp bao nhiêu lần <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:11.2pt;height:30.8pt;" /> ?</p>
+<p>&emsp;<strong>A.</strong> 12 lần<strong>                  B.</strong> 24 lần<strong>                  C.</strong> 18 lần&emsp;<strong>                D.</strong> 9 lần</p>
+<p class="align-justify"><strong>Câu 7. </strong>Một hình tam giác có diện tích 384cm<sup>2</sup>, chiều cao bằng 24cm. Vậy cạnh đáy tương ứng với chiều cao của tam giác đó là: </p>
+<p>&emsp;<strong>A.</strong> 18cm<strong>                   B.</strong> 16cm<strong>                   C.</strong> 32cm<strong>                    D.</strong> 20cm</p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-justify"><strong>Câu 8. </strong>Hình vuông ABCD có cạnh bằng 4cm. Diện tích phần tô màu là:</p><p class="align-justify"><strong>    A.</strong> 3,44cm<sup>2 </sup><strong>                             B.</strong> 4,44cm<sup>2</sup></p><p><strong>    C.</strong> 5,44cm<sup>2</sup>&emsp;<sup> </sup><strong>                 D.</strong> 12,44cm<sup>2</sup></p></td><td><p class="align-justify"><img src="./media/img-0005.png" alt="" class="inline-eq" style="width:96.7pt;height:95.6pt;" /></p></td></tr></table></div>
+<p class="align-justify"><strong>Câu 9. </strong>Một ca nô chạy trên một khúc sông từ bến A đến bến B, khi đi xuôi dòng sông thì hết 5 giờ, khi đi ngược dòng sông hết 6 giờ. Biết vận tốc của ca nô khi xuôi dòng hơn khi ngược dòng là 6 km/giờ. Khoảng cách từ bến A đến bến B là:&emsp;<strong>A.</strong> 120km&emsp;<strong>               B.</strong> 180km&emsp;<strong>               C.</strong> 210km&emsp;<strong>                   D.</strong> 150km&emsp;&emsp;</p>
+<hr class="page-break" />
+<p class="align-justify"><strong>Câu 10. </strong>70% của 1,2km là:</p>
+<p>&emsp;<strong>A.</strong> 840m&emsp;<strong>B.</strong> 480m<strong>                C.</strong> 140m&emsp;<strong>                D.</strong> 84m</p>
+<p class="align-justify"><strong>Câu 11. </strong>Một bể cá dạng hình hộp chữ nhật có các kích thước trong lòng bể là: 25cm, 40cm, 50cm. Hiện <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:12.0pt;height:30.8pt;" /> thể tích bể có chứa nước. Hỏi cần phải đổ thêm vào bể bao nhiêu lít nước để 95% thể tích của bể có chứa nước ?</p>
+<p>&emsp;<strong>A.</strong> 50<em>l</em>&emsp;<strong>B.</strong> 47,5<em>l</em><strong>                  C.</strong> 35<em>l</em>&emsp;<strong>                 D.</strong> 37,5<em>l</em></p>
+<p class="align-justify"><strong>Câu 12. </strong>Chữ số 8 trong số thập phân 37,568 có giá trị là: </p>
+<p>&emsp;<strong>A.</strong> <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:33.8pt;height:30.8pt;" />&emsp;<strong>B.</strong> <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:22.0pt;height:31.0pt;" /> <strong>                   C. </strong><img src="./media/img-0009.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /><strong> </strong>&emsp;<strong>                 D.</strong> <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:27.8pt;height:30.8pt;" /></p>
+<p><strong>Câu 13. </strong>Tìm một số tự nhiên có hai chữ số, biết rằng nếu viết thêm số 12 vào bên trái số đó thì số đó gấp lên 26 lần. Số tự nhiên đó là: </p>
+<p>&emsp;<strong>A.</strong> 50&emsp;<strong>B.</strong> 25<strong>                       C.</strong> 48&emsp;<strong>                  D.</strong> 45</p>
+<p><strong>Câu 14. </strong>Tìm hai số biết hiệu của hai số là 1,8 và thương của hai số đó là 0,6.<strong> </strong></p>
+<p>&emsp;<strong>A.</strong> 3 và 4,8&emsp;<strong>B.</strong> 2,7 và 4,5<strong>           C.</strong> 2,4 và 4,2          <strong>D.</strong> 2,16 và 3,6</p>
+<p class="align-justify"><strong>Câu 15. </strong>Để<strong> </strong><img src="./media/img-0011.png" alt="" class="inline-eq" style="width:42.8pt;height:30.8pt;" /> thì a có giá trị là: </p>
+<p>&emsp;<strong>A.</strong> 9  &emsp;<strong>B.</strong> 21<strong>                        C.</strong> 20&emsp;<strong>                  D.</strong> 17</p>
+<p class="align-justify"><strong>Câu 16. </strong>Tìm <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:10.0pt;height:11.0pt;" /> trong phép chia: <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:75.0pt;height:17.2pt;" />: <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:10.0pt;height:11.0pt;" /> = <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:27.8pt;height:17.2pt;" />. Giá trị của <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:10.0pt;height:11.0pt;" /> là:</p>
+<p>&emsp;<strong>A.</strong> 1001001&emsp;<strong>B.</strong> 10001<strong>                  C.</strong> 100010001       <strong>D.</strong> 10101</p>
+<p class="align-justify"><strong>Câu 17. </strong>0,29% được viết dưới dạng phân số là: </p>
+<p>&emsp;<strong>A.</strong> <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:21.8pt;height:30.8pt;" />&emsp;<strong>B.</strong> <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:27.8pt;height:30.8pt;" /><strong>                   C.</strong> <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:33.8pt;height:30.8pt;" /><strong>              D.</strong> <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:18.0pt;height:30.8pt;" /></p>
+<p><strong>Câu 18. </strong>Người ta thả một khối sắt đặc hình lập phương vào một chậu đựng đầy nước thì khối sắt chìm hoàn toàn trong nước và lượng nước tràn ra ngoài là 27 lít. Vậy cạnh khối sắt đó là:</p>
+<p>&emsp;<strong>A.</strong> 9dm&emsp;<strong>B.</strong> 27dm<strong>                    C.</strong> 6dm<strong>                 D.</strong> 3dm</p>
+<p class="align-justify"><strong>Câu 19. </strong>67,19 x 0,01 có kết quả là: </p>
+<p>&emsp;<strong>A.</strong> 6,719  &emsp;<strong>B.</strong> 0,6719<strong>                  C.</strong> 6719                <strong>D.</strong> 671,9</p>
+<p><strong>Câu 20. </strong>Người ta trồng cây ở hai bên của một đoạn đường, mỗi cây cách đều nhau 5 mét. Biết rằng số cây trồng được là 102 cây và ở mỗi đầu đường đều trồng cây. Hỏi đoạn đường đó dài bao nhiêu mét ?</p>
+<p>&emsp;<strong>A.</strong> 250m&emsp;<strong>B.</strong> 255m<strong>                    C.</strong> 505m               <strong>D.</strong> 510m</p>
+<p class="align-justify"><strong>Câu 21. </strong>Một hình chữ nhật có chiều rộng bằng 18,75% chu vi của hình đó. Tỉ số phần trăm của chiều rộng và chiều dài của hình chữ nhật đã cho là:</p>
+<p>&emsp;<strong>A.</strong> 60%&emsp;<strong>B.</strong> 50%<strong>                      C.</strong> 25%                 <strong>D.</strong> 20%</p>
+<p class="align-justify"><strong>Câu 22. </strong>Cho bốn chữ số: 0 ; 3 ; 4 ; 7. Hỏi viết được bao nhiêu số thập phân có 4 chữ số khác nhau mà phần nguyên có một chữ số ?</p>
+<p>&emsp;<strong>A.</strong> 18 &emsp;<strong>B.</strong> 12<strong>                         C.</strong> 16&emsp;<strong>                   D.</strong> 24</p>
+<p class="align-justify"><strong>Câu 23. </strong>Tìm <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:11.0pt;height:13.0pt;" /> biết: 65 x <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:11.0pt;height:13.0pt;" /> + 35 x <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:11.0pt;height:13.0pt;" /> = 6000. Vậy <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:11.0pt;height:13.0pt;" /> bằng:</p>
+<p>&emsp;<strong>A.</strong> 50&emsp;<strong>B.</strong> 6<strong>                           C.</strong> 60&emsp;<strong>                    D.</strong> 5</p>
+<p class="align-justify"><strong>Câu 24. </strong>Trong các số tự nhiên từ 1000 đến 9999 có bao nhiêu số không chia hết cho 3 ?</p>
+<p>&emsp;<strong>A.</strong> 6000 số&emsp;<strong>B.</strong> 3000 số<strong>                C.</strong> 9000 số<strong>            D.</strong> 4500 số</p>
+<p class="align-justify"><strong>PHẦN 2. TỰ LUẬN (4,0 điểm)</strong></p>
+<p class="align-justify"><strong>Câu 25.  </strong>Bạn An có 170 viên bi gồm 2 loại: bi màu xanh và bi màu đỏ. Bạn An nhận thấy rằng <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /> số bi màu xanh bằng <img src="./media/img-0026.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /> số bi màu đỏ. Hỏi bạn An có bao nhiêu viên bi mỗi loại ?                     </p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify"><strong>Câu 26.</strong>  </p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>Cho tam giác ABC, D là điểm chính giữa của cạnh BC. Trên cạnh AC lấy điểm M sao cho AM = <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /> AC.</p><p>a, So sánh diện tích hai tam giác ADM và ABC.</p><p class="align-justify">b, Trên cạnh AB lấy điểm N sao cho AN = NB. Tính diện tích tam giác DMN, nếu biết diện tích tam giác ABC là 600cm<sup>2</sup>.</p></td><td><p class="align-justify"><img src="./media/img-0028.png" alt="" class="block-fig" /></p></td></tr></table></div>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p class="align-justify">……………………………………………………………………………………………………………………...</p>
+<p>                                 ----- HẾT -----</p>
+    </main>
+  </article>
+</body>
+</html>

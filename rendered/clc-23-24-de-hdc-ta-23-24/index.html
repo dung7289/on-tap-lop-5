@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DE+ HDC TA 23-24</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">DE+ HDC TA 23-24</h1>
+      <span class="doc-banner-meta">Đề CLC Lê Quý Đôn (2023–2025) • Tiếng Anh • 2023-2024</span>
+    </header>
+    <main class="doc-content">
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center">PHÒNG GD&amp;ĐT TP. BẮC GIANG</p>
+<p class="align-center"><strong>HĐ TUYỂN SINH VÀO LỚP 6</strong><strong> CLC</strong></p>
+<p class="align-center"><strong>NĂM HỌC 2023-2024</strong></p></td><td><p class="align-center"><strong>ĐỀ</strong><strong> KIỂM TRA NĂNG LỰC MÔN TIẾNG ANH</strong></p>
+<p class="align-center"><em>Thời gian làm bài: 45 phút (không kể thời gian phát đề) </em></p>
+<p class="align-center"><em>Ngày kiểm tra: 26/5/2023</em></p></td></tr></table></div>
+<p class="align-justify"><strong>I. </strong><strong>Circle </strong><strong>A, B, C or D that contains </strong><strong>one word whose </strong><u><strong>underlined</strong></u><strong> part is pronounced differently from the others</strong><strong> </strong><em><strong>(1 point)</strong></em></p>
+<p class="align-justify">1. A. open<u>ed</u>&emsp;&emsp;B. watch<u>ed</u>&emsp;&emsp;C. play<u>ed</u>&emsp;&emsp;D. liv<u>ed</u></p>
+<p class="align-justify">2. A. b<u>e</u>tter&emsp;&emsp;B. intern<u>e</u>t&emsp;&emsp;C. answ<u>e</u>r&emsp;&emsp;D. b<u>e</u>d</p>
+<p class="align-justify">3. A. <u>w</u>rite&emsp;&emsp;B. <u>w</u>eek&emsp;&emsp;C. <u>w</u>ere&emsp;&emsp;D. <u>w</u>ent</p>
+<p class="align-justify">4. A. pen<u>s</u>&emsp;&emsp;B. flower<u>s</u>&emsp;&emsp;C. pagoda<u>s</u>&emsp;&emsp;D. light<u>s</u></p>
+<p class="align-justify">5. A. <u>Ch</u>ristmas&emsp;&emsp;B. s<u>ch</u>ool&emsp;&emsp;C. <u>ch</u>urch&emsp;&emsp;D. ar<u>ch</u>itect</p>
+<p><strong>II. Circle</strong><strong> A, B, C or D to</strong><strong> find odd one out</strong><strong> </strong><em><strong>(1 point)</strong></em></p>
+<p>6. A. beautiful&emsp;&emsp;B. expensive&emsp;&emsp;C. modern&emsp;&emsp;D. teacher</p>
+<p>7. A. coach&emsp;&emsp;B. underground&emsp;C. drive&emsp;&emsp;D. plane</p>
+<p>8. A. took&emsp;&emsp;B. meet&emsp;&emsp;C. went&emsp;&emsp;D. had</p>
+<p>9. A. history&emsp;&emsp;B. programme&emsp;&emsp;C. music&emsp;&emsp;D. science</p>
+<p>10. A. place&emsp;&emsp;B. village&emsp;&emsp;C. town&emsp;&emsp;D. city</p>
+<p class="align-justify"><strong>III. Circle the best answer A, B,</strong><strong> </strong><strong>C</strong><strong> </strong><strong>or D to complete the following sentences</strong><strong> </strong><em><strong>(2 points)</strong></em></p>
+<p class="align-justify">11. You shouldn’t ______________ with the knife because it’s very sharp.</p>
+<p>A. playing&emsp;&emsp;B. play&emsp;&emsp;&emsp;C. to play&emsp;&emsp;D. played</p>
+<p class="align-justify">12.  I often go fishing _______________ my free time. </p>
+<p>A. in&emsp;&emsp;B. at&emsp;&emsp;&emsp;C. on&emsp;&emsp;&emsp;D. with</p>
+<p class="align-justify">13. ______________ milk would you like to drink? </p>
+<p>A. How far&emsp;&emsp;B. How many&emsp;&emsp;C. How often&emsp;&emsp;D. How much</p>
+<p class="align-justify">14. Tim: Would you like some fried chicken?</p>
+<p class="align-justify">       Daisy: ________________________.</p>
+<p class="align-justify">A. Yes, I would&emsp;&emsp;&emsp;&emsp;&emsp;B. No, thanks&emsp;&emsp;</p>
+<p class="align-justify">C. No, I wouldn’t&emsp;&emsp;&emsp;&emsp;&emsp;D. Yes, I like</p>
+<p class="align-justify">  15. Do you have _______________ friends in your new school?</p>
+<p>A. some&emsp;&emsp;B. a lot&emsp;&emsp;&emsp;C. any&emsp;&emsp;&emsp;D. much</p>
+<p class="align-justify">16. Which one is _____________, Ha Noi or Quang Ninh?</p>
+<p>A. more busy&emsp;B. the busiest&emsp;&emsp;C. busiest&emsp;&emsp;D. busier</p>
+<p class="align-justify">17. Lan’s favourite subject is music _____________ she loves singing. </p>
+<p>A. because&emsp;&emsp;B. but&emsp;&emsp;&emsp;C. or&emsp;&emsp;&emsp;D. when</p>
+<p class="align-justify">18. My mother went to GO supermarket in Bac Giang city ______________.</p>
+<p>A. tomorrow&emsp;B. today&emsp;&emsp;C. yesterday&emsp;           D. now</p>
+<p class="align-justify">19. The weather is often ____________________ in the winter. </p>
+<p>A. hot &emsp;&emsp;B. cold&emsp;&emsp;&emsp;C. cool&emsp;&emsp;&emsp;D. warm</p>
+<p>20. Hoa and Quan need English for ___________ jobs in the future.</p>
+<p>A. her&emsp;&emsp;B. his&emsp;&emsp;&emsp;C. their&emsp;&emsp;&emsp;D. our</p>
+<p><strong>I</strong><strong>V.</strong><strong> </strong><strong>Put the verbs in brackets in the correct tense or form</strong><strong> </strong><em><strong>(1 point)</strong></em></p>
+<p>21. Look! The boys (climb) _____________________ the trees over there.</p>
+<p>22. Trang often (ride) _____________________ her bike to school everyday.&emsp;</p>
+<p>23. I (go) _____________________ to Phu Quoc with my family next summer.</p>
+<p>24. We (visit) _____________________ Tay Yen Tu with our classmates last month.</p>
+<p>25. What would you like (be) _____________________ in the future?</p>
+<p><strong>V</strong><strong>.</strong><strong> </strong><strong>Complete the passage</strong><strong> with the words in the box</strong><strong>. There is one example</strong><strong> </strong><em><strong>(</strong></em><em><strong>1 point)</strong></em></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><em><strong>visited</strong></em></p></td><td><p class="align-center">bike</p></td><td><p class="align-center">statues</p></td><td><p class="align-center">peaceful</p></td><td><p class="align-center">after</p></td><td><p class="align-center">on</p></td></tr></table></div>
+<p class="align-justify">    My name is Tony. Yesterday, I (0) <u><em><strong>visited</strong></em></u><em><strong> </strong></em>Tran Quoc Pagoda. It is (26) __________ an island in the middle of West Lake and not far from the centre of Ha Noi. I went there by (27) ___________. Tran Quoc Pagoda is very quiet and (28) _________. It&#x27;s more beautiful than I expected. There are a lot of (29) ____________ and trees in the yard. I met some friends there. My friends and I learnt more about the history of Ha Noi (30) _____________ the visit.</p>
+<p class="align-justify"><strong>VI. Read this passage then answer: True or False? Check (</strong><strong></strong><strong>) in the boxes </strong><em><strong>(1 point)</strong></em></p>
+<p class="align-justify">Hi, I&#x27;m Oanh. My hobby is reading folk tales. Folk tales are usually short and interesting. They often give me one surprise after another. The characters are sometimes honest, sometimes greedy, sometimes wise and sometimes stupid. I like <em>The Fox and the Crow</em> very much. The fox was clever and the crow was not. The crow lost its delicious meat and the fox got it. I love folk tales very much because each of them gives me a lesson in my life.</p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td>&nbsp;</td><td><p class="align-center"><strong>True</strong></p></td><td><p class="align-center"><strong>False</strong></p></td></tr><tr><td><p><em><strong>0. Her name is Oanh.</strong></em></p></td><td><p class="align-center"><strong></strong></p></td><td>&nbsp;</td></tr><tr><td><p>31.<strong> </strong>Oanh’s hobby is reading folk tales.</p></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><p>32.<strong> </strong>Folk tales are usually long and interesting.</p></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><p class="align-justify">33. The characters are sometimes honest, sometimes greedy, sometimes wise and sometimes stupid.</p></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><p class="align-justify">34. The crow was intelligent.</p></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><p class="align-justify">35. She likes folk tales very much because every folk tale gives her a lesson in her life.</p></td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<p class="align-justify"><strong>VII. Make questions for underlined parts. </strong><strong>There is one example</strong><strong> </strong><em><strong>(1 point)</strong></em></p>
+<p class="align-justify"><em><strong>0. </strong></em>Mary gets up <u>at 6 o’clock</u> in the morning. </p>
+<p class="align-justify"> <em><strong>What time does Mary get up in the morning?</strong></em></p>
+<p>36. My father watches TV twice a day.</p>
+<p class="align-justify">37. I learn English <u>by reading English short stories</u>. </p>
+<p class="align-justify">38. Lan lived <u>in Luc Ngan</u> in 2019.</p>
+<p class="align-justify">39. My classmates will visit Xuong Giang Temple <u>tomorrow</u>.</p>
+<p class="align-justify">40. Nam has <u>four</u> lessons today.</p>
+<p class="align-justify"><strong>VIII</strong><strong>. Reorder the words to make sentences</strong><strong> </strong><em><strong>(1 point)</strong></em></p>
+<p>41. quietly / slowly. / elephants / and / moved / The</p>
+<p>42.  play / Don’t / matches / a / because / you / may / with / start / fire. <br />43. do / brother / What / free / in / his / does / your / time?</p>
+<p class="align-justify">44. will / the / famous / in / a / We / restaurant / have / by / sea / tomorrow / breakfast / morning. </p>
+<p class="align-justify">45. had / because / a / Ba / last night / ate / too / dinner. / stomachache / much / he / at /</p>
+<p><strong>IX</strong><strong>. Complete each sentence so </strong><strong>that </strong><strong>it means the same as the sentence above</strong><strong> </strong><em><strong>(1 point)</strong></em></p>
+<p>46. Why don’t we play football this afternoon?</p>
+<p class="align-justify"> Let’s ______________________________________________________________!</p>
+<p class="align-justify">47. My mother drives a car to work everyday. </p>
+<p> My mother goes ______________________________________________________</p>
+<p class="align-justify">48. Her hair is long and black.</p>
+<p class="align-justify"> She has _____________________________________________________________</p>
+<p class="align-justify">49. There are forty students in my class.</p>
+<p> My class ____________________________________________________________</p>
+<p>50. I enjoy listening to music on Sunday morning.</p>
+<p> I am ______________________________________________________________________</p>
+<p class="align-center"><strong>---- THE END ----</strong></p>
+<hr class="page-break" />
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center">PHÒNG GD&amp;ĐT TP. BẮC GIANG</p>
+<p class="align-center"><strong>HĐ TUYỂN SINH VÀO LỚP 6</strong><strong> CLC NĂM HỌC 2023-2024</strong></p></td><td><p class="align-center"><strong>HƯỚNG DẪN CHẤM </strong></p>
+<p class="align-center"><strong>BÀI KIỂM TRA NĂNG LỰC </strong><strong>MÔN TIẾNG ANH</strong></p></td></tr></table></div>
+<p class="align-center"><strong>Tổng điểm toàn bài: 10 điểm </strong></p>
+<p><strong>I. </strong><strong>Circle </strong><strong>A, B, C or D that contains </strong><strong>one word whose </strong><u><strong>underlined</strong></u><strong> part is pronounced differently from the others</strong><strong> (1pt)</strong></p>
+<p><strong>Mỗi câu chọn đúng cho 0.2 điểm</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>1. B</p></td><td><p>  2. C</p></td><td><p> 3. A</p></td><td><p> 4. D</p></td><td><p>5. C</p></td></tr></table></div>
+<p><strong>II. </strong><strong>Circle </strong><strong>A, B, C or D to</strong><strong> find odd one out</strong><strong> </strong><strong>(1pt)</strong></p>
+<p><strong>Mỗi câu chọn đúng cho 0.2 điểm</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>6. D</p></td><td><p>7. C</p></td><td><p> 8. B</p></td><td><p>9. B</p></td><td><p>10. A</p></td></tr></table></div>
+<p><strong>III. </strong><strong>Choose the best answer A, B,</strong><strong> </strong><strong>C</strong><strong> </strong><strong>or D to complete the following sentences</strong><strong> </strong><strong>(2pts)</strong></p>
+<p><strong>Mỗi câu chọn đúng cho 0.2đ</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>11. B</p></td><td><p>12. A</p></td><td><p>13. D</p></td><td><p>14. B</p></td><td><p>15. C</p></td></tr><tr><td><p>16. D</p></td><td><p>17. A</p></td><td><p>18. C</p></td><td><p>19. B</p></td><td><p>20. C</p></td></tr></table></div>
+<p class="align-justify"><strong>IV. Put the verbs in brackets in the correct tense or form</strong><strong> </strong><em><strong>(1 pt)</strong></em></p>
+<p><strong>Mỗi đáp án đúng cho 0.2đ</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>21. are climbing</p></td><td><p>22. rides</p></td><td><p>23. will go/am going</p></td><td><p>24. visited</p></td><td><p>25. to be</p></td></tr></table></div>
+<p class="align-justify"><strong>V. </strong><strong>Complete the passage</strong><strong> with the words in the box</strong><strong> </strong><strong>(1 pt)</strong></p>
+<p class="align-justify"><strong>Mỗi đáp án điền đúng cho 0.2 điểm</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>26. on</p></td><td><p>27. bike</p></td><td><p>28. peaceful</p></td><td><p>29. statues</p></td><td><p>30. after</p></td></tr></table></div>
+<p><strong>VI. </strong><strong>Read this passage then answer: True or False?  </strong><strong>(1 pt)</strong></p>
+<p><strong>Mỗi câu đúng cho 0.2đ</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>31.T</p></td><td><p>32. F</p></td><td><p>33. T</p></td><td><p>34. F</p></td><td><p>35. T</p></td></tr></table></div>
+<p><strong>VII. </strong><strong>Make questions for underlined parts (1pt).</strong></p>
+<p class="align-center"><strong>Mỗi câu đúng cho 0.2đ</strong></p>
+<p>36. How often does your father watch TV?</p>
+<p class="align-justify">37. How do you learn English?</p>
+<p>38. Where did Lan live in 2019?</p>
+<p class="align-justify">39. When will your classmates visit Xuong Giang Temple?</p>
+<p class="align-justify">40. How many lessons does Nam have today?</p>
+<p><strong>VIII. Reo</strong><strong>rder the words to make sentences</strong><strong> </strong><strong>(1pt)</strong></p>
+<p class="align-center"><strong>Mỗi câu sắp xếp đúng cho 0.2đ</strong></p>
+<p>41. The elephants moved quietly and slowly.</p>
+<p>42. Don’t play with matches because you may start a fire.</p>
+<p>43. What does your brother do in his free time?</p>
+<p>44. We will have breakfast in a famous restaurant by the sea tomorrow morning.</p>
+<p>45. Ba had a stomachache <em><strong>last night</strong></em> because he ate too much at dinner.</p>
+<p>     Ba had a stomachache because <em><strong>last night </strong></em>he ate too much at dinner.</p>
+<p><strong>IX. Complete each sentence so that it means the same as the sentence above</strong><strong> </strong><em><strong>(1 point)</strong></em></p>
+<p class="align-center"><strong>Mỗi câu viết lại đúng cho 0.2đ</strong></p>
+<p>46. Let’s play football this afternoon!</p>
+<p>47. My mother goes to work by car everyday.</p>
+<p>48. She has long black hair./ She has long and black hair.</p>
+<p>49. My class has forty students.</p>
+<p>50. I am <em><strong>interested in/fond of/keen on </strong></em>listening to music on Sunday morning.</p>
+<p class="align-center"><strong>---THE END---</strong></p>
+    </main>
+  </article>
+</body>
+</html>
