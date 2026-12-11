@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 6: CAC BAI TOAN TIM HAI SO KHI BIET HIEU HAI SO</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 6: CAC BAI TOAN TIM HAI SO KHI BIET HIEU HAI SO</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ 6 - TÌM HAI SỐ KHI BIẾT HIỆU HAI SỐ</strong></p>
+<p class="align-justify">Một hiệu sách, lần thứ nhất bán được 25 quyển vở. Lần thứ hai bán được 40 quyển vở cùng loại và nhận nhiều tiền hơn lần trước 45000 đồng. Hỏi mỗi lần bán hiệu sách nhận bao nhiêu tiền?</p>
+<p class="align-justify">Hồng mua 3 cái bút và 5 quyển vở hết 34000 đồng. Hoa mua 3 cái bút và 8 quyển vở cùng loại như Hồng hết 49000 đồng. Tính giá tiền một cây bút, một quyển vở?</p>
+<p class="align-justify">Để học thủ công, tổ Một mua 10 cái kéo và 5 túi giấy màu hết tất cả 50.000 đồng. Tổ Hai cũng mua 8 cái kéo và 10 túi giấy màu như thế hết tất cả 52.000 đồng. Tính giá tiền một cái kéo, giá tiền một túi giấy màu?</p>
+<p>Văn phòng trường em lần đầu mua 24 cây bút bic và 12 cây bút chì  hết tất cả 60.000 đồng. Lần sau mua 10 cây bút bic và 8 cây bút chì hết tất cả 28.000 đồng. Hãy tính giá tiền mỗi cây bút từng loại?</p>
+<p class="align-justify">Bạn Mai mua 3 lọ mực đỏ và 2 lọ mực xanh giá 23.000 đồng. Bạn Lan cũng mua 2 lọ mực đỏ và 3 lọ mực xanh mực như thế hết 22.000 đồng. Tính giá tiền một lọ mực mỗi loại?</p>
+<p class="align-justify">Bể thứ nhất chứa 1200 lít nước. Bể thứ 2 chứa 1000 lít nước .Khi bể không có nứớc người ta cho 2 vòi cùng chảy 1 lúc vào 2 bể . Vòi thứ nhất mỗi giờ chảy được 200 lít .Vòi thứ 2 mỗi giờ chảy được 150 lít. Hỏi sau bao lâu số nước còn lại ở 2 bể bằng nhau.</p>
+<p class="align-justify">Một con Chó Đuổi theo một con thỏ .Con chó cách con thỏ 20m.Mỗi bước con thỏ nhẩy được 30cm,con chó nhảy được 50 cm.Hỏi sau bao nhiêu bước con chó bắt được con thỏ ? Biết rằng con thỏ nhảy được 1 bước thì con chó cũng nhảy được 1 bước.</p>
+<p class="align-justify"> Hai bác thợ mộc nhận bàn ghế về đóng .Bác thứ nhất nhận 60 bộ .Bác thứ 2 nhận 45 bộ . Cứ 1 tuần bác thứ nhất đóng được 5 bộ ,bác thứ hai đóng được 2 bộ. Hỏi sau bao lâu số ghế còn lại của 2 bác bằng nhau.</p>
+<p class="align-justify">Hai bác thợ mộc nhận bàn ghế về đóng .Bác thứ nhất nhận 120 bộ .Bác thứ 2 nhận 80 bộ. Cứ 1 tuần bác thứ nhất đóng được 12 bộ ,bác thứ hai đóng được 4  bộ.Hỏi sau bao lâu số ghế còn lại của bác thứ nhất bằng 1/2 số bộ bàn ghế của bác  thứ 2.</p>
+<p class="align-justify"> Hai bể nước có dung tích bằng nhau .Cùng 1 lúc người ta cho 2 vòi nước chảy vào 2 bể .Vòi thứ nhất mỗi giờ chảy được 50 lít nước .Vòi thứ 2 mỗi giờ chảy được 30 lít nước . Sau khi bể thứ nhất đầy nước thì bể thứ 2 phải chảy thêm 600 lít nữa mới đầy .Hỏi dung tích của bể là bao nhiêu lít nước?</p>
+<p class="align-center">&quot; Tang tảng lúc trời mới rạng đông</p>
+<p class="align-center">Rủ nhau đi hái mấy quả bòng</p>
+<p class="align-center">Mỗi người 5 quả thừa 5 quả</p>
+<p class="align-center">Mỗi người 6 quả một người không &quot;</p>
+<p class="align-justify"> Hỏi có bao nhiêu người, bao nhiêu quả bòng?</p>
+<p class="align-justify">Hùng mua 16 quyển vở, Dũng mua 9 quyển vở cùng loại và trả ít hơn Hùng 22400 đồng. Hỏi mỗi bạn đã trả hết bao nhiêu tiền mua vở?</p>
+<p class="align-justify">Hồng mua 4 bút chì và 8 quyển vở phải trả hết 23600 đồng, Lan mua 4 bút chì và 10 quyển vở phải trả hết 28000 đồng. Tính giá tiền một bút chì, một quyển vở. </p>
+<p class="align-justify"> An có một số bi và một số túi, nếu An bỏ vào mỗi túi 9 viên thì còn thừa 15 viên, còn nêu bỏ vào mỗi túi 12 viên thì vừa đủ. Hỏi An có bao nhiêu bi và bao nhiêu túi </p>
+<p class="align-justify"> Cô giáo chia kẹo cho các em bé. Nếu có chia cho mỗi em 3 chiếc thì cô còn thừa 2 chiếc, còn nếu chia cho mỗi em 4 chiếc thì bị thiếu mất 2 chiếc. Hỏi cố giáo có tất cả bao nhiêu chiếc kẹo và cô đã chia cho bao nhiêu em bé? </p>
+<p>Mua 3 lọ mực và 4 cái bút hết 25000 đồng . Mua 5 lọ mực và 4 cái bút hết 31000 đồng .Tính giá tiền mỗi loại.</p>
+<p>Minh mua 5 quyển vở và 8 quyển sách hết 75500 đồng. Tâm mua 3 quyển sách và 10 quyển vở hết 73000 đồng. Tính giá tiền mỗi loại.</p>
+<p>Mua 3 m vải hoa và 7 m vải xanh hết 370000 đồng Mua 4 m vải hoa và 5 m vai xanh phải trả 320 000 Đồng.Tính giá tiền 1m vải mỗi loại.</p>
+<p>Minh mua 5 quyển vở và 8 quyển sách hết 42000 đồng.Biết một quyển sách có giá gấp 2 lần 1 quyển vở.Tính giá tiền mỗi loại</p>
+<p>Bạn Nga mua 1 quyển sách, 3 quyển vở và 5 cái bút thì phải trả 20 000 đồng. Mua 1 quyển sách, 4 quyển vở và 7 cái bút thì phải trả 25 000 đồng. Hãy tính giá tiền của mỗi loại ?</p>
+<p>Một trường có 434 học sinh. biết rằng tổng của 2/5 học sinh nam và 3/4 học sinh nữ là 238. Hỏi trường đó có bao nhiêu học sinh nam? Bao nhiêu học sinh nữ?</p>
+<p>3 vịt mẹ và 2 vịt con có trọng lượng 32 kg; còn 4 vịt mẹ và 3 vịt con có trọng lượng 44 kg. Các vịt mẹ có trọng lượng như nhau, các vịt con cũng thế. Hỏi 2 vịt mẹ và 1 vịt con có trọng lượng là bao nhiêu?</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p class="align-justify">Một hiệu sách, lần thứ nhất bán được 25 quyển vở. Lần thứ hai bán được 40 quyển vở cùng loại và nhận nhiều tiền hơn lần trước 45000 đồng. Hỏi mỗi lần bán hiệu sách nhận bao nhiêu tiền?</p>
+<p><u>Hướng dẫn</u></p>
+<p class="align-center">Số quyển vở lần sau bán nhiều hơn lần trước là:</p>
+<p class="align-center">40 – 25 = 15 (quyển)</p>
+<p class="align-center">Giá tiền một quyển vở là:</p>
+<p class="align-center">45000 : 15 = 3.000 (đồng)</p>
+<p class="align-center">Số tiền hiệu sách nhận được khi bán lần thứ hai là:</p>
+<p class="align-center">3000 x 40 = 120000 (đồng)</p>
+<p class="align-center">Số tiền hiệu sách nhận được khi bán lần thứ nhất là:</p>
+<p class="align-center">120000 – 45000 = 75000 (đồng)</p>
+<p class="align-center"><u>Đáp số</u>: Lần thứ nhất: 75000 đồng</p>
+<p class="align-center">Lần thứ hai:   120000 đồng</p>
+<p class="align-justify">Hồng mua 3 cái bút và 5 quyển vở hết 34000 đồng. Hoa mua 3 cái bút và 8 quyển vở cùng loại như Hồng hết 49000 đồng. Tính giá tiền một cây bút, một quyển vở?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Cách 1:</p>
+<p class="align-center">Số vở bạn Hoa mua nhiều hơn số vở bạn Hồng mua là:</p>
+<p class="align-center">8 – 5 = 3 (quyển)</p>
+<p class="align-center">Số tiền mua 3 quyển vở là: 49000 – 34000 = 15000 (đồng)</p>
+<p class="align-center">Giá tiền một quyển vở là: 15000 : 4 = 5000 (đồng)</p>
+<p class="align-center">Số tiền mua 5 quyển vở là: 5000 x 5 = 25000 (đồng)</p>
+<p class="align-center">Số tiền mua 3 cây bút là: 34000 – 25000 = 9000 (đồng)</p>
+<p class="align-center">Giá tiền một cây bút là: 9000 : 3 = 3000 (đồng)</p>
+<p class="align-center"><u>Đáp số</u>: Vở:  5000 đồng</p>
+<p class="align-center">Bút: 3000 đồng</p>
+<p class="align-justify">Cách 2:</p>
+<p class="align-justify">Giá tiền 4 quyển vở là:</p>
+<p class="align-justify">&emsp;3 cây bút + 8 quyển vở = 49000 đồng</p>
+<p class="align-justify">&emsp;3 cây bút + 5 quyển vở = 34000 đồng</p>
+<p class="align-justify">0 cây bút + 3 quyển vở = 15000 đồng      (Đây là PP khử đi một đại lượng)</p>
+<p class="align-center">&emsp;Giá tiền một quyển vở là: 15000 : 3 = 5000 (đồng)</p>
+<p class="align-center">Số tiền mua 5 quyển vở là: 5000 x 5 = 25000 (đồng)</p>
+<p class="align-center">Số tiền mua 3 cây bút là: 34000 – 25000 = 9000 (đồng)</p>
+<p class="align-center">Giá tiền một cây bút là: 9000 : 3 = 3000 (đồng)</p>
+<p class="align-center">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Đáp số: Vở:  5000 đồng</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  Bút: 3000 đồng</p>
+<p class="align-justify">Để học thủ công, tổ Một mua 10 cái kéo và 5 túi giấy màu hết tất cả 50.000 đồng. Tổ Hai cũng mua 8 cái kéo và 10 túi giấy màu như thế hết tất cả 52.000 đồng. Tính giá tiền một cái kéo, giá tiền một túi giấy màu?</p>
+<p class="align-justify"><u>Phân tích</u>:</p>
+<p class="align-justify">&emsp;Ta có: 10 kéo +   5 giấy màu = 50.000 (đồng) (1)</p>
+<p class="align-justify">&emsp;&emsp;   8 kéo + 10 giấy màu = 52.000 (đồng) (2)</p>
+<p class="align-justify">&emsp;Để có thể khử một trong hai đại lượng, ta cần làm cho số túi giấy màu (hoặc số kéo) ở hai tổ giống nhau. Muốn vậy, ta nhân (1) với 2, ta được:</p>
+<p class="align-justify">&emsp;20 kéo + 10 giấy màu = 100.000 (đồng) (3) (Bước này ta đã khử đi đại lượng giấy màu).</p>
+<p class="align-justify">&emsp;Ta thấy, ở (3) và (2) số giấy màu là như nhau, suy ra số tiền của (20 - 8) = 12 cái kéo là: 100.000 – 52.000 = 48.000 (đồng). Vậy một cái kéo có giá là: 48.000 : 12 = 4.000 (đồng).</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">&emsp;Ta có: 10 kéo +   5 giấy màu = 50.000 (đồng) (1)</p>
+<p class="align-justify">&emsp;&emsp;   8 kéo + 10 giấy màu = 52.000 (đồng) (2)</p>
+<p class="align-justify">Nhân (1) với 2 ta được: </p>
+<p class="align-justify">&emsp;&emsp; 20 kéo + 10 giấy màu = 100.000 (đồng) (3)</p>
+<p class="align-justify">&emsp;Trừ (3) cho (2), ta có: Số tiền mua 12 cái kéo là:</p>
+<p class="align-justify">&emsp;&emsp;100.000 – 52.000 = 48.000 (đồng)</p>
+<p class="align-justify">&emsp;Một cái kéo có giá tiền là: 48.000 : 12 = 4.000 (đồng)</p>
+<p class="align-justify">&emsp;Mua 10 cái kéo hết số tiền là: 4.000 x 10 = 40.000 (đồng)</p>
+<p class="align-justify">&emsp;Mua 5 túi giấy màu hết số tiền là: 50.000 – 40.000 = 10.000 (đồng)</p>
+<p class="align-justify">&emsp;Một túi giấy màu có giá tiền là: 10 : 5 = 2.000 (đồng)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<u>Đáp số</u>: Kéo:               4.000 đồng</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;   Túi giấy màu: 2.000 đồng</p>
+<p>Văn phòng trường em lần đầu mua 24 cây bút bic và 12 cây bút chì hết tất cả 60.000 đồng. Lần sau mua 10 cây bút bic và 8 cây bút chì hết tất cả 28.000 đồng. Hãy tính giá tiền mỗi cây bút từng loại?</p>
+<p class="align-justify"><u>Hướng dẫn</u></p>
+<p class="align-justify">&emsp;Viết tắt: Giá tiền 1 cây bút bíc là “bic”</p>
+<p class="align-justify">&emsp;&emsp;   Giá tiền 1 cây bút chì là “chì”</p>
+<p class="align-justify">&emsp;Ta có: 24 bic + 12 chì = 60.000 (đồng) (1)</p>
+<p class="align-justify">&emsp;&emsp; 10 bíc +   8 chì = 28.000 (đồng) (2)</p>
+<p class="align-justify">&emsp;Nhân (1) với 2 và nhân (2) với 3, ta có: </p>
+<p class="align-justify">&emsp;48 bíc + 24 chì = 120.000 (đồng) (3)         (Ta nhân (1) với 2 và nhân (2) với 3</p>
+<p class="align-justify">&emsp;30 bic + 24 chì =   84.000 (đồng) (4)        để khử đi một trong hai đại lượng)</p>
+<p class="align-justify">&emsp;Trừ (3) cho (4), ta có: Số tiền mua 18 cây bút bíc là:</p>
+<p class="align-justify">&emsp;&emsp;120.000 – 84.000 = 36.000 (đồng)</p>
+<p class="align-justify">&emsp;Giá tiền một cây bút bic là: 36.000 : 18 = 2.000 (đồng)</p>
+<p class="align-justify">&emsp;Mua 10 cây bút bic hết số tiền là: 2.000 x 10 = 20.000 (đồng)</p>
+<p class="align-justify">&emsp;Mua 8 cây bút chì hết số tiền là: 28.000 – 20.000 = 8.000 (đồng)</p>
+<p class="align-justify">&emsp;Giá tiền một cây bút chì là: 8.000 : 8 = 1.000 (đồng)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;<u>Đáp số</u>:  Bút bic, giá: 2.000 đồng</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    Bút chì, giá: 1.000 đồng</p>
+<p class="align-justify">Bạn Mai mua 3 lọ mực đỏ và 2 lọ mực xanh giá 23.000 đồng. Bạn Lan cũng mua 2 lọ mực đỏ và 3 lọ mực xanh mực như thế hết 22.000 đồng. Tính giá tiền một lọ mực mỗi loại?</p>
+<p class="align-center">BÀI GIẢI</p>
+<p class="align-justify">Ta có: 3 đỏ + 2 xanh = 23.000 (đồng) (1)</p>
+<p class="align-justify">&emsp;&emsp; 2 đỏ + 3 xanh = 22.000 (đồng) (2)</p>
+<p class="align-justify">&emsp;Từ (1) và (2) cộng lại, ta có: </p>
+<p class="align-justify">&emsp;&emsp; 5 đỏ + 5 xanh = 45.000 (đồng)</p>
+<p class="align-justify">&emsp;Vậy:    1 đỏ + 1 xanh =  9.000 (đồng)</p>
+<p class="align-justify">&emsp;Hay:    2 đỏ + 2 xanh = 18.000 (đồng) (3)</p>
+<p class="align-justify">&emsp;So sánh (1) với (3) bằng phép trừ, ta có:</p>
+<p class="align-justify">&emsp;&emsp;1 đỏ = (23.000 – 18.000) = 5.000 (đồng)</p>
+<p class="align-justify">&emsp;Vậy:  1 xanh = 9.000 – 5.000 = 4.000 (đồng)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;<u>Đáp số</u>: 1 lọ mực đỏ giá:     5.000 đồng</p>
+<p class="align-justify">lọ mực xanh giá: 4.000 đồng</p>
+<p class="align-justify">Bể thứ nhất chứa 1200 lít nước. Bể thứ 2 chứa 1000 lít nước .Khi bể không có nứớc người ta cho 2 vòi cùng chảy 1 lúc vào 2 bể. Vòi thứ nhất mỗi giờ chảy được 200 lít .Vòi thứ 2 mỗi giờ chảy được 150 lít. Hỏi sau bao lâu số nước còn lại ở 2 bể bằng nhau.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Bể thứ 2 nhiều hơn bể thứ nhất số lít nước là: 1200 – 1000 = 200 (l)</p>
+<p class="align-justify">&emsp;Mỗi giờ vòi 1 chảy hơn vòi 2 số lít nước là: 200 – 150 = 50 (l)</p>
+<p class="align-justify">&emsp;Thời gian để số nước còn lại ở 2 bể bằng nhau là: 200 : 50 = 4 (giờ)</p>
+<p class="align-justify">Một con Chó Đuổi theo một con thỏ .Con chó cách con thỏ 20m.Mỗi bước con thỏ nhẩy được 30cm,con chó nhảy được 50 cm.Hỏi sau bao nhiêu bước con chó bắt được con thỏ ? Biết rằng con thỏ nhảy được 1 bước thì con chó cũng nhảy được 1 bước.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Đổi: 20m = 2000cm</p>
+<p class="align-justify">&emsp;Mỗi bước chó nhảy xa hơn thỏ số xăng - ti - mét là: 50 – 30 = 20 (cm)</p>
+<p class="align-justify">&emsp;Số bước để chó bắt được thỏ là: 2000 : 20 = 100 (bước)</p>
+<p class="align-justify"> Hai bác thợ mộc nhận bàn ghế về đóng .Bác thứ nhất nhận 60 bộ .Bác thứ 2 nhận 45 bộ. Cứ 1 tuần bác thứ nhất đóng được 5 bộ, bác thứ hai đóng được 2 bộ. Hỏi sau bao lâu số ghế còn lại của 2 bác bằng nhau.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Bác thứ nhất nhận nhiều hơn bác thứ 2 số bộ là: 60 – 45 = 15 (bộ)</p>
+<p class="align-justify">&emsp;1 tuần bác thứ nhất đóng nhiều hơn bác thứ 2 số bộ là: 5 – 2 = 3 (bộ)</p>
+<p class="align-justify">&emsp;Thời gian để số ghế còn lại của 2 bác bằng nhau là: 15 : 3 = 5 (tuần)</p>
+<p class="align-justify">Hai bác thợ mộc nhận bàn ghế về đóng .Bác thứ nhất nhận 120 bộ .Bác thứ 2 nhận 80 bộ. Cứ 1 tuần bác thứ nhất đóng được 12 bộ ,bác thứ hai đóng được 4  bộ.Hỏi sau bao lâu số ghế còn lại của bác thứ nhất bằng 1/2 số bộ bàn ghế của bác thứ 2.</p>
+<p class="align-justify">Chú ý: dạng bài này cũng giống dạng trên song số ghế còn lại bằng ½ chứ không bằng nhau vì vậy cần đưa về dạng số còn lại bằng nhau bằng cách gấp số bộ bàn ghế của bác thứ nhất lên 2 lần, số bộ đóng trong tuần của bác thứ nhất lên 2 lần, số tuần không đổi thì số ghế còn lại sẽ tăng gấp đôi. (Khi ta gấp số bị chia và số chia lên cùng 1 số lần thì thương không thay đổi, số dư cũng tăng gấp đôi)</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Vì số bàn ghế còn lại của bác thứ nhất bằng ½ của bác thứ hai nên giả sử bác thứ nhất nhận gấp đôi số bộ bàn ghế và trong tuần số bộ đóng được gấp 2 lần thì số bàn ghế còn lại sẽ bằng của bác thứ 2.</p>
+<p class="align-justify">Gấp số bàn ghế của bác thứ nhất lên 2 lần, số bộ trong tuần lên 2 lần khi đó ta có:</p>
+<p class="align-justify">&emsp;Số bộ bàn ghế bác thứ nhất là: 120 x 2 = 240 (bộ)</p>
+<p class="align-justify">&emsp;1 tuần bác đóng được số bộ là;12 x 2 = 24 (bộ)</p>
+<p class="align-justify">&emsp;Số bộ bàn ghế bác thứ nhất khi đó hơn bác thứ hai là: 240 – 80  = 160 (bộ)</p>
+<p class="align-justify">1 tuần khi đó bác thứ nhất đóng nhiều hơn bác thứ hai số bộ là: 24 – 4 = 20 (bộ)</p>
+<p class="align-justify">Thời gian để số bộ còn lại của bác thứ nhất bằng ½ của bác thứ hai là:</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;160 : 20 = 8 (tuần)</p>
+<p class="align-justify">Thử lại:</p>
+<p class="align-justify">&emsp;120 – 8 x 12 = 24 bộ</p>
+<p class="align-justify">&emsp;80 – 8 x 4 = 48 bộ</p>
+<p class="align-justify">&emsp;24 : 48 = 1/2</p>
+<p class="align-justify"> Hai bể nước có dung tích bằng nhau .Cùng 1 lúc người ta cho 2 vòi nước chảy vào 2 bể .Vòi thứ nhất mỗi giờ chảy được 50 lít nước .Vòi thứ 2 mỗi giờ chảy được 30 lít nước . Sau khi bể thứ nhất đầy nước thì bể thứ 2 phải chảy thêm 600 lít nữa mới đầy .Hỏi dung tích của bể là bao nhiêu lít nước?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Mỗi giờ vòi thứ nhất chảy hơn vòi thứ hai số lít nước là: 50 – 30 = 20 (l)</p>
+<p class="align-justify">&emsp;Thời gian để vòi 1 chảy đầy bể là: 600 : 20 = 30 (giờ)</p>
+<p class="align-justify">&emsp;Dung tích bể nước là: 30 x 50 = 1500 (lít)</p>
+<p class="align-center">&quot; Tang tảng lúc trời mới rạng đông</p>
+<p class="align-center">Rủ nhau đi hái mấy quả bòng</p>
+<p class="align-center">Mỗi người 5 quả thừa 5 quả</p>
+<p class="align-center">Mỗi người 6 quả một người không &quot;</p>
+<p class="align-justify"> Hỏi có bao nhiêu người, bao nhiêu quả bòng?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Nếu bớt đi 5 quả thì đủ mỗi người hái 5 quả và nếu thêm 6 quả thì đủ cho mỗi người hái 6 quả.</p>
+<p class="align-justify">&emsp;Tổng số bòng mỗi người hái 6 quả hơn số bòng mỗi người hái 5 quả là: </p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;6 + 5 = 11 (quả)</p>
+<p class="align-justify">&emsp;Mỗi người hái 6 quả nhiều hơn mỗi người hái 5 quả số quả là: </p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;6 – 5 = 1 (quả)</p>
+<p class="align-justify">&emsp;Số người đi hái bòng là: 11 : 1 = 11 (người)</p>
+<p class="align-justify">&emsp;Số quả bòng là: 11 x 5  + 5 = 60 (quả)</p>
+<p class="align-justify">Hùng mua 16 quyển vở, Dũng mua 9 quyển vở cùng loại và trả ít hơn Hùng 22400 đồng. Hỏi mỗi bạn đã trả hết bao nhiêu tiền mua vở?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Dũng mua ít hơn Hùng số vở là: 16 – 9 = 7 (quyển)</p>
+<p class="align-justify">&emsp;1 quyển vở có giá là: 22400 : 7 = 3200 (đồng)</p>
+<p class="align-justify">&emsp;Hùng phải trả số tiền là: 16 x 3200 = 51200 (đồng)</p>
+<p class="align-justify">&emsp;Dũng phải trả số tiền là: 9 x 3200 = 28800 (đồng)</p>
+<p class="align-justify">Hồng mua 4 bút chì và 8 quyển vở phải trả hết 23600 đồng, Lan mua 4 bút chì và 10 quyển vở phải trả hết 28000 đồng. Tính giá tiền một bút chì, một quyển vở. </p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Lan mua nhiều hơn Hồng số vở là: 10 – 8 = 2 (quyển)</p>
+<p class="align-justify">&emsp;Lan phải trả nhiều hơn hồng số tiền là: 28000 – 23600 = 4400 (đồng)</p>
+<p class="align-justify">&emsp;Giá tiền 1 quyển vở là: 4400 : 2 = 2200 (đồng)</p>
+<p class="align-justify">&emsp;Giá tiền 1 bút chì là: (28000 – 10 x 2200) : 4 = 1500 (đồng)</p>
+<p class="align-justify"> An có một số bi và một số túi, nếu An bỏ vào mỗi túi 9 viên thì còn thừa 15 viên, còn nêu bỏ vào mỗi túi 12 viên thì vừa đủ. Hỏi An có bao nhiêu bi và bao nhiêu túi .</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Mỗi túi 12 viên nhiều hơn mỗi túi 9 viên số viên là: 12 – 9 = 3 (viên)</p>
+<p class="align-justify">&emsp;Số túi An có là: 15 : 3 = 5 (túi)</p>
+<p class="align-justify">&emsp;Số bi An có là: 12 x 5 = 60 (viên)</p>
+<p class="align-justify"> Cô giáo chia kẹo cho các em bé. Nếu có chia cho mỗi em 3 chiếc thì cô còn thừa 2 chiếc, còn nếu chia cho mỗi em 4 chiếc thì bị thiếu mất 2 chiếc. Hỏi cố giáo có tất cả bao nhiêu chiếc kẹo và cô đã chia cho bao nhiêu em bé? </p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Số kẹo chia đủ cho mỗi em 4 chiếc nhiều hơn số kẹo chia đủ cho mỗi em 3 chiếc là:&emsp;&emsp;&emsp;&emsp;&emsp; 2 + 2 = 4 (chiếc)</p>
+<p class="align-justify">&emsp;Mỗi em được 4 chiếc sẽ nhận nhiều hơn mỗi em nhận 3 chiếc số kẹo là:</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;4 – 3 = 1 (chiếc)</p>
+<p class="align-justify">&emsp;Số em bé được chia kẹo là: 4 : 1 = 4 (em)</p>
+<p class="align-justify">&emsp;Số kẹo cô giáo có là: 4 x 3 + 2 = 14 (chiếc)&emsp;</p>
+<p>Mua 3 lọ mực và 4 cái bút hết 25000 đồng . Mua 5 lọ mực và 4 cái bút hết 31000 đồng .Tính giá tiền mỗi loại.</p>
+<p>Hướng dẫn:</p>
+<p>&emsp;Giá tiền 1 lọ mực là: (31000 – 25000) : 2 = 3000 (đồng)</p>
+<p>&emsp;Giá tiền 3 lọ mực là: 3000 x 3 = 9000 (đồng)</p>
+<p>&emsp;Giá tiền 1 cái bút là: (25000 – 9000) : 4 = 4000 (đồng)</p>
+<p>&emsp;Đáp số: mực: 3000 đồng, bút: 4000 đồng</p>
+<p>Minh mua 5 quyển vở và 8 quyển sách hết 75500 đồng. Tâm mua 3 quyển sách và 10 quyển vở hết 73000 đồng. Tính giá tiền mỗi loại.</p>
+<p>Hướng dẫn:</p>
+<p>&emsp;10 quyển vở và 16 quyển sách có giá: 75500 x 2 = 151000 (đồng)</p>
+<p>&emsp;Giá tiền 1  quyển sách là: (151000 – 73000) : (16 – 3) = 6000 (đồng)</p>
+<p>&emsp;Giá tiền 1 quyển vở là: (73000 – 3 x 6000) : 10 = 5500 (đồng)</p>
+<p>Mua 3 m vải hoa và 7 m vải xanh hết 370000 đồng Mua 4 m vải hoa và 5 m vai xanh phải trả 320 000 Đồng.Tính giá tiền 1m vải mỗi loại.</p>
+<p>Hướng dẫn:</p>
+<p>&emsp;3m vải hoa + 7m vải xanh = 370000 đồng          nhân cả hai vế với 4</p>
+<p>   4m vải hoa + 5m vải xanh = 320000 đồng           nhân cả hai vế với 3</p>
+<p>  Ta được: </p>
+<p>12m vải hoa + 28m vải xanh = 1480000 đồng</p>
+<p>12m vải hoa + 15m vải xanh = 960000 đồng</p>
+<p>Giá tiền 1m vải hoa là: (1480000 – 960000) : (28 – 15) = 40000 (đồng)</p>
+<p>Giá tiền 1m vải xanh là: (320000 – 4 x 40000) : 5 = 32000 (đồng)</p>
+<p>Minh mua 5 quyển vở và 8 quyển sách hết 42000 đồng.Biết một quyển sách có giá gấp 2 lần 1 quyển vở.Tính giá tiền mỗi loại</p>
+<p>Hướng dẫn:</p>
+<p>8 quyển sách có giá bằng : 8 x 2 = 16 (quyển vở)</p>
+<p>Giá tiền 1 quyển vở là: 42000 : (5 + 16 ) = 2000 (đồng)</p>
+<p>&emsp;Giá tiền một quyển sách là: 2000 x 2 = 4000 (đồng)</p>
+<p>&emsp;Đáp số: vở 2000 đồng. sách: 4000 đồng</p>
+<p>Bạn Nga mua 1 quyển sách, 3 quyển vở và 5 cái bút thì phải trả 20 000 đồng. Mua 1 quyển sách, 4 quyển vở và 7 cái bút thì phải trả 25 000 đồng. Hãy tính giá tiền của mỗi loại ?</p>
+<p>    <em>                                                                        (Một bài toán có nhiều đáp số)</em></p>
+<p>Hướng dẫn</p>
+<p>Gọi  s: sách ; v: vở ; b: bút.<br />1 s  +  3 v    +   5 b   =20 000 đ    (1)<br />1 s  +  4 v    +   7 b   =25 000 đ    (2)<br />Lấy (2) trừ (1):<br />1v     +    2b    =   5 000 đ      (<em><strong>giá 1 bút  &lt; 2500 (đ)</strong></em>)   (đk 1)<br />Nhân 2 ta được:  2v  +  4b  = 10 000 (đ)<br />Bớt 2v  và 4b ở 1. Ta lại được:<br /><em><strong>1s    +  1v     +   1b    =   10 000 đ</strong></em>        (đk 2)<br />Với 2 điều kiện như trên bạn chọn giá 1 cây bút (&lt; 2500 đ) sẽ tính được giá của sách và vở. Tất cả đều đúng theo yêu cầu đề bài. </p>
+<p><br />Ví dụ cây bút giá <strong>500 đồng</strong>, theo (đk 1) thì<br />1v + (500 x 2 ) = 5 000 (đ)<br />=&gt;  1 quyển vở giá: 5000 – 1000 = <strong>4000</strong> (đ)<br />Giá tiền 1 quyển sách:<br />10 000 – (4000 + 500) = <strong>5 500</strong> (đ)<br /><br /> <u><em>Kiểm lại</em></u><em>: 1s+1v+1b=5500+4000+500=10000 (đ)</em><br /><em>Và</em><br /><em>1 s      +  3 v    +   5 b     = 20 000 (đ)</em><br /><em>5500 + 4000x3 + 500x5 = 20 000 (đ)</em> </p>
+<p>Một trường có 434 học sinh. biết rằng tổng của 2/5 học sinh nam và 3/4 học sinh nữ là 238. Hỏi trường đó có bao nhiêu học sinh nam? Bao nhiêu học sinh nữ?</p>
+<p>Hướng dẫn </p>
+<p>Ta có :    số nam + số nữ = 434  HS     (1)<br />              2/5 số  nam +  3/4 số nữ =  238 HS  (2)<br />Nhân (2) với 5/2 cho cả 2 vế, ta được:<br />         số nam +  15/8 số nũ = 595 HS   (3)<br />Lấy (3) trừ đi (1):<br />          7/8 số nữ = 161 HS<br />         Số HS nữ:   161 : 7 x 8  =  <strong>184 (HS)</strong><br />         Số HS nam:  434 - 184 = <strong>250 (HS)</strong>      <br /><strong>22</strong>. 3 vịt mẹ và 2 vịt con có trọng lượng 32 kg; còn 4 vịt mẹ và 3 vịt con có trọng lượng 44 kg. Các vịt mẹ có trọng lượng như nhau, các vịt con cũng thế. Hỏi 2 vịt mẹ và 1 vịt con có trọng lượng là bao nhiêu?<br />Hướng dẫn </p>
+<p>3m + 2c = 32k (1)<br />4m + 3c = 44k (2)<br />Lấy (2) trừ (1) ta được:  1m + 1c = 44-32 = 12 (kg)<br />Nhân (1) với 4 và nhân (2) với 3, ta được:<br />12m + 8c = 128k (1)<br />12m + 9c = 132k (2)<br />Vịt con (9-8=1) nặng :<br />132 – 128 = 4 (kg)<br />Vịt mẹ nặng:  12 – 4 = 8 (kg)<br />2 vịt mẹ và 1 vịt con nặng:  8 x 2 + 4 = <strong>20 (kg)</strong><br /></p>
+    </main>
+  </article>
+</body>
+</html>

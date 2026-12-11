@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 7: CAC BAI TOAN TIM HAI SO KHI BIET TONG VA HIEU</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 7: CAC BAI TOAN TIM HAI SO KHI BIET TONG VA HIEU</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ</strong> <strong>7.TỔNG – HIỆU</strong></p>
+<p><strong>Bài 1:</strong> Để lát nền một lớp học hình chữ nhật người ta dùng các viên gạch bông hình vuông có cạnh 20cm. Biết chu vi nền là 36m. Chiều dài hơn chiều rộng 4m. tính số gạch bông cần dùng để lát nền (coi diện tích mạch vữa là không đáng kể).</p>
+<p><strong>Bài 2:</strong> Tổng của ba số bằng 621. Biết tổng của số thứ nhất và số thứ hai hơn số thứ ba 121 đơn vị. Số thứ hai hơn số thứ nhất 21 đơn vị. Tìm số thứ nhất.</p>
+<p><strong>Bài 3</strong>:  Một cửa hàng có 1500 lít nước mắm đựng ở 2 thùng. Nếu chuyển 100 lít ở thùng thứ nhất sang thùng thứ hai thì thùng thứ hai  nhiều hơn thùng thứ nhất là 20 lít. Hãy tính xem lúc ban đầu mỗi thùng chứa bao nhiêu lít nước mắm</p>
+<p><strong>Bài 4:</strong> Tổng của 4 số tự nhiên liên tiếp bằng 798. Tìm số bé nhất, số lớn nhất trong 4 số đó ?</p>
+<p><strong>Bài 5:</strong> An, Bình ,Chi đi câu cá. Cả ba bạn câu được  37 con cá . Nếu An câu thêm được 5 con cá và Bình câu giảm đi 3 con cá thí số cá ba bạn bằng nhau . Hỏi mỗi bạn câu được bao nhiêu con cá?</p>
+<p><strong>Bài 6:</strong> Một hình chữ nhật có chu vi là 172m.Biết nếu tăng chiều rộng thêm 5m và giảm chiều dài đi 5m thì hình đó trở thành hình vuông.Tìm chiều dài và chiều rộng của hình chữ nhật đó.</p>
+<p><strong>Bài 7:</strong> Hai túi gạo có tất cả là 24,5kg gạo. Nếu lấy ở túi thứ nhất 3,5kg gạo đổ vào túi thứ hai thì túi thứ nhất nặng hơn túi thứ hai 0,9kg. Hỏi lúc đầu túi thứ nhất nặng bao nhiêu ki – lô - gam?</p>
+<p><strong>Bài 8:</strong> Tổng của 3 số bằng 615. Biết số thứ hai hơn số thứ nhất 30 đơn vị nhưng lại kém số thứ ba 15 đơn vị. Vậy số thứ nhất là</p>
+<p><strong>Bài 9:</strong> Tổng của ba số là số lớn nhất có ba chữ số. Nếu lấy số thứ nhất chia cho số thứ hai thì được thương là 5 dư 3. Số thứ nhất hơn tổng hai số kia là 7 đơn vị. Tìm ba số đó?</p>
+<p><strong>Bài 10:</strong> Tổng 3 số là 22.5 . Tìm ba số đó biết số thứ hai hơn số thứ nhất 1,8 và kém số thứ ba 0,9 .</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p class="ascii-diagram"><strong>Bài 1:</strong> Để lát nền một lớp học hình chữ nhật người ta dùng các viên gạch bông hình vuông có cạnh 20cm. Biết chu vi nền là 36m. Chiều dài hơn chiều rộng 4m. Tính số gạch bông cần dùng để lát nền (coi diện tích mạch vữa là không đáng kể).<br />Hướng dẫn </p>
+<p class="ascii-diagram">Nửa chu vi nền:  36 : 2 = 18 (m)<br />Dài       |--------------------|----------|<br />Rộng    |--------------------|                           18m<br />Chiều rộng:    (18 – 4 ) : 2 = 7 (m)<br />Chiều dài:       18 – 7 = 11 (m)<br />Diện tích nền:     11 x 7 = 77 (m<sup>2</sup>)= 770 000 cm<sup>2</sup>.<br />Diện tích viên gạch:  20 x 20 = 400 (cm<sup>2</sup>)<br />Số gạch bông cần dùng:    770 000 : 400 = <strong>1925 (viên)</strong> </p>
+<p class="ascii-diagram">Đáp số: 1925 viên</p>
+<p><strong>Bài 2:</strong> Tổng của ba số bằng 621. Biết tổng của số thứ nhất và số thứ hai hơn số thứ ba 121 đơn vị. Số thứ hai hơn số thứ nhất 21 đơn vị. Tìm số thứ nhất.<br />Hướng dẫn </p>
+<p>Hai lần số thứ ba:     621 – 121 = 500<br />Số thứ ba  500 : 2 = 250<br />Tổng của số thứ nhất và số thứ hai:  250 + 121 = 371<br />Số thứ nhất:   (371 – 21) : 2 =  175</p>
+<p class="ascii-diagram">Đáp số:<strong>  175</strong> <br /><strong>Bài 3</strong>:  Một cửa hàng có 1500 lít nước mắm đựng ở 2 thùng. Nếu chuyển 100 lít ở thùng thứ nhất sang thùng thứ hai thì thùng thứ hai  nhiều hơn thùng thứ nhất là 20 lít. Hãy tính xem lúc ban đầu mỗi thùng chứa bao nhiêu lít nước mắm<br />Hướng dẫn </p>
+<p class="ascii-diagram">Thùng thứ nhất hơn thùng thứ hai là:   100x2 – 20 = 180 (lít)<br />Ta có sơ đồ:<br />            Thùng I:            |---------------------------|-----------|<br />            Thùng II:           |---------------------------|..180 lít      1500 lít.</p>
+<p class="ascii-diagram">Số lít nước mắm ở thùng thứ hai là:   (1500-180) : 2 =  660 (lít)</p>
+<p>Số lít nước mắm ở thùng thứ nhất là:   1500 – 710 = 840 (lít)<br />Đáp số:   <strong>Thùng I:  840 lít   ;  Thùng II:  660 lít</strong> <br /><strong>Bài 4:</strong> Tổng của 4 số tự nhiên liên tiếp bằng 798. Tìm số bé nhất, số lớn nhất trong 4 số đó ?<br />Hướng dẫn </p>
+<p>Tổng của số đầu và số cuối là:  798 : 4 x 2 = 399<br />Hiệu của số đầu và số cuối là:  4 – 1 = 3<br />Số đầu <em><strong>(số bé)</strong></em> là:         (399-3):2 = <strong>198</strong><br />Số cuối <em><strong>(số lớn)</strong></em> là:      399 – 198 = <strong>201</strong></p>
+<p>Đáp số: 198; 201</p>
+<p class="ascii-diagram"><strong>Bài 5:</strong> An, Bình ,Chi đi câu cá. Cả ba bạn câu được  37 con cá . Nếu An câu thêm được 5 con cá và Bình câu giảm đi 3 con cá thí số cá ba bạn bằng nhau . Hỏi mỗi bạn câu được bao nhiêu con cá?<br />Hướng dẫn </p>
+<p class="ascii-diagram">Ta có sơ đồ:<br />An:       |--------------------|….5….|<br />Bình     |--------------------|----------|---3--|       37 con cá<br />Chi:      |--------------------|----------|<br />An có số cá ít hơn Chi 5 con, Bình có số cá nhiều hơn chi 3 con.<br />Số cá Bình hơn An là: 5+3= 8 (con cá)<br />3 lần số cá của An là: 37 – 8 – 5 = 24 (con cá)<br />Số cá của An là: 24 : 3 = 8 (con cá)<br />Số cá của Bình là: 8 + 8 = 16 (con cá)<br />Số cá của Chi là: 8 + 5 = 13 (con cá)</p>
+<p class="ascii-diagram">Đáp số:  An:       8 con cá<br />              Bình:  16 con cá<br />              Chi:    13 con cá<br /></p>
+<p><strong>Bài 6:</strong> Một hình chữ nhật có chu vi là 172m.Biết nếu tăng chiều rộng thêm 5m và giảm chiều dài đi 5m thì hình đó trở thành hình vuông.Tìm chiều dài và chiều rộng của hình chữ nhật đó.</p>
+<p>Hướng dẫn </p>
+<p>Nửa chu vi hình chữ nhật: 172 : 2 = 86 (m)</p>
+<p>Tăng chiều rộng thêm 5m và giảm chiều dài đi 5m thì trở thành hình vuông. Vậy chiều dài hơn chiều rộng: 5 + 5 = 10 (m)</p>
+<p>- Chiều rộng hình chữ nhật là: (86 - 10):2 = 38 (m)</p>
+<p>- Chiều dài hình chữ nhật là: 86 - 38 = 48 (m)</p>
+<p>Đáp số: Chiều rộng: 38m, chiều dài: 48m</p>
+<p><strong>Bài 7:</strong> Hai túi gạo có tất cả là 24,5kg gạo. Nếu lấy ở túi thứ nhất 3,5kg gạo đổ vào túi thứ hai thì túi thứ nhất nặng hơn túi thứ hai 0,9kg. Hỏi lúc đầu túi thứ nhất nặng bao nhiêu ki – lô - gam?</p>
+<p>Hướng dẫn </p>
+<p>Số gạo ở túi thứ nhất nặng hơn túi thứ hai là: 3,5 x 2 + 0,9 = 7,9 (kg)</p>
+<p>Số gạo lúc đầu của túi thứ nhất là: (24,5 + 7,9) : 2 = 16,2 (kg)</p>
+<p>Đáo số:  <strong>16,2 (kg)</strong></p>
+<p><strong>Bài 8:</strong> Tổng của 3 số bằng 615. Biết số thứ hai hơn số thứ nhất 30 đơn vị nhưng lại kém số thứ ba 15 đơn vị. Vậy số thứ nhất là……</p>
+<p>Hướng dẫn </p>
+<p>Số thứ ba hơn số thư nhất là:  30 + 15 = 45</p>
+<p>Ba lần số thứ nhất là:   615 – (45 + 30) = 540</p>
+<p>Số thứ nhất là :  540 : 3 = <strong>180</strong></p>
+<p><strong>Đáp số : 180</strong></p>
+<p><strong>Bài 9:</strong> Tổng của ba số là số lớn nhất có ba chữ số. Nếu lấy số thứ nhất chia cho số thứ hai thì được thương là 5 dư 3. Số thứ nhất hơn tổng hai số kia là 7 đơn vị. Tìm ba số đó?</p>
+<p>Hướng dẫn </p>
+<p>Số lớn nhất có 3 chữ số là 999.</p>
+<p>Số thứ nhất là: (999 + 7) : 2 = 503</p>
+<p>Số thứ hai là: (503 – 3) : 5 = 100</p>
+<p>Số thứ ba là : 999 – (503 + 100) = 396</p>
+<p>Đáp số :  <strong>503 ; 100 ; 396</strong></p>
+<p><strong>Bài 10:</strong> Tổng 3 số là 22.5 . Tìm ba số đó biết số thứ hai hơn số thứ nhất 1,8 và kém số thứ ba 0,9 .</p>
+<p class="ascii-diagram">Hướng dẫn</p>
+<p class="ascii-diagram">Số I:&emsp;&emsp;|--------|  1,8</p>
+<p class="ascii-diagram">Số II:&emsp;&emsp;|--------|------| 0,9</p>
+<p class="ascii-diagram">Số III:&emsp;|--------|------|----|</p>
+<p class="ascii-diagram">Số thứ III hơn số thứ I là: 1,8 + 0,9 = 2,7</p>
+<p>3 lần số thứ I là: 22,5 – (1,8 + 2,7) = 18</p>
+<p>Số thứ I là: 18 : 3 = <strong>6</strong></p>
+<p>Số thứ II là: 6 + 1,8 = <strong>7,8</strong></p>
+<p>Số thứ III là: 7,8 + 0,9 = 8,7</p>
+<p><strong>Đáp số: 6; 7,8; 8,7</strong></p>
+    </main>
+  </article>
+</body>
+</html>

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 11: CAC BAI TOAN VE TI SO PHAN TRAM</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 11: CAC BAI TOAN VE TI SO PHAN TRAM</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ</strong> <strong>11.TỈ SỐ _ TỈ SỐ PHẦN TRĂM</strong></p>
+<p><strong>Bài 1:</strong> Hai người cùng làm chung một công việc hết 48 ngày sẽ xong. Người A làm trong 63 ngày rồi nghỉ, người B làm tiếp 28 ngày xong việc. Hỏi nếu người A làm nột mình thì sau bao lâu sẽ xong việc   <br /><strong>Bài 2:</strong> Một cửa hàng bán mứt trong dịp tết bán được 4/5 số lượng mứt với số lãi 20% so với giá mua. số còn lại bán lỗ 20% so với giá mua. Hỏi cửa hàng đó lãi bao nhiêu phần trăm.<br /><strong>Bài 3:</strong> Giá xăng tháng 2 tăng 10% so với giá xăng tháng 1. Giá xăng tháng 3 tăng 10% so với giá xăng tháng 2. Hỏi giá xăng tháng 3 tăng bao nhiêu phần trăm so với giá xăng tháng 1?</p>
+<p><strong>Bài 4:</strong> Giá xăng tháng 3 tăng 10% so với giá xăng tháng 2. Giá xăng tháng 4 tăng 10% so với giá xăng tháng 3. Hỏi giá xăng tháng 4 tăng bao nhiêu phần trăm so với giá xăng tháng 2?                                                                                 </p>
+<p><strong>Bài 5:</strong> Một cuộn day chia thành 4 đoạn. Biết đoạn thứ nhất bằng 1/2 tổng độ dài ba đoạn kia, đoạn thứ hai bằng 1/3 tổng độ dài ba đoạn kia, đoạn thứ ba dài bằng(1/4) tổng độ dài 3 đoạn kia, đoạn thứ tư là 19,5m. Cuộn day trước khi chia là ...</p>
+<p><strong>Bài 6:</strong> Ngày thứ nhất An làm được <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bài tập cô giáo cho về nhà, ngày thứ hai An làm thêm được 52 bài tập nữa, số bài tập còn lại bằng <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bài tập An đã làm. Tìm số bài tập cô giáo đã cho An về nhà.</p>
+<p class="align-justify"><strong>Bài 7: </strong>Tỉ số giữa số học sinh nam và học sinh nữ của lớp 5A là 80%.Tìm số học sinh nam của lớp 5A biết rằng lớp 5A có 36 học sinh?</p>
+<p class="align-justify"><strong>Bài 8: </strong>Tỷ lệ muối dung dịch nước muối là 3,5%.Hỏi phải đổ thêm bao nhiêu nước lọc vào 200 g nước muối để được dung dịch có tỉ lệ muối là 2%? </p>
+<p><strong>Bài 9:</strong>  Năng suất lao động tăng 25%. Hỏi khi hoàn thành sản phẩm thì thời gian sẽ giảm bao nhiêu %?..</p>
+<p><strong>Bài 10:</strong> Một cửa hàng bán bánh kẹo nhập về 360 thùng bánh. Sau khi bán được 300 thùng, cửa hàng đã thu đủ số tiền vốn. Số bánh còn lại cửa hàng đã giảm giá bán 20% so với giá bán của 300 thùng đã bán. Hỏi sau khi bán hết 360 thùng bánh đó cửa hàng được lãi bao nhiêu phần trăm tiền vốn?</p>
+<p><strong>Bài 11:</strong> Nhân dịp kỉ niệm 5 năm toàn quốc phát động phong trào &quot; Toàn dân đội mũ bảo hiểm khi ngồi trên mô tô , xe máy &quot; , các cửa hàng bán mũ bảo hiểm hon đa đã giảm giá 20 % , vì vạy mỗi chiếc mũ chỉ bán với giá 120 000 đồng. Hỏi<br />    a, Giá bán ban đầu ( khi chưa giảm giá ) của mỗi chiếc mũ là bao nhieu ?<br />    b.Nếu muốn bán mỗi cái mũ với giá ban đầu thì phải tăng bao nhiêu phần trăm ?</p>
+<p><strong>Bài 12:</strong> Một quả dưa hấu cân nặng 2 kg chứa 92% nước. Sau khi phơi nắng thì lượng nước trong quả dưa chỉ còn 90% . Hỏi khi đó quả dưa can nặng bao nhiêu kg?</p>
+<p><strong>Bài 13:</strong> An đọc một quyển truyện trong 3 ngày. Ngày thứ nhất An đọc được <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tổng số trang và 18 trang; ngày thứ hai An đọc được <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tổng số trang và 6 trang; ngày thứ ba An đọc được số trang bằng <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số trang ngày thứ nhất. Hỏi quyển truyện đó có bao nhiêu trang?</p>
+<p><strong>Bài 14</strong>: Ngày thường giá mỗi vé xem xiếc là 60000 đồng. Ngày 1-6 do giảm giá vé nên số vé bán được tăng thêm 50% và tổng số tiền bán vé thu được cũng tăng thêm 25%. Hỏi giá bán 1 chiếc vé ngày 1-6 là bao nhiêu?<br /><strong>Bài 15:</strong> Một gánh xiếc đến thị trấn miền núi để lưu diễn. Trong ngày diễn đầu tiên số người chưa đến nhiều. Nhằm thu hút khán giá, trong ngày diễn thứ 2 gánh xiếc đã giảm giá vé xuống so với giá bán ngày đầu. Do đó số khán giả tăng 28% và số tiền thu được giảm 8,8%. Hỏi giá vé bán ngày thứ hai đã giảm bao nhiêu % so với giá vé bán ngày đầu?</p>
+<p><strong>Bài 16:</strong> Nếu cạnh hình lập phương tăng thêm 20% thì diện tích toàn phần của hình lập phương đó tăng thêm bao nhiêu phần trăm?<br /><strong>Bài 17</strong>: Học kì 1 lớp 5A có 81,25% HS đạt loại giỏi. Cô giáo nhẩm tính nếu có thêm 4 bạn nữa đạt loại giỏi thì tổng số HS giỏi bằng 93,75% số HS của lớp. Tính số HS giỏi của lớp.</p>
+<p><strong>Bài 18: </strong>Một lớp học có số học sinh nữ bằng 5/3 số học sinh nam.Nếu bảy học sinh nam chưa vào lớp thì số học sinh nữ gấp bốn lần số học sinh nam. Hỏi lớp học có tất cả bao nhiêu học sinh ?<br /><strong>Bài 19:</strong> Một HS đọc một quyển sách trong 3 ngày.<br />Ngày thứ nhất đọc được <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />quyển và 16 trang.<br />Ngày thứ hai đọc được <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số trang còn lại và 20 trang.<br />Ngày thứ ba đọc <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số trang còn lại và 30 trang cuối cùng.<br />Quyển sách đó có tấc cả bao nhiêu trang?<br /><strong>Bài 20:</strong>  Hồng kể với Hà:&quot;Năm học trước lớp tớ có 4 bạn nam bằng 25% số bạn nữ. sang năm học này có một bạn nam chuyển sang trường khác nhưng lại có một bạn nữ chuyển về nên số bạn nam chỉ bằng 20% số bạn nữ&quot;. Hà mĩm cười: Nghe cậu nói tớ biết ngay được số bạn nam và số bạn nữ hiện nay của lớp cậu.&quot;<br />Em thử tính được như Hà không thì tính số bạn nam và bạn nữ hiện nay của lớp Hồng?</p>
+<p><strong>Bài 21:</strong> Một nhà máy có 2 tổ công nhân. Lúc đầu số công nhân của 2 tổ bằng nhau, những sau đó tổ I nhận thêm 15 công nhân và tổ II nhận thêm 5 công nhân nên số công nhân tổ I bằng 51% tổng số công nhân của nhà máy. Hỏi lúc đầu nhà máy có bao nhiêu công nhân? </p>
+<p><strong>Bài 22:</strong> Sản lượng lúa ở khu vực A hơn sản lượng lúa ở khu vực B là 38% mặc dù diện tích ở khu vực A chỉ hơn khu vực B là 1,5 %. Hỏi năng suất thu hoạch của khu vực A nhiều hơn khu vực B  là bao nhiêu phần trăm?</p>
+<p><strong>Bài 23:</strong> Một can chứa đầy dầu cân nặng 30kg , trong đó dầu chiếm 90 % khối lượng can dầu đó . Sau khi người ta lấy ra một số lít dầu ở can thì lượng dầu còn lại ở trong can chiếm 85 % khối lượng can dầu lúc đó. Hỏi người ta lấy ra bao nhiêu lít dầu , biết mỗi lít dầu cân nặng 0,8 kg ?</p>
+<p><strong>Bài 24:</strong> Cho 200 gam dung dịch chứa 50 gam muối. Tính số gam nước cần pha thêm để được một dung dịch chứa 10% muối.</p>
+<p><strong>Bài 25:</strong> Để tăng diện tích của một hình chữ lên 2 lần mà chiều dài chỉ tăng 25% thì chiều rộng của hình phải tăng thêm bao nhiêu phần trăm ?</p>
+<p><strong>Bài 26:</strong> Học kỳ 1 lớp số học sinh giỏi của lớp 5A bằng 2/7 số học sinh còn lại sang học kỳ 2 số học sinh giỏi tăng thêm 8 bạn ,nên số học sinh giỏi bằng 2/3 số học sinh còn lại .Hỏi lớp 5A có bao nhiêu học sinh ?</p>
+<p><strong>Bài 27:</strong> Một cửa hàng có một tấm vải, ngày thứ nhất bán 4/7 tấm vải với giá 18000 đồng  một mét thì lãi 72000 đồng, ngày thứ hai bán phần còn lại của tấm vải với giá 16000 đồng một mét và lãi 18000 đồng. Hỏi tẫm vải dài bao nhiêu mét.</p>
+<p><strong>Bài 28</strong>: Một người buôn (mua) bút máy  1 chiếc với giá 7.000đ. Người ấy bán lại <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bút đó với giá 10.000đ  một chiếc và chỗ còn lại thì bán 9.000đ một chiếc. Bán xong người ấy được lãi tất cả 560.000đ. Hỏi số bút máy người ấy đã buôn( mua) ?</p>
+<p class="align-justify"><strong>Bài 29:</strong> Một người buôn buôn một số chén giá 5.000đ một chiếc. Đem về người đó đánh vớ mất 12 chiếc. người ấy bán chỗ chén còn lại như sau: <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số chén bán 6.000đ một chiếc, <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số chén bán 7.000đ một chiếc, còn lại bao nhiêu bán 8.000đ một chiếc. Hỏi số chén buôn về,biết người đó được lãi 94.000 đ</p>
+<p class="align-justify"><strong>Bài 30:</strong> Biết: <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />số tiền của An và <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của Bình là 14.000đ</p>
+<p>        &emsp;&emsp;<img src="./media/img-0014.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của An và <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số tiền của Bình là 21.500đ</p>
+<p>               Tính số tiền mỗi người ?</p>
+<p class="align-justify"><strong>Bài 31:</strong> Ba bạn Mai, Hồng, Đào làm được tất cả 680 bông hoa. Thời gian Hồng dùng để làm hoa gấp ba lần thời gian Mai làm và tổng số thời gian của cả ba bạn làm hoa hết tất cả là 45 phút. Hỏi mỗi bạn làm được bao nhiêu bông hoa, biết rằng một phút Mai làm được 17 bông, Hồng làm được 15 bông và Đào làm được 12 bông.</p>
+<p><strong>Bài 32:</strong> An và Hùng có 82 000 đồng. khi An tiêu hết <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số tiền của mình và Hùng tiêu hết <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của mình thì Hùng còn nhiều hơn An 6 000 đồng. Tính số tiền lúc đầu của mỗi bạn?</p>
+<p><strong>Bài 33:</strong> Một người mua buôn một số bút máy với giá 6000 đồng/cái. Người đó bán lại <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số bút với giá 9000đồng /1 cái; 1/3 số bút với giá 8000 đồng / cái, chỗ còn lại bán với giá 7000 đồng/ cái. Bán xong người ấy được lãi tất cả 98 000 đồng. Hỏi người ấy đã buôn bán bán bao nhiêu cái bút?</p>
+<p><strong>Bài 34:</strong> Một bài thi gồm 20 câu hỏi, mỗi câu trả lời đúng được 5 điểm, mỗi câu trả lời sau bị trừ đi 2 điểm. Câu nào bỏ qua không trả lời thì nhận 0 điểm. bạn Nga được 57 điểm sau phần thi của mình. Hỏi Nga đã bỏ qua mấy câu trong bài thi đó?</p>
+<p><strong>Bài 35:</strong>  Tuổi và thơ góp bánh ăn chung, Tuổi góp 3 chiếc, Thơ góp 5 chiếc. Vừa lúc đó, Toán đi tới. Tuổi và Thơ mời Toán ăn cùng. Ăn xong Toán trả lại cho 2 bạn 8000 đồng. Hỏi Tuổi và Thơ mỗi người nhận được bao nhiêu tiền?<br /><strong>Bài 36:</strong> Một cửa hàng rau quả có 185,5kg chanh và cam. Sau khi bán, người bán hàng thấy rằng: lượng chanh đã bán bằng 1/4 lượng cam đã bán và lượng chanh còn lại nhiều hơn lượng cam còn lại 17,5kg. Hỏi cửa hàng đó đã bán được bao nhiêu ki - lô - gam mỗi loại, biết rằng ban đầu số chanh bằng 2/3 số cam?</p>
+<p><strong>Bài 37:</strong> Một ngưòi đem một số cam đi bán. Buổi sáng bán 60% số cam mang đi. Buổi chiều bán 39 quả nữa. Lúc về thì thấy số cam còn lại bằng 1/8 số cam bán được . Hỏi người ấy đã mang đi bao nhiêu quả cam?...</p>
+<p><strong>Bài 38: </strong> Một tấm vải sau khi giặt bị co đi 2% chiều dài ban đầu. Vì vậy sau khi giặt tấm vải còn dài 24,5m. Hỏi tấm vải bị co đi bao nhiêu mét?</p>
+<p><strong>Bài 39:</strong> Một cửa hàng bán một sản phẩm với giá 60 000 đồng. Biết cửa hàng đó bán được lãi 20% tiền vốn mỗi sản phẩm đó. Hỏi cửa hàng đó bán được lãi một sản phẩm bao nhiêu tiền?</p>
+<p class="align-justify"><strong>Bài 40: </strong>Người ta ngâm 10kg hạt giống có tỉ lệ nước là 4% vào một thùng nước. Để tỉ lệ hạt nảy mầm cao thì lượng nước sau khi ngâm phải chiếm 10%. Tính lượng hạt giống thu được sau khi ngâm.</p>
+<p class="align-justify"><strong>Bài 41:</strong>  Một hộp bút chì đựng 3 loại bút chì màu: xanh, đỏ, vàng. Số bút chì màu xanh bằng <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số bút ch2 cả hộp. Số hộp bút chì đỏ bằng <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tổng số bút chì màu xanh và  vàng. Hỏi hộp đó có tất cả bao nhiêu bút chì? Biết rằng có 38 bút chì màu vàng.</p>
+<p class="align-justify"><strong>Bài 42 :</strong>Tìm một số. Biết số đó cộng với 50% số đó thì được số mới. lấy số mới cộng với 50% số mới thì được kết quả là 9999.</p>
+<p class="align-justify"><strong>Bài 43: </strong>Để chuẩn bị chọn học sinh dự thi violympic cấp tỉnh dành cho cấp Tiểu học và Trung học cơ sở. Tỉnh A dự kiến chọn 60% là học sinh Tiểu học . Nhưng do không đủ máy tính, tỉnh A đã giảm bớt mỗi cấp đi 50 em, vì vậy số học sinh tỉnh chọn có 62,5% là học sinh tiểu học .Hỏi tỉnh A chọn tất cả bao nhiêu học sinh dự thi violymic cấp tỉnh?</p>
+<p class="align-justify"><strong>Bài 44: </strong>Tại một trường học đầu năm có số học sinh nam bằng số học sinh nữ. Cuối học kì I, trường nhận thêm 38 em nữ và 6 em nam nên số học sinh nữ chiếm 52% tổng số học sinh toàn trường. Hỏi đầu năm trường đó có bao nhiêu học sinh?</p>
+<p class="align-justify"><strong>Bài 45: </strong>Một cửa hàng bán một chiếc điện thoại lãi được 20% giá bán.Hỏi cửa hàng đó Hỏi người đó lãi bao nhiêu phần trăm so với giá vốn?</p>
+<p class="align-justify"><strong>Bài 46: </strong>Tại một trường học đầu năm có số học sinh nam bằng số học sinh nữ. cuối năm học trường nhận thêm 45 em nữ và chuyển di 21 em nam nên số học sinh  nữ chiếm 53% tổng số học sinh toàn trường. Hỏi cuối năm học trường đó có bao nhiêu em học sinh?</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p><strong>Bài 1:</strong> Hai người cùng làm chung một công việc hết 48 ngày sẽ xong. Người A làm trong 63 ngày rồi nghỉ, người B làm tiếp 28 ngày xong việc. Hỏi nếu người A làm nột mình thì sau bao lâu sẽ xong việc   <br />Hướng dẫn </p>
+<p>Lấy 28 ngày trong 63 ngày của người A để cùng làm với 28 ngày người B thì được: <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />công việc. (hay <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> công việc).</p>
+<p>Thời gian còn lại của người A làm: 63 – 28 = 35 (ngày)</p>
+<p>35 ngày người A làm được:  1 – <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (công việc)</p>
+<p>Thời gian người A làm một mình để xong công việc: 35 : 5 x 12 = (84 ngày)<br />Đáp số:  <strong>84 ngày </strong><br /><strong>Bài 2:</strong> Một cửa hàng bán mứt trong dịp tết bán được 4/5 số lượng mứt với số lãi 20% so với giá mua. số còn lại bán lỗ 20% so với giá mua. Hỏi cửa hàng đó lãi bao nhiêu phần trăm.<br />Hướng dẫn </p>
+<p>Bán <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />với tiền lãi 20% thì tỉ lệ % lãi so với giá mua là: </p>
+<p class="align-center">20% x <img src="./media/img-0026.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> =  16% (so giá mua)</p>
+<p>Bán <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />với tiền lỗ 20% thì tỉ lệ % lỗ so với giá mua.</p>
+<p class="align-center">20% x <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />=  4%  (so giá mua)</p>
+<p>Tỉ lệ % lãi trong dịp tết:   16% - 4% = <strong>12%</strong><br /><br /><strong>Bài 3:</strong> Giá xăng tháng 2 tăng 10% so với giá xăng tháng 1. Giá xăng tháng 3 tăng 10% so với giá xăng tháng 2. Hỏi giá xăng tháng 3 tăng bao nhiêu phần trăm so với giá xăng tháng 1?<br />Hướng dẫn </p>
+<p>Tỉ số % giá xăng tháng 2 so với giá xăng tháng 1: </p>
+<p class="align-center">100% x (100% + 10%)  = 110%</p>
+<p>Tỉ số % giá xăng tháng 3 so với giá xăng tháng 2: </p>
+<p class="align-center">110% x (100% + 10%) =121%</p>
+<p>Giá xăng tháng 3 tăng số  so với giá xăng tháng 1: </p>
+<p class="align-center">121% - 100% = <strong>21% </strong></p>
+<p><strong>Bài 4:</strong> Giá xăng tháng 3 tăng 10% so với giá xăng tháng 2. Giá xăng tháng 4 tăng 10% so với giá xăng tháng 3. Hỏi giá xăng tháng 4 tăng bao nhiêu phần trăm so với giá xăng tháng 2?                                                                                 <br />Hướng dẫn </p>
+<p>Xem giá xăng tháng 2 là 100% thì tháng 3 là: 100%+10%= 110%<br />Giá xăng tháng tư so với tháng 2 là:  110% x (100%+10%) = 121%<br />Giá xăng tháng 4 tăng so với tháng 2:     121% - 100% = <strong>21%</strong> </p>
+<p><strong>Bài 5:</strong> Một cuộn day chia thành 4 đoạn. Biết đoạn thứ nhất bằng 1/2 tổng độ dài ba đoạn kia, đoạn thứ hai bằng 1/3 tổng độ dài ba đoạn kia, đoạn thứ ba dài bằng(1/4) tổng độ dài 3 đoạn kia, đoạn thứ tư là 19,5m. Cuộn day trước khi chia là ...<br />Hướng dẫn <br />Ta thấy:<br />Đoạn thứ 1 bằng <img src="./media/img-0029.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tổng độ dài 3 đoạn còn lại - Đoạn 1 bằng <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tổng độ dài 4 đoạn.<br />Đoạn thứ 2 bằng <img src="./media/img-0031.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tổng độ dài 3 đoạn còn lại - Đoạn 2 bằng <img src="./media/img-0032.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tổng độ dài 4 đoạn.<br />Đoạn thứ 3 bằng <img src="./media/img-0033.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tổng độ dài 3 đoạn còn lại - Đoạn 3 bằng <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tổng độ dài 4 đoạn.<br />Mà     <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0036.png" alt="" class="inline-eq" style="width:8.2pt;height:26.2pt;" /> + <img src="./media/img-0037.png" alt="" class="inline-eq" style="width:8.2pt;height:26.2pt;" />=  <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /><br />19,5(m) ứng với:  1 – <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" /></p>
+<p>Cuộn dây đó dài:  19,5 : 13 x 60 =  <strong>90 (m)</strong><br /><strong>Bài 6:</strong> Ngày thứ nhất An làm được <img src="./media/img-0041.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bài tập cô giáo cho về nhà, ngày thứ hai An làm thêm được 52 bài tập nữa, số bài tập còn lại bằng <img src="./media/img-0042.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bài tập An đã làm. Tìm số bài tập cô giáo đã cho An về nhà.<br />Hướng dẫn </p>
+<p>Theo bài ra nếu coi số bài tập còn lại là 1 phần thì số bài tập đã làm là 8 phần bằng nhau như thế. Tổng số bài tập An phải làm là 1 + 8 = 9 phần.&emsp;</p>
+<p>Phân số chỉ số bài tập An đã làm là <img src="./media/img-0043.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tổng số bài)</p>
+<p>Phân số chỉ 52 bài tập là: <img src="./media/img-0044.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> - <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0046.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (tổng số bài)</p>
+<p>Số bài tập cô giáo đã giáo đã cho là: 52 : <img src="./media/img-0047.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 180 (bài) </p>
+<p class="align-justify"><strong>Bài 7: </strong>Tỉ số giữa số học sinh nam và học sinh nữ của lớp 5A là 80%.Tìm số học sinh nam của lớp 5A biết rằng lớp 5A có 36 học sinh?</p>
+<p>Hướng dẫn </p>
+<p>80% = <img src="./media/img-0048.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /></p>
+<p>Tổng số phần bằng nhau: 4 + 5 = 9 (phần)</p>
+<p>Giá trị 1 phần: 36 : 9 = 4 (học sinh)</p>
+<p>Số học sinh nam là: 4 x 4 = 16 (học sinh nam)</p>
+<p class="align-justify">Đáp số:  <strong>16 học sinh nam</strong></p>
+<p class="align-justify"><strong>Bài 8: </strong>Tỷ lệ muối dung dịch nước muối là 3,5%.Hỏi phải đổ thêm bao nhiêu nước lọc vào 200 g nước muối để được dung dịch có tỉ lệ muối là 2%?</p>
+<p>Hướng dẫn </p>
+<p>Lượng muối có trong 200g nước muối là: 200 x 3,5% = 7 (g)</p>
+<p>7g muối chiếm 2% thì lượng nước muối sẽ là: 7 : 2% = 350 (g)</p>
+<p>Lượng nước lọc cần thêm vào là: 350 – 200 = 150 (g)</p>
+<p class="align-justify">Đáp số:  <strong>150g</strong>                                                                                                         </p>
+<p><strong>Bài 9:</strong>  Năng suất lao động tăng 25%. Hỏi khi hoàn thành sản phẩm thì thời gian sẽ giảm bao nhiêu %?..<br />Hướng dẫn </p>
+<p>Giả sử mỗi giờ làm 100 sản phẩm, năng suất tăng 25% thì được</p>
+<p class="align-center">100 x 1,25 = 125 (sản phẩm)</p>
+<p>Thời gian hoàn thành 100 sản phẩm:   100 : 125 = <img src="./media/img-0049.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (giờ) = 80% (giờ)</p>
+<p>Tỉ số phần trăm thời gian được giảm:  100% - 80% = <strong>20%</strong> </p>
+<p><strong>Bài 10:</strong> Một cửa hàng bán bánh kẹo nhập về 360 thùng bánh. Sau khi bán được 300 thùng, cửa hàng đã thu đủ số tiền vốn. Số bánh còn lại cửa hàng đã giảm giá bán 20% so với giá bán của 300 thùng đã bán. Hỏi sau khi bán hết 360 thùng bánh đó cửa hàng được lãi bao nhiêu phần trăm tiền vốn?<br />Hướng dẫn</p>
+<p><u><strong>Cách 1:  </strong></u></p>
+<p>Trong 360 thùng có 300 thùng tiền vốn ; Phần còn lại là 360 - 300 = 60 thùng ( đó chính là tiền lời )</p>
+<p>Tiền lời so với tiền vốn bằng :  60 : 300 = <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tiền vốn</p>
+<p>Tiền lời sau khi giãm còn lại :  100% - 20 % = 80%</p>
+<p>Cuối cùng tiền lời so với tiền vốn bằng :  <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x 80% =  16%<br />Đáp số : <strong>16%</strong></p>
+<p><u><strong>Cách 2</strong></u></p>
+<p>Số thùng bánh còn lại:  360 – 300 = 60 (thùng)<br />Số vốn là:  300 x 100% = 300 (tiền vốn)<br />Giá bán ban đầu là 100% thì giá bán  60 thùng là:  100% - 20% = 80%<br />Tiền bán 60 thùng còn lại: 60 x 80% = 48 (tiền vốn)<br />Tỉ lệ % tiền lãi so với tiền vốn: 48 : 300 x 100/100 = 16%</p>
+<p>Đáp số:  <strong>16%</strong> <br /><strong>Bài 11:</strong> Nhân dịp kỉ niệm 5 năm toàn quốc phát động phong trào &quot; Toàn dân đội mũ bảo hiểm khi ngồi trên mô tô , xe máy &quot; , các cửa hàng bán mũ bảo hiểm hon đa đã giảm giá 20 % , vì vạy mỗi chiếc mũ chỉ bán với giá 120 000 đồng. Hỏi<br />    a, Giá bán ban đầu ( khi chưa giảm giá ) của mỗi chiếc mũ là bao nhieu ?<br />    b.Nếu muốn bán mỗi cái mũ với giá ban đầu thì phải tăng bao nhiêu phần trăm ?<br />Hướng dẫn                                                             </p>
+<p>Giảm đi 20% thì còn 100% - 20% = 80%<br />Giá tiền ban đầu là:  120 000 : 80 x 100 = <strong>150 000 (đồng)</strong><br />Bán với giá ban đầu so với 120 000 thì đạt: 150 000 : 120 000 x 100 = 125%<br />Số phần trăm phải tăng:  125% - 100% = <strong>25%</strong> </p>
+<p><strong>Bài 12:</strong> Một quả dưa hấu cân nặng 2 kg chứa 92% nước. Sau khi phơi nắng thì lượng nước trong quả dưa chỉ còn 90% . Hỏi khi đó quả dưa can nặng bao nhiêu kg?<br />Hướng dẫn                                                                             </p>
+<p>Lượng nước trong quả dưa hấu:  2 x 92% = 1,84 (kg)<br />90% lượng nước còn lại:  1,84 x 90% = 1,656 (kg)<br />Khối lượng quả dưa bị giảm:  1,84 – 1,656 = 0,184 (kg)<br />Sau khi phơi nắng quả dưa hấu cân nặng:   2 – 0,184 = <strong>1,816 (kg)</strong> </p>
+<p><strong>Bài 13:</strong> An đọc một quyển truyện trong 3 ngày. Ngày thứ nhất An đọc được <img src="./media/img-0052.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tổng số trang và 18 trang; ngày thứ hai An đọc được <img src="./media/img-0053.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tổng số trang và 6 trang; ngày thứ ba An đọc được số trang bằng <img src="./media/img-0054.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số trang ngày thứ nhất. Hỏi quyển truyện đó có bao nhiêu trang?<br />Hướng dẫn </p>
+<p>Số trang truyện An đọc ngày thứ ba :  <img src="./media/img-0055.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0056.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0057.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> ( tổng số trang )<br />Ngày thứ ba An còn đọc thêm :   18 x <img src="./media/img-0058.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 12 trang<br />Tổng số trang của quyển truyện  :   <img src="./media/img-0059.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + 18 + <img src="./media/img-0060.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />+ 6 + <img src="./media/img-0061.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + 12 = <img src="./media/img-0062.png" alt="" class="inline-eq" style="width:38.2pt;height:26.2pt;" /><br />Phân số chỉ 36 trang truyện :   1  -  <img src="./media/img-0063.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0064.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  ( tổng số trang )<br />Tổng số trang của quyển truyện là :  36 x 9 = 324</p>
+<p>Đáp số :  <strong>324 trang</strong><br /><strong>Bài 14</strong>: Ngày thường giá mỗi vé xem xiếc là 60000 đồng. Ngày 1-6 do giảm giá vé nên số vé bán được tăng thêm 50% và tổng số tiền bán vé thu được cũng tăng thêm 25%. Hỏi giá bán 1 chiếc vé ngày 1-6 là bao nhiêu?</p>
+<p>Hướng dẫn                                         </p>
+<p>Giả sử ngày thường bán được 1 vé thì ngày 1-6 bán được: </p>
+<p class="align-center">1 + ( 1 x 50% ) = 1,5 vé</p>
+<p>Tổng số tiền bán vé ngày 1- 6 :    60000 + ( 60000 x 25% ) = 75000 đồng</p>
+<p>Giá bán 1 chiếc vé ngày 1-6 là :   75000 : 1,5 = 50000 đồng<br />Đáp số : 50000 đồng<br /><strong>Bài 15:</strong> Một gánh xiếc đến thị trấn miền núi để lưu diễn. Trong ngày diễn đầu tiên số người chưa đến nhiều. Nhằm thu hút khán giá, trong ngày diễn thứ 2 gánh xiếc đã giảm giá vé xuống so với giá bán ngày đầu. Do đó số khán giả tăng 28% và số tiền thu được giảm 8,8%. Hỏi giá vé bán ngày thứ hai đã giảm bao nhiêu % so với giá vé bán ngày đầu?<br />Hướng dẫn </p>
+<p>Coi số khán giả đến xem trong ngày đầu là 100%  thì số khán giả đến xem ngày thứ hai là:<br />           100% + 28% = 128% (số khán giả ngày đầu)<br />Coi số tiền thu được trong ngày đầu là 100% thì số tiền thu được trong ngày thứ hai là:<br />            100% - 8,8% = 91,2% (số tiền thu được ngày đầu)<br />Tỷ số % giá vé bán ngày thứ hai so với giá vé bán ngày đầu là:<br />     91,2/100  :  128/100  = 0,7125 = 71,25 %<br />Vậy giá vé bán ngày thứ hai giảm hơn giá vé bán ngày đầu số % là:<br />            100% - 71,25% = 28,75%</p>
+<p>Đáp số: <strong>28,75% </strong><br /><strong>Bài 16:</strong> Nếu cạnh hình lập phương tăng thêm 20% thì diện tích toàn phần của hình lập phương đó tăng thêm bao nhiêu phần trăm?<br />Hướng dẫn </p>
+<p>Giả sử cạnh hình lập phương cũ là 10 thì diện tích toàn phần hình lập phương cũ là: (10 x 10) x 6 = 600<br />Nếu cạnh tăng thêm 20% tức là cạnh hình lập phương mới là 12.<br />Diện tích toàn phần hình lập phương mới là: (12 x 12) x 6 = 864<br />Phần diện tích tăng thêm là: 864 - 600 = 264<br />Tỉ số phần trăm DT toàn phần hình lập phương mới tăng thêm là:</p>
+<p class="align-center">264 : 600 x 100 = 44%.</p>
+<p>Đáp số 44 %                                                    <br /><strong>Bài 17</strong>: Học kì 1 lớp 5A có 81,25% HS đạt loại giỏi. Cô giáo nhẩm tính nếu có thêm 4 bạn nữa đạt loại giỏi thì tổng số HS giỏi bằng 93,75% số HS của lớp. Tính số HS giỏi của lớp.<br />Hướng dẫn <br />Tỉ số phần trăm số học sinh của 4 bạn là: 93,75 - 81,25 = 12,5 %<br />Số HS giỏi của lớp đó là: 93,75 : 12,5 x 4 = 30 (HS)<br />Đáp số : 30 HS</p>
+<p><strong>Bài 18: </strong>Một lớp học có số học sinh nữ bằng 5/3 số học sinh nam.Nếu bảy học sinh nam chưa vào lớp thì số học sinh nữ gấp bốn lần số học sinh nam. Hỏi lớp học có tất cả bao nhiêu học sinh ?</p>
+<p>Hướng dẫn </p>
+<p>Nếu 7 học sinh nam chưa vào lớp thì số học sinh nam bằng <img src="./media/img-0065.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />=  <img src="./media/img-0066.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> nữ.</p>
+<p>Số học sinh nam bằng    <img src="./media/img-0067.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0068.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (nữ)</p>
+<p>Phân số chỉ 7 học sinh nam:  <img src="./media/img-0069.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />– <img src="./media/img-0070.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />= <img src="./media/img-0071.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (nữ)</p>
+<p>Số học sinh nữ:   7 : 7 x 20 = 20 (nữ)</p>
+<p>Số học sinh nam:   20 : 5 x 3 = 12 (nam)</p>
+<p class="ascii-diagram">Số học sinh lớp học:  20 + 12 = 32 (học sinh)</p>
+<p class="ascii-diagram">Đáp số:   <strong>32 học sinh</strong>.<br /><strong>Bài 19:</strong> Một HS đọc một quyển sách trong 3 ngày.<br />Ngày thứ nhất đọc được <img src="./media/img-0072.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />quyển và 16 trang.<br />Ngày thứ hai đọc được <img src="./media/img-0073.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số trang còn lại và 20 trang.<br />Ngày thứ ba đọc <img src="./media/img-0074.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số trang còn lại và 30 trang cuối cùng.<br />Quyển sách đó có tấc cả bao nhiêu trang?<br />Hướng dẫn <br />Phân số chỉ 30 trang cuối: 1 – <img src="./media/img-0075.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0076.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (số trang sau ngày 2)<br />Số trang sau ngày thứ 2: 30 x 4 = 120 (trang)<br />Số trang trước khi đọc 20 trang ngày thứ 2: 120 + 20 = 140 (trang)<br />Phân số chỉ 140 trang còn lại sau ngày thứ nhất: 1 – <img src="./media/img-0077.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0078.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (ngày thứ nhất)<br />Số trang sau ngày thứ nhất: 140 : 7 x 10 = 200 (trang)<br />Số trang trước khi đọc 16 trang ngày thứ 1: 200 + 16 = 216 (trang)<br />Phân số chỉ 216 trang còn lại sau khi đọc <img src="./media/img-0079.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> quyển sách: 1 – <img src="./media/img-0080.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0081.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (quyển sách)<br />Số trang của quyển sách:216 :4 x 5 = 270 (trang)<br />ĐS:  <strong>270 trang </strong><br /><strong>Bài 20:</strong>  Hồng kể với Hà:&quot;Năm học trước lớp tớ có 4 bạn nam bằng 25% số bạn nữ. sang năm học này có một bạn nam chuyển sang trường khác nhưng lại có một bạn nữ chuyển về nên số bạn nam chỉ bằng 20% số bạn nữ&quot;. Hà mĩm cười: Nghe cậu nói tớ biết ngay được số bạn nam và số bạn nữ hiện nay của lớp cậu.&quot;<br />Em thử tính được như Hà không thì tính số bạn nam và bạn nữ hiện nay của lớp Hồng?<br />Hướng dẫn <br />25% = <img src="./media/img-0082.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br />20% = <img src="./media/img-0083.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br />Sơ đồ của năm trước:                           Năm nay<br />Nam:    |-----|                                         |-----|   <br />Nữ;      |-----|-----|-----|-----|                   |-----|-----|-----|-----|-----|               <br />          4 + 1 =5 (phần)                               5 + 1 = 6 (phần)<br />Tổng số học sinh không đổi vừa chia hết cho 5, vừa chia hết cho 6<br />Số học sinh là 30 bạn.<br />Số nam hiện nay:   30 : 6 = 5 (nam)<br />Số nữ hiện nay:      30 – 5 = 25 (nữ) </p>
+<p class="ascii-diagram">Đáp số:  <strong>5 nam;   25 nữ</strong></p>
+<p><strong>Bài 21:</strong> Một nhà máy có 2 tổ công nhân. Lúc đầu số công nhân của 2 tổ bằng nhau, những sau đó tổ I nhận thêm 15 công nhân và tổ II nhận thêm 5 công nhân nên số công nhân tổ I bằng 51% tổng số công nhân của nhà máy. Hỏi lúc đầu nhà máy có bao nhiêu công nhân? <br />Hướng dẫn </p>
+<p>Sau khi nhận thêm thì số công nhân tổ I hơn số công nhân tổ II:</p>
+<p>15 - 5 = 10 (công nhân)</p>
+<p>Lúc này tỉ số % của tổ II so với tổng số công nhân là:</p>
+<p class="align-center">100% - 51% = 49%</p>
+<p>Tỉ số % ứng với 10 công nhân là:   51% - 49% = 2% (tổng số CN)<br />Tổng số công nhân lúc này là:   10 : 2 x 100 = 500 (công nhân)<br />Số công nhân của nhà máy lúc đầu là:   500 - (15+5) = 480 (công nhân)</p>
+<p>Đáp số:   <strong>480 công nhân.</strong> </p>
+<p><strong>Bài 22:</strong> Sản lượng lúa ở khu vực A hơn sản lượng lúa ở khu vực B là 38% mặc dù diện tích ở khu vực A chỉ hơn khu vực B là 1,5 %. Hỏi năng suất thu hoạch của khu vực A nhiều hơn khu vực B  là bao nhiêu phần trăm?<br />Hướng dẫn </p>
+<p>Xem sản lượng lúa khu vực B là 100% thì sản lượng lúa khu vực B là:</p>
+<p>100% + 38% = 138%<br />Xem diện tích khu vực B là 100% thì diện tích khu vực B là:</p>
+<p>100% + 1,5% = 101,5%<br />Năng suất lúa khu vực A là: 138% : 101,5% = 135,96%<br />Năng suất lúa khu vực A nhiều hơn khu vực B là: </p>
+<p>135,96% - 100% = 35,96%</p>
+<p>Đáp số:  <strong>35,96%</strong> </p>
+<p><strong>Bài 23:</strong> Một can chứa đầy dầu cân nặng 30kg , trong đó dầu chiếm 90 % khối lượng can dầu đó . Sau khi người ta lấy ra một số lít dầu ở can thì lượng dầu còn lại ở trong can chiếm 85 % khối lượng can dầu lúc đó. Hỏi người ta lấy ra bao nhiêu lít dầu , biết mỗi lít dầu cân nặng 0,8 kg ?<br />Hướng dẫn</p>
+<p>Khối lượng dầu trong can lúc đầy dầu:  30 x 90% = 27 (kg)<br />Khối lượng vỏ can:    30 – 27 = 3 (kg)<br />Sau khi lấy dầu thì 3 kg ứng với:   100% - 85% = 15% (can dầu lúc đó)<br />Khối lượng dầu còn lại:  3 : 15 x 85 = 17 (kg)<br />Số lít dầu người ta đã lấy ra:   (27 – 17) : 0,8 =  12,5 (lít)</p>
+<p>Đáp số:   <strong>12,5 lít dầu.</strong> <br /><strong>Bài 24:</strong> Cho 200 gam dung dịch chứa 50 gam muối. Tính số gam nước cần pha thêm để được một dung dịch chứa 10% muối.<br />Hướng dẫn </p>
+<p>50 gam muối ứng với 10% dung dịch thì lượng dung dịch sẽ là:</p>
+<p class="align-center">50 : 10 x 100 = 500 (gam)<br />Lượng nước cần pha thêm: 500 – 200 = 300 (gam)</p>
+<p>Đáp số: <strong>300 gam nước</strong><br /><strong>Bài 25:</strong> Để tăng diện tích của một hình chữ lên 2 lần mà chiều dài chỉ tăng 25% thì chiều rộng của hình phải tăng thêm bao nhiêu phần trăm ?<br />Hướng dẫn </p>
+<p>Xem diện tích hình chữ nhật là 100% thì 2 lần diện tích hình chữ nhật là</p>
+<p>100%x2=200%.<br />Chiều dài hình chữ nhật khi đã  tăng; 100%+25%=125%<br />Chiều rộng hình chữ nhật cần tăng lên là:  200% : 125% = 160%.<br />Phần tăng thêm ở chiều rộng:  160% - 100% = <strong>60%</strong></p>
+<p><strong>Bài 26:</strong> Học kỳ 1 lớp số học sinh giỏi của lớp 5A bằng 2/7 số học sinh còn lại sang học kỳ 2 số học sinh giỏi tăng thêm 8 bạn ,nên số học sinh giỏi bằng 2/3 số học sinh còn lại .Hỏi lớp 5A có bao nhiêu học sinh ?<br />Hướng dẫn <br /><em><strong>Tóm tắt:</strong></em><br />HK1:  HSG 2 phần _ còn lại 7 phần : Cả lớp 2+7=9 (phần)<br />HK2:  HSG 2 phần _ còn lại 3 phần : Cả lớp 2+3=5 (phần)<br />Hướng dẫn </p>
+<p>Qua tóm tắt, mỗi phần HSG ở HK2 hơn mỗi phần HSG ở HK1 là :</p>
+<p>8 : 2 = 4 (em)<br />Tổng số phần bằng nhau ở HK1:    2 + 7 = 9 (phần)<br />Tổng số phần bằng nhau ở HK2:    2 + 3 = 5 (phần)<br />Hiệu số phần bằng nhau là:   9 – 5 = 4 (phần)<br />4 phần này ứng với số học sinh là: 4 x 5 = 20 (học sinh)<br />Số học sinh của lớp là: 20 : 4 x 9 = 45 (học sinh)</p>
+<p>Đáp số:  <strong>45 học sinh.</strong><br /><strong>Bài 27:</strong> Một cửa hàng có một tấm vải, ngày thứ nhất bán 4/7 tấm vải với giá 18000 đồng  một mét thì lãi 72000 đồng, ngày thứ hai bán phần còn lại của tấm vải với giá 16000 đồng một mét và lãi 18000 đồng. Hỏi tẫm vải dài bao nhiêu mét.<br />Hướng dẫn </p>
+<p>Nếu bán cả tấm vải 18000 đồng một mét thì sẽ lãi: 72000 : 4 x 7 = 126000 (đồng)<br />Phân số chỉ số vải còn lại: 1 – <img src="./media/img-0084.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0085.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tấm vải)<br />Nếu bán cả tấm vải giá 16000 đồng một mét thì lãi: 18000 : 3 x 7 = 42 000 (đồng)<br />18000 đồng hơn 16000 đồng: 18000 – 16000 = 2000 (đồng)<br />Tấm vải dài: (126000 – 42000) : 2000 = 42 (mét)<br />Đáp số:  <strong>42 mét</strong> </p>
+<p><strong>Bài 28</strong>: Một người buôn (mua) bút máy  1 chiếc với giá 7.000đ. Người ấy bán lại <img src="./media/img-0086.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bút đó với giá 10.000đ  một chiếc và chỗ còn lại thì bán 9.000đ một chiếc. Bán xong người ấy được lãi tất cả 560.000đ. Hỏi số bút máy người ấy đã buôn( mua) ?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Phân số chỉ số bút còn lại: 1 – <img src="./media/img-0087.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0088.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (số bút)</p>
+<p class="align-justify">Bán 10 000 đồng/chiếc, mỗi chiếc lãi được: 10 000 – 7 000 = 3 000 (đồng)</p>
+<p class="align-justify">Bán 9 000 đồng/chiếc, mỗi chiếc lãi được: 9 000 – 7 000 = 2 000 (đồng)</p>
+<p class="align-justify">Tỉ số tiền lãi:  <img src="./media/img-0089.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0090.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tỉ số bút bán giá 10000 đồng và giá 9000 đồng là: <img src="./media/img-0091.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tỉ số tiền lãi với giá 10000 đồng và giá 9000 đồng: <img src="./media/img-0092.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> = <img src="./media/img-0093.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tiền lãi với giá 9000 đồng là: 560 000 : (6+1) = 80 000 (đồng)</p>
+<p class="align-justify">Số bút bán với giá 9 000 đồng: 80 000 : 2 000 = 40 (bút)</p>
+<p class="align-justify">Số bút máy người ấy đã mua: 40 x 5 = 200 (bút)</p>
+<p class="align-justify">Đáp số:  <strong>200 bút.</strong></p>
+<p class="align-justify"><strong>Bài 29:</strong> Một người buôn buôn một số chén giá 5.000đ một chiếc. Đem về người đó đánh vớ mất 12 chiếc. người ấy bán chỗ chén còn lại như sau: <img src="./media/img-0094.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số chén bán 6.000đ một chiếc, <img src="./media/img-0095.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số chén bán 7.000đ một chiếc, còn lại bao nhiêu bán 8.000đ một chiếc. Hỏi số chén buôn về,biết người đó được lãi 94.000 đ</p>
+<p>Hướng dẫn </p>
+<p class="align-justify">Số chén bán 8000 đồng :  1 – ¼ - 2/3 = 1/12 (còn lại)</p>
+<p class="align-justify">Giá tiền 12 cái chén:   5000 x 12 = 60000 (đồng)</p>
+<p class="align-justify">Tổng tiền lãi trên số chén còn lại:  94000 + 60000 = 154000 (đồng)</p>
+<p class="align-justify">Tỉ số tiền lãi mỗi cái chén lần lượt theo giá 6000; 7000; 8000 là:</p>
+<p class="align-justify">1000 : 2000 : 3000 hay  1 : 2 : 3</p>
+<p class="align-justify">Mà:  <img src="./media/img-0096.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0097.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />; <img src="./media/img-0098.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0099.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />; <img src="./media/img-0100.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Tỉ số tiền lãi theo mỗi loại giá là:</p>
+<p class="align-justify">3 x 1  :  2 x 8  :  3 x 1  hay  3  :  16  :  3</p>
+<p class="align-justify">Hay số tiền lãi theo giá 6000 đồng có 3 phần ;7000 đồng có 16 phần; 8000 đồng có 3 phần:</p>
+<p class="align-justify">Tổng số phần bằng nhau: 3 + 16 + 3 = 22 (phần)</p>
+<p class="align-justify">Số tiền lãi với giá 8000 đồng/chén: 154000 : 22 x 3 = 21000 (đồng)</p>
+<p class="align-justify">Số chén ứng với <img src="./media/img-0101.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />số chén còn lại: 21000 : 3000 = 7 (chén)</p>
+<p class="align-justify">Số chén còn lại:    7 x 12 = 84 (chén)</p>
+<p class="align-justify">Số chén người đó buôn là:  84 + 12 = 96 (chén)</p>
+<p class="align-justify">Đáp số :  <strong>96 chén</strong></p>
+<p class="align-justify"><strong>Bài 30:</strong> Biết: <img src="./media/img-0102.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />số tiền của An và <img src="./media/img-0103.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của Bình là 14.000đ</p>
+<p>        &emsp;&emsp;<img src="./media/img-0104.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của An và <img src="./media/img-0105.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số tiền của Bình là 21.500đ</p>
+<p>               Tính số tiền mỗi người ?</p>
+<p>Hướng dẫn </p>
+<p class="align-justify"><img src="./media/img-0106.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số tiền của An và <img src="./media/img-0107.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của Bình là 14.000đ </p>
+<p class="align-justify">Hay <img src="./media/img-0108.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số tiền của An và <img src="./media/img-0109.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số tiền của Bình là 7.000đ   (1)<em>       (chia cho 2)</em>.  </p>
+<p class="align-justify">       <img src="./media/img-0110.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số tiền của An và <img src="./media/img-0111.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số tiền của Bình là 21.500đ (2)</p>
+<p class="align-justify">Nhân (1) với 9 và nhân (2) với 4 ta được:</p>
+<p class="align-justify"><img src="./media/img-0112.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tiền An  +  <img src="./media/img-0113.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> tiền Bình  = 63000       (3)</p>
+<p class="align-justify"><img src="./media/img-0114.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> tiền An  +  <img src="./media/img-0115.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> tiền Bình  = 86000     (4)</p>
+<p class="align-justify">Lấy (4) trừ đi (3): <img src="./media/img-0116.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> – <img src="./media/img-0117.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tiền An) = 23000</p>
+<p class="align-justify"><img src="./media/img-0118.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> – <img src="./media/img-0119.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  (TIỀN AN) = 23000</p>
+<p class="align-justify"><img src="./media/img-0120.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />tiền An = 23000 đồng</p>
+<p class="align-justify">Tiền An là: 23000 : <img src="./media/img-0121.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />= 15000 (đồng)</p>
+<p class="align-justify"><img src="./media/img-0122.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của An là: 15000 x <img src="./media/img-0123.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 6000 (đồng)</p>
+<p class="align-justify"><img src="./media/img-0124.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của Bình: 14000 – 6000 = 8000 (đồng)</p>
+<p class="align-justify">Số tiền của Bình là: 8000 : <img src="./media/img-0125.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 14000 (đồng)</p>
+<p class="align-justify">Đáp số :  <strong>An  15000 đồng ;  Bình  14000 đồng</strong>.</p>
+<p class="align-justify"><br /><strong>Bài 31:</strong> Ba bạn Mai, Hồng, Đào làm được tất cả 680 bông hoa. Thời gian Hồng dùng để làm hoa gấp ba lần thời gian Mai làm và tổng số thời gian của cả ba bạn làm hoa hết tất cả là 45 phút. Hỏi mỗi bạn làm được bao nhiêu bông hoa, biết rằng một phút Mai làm được 17 bông, Hồng làm được 15 bông và Đào làm được 12 bông.<br />&emsp;Hướng dẫn </p>
+<p class="align-justify"><em><strong>Tóm tắt:</strong></em></p>
+<p class="align-justify"><em>Thời gian Hồng gấp 3 lần của Mai + Đào = 45 phút</em></p>
+<p class="align-justify"><em>Mỗi phút: Mai 17 hoa ; Hồng 15 hoa ; Đào 12 hoa.</em></p>
+<p class="align-justify">Thời gian của Hồng có 3 phần thì thời gian của Mai có 1 phần.</p>
+<p class="align-justify">Tỉ số hoa của Hồng và hoa của Mai là: <img src="./media/img-0126.png" alt="" class="inline-eq" style="width:24.8pt;height:26.2pt;" /> = <img src="./media/img-0127.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Tổng số phần bằng nhau :   45 + 17 = 62 (phần)</p>
+<p class="align-justify">Giá trị mỗi phần có thể là :  680 : 62 = 10 (hoa) dư 60 hoa</p>
+<p class="align-justify">Dư 60 hoa có thể là số hoa của Đào.</p>
+<p class="align-justify">Số hoa của Hồng là :  10 x 45 = 450 (hoa)</p>
+<p class="align-justify">Số hao của Mai là :   10 x 17 = 170 (hoa)</p>
+<p class="align-justify">Số hoa của Đào là :   680 – (450 + 170) = 60 (hoa).</p>
+<p class="align-justify">Đáp số: <strong> Hồng  450 hoa,  Mai  170 hoa,  Đào  60 hoa</strong></p>
+<p><br /><strong>Thử lại :</strong><br />Thời gian Đào làm :   60 : 12 = 5 (phút)<br />Thời gian còn lại :   45 – 5 = 40 (phút)<br />Thời gian của Hồng:  40 : 4 x 3 = 30 (phút)<br />Thời gian của Mai:  30 : 3 = 10 (phút)<br />Số hoa của Hồng :  15 x 30 = 450 (hoa)<br />Số hoa của Mai:     17 x 10 = 170 (hoa)<br /><br /><strong>Bài 32:</strong> An và Hùng có 82 000 đồng. khi An tiêu hết <img src="./media/img-0128.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số tiền của mình và Hùng tiêu hết <img src="./media/img-0129.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số tiền của mình thì Hùng còn nhiều hơn An 6 000 đồng. Tính số tiền lúc đầu của mỗi bạn?<br />Hướng dẫn </p>
+<p>Phân số chỉ số tiền còn lại của An là: 1 – <img src="./media/img-0130.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0131.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tiền của An)<br />Của Hùng là: 1 – <img src="./media/img-0132.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0133.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tiền Hùng)<br />Xem tiền của An có 7 phần thì tiền của Hùng có 5 phần.<br />Mỗi phần bằng nhau thì tiền của Hùng nhiều hơn tiền của An là :</p>
+<p>6 000 : 3 = 2 000 (đồng)<br />Để các phần bằng nhau tiền của An bằng các phần bằng nhau tiền của Hùng thì số tiền của Hùng phải bớt đi : 2 000 x 5 = 10 000 (đồng)<br />Lúc này tổng sẽ còn : 82 000 – 10 000 = 72 000 (đồng)<br />Tổng số phần bằng nhau : 7 + 5 = 12 (phần)<br />Giá trị 1 phần là : 72 000 : 12 = 6 000 (đồng)<br />Số tiền của An là : 6 000 x 7 = 42 000 (đồng)<br />Số tiền của Hùng là : 82 000 – 42 000 = 40 000 (đồng)</p>
+<p>Đáp số :   <strong>42 000 đồng và 40 000 đồng</strong>.<br /><br /><strong>Bài 33:</strong> Một người mua buôn một số bút máy với giá 6000 đồng/cái. Người đó bán lại <img src="./media/img-0134.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số bút với giá 9000đồng /1 cái; 1/3 số bút với giá 8000 đồng / cái, chỗ còn lại bán với giá 7000 đồng/ cái. Bán xong người ấy được lãi tất cả 98 000 đồng. Hỏi người ấy đã buôn bán bán bao nhiêu cái bút?</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0135.png" alt="" class="block-fig" /></p>
+<p>Ta thấy:  <img src="./media/img-0136.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0137.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />; <img src="./media/img-0138.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0139.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Tỉ số theo tiền lãi loại 9000 – 6000 = 3000 (đồng);  8000 – 6000 = 2000 (đồng) và 7000 – 6000 = 1000 (đồng) trên mỗi cây bút là:  3x3 :  2x2  :  1x1   hay   9 :  4 :  1</p>
+<p>Tổng số phần bằng nha:   9 + 4 + 1 = 14 (phần)</p>
+<p>Giá trị 1 phần: 98000 : 14 = 7000 (đồng)</p>
+<p>Số tiền lãi mỗi loại là:</p>
+<p>*.Loại 7000 đồng: 7000 x 1 = 7000 (đồng)</p>
+<p>Số bút bán 7000 đồng là: 7000 : 1000 = 7 (bút)</p>
+<p>*.Loại 8000 đồng: 7000 x 4 = 28000 (đồng)</p>
+<p>Số bút bán giá 8000 là: 28000 : 2000 = 14 (bút)</p>
+<p>*.Loại 9000 đồng: 7000 x 9 = 63000 (đồng)</p>
+<p>Số bút bán giá 9000 đồng: 63000 : 3 = 21 (bút)</p>
+<p>Tổng số bút là: 7 + 14 + 21 = 42 (cây bút)</p>
+<p>Đáp số :  <strong>42 cây bút.</strong><br /><strong>Bài 34:</strong> Một bài thi gồm 20 câu hỏi, mỗi câu trả lời đúng được 5 điểm, mỗi câu trả lời sau bị trừ đi 2 điểm. Câu nào bỏ qua không trả lời thì nhận 0 điểm. bạn Nga được 57 điểm sau phần thi của mình. Hỏi Nga đã bỏ qua mấy câu trong bài thi đó?</p>
+<p>Hướng dẫn </p>
+<p>Giữa đúng và sai thì số điểm lệch nhau cho mỗi bài thi là: 5 + 2 = 7 (điểm)</p>
+<p>Giả sử Nga trả lời đúng cả 20 câu hỏi thì tổng số điểm là: 5 x 20 = 100 (điểm)</p>
+<p>Số điểm thừa ra: 100 – 57 = 43 (điểm)</p>
+<p>Số câu 2 điểm sẽ là: 43 : 7 = 6 (câu) dư 1</p>
+<p>Do dư 1 điểm (số lẻ) nên số câu trả lời đúng sẽ giảm đi 1 số lẻ nhưng không quá </p>
+<p class="align-center">2 x 6 = 12 (điểm).</p>
+<p>Số câu trả lời đúng sẽ giảm đi 1 câu (5 điểm) là câu không trả lời.</p>
+<p>Số câu giảm đi ở câu trả lời sai là: (5-1) : 2 = 2 (câu)</p>
+<p>Số câu không trả lời là: 1 + 2 = <strong>3 (câu)</strong><br /><u><em>Thử lại</em></u><em>:</em></p>
+<p><em>Số câu trả lời sai là:   6 – 2 = 4 (câu)</em></p>
+<p><em>Số câu trả lời đúng là:  20 – (3 + 4) = 13 (câu)</em></p>
+<p><em>Tổng số điểm là:   5 x 13 – 4 x 2 = </em><em><strong>57 (điểm)</strong></em></p>
+<p><strong>Bài 35:</strong>  Tuổi và thơ góp bánh ăn chung, Tuổi góp 3 chiếc, Thơ góp 5 chiếc. Vừa lúc đó, Toán đi tới. Tuổi và Thơ mời Toán ăn cùng. Ăn xong Toán trả lại cho 2 bạn 8000 đồng. Hỏi Tuổi và Thơ mỗi người nhận được bao nhiêu tiền?<br />Hướng dẫn </p>
+<p>Tổng số bánh của 2 bạn: 3 + 5 = 8 (chiếc)<br />Số bánh mỗi người ăn: 8 : 3 = <img src="./media/img-0140.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (chiếc)<br />Số bánh của Tuổi đã ăn rồi còn lại cho Toán ăn chung. 3 – <img src="./media/img-0141.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0142.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (chiếc)<br />Số bánh của Thơ đã ăn rồi còn lại cho Toán ăn chung. 5 – <img src="./media/img-0143.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0144.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (chiếc)<br />Tổng số phần bằng nhau mà Toán đã ăn: 1 + 7 = 8 (phần)<br />Số tiền mà Tuổi nhận được: 8000 : 8 = 1000 (đồng)<br />Số tiền mà Thơ nhận được: 1000 x 7 = 7000 (đồng)</p>
+<p>Đáp số:  <strong>Tuổi 1000 đồng; Thơ 7000 đồng</strong><br /><strong>Bài 36:</strong> Một cửa hàng rau quả có 185,5kg chanh và cam. Sau khi bán, người bán hàng thấy rằng: lượng chanh đã bán bằng 1/4 lượng cam đã bán và lượng chanh còn lại nhiều hơn lượng cam còn lại 17,5kg. Hỏi cửa hàng đó đã bán được bao nhiêu ki - lô - gam mỗi loại, biết rằng ban đầu số chanh bằng 2/3 số cam?<br /> Hướng dẫn </p>
+<p>Tổng số phần bằng nhau:2 + 3 = 5 (phần)<br />Giá trị 1 phần:185,5 : 5 = 37,1 (kg)<br />Số chanh có ban đầu là:37,1 x 2 = 74,2 (kg)<br />Số cam có ban đầu là :185,5 – 74,2 = 111,3 (kg)<br />Số cam đã bán nhiều hơn chanh đã bán là :111,3 – 74,2 + 17,5 = 54,6 (kg)<br />Hiệu số phần bằng nhau :4 – 1 = 3 (phần)<br />Số chanh đã bán  là :54,6 : 3 = 18,2 (kg)<br />Số cam đã bán là :18,2 x 4 = 72,8 (kg)</p>
+<p>Đáp số :  <strong>Chanh 18,2kg ; Cam 72,8kg</strong> </p>
+<p><strong>Bài 37:</strong> Một ngưòi đem một số cam đi bán. Buổi sáng bán 60% số cam mang đi. Buổi chiều bán 39 quả nữa. Lúc về thì thấy số cam còn lại bằng 1/8 số cam bán được . Hỏi người ấy đã mang đi bao nhiêu quả cam?...</p>
+<p>Hướng dẫn </p>
+<p>Ta thấy  60% = <img src="./media/img-0145.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Phân số chỉ số cam còn lạ:1 – <img src="./media/img-0146.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0147.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (số cam)</p>
+<p>Số cam có 9 phần bán đi 8 phần còn lại <img src="./media/img-0148.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số cam.</p>
+<p>Phân số chỉ 39 quả cam: <img src="./media/img-0149.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />– <img src="./media/img-0150.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0151.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (số cam)</p>
+<p>Số cam mang đi là: 39 : <img src="./media/img-0152.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 135 (quả)</p>
+<p>Đáp số : <strong>135 quả</strong></p>
+<p><strong>Bài 38: </strong> Một tấm vải sau khi giặt bị co đi 2% chiều dài ban đầu. Vì vậy sau khi giặt tấm vải còn dài 24,5m. Hỏi tấm vải bị co đi bao nhiêu mét?</p>
+<p>Hướng dẫn </p>
+<p>Tỉ số phần trăm phần vải còn lại: 100% - 2% = 98%</p>
+<p>Mố vét vải bị co đi là: 24,5 : 98 x 2 = 0,5 (m)</p>
+<p>Đáp số:  <strong>0,5 m</strong></p>
+<p><strong>Bài 39:</strong> Một cửa hàng bán một sản phẩm với giá 60 000 đồng. Biết cửa hàng đó bán được lãi 20% tiền vốn mỗi sản phẩm đó. Hỏi cửa hàng đó bán được lãi một sản phẩm bao nhiêu tiền?</p>
+<p>Hướng dẫn </p>
+<p>Tỉ số % giá bán so với giá mua là:100% + 20% = 120%</p>
+<p>Tiền vốn sản phẩm là:60 000 : 120 x 100 = 50 000 (đồng)</p>
+<p>Tiền lãi một sản phẩm là :60 000 – 50 000 =10 000 (đồng)</p>
+<p>Đáp số:  10 000 đồng</p>
+<p class="align-justify"><strong>Bài 40: </strong>Người ta ngâm 10kg hạt giống có tỉ lệ nước là 4% vào một thùng nước. Để tỉ lệ hạt nảy mầm cao thì lượng nước sau khi ngâm phải chiếm 10%. Tính lượng hạt giống thu được sau khi ngâm.</p>
+<p>Hướng dẫn </p>
+<p>Lượng nước có trong 10kg hạt giống là: 10 x 4% = 0,4 (kg)</p>
+<p>Lượng sơ của hạt (phần không có nước). 10 – 0,4 = 9,6 (kg)</p>
+<p>9,6kg chiếm tỉ lệ trong hạt sau khi ngâm: 100% - 10% = 90%</p>
+<p>Lượng hạt giống thu được sau khi ngâm là: 9,6 : 90 x 100 = 10,6666 (kg)</p>
+<p>Đáp số:  <strong>10,6666kg</strong></p>
+<p class="align-justify"><strong>Bài 41:</strong>  Một hộp bút chì đựng 3 loại bút chì màu: xanh, đỏ, vàng. Số bút chì màu xanh bằng <img src="./media/img-0153.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số bút ch2 cả hộp. Số hộp bút chì đỏ bằng <img src="./media/img-0154.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />tổng số bút chì màu xanh và  vàng. Hỏi hộp đó có tất cả bao nhiêu bút chì? Biết rằng có 38 bút chì màu vàng.</p>
+<p>Hướng dẫn </p>
+<p>Gọi x là số bút chì màu xanh, d là số bút chì màu đỏ.</p>
+<p>Ta được:</p>
+<p>x = <img src="./media/img-0155.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> (x + d + 38) =      <img src="./media/img-0156.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />x + <img src="./media/img-0157.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />d + <img src="./media/img-0158.png" alt="" class="inline-eq" style="width:17.2pt;height:37.5pt;" /></p>
+<p>d = <img src="./media/img-0159.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> (x + 38) =            <img src="./media/img-0160.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />x +            <img src="./media/img-0161.png" alt="" class="inline-eq" style="width:17.2pt;height:37.5pt;" /></p>
+<p>Lấy (x) – (d) = <img src="./media/img-0162.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />d.  <em>Xanh nhiều hơn đỏ là </em><img src="./media/img-0163.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /><em> đỏ</em>.</p>
+<p>Nếu đỏ có 7 phần thì xanh có 7 + 3 = 10 (phần)</p>
+<p>Xanh có 10 phần thì cả hộp có: 10 : 3 x 7 = <img src="./media/img-0164.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> (phần)</p>
+<p>Tổng số phần của xanh và đỏ: 10 + 7 = 17 (phần)</p>
+<p>Số phần bằng nhau của vàng: <img src="./media/img-0165.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> – 17 =   <img src="./media/img-0166.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> – <img src="./media/img-0167.png" alt="" class="inline-eq" style="width:11.2pt;height:38.2pt;" />  = <img src="./media/img-0168.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> (phần)</p>
+<p><img src="./media/img-0169.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> ứng với 38 vàng. Cả hộp là: 38 : <img src="./media/img-0170.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> x <img src="./media/img-0171.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> = 140 (bút chì)</p>
+<p>Đáp số:  <strong>140 bút chì</strong></p>
+<p class="align-justify"><strong>Bài 42 :</strong>Tìm một số. Biết số đó cộng với 50% số đó thì được số mới. lấy số mới cộng với 50% số mới thì được kết quả là 9999.</p>
+<p>Hướng dẫn </p>
+<p>Lấy số đó cộng 50% số đó thì được: 100% + 50% = 150%</p>
+<p>Lấy số mới cộng với 50% số mới thì được: 150% + 150%x50% = 225%</p>
+<p>Số cần tìm là: 9999 : 225% = 4444</p>
+<p>Đáp số :  4444</p>
+<p class="align-justify"><strong>Bài 43: </strong>Để chuẩn bị chọn học sinh dự thi violympic cấp tỉnh dành cho cấp Tiểu học và Trung học cơ sở. Tỉnh A dự kiến chọn 60% là học sinh Tiểu học . Nhưng do không đủ máy tính, tỉnh A đã giảm bớt mỗi cấp đi 50 em, vì vậy số học sinh tỉnh chọn có 62,5% là học sinh tiểu học .Hỏi tỉnh A chọn tất cả bao nhiêu học sinh dự thi violymic cấp tỉnh?</p>
+<p>Hướng dẫn </p>
+<p>Gọi N là tổng số học sinh của tỉnh lúc đầu, a là số học sinh tiểu học, b là số học sinh trung học.</p>
+<p>a = N x 60%</p>
+<p>a – 50 = (N – 50x2) x 62,5% = N x 62,5% - 62,5 </p>
+<p>a = N x 62,5% - 12,5</p>
+<p>2,5% ứng với 12,5 học sinh.</p>
+<p>Tổng số học sinh dự định ban đầu: 12,5 : 2,5 x 100 = 500 (học sinh)</p>
+<p>Số học sinh dự thi là: 500 – 50x2 = 400 (học sinh)</p>
+<p>Đáp số:   400 học sinh.</p>
+<p class="align-justify"><strong>Bài 44: </strong>Tại một trường học đầu năm có số học sinh nam bằng số học sinh nữ. Cuối học kì I, trường nhận thêm 38 em nữ và 6 em nam nên số học sinh nữ chiếm 52% tổng số học sinh toàn trường. Hỏi đầu năm trường đó có bao nhiêu học sinh?</p>
+<p>Hướng dẫn </p>
+<p>Lúc này số nữ nhiều hơn:   38 – 6 = 32 (em)</p>
+<p>Tỉ số % của nam lúc này:  100% - 52% = 48%</p>
+<p>32 học sinh ứng với;   52% - 48% = 4%</p>
+<p>Số học sinh của trường lúc này:   32 : 4% = 800 (học sinh)</p>
+<p>Số học sinh lúc đầu năm:   800 – (38 + 6) = 756 (học sinh)</p>
+<p>Đáp số:  756 học sinh</p>
+<p class="align-justify"><strong>Bài 45: </strong>Một cửa hàng bán một chiếc điện thoại lãi được 20% giá bán.Hỏi cửa hàng đó Hỏi người đó lãi bao nhiêu phần trăm so với giá vốn?</p>
+<p>Hướng dẫn </p>
+<p>Giả sử giá bán chiếc điện thoại là 100 đồng thì tiền lãi là: </p>
+<p class="align-center">100 x 20% = 20 (đồng)</p>
+<p>Tiền vốn là: 100 – 20 = 80 (đồng)</p>
+<p>Tỉ số % tiền lãi so với giá vốn là : 20 : 80 = 25%</p>
+<p>Đáp số :  <strong>25%</strong></p>
+<p class="align-justify"><strong>Bài 46: </strong>Tại một trường học đầu năm có số học sinh nam bằng số học sinh nữ. cuối năm học trường nhận thêm 45 em nữ và chuyển di 21 em nam nên số học sinh  nữ chiếm 53% tổng số học sinh toàn trường. Hỏi cuối năm học trường đó có bao nhiêu em học sinh?</p>
+<p>Hướng dẫn </p>
+<p>Sau khi thay đổi số học sinh nữ nhiều hơn số học sinh nam là: </p>
+<p class="align-center">45 + 21 = 66 (học sinh)</p>
+<p>Lúc này số học sinh nam chiếm: 100% - 53 % = 47%</p>
+<p>66 học sinh ứng với: 53 – 47 = 6%</p>
+<p>Cuối năm trường đó có số học sinh là: 66 : 6 x 100 = 1100 (học sinh)</p>
+<p>Đáp số:  <strong>1100 học sinh</strong></p>
+    </main>
+  </article>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 17: TOAN TRONG CAY</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 17: TOAN TRONG CAY</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ</strong> <strong>17.TRỒNG CÂY</strong></p>
+<p><strong>Bài 1:</strong> Một miếng đất hình chữ nhật có trồng bạch đàn xung quanh được tất cả là 64 cây. Biết hai cây liền nhau cách nhau 2m, chiều dài hơn chiều rộng 8m.<br />            Tính diện tích miếng đất bằng m<sup>2</sup>?  bằng a? <br /><strong>Bài 2:</strong> Trên một cây cầu dài 15m, người ta trồng những cây trụ làm lan can ở 2 bên cầu. Biết cây này cách cây kia 1,5m và làm ở cả 2 đầu cầu.<br />            Hỏi người ta cần bao nhiêu cây trụ để làm lan can?</p>
+<p><strong>Bài 3:</strong> Một hầm cá hình chữ nhật có chiều dài 16m, chiều rộng bằng ¼  chiều dài. Người ta dùng trụ đá để làm hàng rào kẻm gai xung quanh hầm, biết trụ này cách trụ kia 2m. Giá mỗi trụ đá là 12000 đồng.<br />            Hỏi người ta tốn bao nhiêu tiền mua trụ đá để làm hàng rào?</p>
+<p><strong>Bài 4:</strong> Trên một đoạn đường dài 780, người ta trồng cây hai bên đường, cứ cách 30m thì trồng một cây. Hỏi người ta đã trồng tất cả bao nhiêu cây? (Biết rằng hai đầu đường đều có trồng cây) </p>
+<p><strong>Bài 5: </strong>Người ta cưa một cây gỗ dài 6m thành những đoạn dài bằng nhau, mỗi đoạn dài 4 dm, mỗi lần cưa mất 2 phút. Hỏi phải cưa bao nhiêu lâu mới xong?</p>
+<p><strong>Bài 6: </strong>Một cuộn dây thép dài 56m. Người ta định chặt để làm đinh, mỗi cái đinh dài 7cm. Hỏi thời gian chặt là bao nhiêu, biết rằng mỗi nhát chặt hết 2 giây.</p>
+<p><strong>Bài 7: </strong>Một người thợ mộc cưa một cây gỗ dài 12m thành những đoạn dài 15dm. Mỗi lần cưa hết 6 phút. Thời gian nghỉ tay giữa hai lần cưa là 2 phút. Hỏi người ấy cưa xong cây gỗ hết bao nhiêu lâu? </p>
+<p><strong>Bài 8: </strong>Có một miếng đất hình chữ nhật có chiều rộng 15m, chiều dài 24m. Người ta dựng cọc để làm hàng rào, hai cọc liên tiếp cách nhau 3m. Hỏi để rào hết miếng đất thì cần phải có bao nhiêu cọc?</p>
+<p><strong>Bài 9: </strong>Người ta mắc bóng đèn màu xung quanh một bảng hiệu hình chữ nhật có chiều dài 25dm, rộng 12dm, hai bóng đèn liên tiếp cách nhau 2cm. Hỏi phải mắc tất cả bao nhiêu bóng đèn </p>
+<p><strong>Bài 10: </strong>Quãng đường từ nhà Lan đến trường có tất cả 52 trụ điện, hai trụ điện liên kề cách nhau 50m. Hỏi quãng đường nhà Lan đến trường dài bao nhiêu m? (biết hai đầu đường đều có trụ điện)</p>
+<hr class="page-break" />
+<p class="align-center ascii-diagram"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p class="ascii-diagram"><strong>Bài 1:</strong> Một miếng đất hình chữ nhật có trồng bạch đàn xung quanh được tất cả là 64 cây. Biết hai cây liền nhau cách nhau 2m, chiều dài hơn chiều rộng 8m.<br />            Tính diện tích miếng đất bằng m<sup>2</sup>?  bằng a? <br />Hướng dẫn <br />Chu vi miếng đất hình chữ nhật:         2 x 64 = 128 (m)<br />Nửa chu vi miếng đất:                                   128 : 2 =   64 (m)<br />Ta có sơ đồ:<br />Dài:        |------------------------|---------|<br />Rộng:     |------------------------| ...8m..                   64m<br />Hai lần chiều rộng miếng đất:             64 – 8 = 56 (m)<br />Chiều rộng miếng đất:                          56 : 2 =  28 (m)<br />Chièu dài miếng đất:                         64 – 28 =   36 (m)<br />Diện tích miếng đất:                          36 x 28 =  1008 (m<sup>2</sup>) = 10,08 (a)<br />        Đáp số:   <strong>1008 m</strong><strong><sup>2</sup></strong><strong>;     10,08 a. </strong><br /><strong>Bài 2:</strong> Trên một cây cầu dài 15m, người ta trồng những cây trụ làm lan can ở 2 bên cầu. Biết cây này cách cây kia 1,5m và làm ở cả 2 đầu cầu.<br />            Hỏi người ta cần bao nhiêu cây trụ để làm lan can?<br />Hướng dẫn </p>
+<p class="ascii-diagram">Số cây trụ một bên cầu:                    15 : 1,5 + 1 =  11 (trụ)<br />Số cây trụ hai bên cầu:                        11  x  2    =  22 (trụ)</p>
+<p>Đáp số:  <strong>22 cây trụ. </strong></p>
+<p><strong>Bài 3:</strong> Một hầm cá hình chữ nhật có chiều dài 16m, chiều rộng bằng ¼  chiều dài. Người ta dùng trụ đá để làm hàng rào kẻm gai xung quanh hầm, biết trụ này cách trụ kia 2m. Giá mỗi trụ đá là 12000 đồng.<br />            Hỏi người ta tốn bao nhiêu tiền mua trụ đá để làm hàng rào?<br />Hướng dẫn </p>
+<p>Chiều rộng hầm cá hình chữ nhật:                      16 : 4 = 4 (m)<br />Chu vị hầm cá:                                              (16 + 4) x 2 = 40 (m)<br />Số trụ đá để làm hàng  rào xung quanh hầm:     40 : 2 = 20 (trụ đá)<br />Số tiền mua trụ đá để làm hàng rào:        12 000 x  20 = 240 000 (đồng)<br />                    Đáp số:        120 000 đồng. </p>
+<p><strong>Bài 4: </strong>Trên một đoạn đường dài 780, người ta trồng cây hai bên đường, cứ cách 30m thì trồng một cây. Hỏi người ta đã trồng tất cả bao nhiêu cây ? ( Biết rằng hai đầu đường đều có trồng cây ) </p>
+<p>Hướng dẫn:</p>
+<p>&emsp;Số cây trồng được 1 bên đường là: 780 : 30 + 1 = 27 (cây)</p>
+<p>&emsp;Số cây trồng được tất cả là: 27 x 2 = 54 (cây)</p>
+<p><strong>Bài 5: </strong>Người ta cưa một cây gỗ dài 6m thành những đoạn dài bằng nhau, mỗi đoạn dài 4 dm, mỗi lần cưa mất 2 phút. Hỏi phải cưa bao nhiêu lâu mới xong?</p>
+<p>Hướng dẫn:</p>
+<p>&emsp;Đổi: 6m = 60dm</p>
+<p>&emsp;Số đoạn cưa được là: 60 : 4 = 15 (đoạn)</p>
+<p>&emsp;Số lần cưa là: 15 – 1 = 14 (đoạn)</p>
+<p>&emsp;Thời gian để cưa xong là: 14 x 2 = 28 (phút)</p>
+<p><strong>Bài 6: </strong>Một cuộn dây thép dài 56m. Người ta định chặt để làm đinh, mỗi cái đinh dài 7cm . Hỏi thời gian chặt là bao nhiêu, biết rằng mỗi nhát chặt hết 2 giây.</p>
+<p>Hướng dẫn:</p>
+<p>&emsp;Đổi: 56m = 5600cm</p>
+<p>&emsp;Số đinh chặt được là: 5600 : 7 = 800 (cái)</p>
+<p>&emsp;Số lần chặt là: 800 – 1 = 799 (lần)</p>
+<p>&emsp;Thời gian để chặt xong là: 799 x 2 = 1598 (giây)&emsp;</p>
+<p><strong>Bài 7: </strong>Một người thợ mộc cưa một cây gỗ dài 12m thành những đoạn dài 15dm. Mỗi lần cưa hết 6 phút. thời gian nghỉ tay giữa hai lần cưa là 2 phút. Hỏi người ấy cưa xong cây gỗ hết bao nhiêu lâu? </p>
+<p>Hướng dẫn:</p>
+<p>&emsp;Đổi: 12m = 120dm</p>
+<p>&emsp;Cây gỗ chia được số đoạn là: 120 : 15 = 8 (đoạn)</p>
+<p>&emsp;Số lần cưa là: 8 – 1 = 7 (lần)</p>
+<p>&emsp;Số lần nghỉ là: 7 – 1 = 6 (lần)</p>
+<p>&emsp;Thời gian vừa cưa vừa nghỉ 1 lần là: 6 + 2 = 8 (phút)</p>
+<p>&emsp;Thời gian người thợ cưa xong cây gỗ là: 6 x 8 + 6 = 54 (phút)</p>
+<p><strong>Bài 8: </strong>Có một miếng đất hình chữ nhật có chiều rộng 15m, chiều dài 24m. Người ta dựng cọc để làm hàng rào, hai cọc liên tiếp cách nhau 3m. Hỏi để rào hết miếng đất thì cần phải có bao nhiêu cọc?</p>
+<p>Hướng dẫn:</p>
+<p>&emsp;Chu vi miếng đất là: (15 + 24) x 2 = 78 (m)</p>
+<p>&emsp;Số cọc cần để rào hết miếng đất là: 78 : 3 = 26 (cọc)</p>
+<p><strong>Bài 9: </strong>Người ta mắc bóng đèn màu xung quanh một bảng hiệu hình chữ nhật có chiều dài 25dm, rộng 12dm, hai bóng đèn liên tiếp cách nhau 2cm. Hỏi phải mắc tất cả bao nhiêu bóng đèn </p>
+<p>Hướng dẫn </p>
+<p>&emsp;Chu vi bảng hiệu là: (25 + 12) x 2 = 74 (m)</p>
+<p>&emsp;Số bóng đèn phải mắc là: 74 : 2 = 37 (bóng đèn)</p>
+<p><strong>Bài 10: </strong>Quãng đường từ nhà Lan đến trường có tất cả 52 trụ điện, hai trụ điện liên kề cách nhau 50m. Hỏi quãng đường nhà Lan đến trường dài bao nhiêu m? (biết hai đầu đường đều có trụ điện)</p>
+<p>Hướng dẫn:</p>
+<p>&emsp;Quãng đường từ nhà Lan đến trường dài là: (52 – 1) x 50 = 2550 (m)</p>
+    </main>
+  </article>
+</body>
+</html>

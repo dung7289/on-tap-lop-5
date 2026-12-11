@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề thi thử 18</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Đề thi thử 18</h1>
+      <span class="doc-banner-meta">20 Đề thi thử Toán • Toán</span>
+    </header>
+    <main class="doc-content">
+<div class="doc-table-wrap"><table class="doc-table"><tr><td>&nbsp;</td><td><p class="align-center">ĐỀ KIỂM TRA NĂNG LỰC VÀO LỚP 6<strong><br /></strong>TRƯỜNG THCS TRỌNG ĐIỂM</p>
+<p class="align-center">NĂM HỌC 2023-2024</p></td></tr></table></div>
+<p class="align-center"><strong><br /></strong>Môn: TOÁN<strong><br /></strong>Thời gian làm bài: 40 phút (không kể thời gian phát đề)<br />Học sinh làm bài trực tiếp trên đề kiểm tra</p>
+<p class="align-center"><em>(Đề</em><em> thi có 04</em><em> trang</em>)</p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td colspan="2"><p class="align-center">Điểm bài kiểm tra</p></td><td><p class="align-center">Họ, tên và chữ ký</p></td><td><p class="align-center">Số phách</p></td></tr><tr><td><p class="align-center">Bằng chữ</p></td><td><p class="align-center">Bằng số</p></td><td><p class="align-justify">Giám thị số 1:</p>
+<p class="align-justify">……………………………………….......</p>
+<p class="align-justify">Giám thị số 2:</p>
+<p class="align-justify">……………………………………….......</p></td><td>&nbsp;</td></tr></table></div>
+<p class="align-justify"><strong>PHẦN I: TRẮC NGHIỆM (6,0 điểm)</strong></p>
+<p class="align-justify"><em><strong>Từ câu 1 đến câu 24 học sinh khoanh vào chữ đặt trước câu trả lời đúng.</strong></em></p>
+<p class="align-justify"><strong>Câu1:</strong> Một nhà máy theo kế hoạch sẽ sản xuất 800 sản phẩm một ngày, nhưng </p>
+<p class="align-justify">thực tế lại sản xuất được 1000 sản phẩm. Hỏi nhà máy đã sản xuất vượt kế hoạch</p>
+<p class="align-justify">bao nhiêu %?</p>
+<p class="align-justify"><strong>A.</strong> 80 %               <strong>B.</strong> 25%                 <strong>C.</strong> 20 %                     <strong>D.</strong> 125%&emsp;</p>
+<p class="align-justify"><strong>Câu 2:</strong> Hình lập phương cạnh 5 dm có thể tích là:</p>
+<p class="align-justify"><strong>A.</strong> 25 dm<sup>3</sup>                 <strong>B.</strong> 125 dm<sup>3</sup>       <strong>C.</strong> 100 dm<sup>3</sup>               <strong>D.</strong> 105 dm<sup>3</sup></p>
+<p class="align-justify"><strong>Câu 3:</strong> Đáp số đúng của phép tính:&emsp;</p>
+<p class="align-justify">2 giờ 48 phút x 5 = ?</p>
+<p class="align-justify"><strong>A.</strong> 12 giờ 40 phút      <strong>B.</strong> 12 giờ 24 phút       <strong>C.</strong> 13 giờ           <strong>D.</strong> 14 giờ</p>
+<p class="align-justify"><strong>Câu 4:</strong> Cho hai hình tròn. Bán kính hình tròn lớn gấp 3 lần bán kính hình tròn bé.</p>
+<p class="align-justify">Hỏi diện tích hình tròn lớn gấp mấy lần diện tích hình tròn bé?</p>
+<p class="align-justify"><strong>A.</strong> 3 lần              <strong>B.</strong> 6 lần              <strong>C.</strong> 9 lần                    <strong>D.</strong> 12 lần&emsp;</p>
+<p class="align-justify"><strong>Câu 5: </strong>Biết v = 12 <span class="math-expr"><span class="math-frac"><span class="num">  3</span><span class="den">5</span></span></span> km/giờ; t = 2 <span class="math-expr"><span class="math-frac"><span class="num">  1</span><span class="den">2</span></span></span> giờ. Hỏi s = ? </p>
+<p class="align-justify"><strong>A.</strong> 24 <span class="math-expr"><span class="math-frac"><span class="num">  3</span><span class="den">10</span></span></span> km            <strong>B.</strong> 24,6 km      <strong>C.</strong> 31,5 km        <strong>D.</strong> 25 <span class="math-expr"><span class="math-frac"><span class="num">  1</span><span class="den">5</span></span></span>  km</p>
+<p class="align-justify"><strong>Câu</strong><strong> 6:</strong> Chữ số 5 trong số thập phân 62,359 có giá trị là bao nhiêu?</p>
+<p class="align-justify"><strong>A.</strong> 5                    <strong>B.</strong> <span class="math-expr"><span class="math-frac"><span class="num">  5</span><span class="den">10</span></span></span>                     <strong>C.</strong> <span class="math-expr"><span class="math-frac"><span class="num">  5</span><span class="den">100</span></span></span>                      <strong>D.</strong> <span class="math-expr"><span class="math-frac"><span class="num">  5</span><span class="den">1000</span></span></span>       &emsp;</p>
+<p class="align-justify"><strong>Câu</strong><strong> 7:</strong> ( 2007 – 2005 ) + ( 2003 – 2001 ) +…+ ( 7 – 5 ) + ( 3 -1 ) kết quả của dãy </p>
+<p class="align-justify">tính trên là:</p>
+<p class="align-justify"><strong>A.</strong> 1003                   <strong>B.</strong> 1004                    <strong>C.</strong> 1005                  <strong>D.</strong> 1006</p>
+<p class="align-justify"><strong>Câu</strong><strong> 8:</strong> Năm nay mẹ hơn con 25 tuổi. Hỏi sau 10 năm nữa con kém hơn mẹ bao </p>
+<p class="align-justify">nhiêu tuổi?</p>
+<p class="align-justify"><strong>A.</strong> 25 tuổi                <strong>B.</strong> 10 tuổi                   <strong>C.</strong> 15 tuổi                   <strong>D.</strong> 35 tuổi</p>
+<p class="align-justify"><strong>Câu</strong><strong> 9:</strong> Tích 1 x 2 x 3 x 4 …. x 99 x 100 tận cùng bằng bao nhiêu chữ số 0?</p>
+<p class="align-justify"><strong>A.</strong> 11 chữ số 0        <strong>B.</strong> 18 chữ số 0      <strong>C.</strong> 24 chữ số 0         <strong>D.</strong> 27 chữ số 0  </p>
+<p class="align-justify"><strong>Câu</strong><strong> 10:</strong> Muốn lên tầng 3 một nhà cao tầng phải đi qua 54 bậc thang. Vậy phải đi </p>
+<p class="align-justify">qua bao nhiêu bậc thang để lên tầng 6 ngôi nhà?</p>
+<p class="align-justify"><strong>A.</strong> 108                        <strong>B.</strong> 135                         <strong>C.</strong> 81                            <strong>D.</strong> 162</p>
+<p><strong>Câu</strong><strong> 11:</strong> Tâm đi ngủ lúc 21 giờ, thức dậy lúc 5 giờ 15 phút. Hỏi Tâm đã ngủ</p>
+<p>trong bao lâu?</p>
+<p><strong>A.</strong> 7 giờ 15 phút       <strong>B.</strong>  6 giờ 15 phút      <strong>C.</strong> 8 giờ 45 phút       <strong>D.</strong> 8 giờ15 phút</p>
+<p><strong>      </strong><strong>Câu</strong><strong> 12:</strong> Có 20 viên bi, trong đó có 3 viên bi nâu, 4 viên bi xanh, 5 viên bi đỏ,</p>
+<p>8 viên bi vàng. Như vậy <span class="math-expr"><span class="math-frac"><span class="num">1</span><span class="den">5</span></span></span> số viên bi có màu:</p>
+<p><strong>A.</strong> nâu                <strong>B.</strong> xanh                <strong>C.</strong> đỏ                       <strong>D.</strong> vàng</p>
+<p><strong>Câu</strong><strong> 13:</strong> Chuyển hỗn số 6<span class="math-expr"> <span class="math-frac"><span class="num">1</span><span class="den">5</span></span></span> thành số thập phân ta được:</p>
+<p><strong>A.</strong> 6,2                     <strong>B.</strong> 6,5                    <strong>C.</strong> 6,15                          <strong>D.</strong> 6,015</p>
+<p><strong><img src="./media/image1_emf.png" alt="" class="inline-eq" style="width:2.0pt;height:3.8pt;" /></strong><strong><img src="./media/image2.png" alt="" class="inline-eq" style="width:168.0pt;height:93.8pt;" /></strong><strong>Câu</strong><strong> 14:</strong> Cho hình chữ nhật ABCD (như hình vẽ).</p>
+<p>Diện tích của hình tứ giác AEFB là:</p>
+<p><strong>A.</strong> 11,9 dm</p>
+<p><strong>B.</strong> 11,9 dm<sup>2</sup></p>
+<p><strong>C.</strong> 17,5 dm<sup>2</sup></p>
+<p><strong>D.</strong> 11,2 dm<sup>2</sup></p>
+<p><strong>Câu</strong><strong> 15:</strong> Hai kho có tất cả 16 500 kg lạc. Nếu</p>
+<p>kho A nhận về số lạc đúng bằng số lạc đã có thì số lạc ở cả hai kho khi đó là 23 616 kg.</p>
+<p> Hỏi kho A có bao nhiêu ki- lô- gam lạc?</p>
+<p><strong>A.</strong> 7116 kg                   <strong>B.</strong> 3558 kg                <strong>C.</strong> 7126 kg                <strong>D.</strong> 14232 kg</p>
+<p><strong>Câu</strong><strong> 16:</strong> A = <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">9 x 11</span></span></span>   + <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">11 x 13</span></span></span>   + <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">13 x 15</span></span></span>   +… + <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">97 x 99</span></span></span></p>
+<p>Giá trị của A là:</p>
+<p><strong>A.</strong> <span class="math-expr"><span class="math-frac"><span class="num">20</span><span class="den">99 </span></span></span>                  <strong>B.</strong> <span class="math-expr"><span class="math-frac"><span class="num">97</span><span class="den">99</span></span></span>           <strong>               C.</strong> <span class="math-expr"><span class="math-frac"><span class="num">11</span><span class="den">99</span></span></span>                 <strong>D.</strong> <span class="math-expr"><span class="math-frac"><span class="num">2</span><span class="den">99</span></span></span></p>
+<p><strong>Câu</strong><strong> 17:</strong> Hà và Nam có một số viên bi. Sau khi lấy đi  <span class="math-expr"><span class="math-frac"><span class="num">1</span><span class="den">3</span></span></span> số bi của Hà và <span class="math-expr"><span class="math-frac"><span class="num">2</span><span class="den">5</span></span></span> số bi</p>
+<p>của Nam thì số bi của hai bạn bằng nhau. Hỏi lúc đầu Hà có bao nhiêu viên bi?</p>
+<p>( Biết rằng lúc đầu cả   hai bạn có 57 viên bi).</p>
+<p><strong>A.</strong> 27 viên                     <strong>B.</strong> 28 viên                     <strong>C.</strong> 25 viên               <strong>D. </strong>18 viên</p>
+<p><strong>Câu</strong><strong> 18:</strong> Cho hình chữ nhật có chiều rộng 4cm. Hãy tính chiều dài của hình chữ</p>
+<p>nhật đó, biết rằng diện tích của hình chữ nhật bằng diện tích hình vuông có cạnh</p>
+<p>8 cm.</p>
+<p><strong>A.</strong> 12 cm                        <strong>B.</strong> 16 cm                    <strong>C.</strong> 32 cm                  <strong>D.</strong> 24 cm</p>
+<p><strong>Câu</strong><strong> 19:</strong> Trung bình cộng của số thứ nhất và số thứ hai là 36, trung bình cộng</p>
+<p>số thứ hai và số thứ ba là 44, trung bình cộng số thứ nhất và số thứ 3 là 40. Tìm</p>
+<p>số thứ nhất</p>
+<p><strong>A.</strong> 36                <strong>B.</strong> 32                <strong>C.</strong> 35                    <strong>D.</strong> 40</p>
+<p><strong>Câu</strong><strong> 20:</strong> 0,07 dm<sup>3 </sup>= ……..m<sup>3</sup></p>
+<p><strong><img src="./media/image3_emf.png" alt="" class="inline-eq" style="width:1.9pt;height:1.6pt;" /></strong><strong><img src="./media/image4_emf.png" alt="" class="inline-eq" style="width:9.6pt;height:3.8pt;" /></strong><strong>A.</strong> 0,007 m<sup>3</sup>          <strong>B.</strong> 0,0007 m<sup>3</sup>               <strong>C.</strong> 0,00007 m<sup>3</sup>           <strong>D.</strong> 0,000007 m<sup>3</sup></p>
+<p><strong>Câu</strong><strong> 21:</strong> Hai địa điểm A và B cách nhau 250 km. Cùng một lúc có hai xe đi</p>
+<p>ngược chiều nhau. Xe thứ nhất đi từ A về B với vận tốc 44,5 km/ giờ. Xe thứ</p>
+<p>hai đi từ B về A với vận  tốc 45,5 km/ giờ. Hỏi sau khi cùng đi được 2 giờ rưỡi</p>
+<p>hai xe còn cách nhau bao nhiêu km?</p>
+<p><strong>A.</strong> 25 km                 <strong>B.</strong> 50 km               <strong>C.</strong> 75 km                <strong>D.</strong> 60 km</p>
+<p><strong>Câu</strong><strong> 22:</strong> Tính diện tích phần tô màu là:</p>
+<p><img src="./media/image5.png" alt="" class="inline-eq" style="width:84.0pt;height:83.2pt;" /><strong>A.</strong> 7,065 cm<sup>2</sup></p>
+<p><strong>B.</strong> 28,26 cm<sup>2</sup></p>
+<p><strong>C.</strong> 14,13 cm<sup>2</sup></p>
+<p><strong>D.</strong> 20 cm<sup>2</sup></p>
+<p class="align-justify"><strong>  Câu</strong><strong> 23:</strong> Số “ mười bảy phẩy bốn mươi hai” viết là:</p>
+<p class="align-justify"><strong><img src="./media/image6_emf.png" alt="" class="inline-eq" style="width:3.4pt;height:2.0pt;" /></strong><strong>   A.</strong> 107,402        <strong>B.</strong> 17,402         <strong>C.</strong> 17,42           <strong>D.</strong> 107,42</p>
+<p class="align-justify"><strong> </strong></p>
+<p class="align-justify"><strong> Câu</strong><strong> 24:</strong> Có 5 rổ cam và quýt, mỗi rổ đựng một loại quả và khối lượng các rổ theo thứ tự như sau:     11 kg; 16kh; 17 kg; 18 kg và 23 kg. Sau khi bán đi một rổ quýt thì số quýt còn lại bằng <span class="math-expr"><span class="math-frac"><span class="num">1</span><span class="den">2</span></span></span> số cam.  Hỏi trước khi bán thì có bao nhiêu kg cam ?</p>
+<p class="align-justify"><strong>             A.</strong> 39 kg                        <strong>B.</strong> 46 kg                         <strong>C.</strong> 23 kg                     <strong> D.</strong> 35 kg</p>
+<p class="align-justify"><strong><img src="./media/image7_emf.png" alt="" class="inline-eq" style="width:1.4pt;height:1.4pt;" /></strong><strong><img src="./media/image8_emf.png" alt="" class="inline-eq" style="width:1.9pt;height:2.8pt;" /></strong></p>
+<p class="align-justify"><strong>PHẦN II: TỰ LUẬN </strong>( 4,0 điểm)    </p>
+<p class="align-justify"><strong>Câu 25:</strong> Một cửa hàng rau quả có hai rổ đựng cam và chanh. Sau khi bán <span class="math-expr"><span class="math-frac"><span class="num">2</span><span class="den">5</span></span>  </span>số cam và  <span class="math-expr"><span class="math-frac"><span class="num">4</span><span class="den">9</span></span></span>  số chanh thì thấy còn lại 120 quả hai loại, trong đó số cam bằng <span class="math-expr"> <span class="math-frac"><span class="num">3</span><span class="den">5 </span></span>  </span>số chanh. Hỏi lúc đầu có bao nhiêu quả chanh?</p>
+<p class="align-justify"><img src="./media/image9_emf.png" alt="" class="inline-eq" style="width:1.4pt;height:1.6pt;" /><img src="./media/image10_emf.png" alt="" class="inline-eq" style="width:5.0pt;height:2.5pt;" /></p>
+<p class="align-justify"><img src="./media/image11_emf.png" alt="" class="inline-eq" style="width:1.5pt;height:1.9pt;" /><img src="./media/image12_emf.png" alt="" class="inline-eq" style="width:3.5pt;height:2.0pt;" /><img src="./media/image13_emf.png" alt="" class="inline-eq" style="width:1.9pt;height:2.0pt;" /><img src="./media/image14_emf.png" alt="" class="inline-eq" style="width:3.1pt;height:3.7pt;" /><img src="./media/image15.png" alt="" class="block-fig" /><strong>Câu 26:  </strong>Cho hình thang ABCD có hai đáy là AB và CD. Biết AB = 15 cm, CD = 20 cm; chiều cao hình thang là 14cm. Hai đường chéo AC và BD cắt nhau ở E.</p>
+<p class="align-justify"><img src="./media/image16_emf.png" alt="" class="inline-eq" style="width:2.5pt;height:2.6pt;" /><img src="./media/image17_emf.png" alt="" class="inline-eq" style="width:2.2pt;height:2.5pt;" />Tính diện tích hình thang ABCD. </p>
+<p class="align-justify"><img src="./media/image18_emf.png" alt="" class="inline-eq" style="width:3.5pt;height:2.2pt;" /><img src="./media/image19_emf.png" alt="" class="inline-eq" style="width:1.9pt;height:1.6pt;" /><img src="./media/image20_emf.png" alt="" class="inline-eq" style="width:4.2pt;height:5.8pt;" />So sánh diện tích tam giác AED và tam giác BEC.</p>
+<p class="align-justify"><img src="./media/image21_emf.png" alt="" class="inline-eq" style="width:4.0pt;height:3.5pt;" />Tính diện tích tam giác CED.</p>
+<p class="align-justify"><img src="./media/image22_emf.png" alt="" class="inline-eq" style="width:3.2pt;height:2.7pt;" /><img src="./media/image23_emf.png" alt="" class="inline-eq" style="width:5.2pt;height:3.4pt;" />………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………</p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><strong>HƯỚNG DẪN CHẤ</strong><strong>M   </strong><strong>ĐỀ KIỂM TRA NĂNG LỰC VÀO LỚP 6</strong></p></td></tr><tr><td><p class="align-center"><strong>TRƯỜNG THCS TRỌNG ĐIỂM</strong><strong>  </strong><strong>NĂM HỌC 2023-2024</strong></p>
+<p class="align-center">Môn: Toán</p></td></tr></table></div>
+<p class="align-center"><em><strong>Điểm toàn bài làm tròn đến 0,25 điểm</strong></em></p>
+<p><strong>PHẦN 1: TRẮC NGHIỆM</strong> <strong>( 6,0 điểm)</strong></p>
+<p><strong><img src="./media/image24_emf.png" alt="" class="inline-eq" style="width:12.3pt;height:21.7pt;" /></strong><strong><img src="./media/image25_emf.png" alt="" class="inline-eq" style="width:20.2pt;height:17.4pt;" /></strong><strong><img src="./media/image26_emf.png" alt="" class="inline-eq" style="width:83.0pt;height:18.0pt;" /></strong><strong>* Mỗi câu đúng được 0,25 điểm.</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>1: B</p></td><td><p>2:B</p></td><td><p>3:D</p></td><td><p>4:C</p></td><td><p>5:C</p></td><td><p>6:C</p></td><td><p>7:B</p></td><td><p>8:A</p></td><td><p>9:C</p></td><td><p>10:B</p></td></tr><tr><td><p>11:D</p></td><td><p>12:B</p></td><td><p>13:A</p></td><td><p>14:B</p></td><td><p>15:A</p></td><td><p>16:A</p></td><td><p>17:A</p></td><td><p>18:B</p></td><td><p>19:B</p></td><td><p>20:C</p></td></tr><tr><td><p>21:A</p></td><td><p>22:C</p></td><td><p>23:C</p></td><td><p>24:B</p></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<p><strong>PHẦN 2: TỰ LUẬN</strong> <strong>(4,0 điểm)</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p><strong>Câu</strong></p></td><td><p class="align-center"><strong>Đáp án</strong></p></td><td><p><strong>Điểm</strong></p></td></tr><tr><td><p><strong>25</strong></p></td><td>&nbsp;</td><td><p class="align-center">2,0</p></td></tr><tr><td>&nbsp;</td><td><p>Theo bài ra ta có sơ đồ:</p>
+<p>Số cam còn lại : <img src="./media/image27.png" alt="" class="inline-eq" style="width:151.6pt;height:24.3pt;" />&emsp;120 quả</p>
+<p>&emsp;&emsp;</p>
+<p>Số chanh còn lại:<img src="./media/image28.png" alt="" class="inline-eq" style="width:236.9pt;height:19.2pt;" /></p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Tổng số phần bằng nhau là: 3 + 5 = 8 ( phần)</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Số chanh còn lại là: 120 : 8 x 5 = 75 ( quả)</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Phân số chỉ số chanh còn lại là: 1 - <span class="math-expr"><span class="math-frac"><span class="num">4</span><span class="den">9</span></span></span> = <span class="math-expr"><span class="math-frac"><span class="num">5</span><span class="den">9</span></span></span> ( số quả chanh)</p></td><td><p class="align-center">0,5</p></td></tr><tr><td>&nbsp;</td><td><p>Số chanh lúc đầu là: 75: <span class="math-expr"><span class="math-frac"><span class="num">5</span><span class="den">9</span></span></span>  = 135(quả) </p></td><td><p class="align-center">0,5</p></td></tr><tr><td>&nbsp;</td><td><p class="align-center">Đáp số: 135 quả</p></td><td><p class="align-center">0,25</p></td></tr><tr><td><p>26</p></td><td>&nbsp;</td><td><p class="align-center">2,0</p></td></tr><tr><td>&nbsp;</td><td><p>a. S<sub>ABCD </sub>= (20 + 15) x 14 : 2 = 245 (cm<sup>2</sup>)  </p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>b. S<sub>ACD = </sub>S<sub>BCD </sub>( Vì hai tam giác có chung đáy CD, chiều cao hạ từ đỉnh A xuống đáy CD = chiều cao hạ từ đỉnh B xuống đáy CD và bằng chiều cao của hình thang).</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Mà: S<sub>ACD</sub> - S<sub>AED = </sub>S<sub> ECD</sub></p>
+<p><sub>           </sub>S<sub>BCD </sub> - S<sub>BCE = </sub>S<sub> ECD</sub></p>
+<p>Suy ra: S<sub>AED </sub>= S<sub>BCE</sub> ( Vì hiệu hai tam giác bằng nhau).</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>c. Tỉ số độ dài đoạn thẳng AB và đoạn thẳng CD là: 15 : 20 = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span></p>
+<p>S<sub>ABD </sub>= <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span> </span>S<sub>BCD</sub> ( Vì đáy AB = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span> đáy CD, chiều cao hạ từ đỉnh D xuống đáy AB = chiều cao hạ từ đỉnh B xuống đáy CD và bằng chiều cao hình thang).</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Tam giác ABD và tam giác BCD có chung đáy BD, S<sub>ABD </sub>= <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span> </span>S<sub>BCD</sub>  suy ra chiều cao hạ từ đỉnh A xuống đáy BD = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span>  chiều cao hạ từ đỉnh C xuống đáy BD.</p>
+<p>Suy ra: S<sub>AED</sub> = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span> S<sub>ECD</sub> ( Vì hai tam giác có chung đáy ED, chiều cao hạ từ đỉnh A xuống đáy ED = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span> chiều cao hạ từ đỉnh C xuống đáy ED.</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>S<sub>ACD = </sub>20 x 14 : 2 = 140 ( cm<sup>2</sup>)</p></td><td><p>0,25</p></td></tr><tr><td>&nbsp;</td><td><p>S<sub>ACD </sub>= S<sub>AED </sub>+ S<sub>ECD </sub>= 140( cm<sup>2</sup>)</p>
+<p>Suy ra : S<sub>ECD </sub> = 140 : (3+ 4 ) x 4 = 80 (cm<sup>2</sup>)</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>  Đáp số : a, 245 cm<sup>2</sup>    </p>
+<p>                b, S<sub>AED </sub>= S<sub>BCE</sub> </p>
+<p>                c, 80 cm<sup>2</sup> </p></td><td><p class="align-center">0,25</p></td></tr><tr><td colspan="3"><p><em><strong>Lưu ý: Câu 25, câu 26 học sinh có thể làm theo cách khác, giáo viên căn cứ </strong></em><em><strong>vào bài làm của học sinh để chấm điểm.</strong></em></p></td></tr></table></div>
+    </main>
+  </article>
+</body>
+</html>

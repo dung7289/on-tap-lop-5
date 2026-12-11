@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 18: CAC BAI TOAN TINH TUOI</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 18: CAC BAI TOAN TINH TUOI</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><span style="color:#ff0000"><strong>CHUYÊN ĐỀ</strong></span><span style="color:#ff0000"> </span><span style="color:#ff0000"><strong>18: CÁC BÀI TOÁN VỀ TÍNH TUỔI, TÍNH NGÀY</strong></span></p>
+<p><strong>Bài 1:</strong> Hiện nay tổng số tuổi của 2 anh em là 63 tuổi. Biết khi tuổi anh bằng tuổi em hiện nay thì tuổi em hồi đó chỉ bằng nửa tuổi anh hiện nay. Tính tuổi mỗi người hiện nay?<br /><strong>Bài 2:</strong> Hiện nay tuổi mẹ gấp 4 lần tuổi con. Biết sau 20 năm nữa tuổi mẹ gấp 2 lần tuổi con. Tính tuổi 2 mẹ con hiện nay?<br /><strong>Bài 3:</strong> Hiện nay tổng số tuổi An, Bình Chi kém cô giáo là 12 tuổi. Hỏi bao nhiêu năm nữa tổng số tuổi của ba bạn bằng cô giáo?<br /><strong>Bài 4:</strong>  Hiện nay tuổi anh hơn 2 lần tuổi em là 2 tuổi. Biết đến khi tuổi em bằng tuổi anh hiện nay thì lúc đó tổng số tuổi của hai anh em là 36 tuổi. Tính tuổi anh hiện nay.<br /><strong>Bài 5:</strong> Cho biết ngày 23 tháng 4 năm 2013 là Thứ Ba. Hãy cho biết ngày 01 tháng 6 năm 2020 là thứ mấy? </p>
+<p><strong>Bài 6</strong>: 10 năm trước đây, tuổi bố gấp 10 lần tuổi con; 22 năm sau nữa thì tuổi bố sẽ gấp đôi tuổi con. Tính tuổi bố, tuổi con hiện nay?<br /><strong>Bài 7:</strong>  Vào năm tuổi cháu bằng <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi cháu hiện nay thì ông của cháu 60 tuổi. Biết tổng số tuổi của 2 ông cháu hiện nay là 82 tuổi. Hỏi số tuổi của cháu hiện nay?<br /><strong>Bài 8:</strong> Ngày đầu tiên của năm 2012 là Chủ nhật. Hỏi trong năm 2012 có bao nhiêu ngày thứ Hai?<br /><strong>Bài 9:</strong> Tuổi của em tôi hiện nay bằng 4 lần tuổi của nó khi tuổi của anh tôi bằng tuổi của em tôi hiện nay. Đến khi tuổi của em tôi bằng tuổi của anh tôi hiện nay thì tổng số tuổi của hai anh em là 51 tuổi. Hỏi hiện nay anh tôi, em tôi bao nhiêu tuổi?<br /><strong>Bài 10:</strong> Hùng hỏi Tuyết và Lan: “Năm nay cô giáo chủ nhiệm lớp các bạn bao nhiêu tuổi ?” Tuyết cười: “ Sang năm tuổi cô sẽ gấp 3 lần tuổi mình!”<br />Lan cũng cười: “ Cách đây 5 năm, tuổi cô gấp 5 lần tuổi mình.” Nếu Tuyết và Lan bằng tuổi nhau thì em có thể nói cho Hùng biết tuổi của cô không?</p>
+<p><strong>Bài 11:</strong> Anh hơn em 8 tuổi. Hỏi khi tổng số tuổi của hai anh em bằng 40 tuổi thì khi đó em bao nhiêu tuổi?<br /><strong>Bài 12:</strong> Hải hỏi Dương: “Anh hơn 30 tuổi phải không?”. Anh Dương nói: “Sao già thế! Nếu tuổi của anh nhân với 6 thì được số có ba chữ số, hai chữ số cuối chính là tuổi anh”. Các bạn cùng Hải tính tuổi của anh Dương nhé.<br /><strong>Bài 13:</strong> Hiện nay tuổi bố gấp 9 lần tuổi con. 15 năm nữa, tuổi bố gấp 3 lần tuổi con. Tính tuổi mỗi người hiện nay. </p>
+<p><strong>Bài 14:</strong> Tuổi của 3 bố con là 55 tuổi. Tuổi bố hơn tổng số tuổi của hai anh em là 25 tuổi. Anh hơn em 5 tuổi. Tính số tuổi của em?<br /><strong>Bài 15:</strong> Hiện nay tuổi bố gấp 3 lần tuổi anh và gấp 4 lần tuổi em. Biết anh hơn em 4 tuổi. Vậy tuổi bố hiên nay là bao nhiêu tuổi.<br /><strong>Bài 16:</strong> Hiện nay tổng số tuổi hai bố con là 68 tuổi. Biết 4 năm trước tuổi bố gấp 3 lần tuổi con. Tính tuổi 2 bố con hiện nay.<br /><strong>Bài 17:</strong> Hiện nay tuổi mẹ gấp 4 lần tuổi con, 4 năm trước tuổi mẹ gấp 6 lần tuổi con. Tính tuổi mẹ và tuổi con hiện nay? </p>
+<p><strong>Bài 18:</strong> Năm nay tuổi bố gấp 3 lần tuổi con, 12 năm trước, tuổi bố gấp 7 lần tuổi con. Hỏi tuổi hiện nay của mỗi người? </p>
+<p><strong>Bài 19:</strong> Tuổi ông năm nay gấp 4,2 lần tuổi cháu. Mười năm về trước, tuổi ông gấp 10,6 lần tuổi cháu. Tính tuổi ông và tuổi cháu hiện nay. </p>
+<p><strong>Bài 20:</strong> Trước đây 4 năm, tuổi của ba gấp 6 lần tuổi của con. Sau 4 năm nữa, tuổi con sẽ bằng <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi bố. Tính tuổi mỗi người hiện nay.</p>
+<p><strong>Bài 21:</strong> Ngày 11 tháng 12 năm 2014 là ngày thứ 5. Tính xem ngày 19-8-1945 là ngày nào trong tuần?</p>
+<p><strong>Bài 22:</strong> Hiện nay tuổi con bằng 40% tuổi mẹ. 4 năm trước, tuổi mẹ gấp 3 lần tuổi con. Tính tuổi mẹ hiện nay?</p>
+<p><strong>Bài 23:</strong> Khi anh tôi 9 tuổi thì mẹ mới sinh ra tôi. Trước đây, lúc mà tuổi anh tôi bằng tuổi tôi hiện nay thì tôi chỉ bằng <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi anh tôi. Đố bạn tính được tuổi của anh tôi hiện nay.<br /><strong>Bài 24:</strong> Hiện nay tuổi mẹ hơn 3 lần tuổi con là 6 tuổi. Tính tuổi con hiện nay, biết hiện nay tổng số tuổi của hai mẹ con là 46 tuổi.</p>
+<p><strong>Bài 25:</strong> Hiện nay tuổi mẹ gấp bốn lần tuổi con và tổng số tuổi mẹ và tuổi con là 50. Hỏi sau bao nhiêu năm nữa thì tuổi mẹ sẽ nhiều hơn tuổi con một số bằng hai lần tuổi con? </p>
+<p class="align-justify"><strong>Bài 26: </strong>Hiện nay tổng số tuổi của 2 mẹ con là 85 tuổi. Trước đây khi tuổi mẹ bằng tuổi con hiện nay thì tuổi mẹ gấp 6 lần tuổi con. Tính tuổi mỗi người hiện nay.</p>
+<p class="align-justify"><strong>Bài 27:</strong> 4 năm trước tuổi bố gấp 6 lần tuổi con. Sau 20 năm nữa, tuổi bố gấp đôi tuổi con. Tính tuổi bố hiện nay.</p>
+<p><strong>Bài 28: </strong>Hiện nay mẹ 38 tuổi, con lớn 12 tuổi, con bé 6 tuổi. Tính tuổi con lớn khi tuổi mẹ bằng tổng số tuổi hai con ?</p>
+<p><strong>Bài 29:</strong> Hiện nay tuổi con bằng 25% tuổi cha, sau 10 năm nữa tuổi con bằng 40% tuổi cha.Tính tuổi con hiện nay.</p>
+<p><strong>Bài  30: </strong>Biết <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi An cách nay 6 năm bằng <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi An 6 năm tới. Hỏi hiện nay An bao nhiêu tuổi?</p>
+<p><strong>Bài 31: </strong>An nói tuổi An 3 năm trước đây bằng <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi An 3 năm nữa. Tính tuổi An hiện nay</p>
+<p><strong>Bài 32: </strong>Bố nói với con: &quot;Mười năm trước đây tuổi bố gấp 4 lần tuổi con, 22 năm sau tuổi bố gấp đôi tuổi con.&quot;  Hãy tính tuổi của hai người hiện nay.</p>
+<p><strong>Bài 33: </strong>Tính tuổi hai anh em biết 62,5% tuổi anh hơn 75% tuổi em là 2 tuổi và 50% tuổi anh hơn 37,5% tuổi em là 7 tuổi.</p>
+<p class="align-center"><span style="color:#ff0000"><strong>HƯỚNG DẪN GIẢI</strong></span></p>
+<p><strong>Bài 1:</strong> Hiện nay tổng số tuổi của 2 anh em là 63 tuổi. Biết khi tuổi anh bằng tuổi em hiện nay thì tuổi em hồi đó chỉ bằng nửa tuổi anh hiện nay. Tính tuổi mỗi người hiện nay?<br />Hướng dẫn </p>
+<p class="ascii-diagram">Ta có sơ đồ sau:</p>
+<p class="ascii-diagram">Tuổi em:&emsp;&emsp;     |----|----|</p>
+<p class="ascii-diagram">Tuổi anh: &emsp;&emsp;     |----|----|----|<br />Tuổi em hiện nay:       |----|----|----|<br />Tuổi anh hiện nay:      |----|----|----|----|</p>
+<div class="doc-textbox"><p>63 tuổi</p></div>
+<p class="ascii-diagram"><br />Tổng số phần bằng nhau:   3 + 4 = 7 (phần)<br />Tuổi của em hiện nay:     63 : 7 x 3 = <strong>27 (tuổi)</strong><br />Tuổi của anh hiện nay:   63 – 27 = <strong>36 (tuổi)</strong></p>
+<p><strong>Đáp số: em: 27 tuổi; anh: 36 tuổi</strong><br /><strong>Bài 2:</strong> Hiện nay tuổi mẹ gấp 4 lần tuổi con. Biết sau 20 năm nữa tuổi mẹ gấp 2 lần tuổi con. Tính tuổi 2 mẹ con hiện nay?<br />Hướng dẫn </p>
+<p class="ascii-diagram">&emsp;Theo đề bài ta có sơ đồ tuổi hai mẹ con hiện nay:</p>
+<p class="ascii-diagram">Tuổi con:          |-------|<br />Tuổi mẹ:           |-------|-------|-------|-------|</p>
+<p class="ascii-diagram">Tuổi mẹ con 20 năm nữa:</p>
+<p class="ascii-diagram">Tuổi con:          |-------|-------|-------|&emsp;        20 năm<br />Tuổi mẹ:           |-------|-------|-------|-------|-------|-------|</p>
+<p class="ascii-diagram">Ta thấy 20 năm ứng với 2 phần.<br />Tuổi con hiện nay:   20 : 2 = <strong>10 (tuổi)</strong><br />Tuổi mẹ hiện nay:  10 x 4 = <strong>40 (tuổi)</strong></p>
+<p><strong>Đáp số: Con: 10 tuổi; Mẹ: 40 tuổi</strong></p>
+<p><strong>Bài 3:</strong> Hiện nay tổng số tuổi An, Bình Chi kém cô giáo là 12 tuổi. Hỏi bao nhiêu năm nữa tổng số tuổi của ba bạn bằng cô giáo?<br />Hướng dẫn </p>
+<p>Một năm thì mỗi người tăng 1 tuổi nên An, Bình và Chi tăng 3 tuổi và cô giáo tăng 1 tuổi.<br />Mỗi năm tuổi của 3 bạn sẽ tăng nhiều hơn tuổi của cô giáo:   3 – 1 = 2 (tuổi)<br />Tổng số tuổi của 3 bạn sẽ bằng tuổi cô giáo sau:  12 : 2 = <strong>6 năm</strong>. </p>
+<p class="ascii-diagram"><strong>Đáp số: 6 năm</strong><br /><strong>Bài 4:</strong>  Hiện nay tuổi anh hơn 2 lần tuổi em là 2 tuổi. Biết đến khi tuổi em bằng tuổi anh hiện nay thì lúc đó tổng số tuổi của hai anh em là 36 tuổi. Tính tuổi anh hiện nay.<br />Hướng dẫn </p>
+<p class="ascii-diagram">Theo đề bài ta có sơ đồ: <br />Tuổi em:   |-----------|</p>
+<p class="ascii-diagram">Tuổi anh:  |-----------|-----------|-2t-|</p>
+<p class="ascii-diagram">Khi tuổi em bằng tuổi anh hiện nay:<br />Tuổi em:   |-----------|-----------|-2t-|<br />Tuổi anh:  |-----------|-----------|-2t-|-----------|-2t-|<br /><br />Tổng số phần bằng nhau là: 3 + 2 = 5 (phần)<br />Tuổi em hiện nay: (36 – 2 x 3) : 5 = 6 (tuổi)<br />Tuổi anh hiện nay: 6 x 2 + 2 = 14 (tuổi) </p>
+<div class="doc-textbox"><p>36 tuổi</p></div>
+<p class="ascii-diagram"><strong>Đáp số:  14 tuổi</strong></p>
+<p><strong>Bài 5:</strong> Cho biết ngày 23 tháng 4 năm 2013 là Thứ Ba. Hãy cho biết ngày 01 tháng 6 năm 2020 là thứ mấy? </p>
+<p>Hướng dẫn &emsp;</p>
+<p>Theo quy luật nếu cộng 7 vào ngày hiện tại ta được ngày cùng thứ<br />hay hiệu chia hết cho 7 thì cùng thứ.<br />Năm 2013 không kể 23/4/2013 thì còn:  365 - (31 + 28 + 31 + 23) = <strong>252</strong><br />Từ 2014 đến 2019 có:    (2019 – 2014 + 1) x 365 + 1 = <strong>2191</strong>      <em>(năm 2016 nhuận)</em><br />Năm 2020 có: 31 + 29 + 31 + 30 + 31 + 1 = <strong>153</strong><br />Tổng số ngày từ 24/4/2013 đến 01/6/2020 có<strong>:</strong></p>
+<p class="align-center"><strong>252 + 2191 + 153 = 2596</strong></p>
+<p>Mà  2596 : 7 = 170 (<strong>dư 6</strong>)<br />Do ngày 23/04/2013 là <strong>Thứ Ba</strong> nên ngày 01/06/2020 là ngày <strong>Thứ Hai</strong></p>
+<p><strong>Đáp số: Thứ Hai</strong></p>
+<p><strong>Bài 6</strong>: 10 năm trước đây, tuổi bố gấp 10 lần tuổi con; 22 năm sau nữa thì tuổi bố sẽ gấp đôi tuổi con. Tính tuổi bố, tuổi con hiện nay?<br /><strong>Hướng dẫn </strong></p>
+<p class="ascii-diagram">Ta có sơ đồ:<br /><em>10 năm trước</em></p>
+<p class="ascii-diagram">Con:                                               |---|<br />Bố:                                                 |---|---|---|---|---|---|---|---|---|---|<br /><em>22 năm sau</em>   &lt;......10 + 22  năm ......&gt;<br />Con:             |---|---|---|---|---|---|---|---|---|---|<br />Bố:               |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|</p>
+<p class="ascii-diagram">10 năm trước tuổi bố gấp 10 lần tuổi con.<br />Tuổi con 1 phần thì tuổi bố 10 phần.<br />Bố hơn con 10 – 1 = 9 (phần).<br />22 năm sau, Bố gấp đôi tuổi con thì có:  9 x 2 = 18 (phần)<br />Khoảng thời gian 10 năm trước đến 22 năm sau: 10 + 22 = 32 (năm)<br />Hiệu số phần bằng nhau của bố: 18 – 10 = 8 (phần)<br />Giá trị 1 phần: 32 : 8 = 4 (tuổi)<br />Tuổi bố 10 năm trước: 4 x 10 = 40 (tuổi)<br />Tuổi bố hiện nay: 40 + 10 = 50 (tuổi)<br />Tuổi con hiện nay: (40 : 10) + 10 = 14 (tuổi)</p>
+<p><strong>Đáp số:  Bố 50 tuổi; con 14 tuổi. </strong></p>
+<p class="ascii-diagram"><strong>Bài 7:</strong>  Vào năm tuổi cháu bằng <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi cháu hiện nay thì ông của cháu 60 tuổi. Biết tổng số tuổi của 2 ông cháu hiện nay là 82 tuổi. Hỏi số tuổi của cháu hiện nay?<br />Hướng dẫn </p>
+<p class="ascii-diagram">Theo bài ta có sơ đồ:<br />Cháu:      |-----| <br />Ông:        |-----|--------------------|</p>
+<p class="ascii-diagram">Cháu hn: |-----|-----|-----|-----|-----|-----|</p>
+<div class="doc-textbox"><p>82 tuổi</p></div>
+<p class="ascii-diagram">Ông hn:   |-----|--------------------|-----|-----|-----|-----|-----|<br />Tổng số phần bằng nhau ngoại trừ 60 tuổi của ông:   6 + 5 = 11 (phần)<br />Giá trị mỗi phần:     (82 - 60) : 11 = 2 (tuổi)<br />Tuổi của cháu hiện nay là:  2 x 6 = 12 (tuổi)</p>
+<p class="ascii-diagram">Đáp số:  <strong>12 tuổi.</strong> </p>
+<p><strong>Bài 8:</strong> Ngày đầu tiên của năm 2012 là Chủ nhật. Hỏi trong năm 2012 có bao nhiêu ngày thứ Hai?<br />Hướng dẫn </p>
+<p>Năm 2012 là năm nhuận nên có 366 ngày.<br />Ngày đầu tiên (01 – 01 - 2012) là Chủ nhật, số ngày Chủ nhật trong năm là:<br />(366 - 1) : 7 + 1 = 53 (dư 1 ngày _ ngày đó là ngày Thứ Hai)<br />Vậy năm 2012 cũng có <strong>53 ngày THỨ HAI</strong>.</p>
+<p><strong>Đáp số: Thứ Hai</strong></p>
+<p><strong>Bài 9:</strong> Tuổi của em tôi hiện nay bằng 4 lần tuổi của nó khi tuổi của anh tôi bằng tuổi của em tôi hiện nay. Đến khi tuổi của em tôi bằng tuổi của anh tôi hiện nay thì tổng số tuổi của hai anh em là 51 tuổi. Hỏi hiện nay anh tôi, em tôi bao nhiêu tuổi?<br />Hướng dẫn</p>
+<p class="ascii-diagram">Hiệu số tuổi của hai anh em là một số không đổi.<br />Ta có sơ đồ biểu diễn số tuổi của hai anh em ở các thời điểm:</p>
+<p class="ascii-diagram">Tuổi em TĐ:   |----|</p>
+<p class="ascii-diagram">Tuổi anh TĐ:  |----|----|----|----|</p>
+<p class="ascii-diagram">Tuổi em HN:  |----|----|----|----|</p>
+<p class="ascii-diagram">Tuổi anh HN: |----|----|----|----|----|----|----|</p>
+<p class="ascii-diagram">Tuổi em SN:   |----|----|----|----|----|----|----|</p>
+<div class="doc-textbox"><p>51 tuổi</p></div>
+<p class="ascii-diagram">Tuổi anh SN:  |----|----|----|----|----|----|----|----|----|----|<br /></p>
+<p class="ascii-diagram">Tổng số phần bằng nhau là: 7 + 10 = 17 (phần)</p>
+<p>Giá trị một phần là: 51 : 17 = 3 (tuổi)<br />Tuổi em hiện nay là: 3 x 4 = <strong>12 (tuổi)</strong><br />Tuổi anh hiện nay là: 3 x 7 = <strong>21 (tuổi)</strong> </p>
+<p><strong>Đáp số: em: 12 tuổi; anh: 21 tuổi</strong><br /><strong>Bài 10:</strong> Hùng hỏi Tuyết và Lan: “Năm nay cô giáo chủ nhiệm lớp các bạn bao nhiêu tuổi ?” Tuyết cười: “ Sang năm tuổi cô sẽ gấp 3 lần tuổi mình!”<br />Lan cũng cười: “ Cách đây 5 năm, tuổi cô gấp 5 lần tuổi mình.” Nếu Tuyết và Lan bằng tuổi nhau thì em có thể nói cho Hùng biết tuổi của cô không?</p>
+<p>Hướng dẫn</p>
+<p>Theo đề bài ta có sơ đồ tuổi của Lan, Tuyết và cô như sau:</p>
+<p class="ascii-diagram">5 năm trước: </p>
+<p class="ascii-diagram">Lan:      |-------|</p>
+<p class="ascii-diagram">Cô:        |-------|-------|-------|-------|-------|</p>
+<p class="ascii-diagram">Năm sau:</p>
+<p class="ascii-diagram">Tuyết:   |-------|-------|</p>
+<p class="ascii-diagram">Cô:        |-------|-------|-------|-------|-------|-------|</p>
+<p class="ascii-diagram">Từ 5 năm trước đến năm sau có số năm là: 5 + 1 = 6 (năm)</p>
+<p>Nhìn vào sơ đồ ta thấy sang năm tuổi cô giáo có 6 phần bằng nhau, mỗi phần là 6 tuổi. Vậy tuổi cô hiện nay là:  6 x 6 - 1 = 35 tuổi. </p>
+<p><strong>Đáp số: 35 tuổi</strong></p>
+<p><strong>Bài 11:</strong> Anh hơn em 8 tuổi. Hỏi khi tổng số tuổi của hai anh em bằng 40 tuổi thì khi đó em bao nhiêu tuổi?<br />Hướng dẫn </p>
+<p class="ascii-diagram">Hiệu số tuổi của hai anh em không thay đổi theo thời gian nên khi tổng số tuổi của hai anh em bằng 40 tuổi thì anh vẫn hơn em 8 tuổi.</p>
+<p class="ascii-diagram">Ta có sơ dồ:<br />Tuổi anh:          |--------------------|-----------|<br />Tuổi em:           |--------------------|     8 tuổi                    <br />Tuổi của em khi ấy là:  (40 – 8) : 2 = 16 (tuổi)</p>
+<div class="doc-textbox"><p>40 tuổi</p></div>
+<p class="ascii-diagram">Đáp số:   <strong>16 tuổi.</strong> </p>
+<p><strong>Bài 12:</strong> Hải hỏi Dương: “Anh hơn 30 tuổi phải không?”. Anh Dương nói: “Sao già thế! Nếu tuổi của anh nhân với 6 thì được số có ba chữ số, hai chữ số cuối chính là tuổi anh”. Các bạn cùng Hải tính tuổi của anh Dương nhé.<br /><strong>Hướng dẫn </strong></p>
+<p>Gọi tuổi của Dương là <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" />. Vì ab không quá 30 và khi nhân với 6 sẽ được số có ba chữ số nên chữ số hàng trăm là 1.<br />Ta được:  <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> x 6 = <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /><br />         &emsp;   <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:18.8pt;height:19.5pt;" />x 6 = 100 + <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /><br />             <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> x 5  = 100<br />                   <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:18.8pt;height:19.5pt;" />= 100 : 5 = 20<br />Đáp số:  <strong>20 </strong></p>
+<p><strong>Bài 13:</strong> Hiện nay tuổi bố gấp 9 lần tuổi con. 15 năm nữa, tuổi bố gấp 3 lần tuổi con. Tính tuổi mỗi người hiện nay. </p>
+<p>Hướng dẫn</p>
+<p>&emsp;Coi tuổi con hiện nay là 1 phần thì tuổi bố hiện nay là 9 phần.</p>
+<p>&emsp;Hiệu số phần bằng nhau là: 9 – 1 = 8 (phần)</p>
+<p>&emsp;15 năm nữa bố vẫn hơn con 8 phần tuổi con hiện nay.</p>
+<p>&emsp;Coi tuổi con 15 năm nữa là là 1 phần thì tuổi bố 15 năm nữa là 3 phần</p>
+<p>&emsp;Hiệu số phần bằng nhau là: 3 – 1 = 2 (phần)</p>
+<p>&emsp;2 phần tuổi con 15 năm nữa tương ứng với 8 phần tuổi con hiện nay.</p>
+<p>&emsp;Vậy 1 phần tuổi con sau đây 15 năm sẽ tương ứng với 4 phần tuổi con hiện nay. </p>
+<p>&emsp;15 năm tương ứng với số phần bằng nhau là: 4 – 1 =  3 (phần)</p>
+<p>&emsp;Tuổi con hiện nay là: 15 : 3 x 1 = 5 (tuổi)</p>
+<p>&emsp;Tuổi của bố hiện nay là: 5 x 9 = 45 (tuổi)</p>
+<p>Đáp số: Con: 5 tuổi; Bố: 45 tuổi</p>
+<p><strong>Bài 14:</strong> Tuổi của 3 bố con là 55 tuổi. Tuổi bố hơn tổng số tuổi của hai anh em là 25 tuổi. Anh hơn em 5 tuổi. Tính số tuổi của em?<br />Hướng dẫn</p>
+<p>Tổng số tuổi của 2 anh em là:  (55 - 25) : 2 = 15 (tuổi)<br />Tuổi của em là:   (15 - 5) : 2= 5 (tuổi)</p>
+<p>Đáp số:  <strong>5 tuổi</strong> </p>
+<p><strong>Bài 15:</strong> Hiện nay tuổi bố gấp 3 lần tuổi anh và gấp 4 lần tuổi em. Biết anh hơn em 4 tuổi. Vậy tuổi bố hiên nay là bao nhiêu tuổi.<br />Hướng dẫn</p>
+<p>Vì tuổi bố gấp 3 lần tuổi anh và gấp 4 lần tuổi em nên để chia đều cho số phần bằng nhau thì tuổi bố sẽ có:  3 x 4 = 12 (phần).<br />Tuổi anh có:  12 : 3 = 4 (phần)<br />Tuổi em có:   12 : 4 = 3 (phần)<br />Hiệu số phần của hai anh em:  4 – 3 = 1 (phần)<br />1 phần ứng với 4 tuổi vậy tuổi của bố là: 4 x 12 = 48 (tuổi)</p>
+<p>Đáp số:   <strong>48 tuổi.</strong> </p>
+<p><strong>Bài 16:</strong> Hiện nay tổng số tuổi hai bố con là 68 tuổi. Biết 4 năm trước tuổi bố gấp 3 lần tuổi con. Tính tuổi 2 bố con hiện nay.<br />Hướng dẫn</p>
+<p>Tổng số tuổi của 2 bố con 4 năm trước: 68 – 4 x 2 = 60 (tuổi)<br />Tổng số phần bằng nhau <em>(4 năm trước)</em> là: 3 + 1 = 4 (phần)<br />Tuổi con 4 năm trước là:  60 : 4 = 15 (tuổi)<br />Tuổi con hiện nay:  15 + 4 = 19 (tuổi)<br />Tuổi bố hiện nay:  68 – 19 = 49 (tuổi)</p>
+<p>Đáp số:  <strong>49 tuổi;  19 tuổi</strong><br /><strong>Bài 17:</strong> Hiện nay tuổi mẹ gấp 4 lần tuổi con, 4 năm trước tuổi mẹ gấp 6 lần tuổi con. Tính tuổi mẹ và tuổi con hiện nay? </p>
+<p>Hướng dẫn</p>
+<p>&emsp;Theo bài ta có sơ đồ sau:</p>
+<p class="ascii-diagram">&emsp;Tuổi hai mẹ con 4 năm trước:</p>
+<p class="ascii-diagram">&emsp;Con: |-----|</p>
+<p class="ascii-diagram">&emsp;Mẹ:  |-----|-----|-----|-----|-----|-----|</p>
+<p class="ascii-diagram">&emsp;Tuổi hai mẹ con hiện nay:</p>
+<p class="ascii-diagram">&emsp;Con: |-----|-4-|</p>
+<p class="ascii-diagram">&emsp;Mẹ:  |-----|-4-|-----|-4-|-----|-4-|-----|-4-|</p>
+<p class="ascii-diagram">&emsp;Hiệu số phần 4 năm trước là: 6 – 1 = 5 (phần)</p>
+<p>&emsp;Hiệu số phần hiện nay là: 4 – 1 = 3 (phần)</p>
+<p>&emsp;Số phần chênh lệch là: 5 – 3 = 2 (phần)</p>
+<p>&emsp;Tuổi con 4 năm trước là: (4 + 4 + 4) : 2 = 6 (tuổi)</p>
+<p>&emsp;Tuổi con hiện nay là: 6 + 4 = 10 (tuổi)</p>
+<p>&emsp;Tuổi mẹ hiện nay là: 10 x 4 = 40 (tuổi)</p>
+<p><strong>Đáp số: 10 tuổi; 40 tuổi</strong></p>
+<p><strong>Bài 18:</strong> Năm nay tuổi bố gấp 3 lần tuổi con, 12 năm trước, tuổi bố gấp 7 lần tuổi con. Hỏi tuổi hiện nay của mỗi người? </p>
+<p>Hướng dẫn </p>
+<p>&emsp;Theo bài ta có sơ đồ:</p>
+<p class="ascii-diagram">&emsp;Hiện nay:</p>
+<p class="ascii-diagram">&emsp;Bố:   |----------------|----------------|----------------|</p>
+<p class="ascii-diagram">&emsp;Con:  &emsp;&emsp;&emsp;&emsp;&emsp; |----------------|</p>
+<p class="ascii-diagram">&emsp;12 năm trước:</p>
+<p class="ascii-diagram">&emsp;Bố:   |----------------|----------------|------|12 năm</p>
+<p class="ascii-diagram">&emsp;Con: &emsp;             6 phần&emsp;&emsp; |-------|12 năm</p>
+<p class="ascii-diagram">&emsp;Mỗi phần bằng nhau hiện nay tương ứng với: 6 : 2 = 3 (phần) 12 năm trước.</p>
+<p>&emsp;12 năm ứng với: 3 – 1 = 2 (phần) của 12 năm trước.</p>
+<p>&emsp;Mỗi phần của 12 năm trước là: 12 : 2 = 6 (năm)</p>
+<p>&emsp;Tuổi con hiện nay là: 6 x 3 = 18 (tuổi)</p>
+<p>&emsp;Tuổi bố hiện nay là: 18 x 3 = 54 (tuổi)</p>
+<p><strong>Đáp số: con: 18 tuổi; bố: 54 tuổi</strong><br /><strong>Bài 19:</strong> Tuổi ông năm nay gấp 4,2 lần tuổi cháu. Mười năm về trước, tuổi ông gấp 10,6 lần tuổi cháu. Tính tuổi ông và tuổi cháu hiện nay. </p>
+<p>Hướng dẫn </p>
+<p>&emsp;Coi tuổi cháu hiện nay là 1 phần thì tuổi ông hiện nay là 4,2 phần</p>
+<p>&emsp;Hiệu số phần bằng nhau hiện nay là: 4,2 – 1 = 3,2 (phần)</p>
+<p>&emsp;Coi tuổi cháu 10 năm về trước là 1 phần thì tuổi ông 10 năm về trước là 10,6 phần. Hiệu số phần bằng nhau 10 năm về trước là: 10,6 – 1 = 9,6 (phần)</p>
+<p>&emsp;Vì hiệu số tuổi của hai ông cháu không thay đổi theo thời gian nên 9,6 phần tuổi cháu 10 năm trước sẽ tương ứng với 3,2 phần tuổi cháu hiện nay.</p>
+<p>&emsp;1 phần bằng nhau hiện nay tương ứng với số phần 10 năm trước là: </p>
+<p class="align-center">9,6 : 3,2 = 3 (phần)</p>
+<p class="align-center">10 năm tương ứng với số phần là: 3 – 1 = 2 (phần)</p>
+<p class="align-center">Tuổi cháu 10 năm trước là: 10 : 2 x 1 = 5 (tuổi)</p>
+<p class="align-center">Tuổi cháu hiện nay là: 5 + 10 = 15 (tuổi)</p>
+<p class="align-center">Tuổi ông hiện nay là: 15 x 4,2 = 63 (tuổi)</p>
+<p><strong>Đáp số: Cháu: 15 tuổi; Ông: 63 tuổi</strong><br /></p>
+<p><strong>Bài 20:</strong> Trước đây 4 năm, tuổi của ba gấp 6 lần tuổi của con. Sau 4 năm nữa, tuổi con sẽ bằng <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi bố. Tính tuổi mỗi người hiện nay.</p>
+<p>Hướng dẫn</p>
+<p>&emsp;Theo bài ta có sơ đồ:</p>
+<p class="ascii-diagram">&emsp;4 năm trước:</p>
+<p class="ascii-diagram">&emsp;Tuổi bố:   |-----|-----|-----|-----|-----|-----|</p>
+<p class="ascii-diagram">&emsp;Tuổi con: |-----|   </p>
+<p class="ascii-diagram">&emsp;4 năm sau: </p>
+<p class="ascii-diagram">&emsp;Tuổi bố:   |-----|-----|-----|-----|-----|-----|-----|-----|</p>
+<p class="ascii-diagram">&emsp;Tuổi con: |-----|-----|-----|</p>
+<p class="ascii-diagram">&emsp;Từ 4 năm trước đến 4 năm sau có số năm là: 4 + 4 = 8 (tuổi)</p>
+<p>&emsp;8 năm tương ứng với số phần bằng nhau là: 3 – 1 = 2 (phần)</p>
+<p>&emsp;Tuổi con hiện nay là: 8 : 2 x 1 + 4 = 8 (tuổi)</p>
+<p>&emsp;Tuổi bố hiện nay là: 8 : 2 x 6 + 4 = 28 (tuổi)</p>
+<p><strong>Đáp số: con: 8 tuổi; bố: 28 tuổi</strong><br /><strong>Bài 21:</strong> Ngày 11 tháng 12 năm 2014 là ngày thứ 5. Tính xem ngày 19-8-1945 là ngày nào trong tuần?</p>
+<p>Hướng dẫn </p>
+<p>Từ 19/8/1945 đến 31/8/1945 có:  31 – 19 = 12 (ngày)<br />Năm 1945: tháng 9 có 30 ngày, tháng 10 có 31 ngày, tháng 11 có 30 ngày, tháng 12 có 31 ngày.<br />Từ 19/8 năm 1945 đến hết năm có:  12 + 30 + 31 + 30 + 31 = <em><strong>134</strong></em> (ngày)<br />Từ năm 1946 đến năm 2013 có:  2013 – 1946 + 1 = 68 (năm)<br />Mỗi năm 365 ngày thì được:  365 x 68 = 24820 (ngày)<br />Trong đó có các năm nhuận là: 1948;1952;1956;…;2012<br />Số năm nhuận là: (2012 – 1948) : 4 + 1 = 17 (năm)<br />Từ năm 1946 đến hết năm 2013 thì có:  24820 + 17 = <em><strong>24837</strong></em> (ngày)<br /><br />Năm 2014 có 365 ngày nhưng tính đến 11/12/2014 thì có:</p>
+<p>365 – (31 - 11) = <em><strong>345</strong></em> (ngày)<br />Từ 19/08/1945 đến 11/12/2014 thì có tất cả:</p>
+<p>134 + 24837 + 345 = <em><strong>25316</strong></em> (ngày)<br />Số tuần lễ là: 25316 : 7 = 3616 (tuần) <em>dư 4 ngày</em>.<br />Từ THỨ NĂM tính ngược về trước 4 ngày ta được: Tư, Ba, Hai, <em><strong>Chủ nhật</strong></em><br />Vậy ngày 19-08-1945 là ngày <strong>CHỦ NHẬT</strong></p>
+<p><strong>Đáp số: Chủ nhật</strong></p>
+<p><strong>Bài 22:</strong> Hiện nay tuổi con bằng 40% tuổi mẹ. 4 năm trước, tuổi mẹ gấp 3 lần tuổi con. Tính tuổi mẹ hiện nay?</p>
+<p>Hướng dẫn </p>
+<p>Ta nhấy: 40% = <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />; </p>
+<p>  &emsp;Hiện nay tuổi con bằng 40% tuổi mẹ, nghĩa là bằng <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi mẹ và bằng <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />hiệu số tuổi của 2 mẹ con.</p>
+<p>4 năm trước tuổi mẹ bằng 3 lần tuổi con, nghĩa là bằng tuổi con bằng <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi mẹ và bằng <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />hiệu số tuổi của 2 mẹ con.</p>
+<p>Vậy tỉ số tuổi con hiện nay so với tuổi con lúc trước là: <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />: <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Tuổi con hiện nay là:  4 : (4 - 3) x 4 = 16 (tuổi)</p>
+<p>Tuổi mẹ hiện nay là: 16 : <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= 40 (tuổi)</p>
+<p>Đáp số :  <strong>40 tuổi</strong><br /><strong>Bài 23:</strong> Khi anh tôi 9 tuổi thì mẹ mới sinh ra tôi. Trước đây, lúc mà tuổi anh tôi bằng tuổi tôi hiện nay thì tôi chỉ bằng <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi anh tôi. Đố bạn tính được tuổi của anh tôi hiện nay.<br />Hướng dẫn </p>
+<p class="ascii-diagram">Ta có sơ đồ tuổi anh và em khi tuổi anh bằng tuổi em hiện nay.</p>
+<p class="ascii-diagram">Em:   |----|----|</p>
+<p class="ascii-diagram">Anh:  |----|----|----|----|----|</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau: 5 – 2 = 3 (phần)<br />Tuổi anh khi đó là: 9 : 3 x 5 = 15 (tuổi)<br />Tuổi anh hiện nay là: 15 + 9 = 24 (tuổi) </p>
+<p>Đáp số: <strong>24 tuổi</strong>. </p>
+<p><strong>Bài 24:</strong> Hiện nay tuổi mẹ hơn 3 lần tuổi con là 6 tuổi. Tính tuổi con hiện nay, biết hiện nay tổng số tuổi của hai mẹ con là 46 tuổi.</p>
+<p>Hướng dẫn</p>
+<p>Tổng số phần bằng nhau: 1 + 3 = 4 (phần)</p>
+<p>Tuổi con hiện nay là: (46 – 6) : 4 = <strong>10 (tuổi)</strong></p>
+<p><strong>Đáp số: 10 tuổi</strong></p>
+<p><strong>Bài 25:</strong> Hiện nay tuổi mẹ gấp bốn lần tuổi con và tổng số tuổi mẹ và tuổi con là 50. Hỏi sau bao nhiêu năm nữa thì tuổi mẹ sẽ nhiều hơn tuổi con một số bằng hai lần tuổi con? </p>
+<p>Hướng dẫn </p>
+<p>Tổng số phần bằng nhau: 1 + 4 = 5 (phần)</p>
+<p>Tuổi con hiện hiện là: 50 : 5 = 10 (tuổi)</p>
+<p>Tuổi của mẹ là: 10 x 4 = 40 (tuổi)</p>
+<p>Tuổi của mẹ hơn tuổi của con là: 40 – 10 = 30 (tuổi)</p>
+<p>Khi tuổi mẹ gấp 2 lần tuổi con thì mẹ vẫn hơn con 30 tuổi.</p>
+<p>Tuổi con khi đó là: 30 : 2 = 15 (tuổi)</p>
+<p>Số năm nữa để tuổi mẹ nhiều hơn tuổi con gấp 2 lần tuổi con là:</p>
+<p>15 – 10 = 5 (năm)</p>
+<p>Đáp số:  <strong>5 năm</strong></p>
+<p class="align-justify"><strong>Bài 26: </strong>Hiện nay tổng số tuổi của 2 mẹ con là 85 tuổi. Trước đây khi tuổi mẹ bằng tuổi con hiện nay thì tuổi mẹ gấp 6 lần tuổi con. Tính tuổi mỗi người hiện nay.</p>
+<p>Hướng dẫn </p>
+<p class="ascii-diagram">Ta có sơ đồ trước đây:</p>
+<p class="ascii-diagram">Tuổi mẹ:&emsp;|----|----|----|----|----|----|</p>
+<p class="ascii-diagram">Tuổi con:&emsp;|----|  </p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau: 6 – 1 = 5 (phần)</p>
+<p>Hiệu này không đổi theo thời gian nên hiện nay mẹ vẫn hơn con 5 phần tuổi con khi đó.</p>
+<p class="ascii-diagram">Sơ đồ tuổi hai mẹ con hiện nay:</p>
+<p class="ascii-diagram">&emsp;Tuổi con:      |----|----|----|----|----|----|</p>
+<div class="doc-textbox"><p>85 tuổi</p></div>
+<p class="ascii-diagram">&emsp;Tuổi mẹ:       |----|----|----|----|----|----|----|----|----|----|----|        </p>
+<p class="ascii-diagram">Tổng số phần bằng nhau hiện nay là: 6 + 11 = 17 (phần)</p>
+<p>Tuổi của con là: 85 : 17 x 6 = 30 (tuổi)</p>
+<p>Tuổi của mẹ là: 85 – 30 = 55 (tuổi)</p>
+<p>Đáp số:  Mẹ : <strong>55 tuổi; Con : 30 tuổi</strong>.</p>
+<p class="align-justify"><strong>Bài 27:</strong> 4 năm trước tuổi bố gấp 6 lần tuổi con. Sau 20 năm nữa, tuổi bố gấp đôi tuổi con. Tính tuổi bố hiện nay.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Ta có sơ đồ:</p>
+<p class="align-justify ascii-diagram">4 năm trước:</p>
+<p class="align-justify ascii-diagram">Con: |-----|</p>
+<p class="align-justify ascii-diagram">  Bố: |-----|-----|-----|-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">20 năm sau: </p>
+<p class="align-justify ascii-diagram">&emsp;Con: |-----|-----|-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">&emsp;  Bố: |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|</p>
+<p class="ascii-diagram">Khoảng thời gian từ 4 năm trước đến 20 năm sau là: 4 + 20 = 24 (năm)</p>
+<p>Nhìn vào sơ đồ ta thấy: 24 năm ứng với số phần bằng nhau là: </p>
+<p class="align-center">5 – 1 = 4 (phần)</p>
+<p>Giá trị 1 phần bằng nhau là: 24 : 4 = 6 (tuổi)</p>
+<p>Tuổi của bố hiện nay lả: 6 x 6 + 4 = 40 (tuổi)</p>
+<p>Đáp số:  <strong>40 tuổi</strong>.</p>
+<p><strong>Bài 28: </strong>Hiện nay mẹ 38 tuổi, con lớn 12 tuổi, con bé 6 tuổi. Tính tuổi con lớn khi tuổi mẹ bằng tổng số tuổi hai con ?</p>
+<p>Hướng dẫn </p>
+<p>Tổng số tuổi của 2 con hiện nay là: 12 + 6 = 18 (tuổi)</p>
+<p>Tuổi mẹ lớn hơn tổng số tuổi của 2 con hiện nay là:</p>
+<p class="align-center">38 – 18 = 20 (tuổi)</p>
+<p>Mỗi năm tổng tuổi của 2 con tăng thêm 2 tuổi, mẹ tăng thêm 1 tuổi.</p>
+<p>Mỗi năm tuổi của 2 con thêm nhiều hơn tuổi mẹ là: 2 – 1 = 1 (tuổi)</p>
+<p>Số năm nữa để tuổi mẹ bằng tổng số tuổi 2 con là: 20 : 1 = 20 (năm)</p>
+<p>Tuổi của con lớn khi tuổi mẹ bằng tổng số tuổi 2 con là: 12 + 20 = 32 (tuổi)</p>
+<p>Đáp số:  <strong>32 tuổi</strong>.</p>
+<p><strong>Bài 29:</strong> Hiện nay tuổi con bằng 25% tuổi cha, sau 10 năm nữa tuổi con bằng 40% tuổi cha.Tính tuổi con hiện nay.</p>
+<p>Hướng dẫn </p>
+<p>Đổi: 25% = <img src="./media/img-0026.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />; 40% = <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /></p>
+<p>Ta có sơ đồ:</p>
+<p class="ascii-diagram">&emsp;Hiện nay: </p>
+<p class="ascii-diagram">Tuổi cha:&emsp;|----|----|----|----|</p>
+<p class="ascii-diagram">Tuổi con:     |----|</p>
+<p class="ascii-diagram">10 năm nữa:</p>
+<p class="ascii-diagram">Tuổi cha:      |----|----|----|----|----|</p>
+<p class="ascii-diagram">Tuổi con:      |----|----|</p>
+<p class="ascii-diagram">Nhìn vào sơ đồ ta thất mỗi phần bằng nhau ứng với 10 năm (10 tuổi)</p>
+<p>Vậy con hiện nay <strong>10 tuổi</strong>.</p>
+<p>Đáp số: 10 tuổi</p>
+<p><strong>Bài  30: </strong>Biết <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi An cách nay 6 năm bằng <img src="./media/img-0029.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi An 6 năm tới. Hỏi hiện nay An bao nhiêu tuổi?</p>
+<p>Hướng dẫn </p>
+<p class="ascii-diagram">Ta có sơ đồ tuổi của An:                                   </p>
+<p class="ascii-diagram">Cách nay 6 năm:&emsp;|----|----|     </p>
+<p class="ascii-diagram">6 năm tới:&emsp;&emsp;|----|----|----|----|----|</p>
+<p class="ascii-diagram">&emsp;Từ cách đây 6 năm tới 6 năm nữa có số năm là: 6 + 6 = 12 (năm) ứng với:</p>
+<p>Hiệu số phần bằng nhau: 5 – 2 = 3 (phần)</p>
+<p>Tuổi An 6 năm trước là: 12 : 3 x 2 = 8 (tuổi)</p>
+<p>Tuổi của An hiện nay: 8 + 6 = 14 (tuổi)</p>
+<p>Đáp số:  <strong>14 tuổi</strong>.</p>
+<p><strong>Bài 31: </strong>An nói tuổi An 3 năm trước đây bằng <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tuổi An 3 năm nữa. Tính tuổi An hiện nay</p>
+<p>Hướng dẫn </p>
+<p class="ascii-diagram">Ta có sơ đồ tuổi của An:                                   </p>
+<p class="ascii-diagram">Cách nay 3 năm:&emsp;|----|     </p>
+<p class="ascii-diagram">3 năm tới:&emsp;&emsp;|----|----|</p>
+<p class="ascii-diagram">&emsp;Từ cách đây 3 năm tới 3 năm nữa có số năm là: 3 + 3 = 6 (năm) ứng với:</p>
+<p>Hiệu số phần bằng nhau: 2 – 1 = 1 (phần)</p>
+<p>Tuổi An 3 năm trước là: 6 : 1 x 1 = 6 (tuổi)</p>
+<p>Tuổi của An hiện nay là: 6 + 3 = 9 (tuổi)</p>
+<p>Đáp số:   <strong>9 tuổi</strong>.</p>
+<p><strong>Bài 32: </strong>Bố nói với con: &quot;Mười năm trước đây tuổi bố gấp 4 lần tuổi con, 22 năm sau tuổi bố gấp đôi tuổi con.&quot;  Hãy tính tuổi của hai người hiện nay.</p>
+<p>Hướng dẫn </p>
+<p>&emsp;Ta có sơ đồ tuổi của hai bố con như sau:</p>
+<p class="ascii-diagram">&emsp;10 năm trước</p>
+<p class="ascii-diagram">&emsp;Con: |------|</p>
+<p class="ascii-diagram">&emsp;Bố:   |------|------|------|------|</p>
+<p class="ascii-diagram">&emsp;22 năm sau:</p>
+<p class="ascii-diagram">&emsp;Con: |------|------|------|</p>
+<p class="ascii-diagram">&emsp;Bố:   |------|------|------|------|------|------|</p>
+<p class="ascii-diagram">Từ 10 năm trước đến 22 năm sau có số năm là: 10 + 22 = 32 (năm)</p>
+<p>32 năm ứng với số phần bằng nhau: 3 – 1 = 2 (phần)</p>
+<p>Tuổi con 10 năm trước là:  32 : 2 x 1 = 16 (tuổi)</p>
+<p>Tuổi con hiện nay: 16 + 10 = 26 (tuổi)</p>
+<p>Tuổi bố hiện nay: 16 x 4 + 10 = 74 (tuổi)</p>
+<p>Đáp số:  <strong>Con: 26 tuổi</strong>; <strong>Bố: 74 tuổi</strong>.</p>
+<p><strong>Bài 33: </strong>Tính tuổi hai anh em biết 62,5% tuổi anh hơn 75% tuổi em là 2 tuổi và 50% tuổi anh hơn 37,5% tuổi em là 7 tuổi.</p>
+<p>Hướng dẫn </p>
+<p>50% tuổi anh hơn 37,5% tuổi em là 7 tuổi.</p>
+<p>Hay  100% tuổi anh hơn 75% tuổi em là:  <em>(75% gấp 2 lần 37,5%)</em></p>
+<p>7 x (100% : 50%) = 14 (tuổi)</p>
+<p>14 tuổi hơn 2 tuổi là: 14 – 2 = 12 (tuổi)</p>
+<p>12 tuổi ứng với : 100% - 62,5% = 37,5% (tuổi anh)</p>
+<p>Tuổi của anh là: 12 : 37,5% = 32 (tuổi)</p>
+<p>75% tuổi của em là: 32 – 14 = 18 (tuổi)</p>
+<p>Tuổi của em là: 18 : 75% = 24 (tuổi)</p>
+<p>Đáp số: <strong>Tuổi anh: 32 tuổi</strong>; <strong>Tuổi em: 24 tuổi</strong></p>
+    </main>
+  </article>
+</body>
+</html>

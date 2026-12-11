@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 1: CAC BAI TOAN VE SO, CHU SO</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 1: CAC BAI TOAN VE SO, CHU SO</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><span style="color:#1f497d"><strong>CHUYÊN ĐỀ 1 - SỐ VÀ CHỮ SỐ.</strong></span></p>
+<p><strong>Bài 1:</strong> Cho các chữ số: 0; 1; 2; 3. Lập được bao nhiêu số có 4 chữ số khác nhau.</p>
+<p>Trả lời: Lập được …. số.<br /><strong>Bài 2:</strong> Có bao nhiêu số có 3 chữ số khác nhau chia hết cho 5?<br />Trả lời: Có …. số</p>
+<p><strong>Bài 3:</strong> Cho năm chữ số 1, 2, 3, 4, 5. <br />            a) Có thể lập được tất cả bao nhiêu số có 4 chữ số khác nhau mà mỗi số chia hết cho 5? <br />            b) Tính tổng các số vừa lập được<br /><strong>Bài 4:</strong> Tính tổng tất cả các số có 3 chữ số khác nhau mà các chữ số đều chẵn.</p>
+<p><strong>Bài 5:</strong> Có bao nhiêu số có 4 chữ số mà tổng các chữ số của mỗi số đều bằng 4.</p>
+<p><strong>Bài 6:</strong> Hãy cho biết trong dãy số tự nhiên liên tiếp: 1; 2; 3; 4; ...; 2017 có tất cả bao nhiêu chữ số 5.</p>
+<p><strong>Bài 7:</strong> Hãy cho biết trong dãy số tự nhiên liên tiếp 1; 2; 3....; 2017 có tất tất cả nhiêu chữ số 0.</p>
+<p><strong>Bài 8: </strong>Cho T = 2 x 2 x 2 x … x 2 x 2 (tích có 2017 thừa số 2). T có chũa số tận cùng là mấy?</p>
+<p><strong>Bài 9:</strong> Để đánh số trang của một quyển sách người ta cần dùng 143 chữ số. Hỏi quyển sách đó dày bao nhiêu trang?</p>
+<p><strong>Bài 10:</strong> Hãy cho biết có tất cả bao nhiêu số có 3 chữ số mà các chữ số của các số đó đều lẻ.</p>
+<p class="align-justify"><strong>Bài 11:</strong> Tìm số a và b để số <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> là số có 4 chữ số nhỏ nhất mà khi chia cho 2; 3 và 5 đều dư 1?</p>
+<p class="align-justify"><strong>Bài 12:</strong> Tìm số a và b để số <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> là số có 4 chữ số lớn nhất mà khi chia cho 2; 3 và 5 đều dư 1?</p>
+<p class="align-justify"><strong>Bài 13: </strong>Tìm số tự nhiên có hai chữ số biết số đó chia cho tổng các chữ số của nó được 7 dư 9?</p>
+<p class="align-justify"><strong>Bài 14:</strong> Tổng của bốn số tự nhiên là 2235. Nếu xóa chữ số hàng đơn vị của số thứ nhất ta được số thứ hai, xóa chữ số hàng đơn vị của số thứ hai ta được số thứ ba, xóa chữ số hàng đơn vị của số thứ ba ta được số thứ tư. Tìm số thứ nhất.</p>
+<p class="align-justify"><strong>Bài 15:</strong> Cho 4 chữ số khác nhau và khác 0. Tính tổng tất cả các số có 4 chữ số khác nhau lập được từ 4 chữ số đó, biết tổng của số lớn nhất và số bé nhất trong các số lập được bằng 9889.</p>
+<p class="align-justify"><strong>Bài 16:</strong> Tổng hai số là 43. Nếu đem số thứ nhất gấp lên 4 lần và số thứ hai gấp lên 2 lần thì được tổng mới là 122. Tìm hai số đó.    </p>
+<p class="align-justify"><strong>Bài 17:</strong> Từ các chữ số 0; 1; 2; 6; 9 hãy viết số bé nhất có 4 chữ số khác nhau, chia hết cho 3 nhưng không chia hết cho 9</p>
+<p class="align-justify"><strong>Bài 18:</strong> Tìm 4 số tự nhiên có tổng bằng 2013. Biết rằng nếu xóa chữ số hàng đơn vị của số thứ nhất ta được số thứ 2. Nếu xóa bỏ chữ số hàng đơn vị của số thứ 2 ta được số thứ 3. Nếu xóa bỏ chữ số hàng đơn vị của số thứ 3 ta được số thứ 4. </p>
+<p class="align-justify"><strong>Bài 19:</strong> Tìm số tự nhiên. Biết nếu viết thêm chữ số 7 vào bên phải thì được số mới hơn số phải tìm 1807 đơn vị.</p>
+<p class="align-justify"><strong>Bài 20:</strong>Tìm số tự nhiên. Biết nếu xóa chữ số 8 ở hàng đơn vị thì nó giảm đi 1808 đơn vị.</p>
+<p class="align-justify"><strong>Bài 21:</strong> Hãy cho biết có tất cả bao nhiêu số có 4 chữ số khác nhau, mà chữ số 6 đứng liền trước chữ số 8.</p>
+<p class="align-justify"><strong>Bài 22</strong>: Tuất đố Giáp: Tại sao từ số có 3 chữ số <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> nếu ta lập tất cả các số có 2 chữ số khác nhau. Cộng tất cả các số lập được như vậy, rồi chia cho 22 thì được thương bằng tổng các chữ số của số ban đầu.</p>
+<p class="align-justify">            Em hãy giải câu đố của Tuất.</p>
+<p class="align-justify"><strong>Bài 23: </strong>Cho các chữ số 1, 3, 6 và 8. Hỏi lập được tất cả bao nhiêu số có 3 chữ số khác nhau từ các chữ số đó?</p>
+<p class="align-justify"><strong>Bài 24: </strong>Cho các chữ số 1, 3, 6 và 8. Hỏi lập được tất cả bao nhiêu số có 3 chữ số từ các chữ số đó?</p>
+<p class="align-justify"><strong>Bài 25: </strong>Cho các chữ số 0, 3, 6 và 9. Hỏi lập được tất cả bao nhiêu số có 3 chữ số từ các chữ số đó?</p>
+<p class="align-justify"><strong>Bài 26:</strong> Hãy cho biết có bao nhiêu số tự nhiên nhỏ hơn 2017.</p>
+<p class="align-justify"><strong>Bài 27:</strong> Hãy cho biết có bao nhiêu số tự nhiên lẻ nhỏ hơn 2017.</p>
+<p class="align-justify"><strong>Bài 28:</strong> Hãy cho biết có bao nhiêu số số chẵn có 4 chữ số nhỏ hơn 2017?</p>
+<p class="align-justify"><strong>Bài 29: </strong>Cho M là 1 số tự nhiên có 2 chữ số, N là tổng 2 chữ số của M. Tìm M biết M – N = P + 24 với P là tổng các chữ số của N.</p>
+<p class="align-justify"><strong>Bài 30:</strong> Hãy tìm số có hai chữ số biết rằng nếu thêm chữ số 3 vào giữa số đó thì được số mới gấp 9 lần số cũ.</p>
+<p class="align-justify"><strong>Bài 31:</strong> Cho số có 2 chữ số, nếu lấy tổng các chữ số cộng với tích các chữ số của số đã cho thì bằng chính số đó. Tìm chữ số hàng đơn vị của số đã cho.</p>
+<p class="align-justify"><strong>Bài 32:</strong> Cho một số tự nhiên M được tạo thành bằng cách ghép các số tự nhiên liên tiếp từ 1 đến 2017: 123456789101112……2014201520162017. Tính tổng các chữ số của M.</p>
+<p class="align-justify"><strong>Bài 33:</strong> Cho các số <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> và <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> với a – b = 1; b – c = 2. Số <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> hơn số <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> bao nhiêu đơn vị?</p>
+<p class="align-justify"><strong>Bài 34:</strong> Một bạn tìm tất cả các số có năm chữ số biết tổng các chữ số của nó là 41 và số đó không thay đổi nếu viết các chữ số của nó theo thứ tự ngược lại. Hỏi bạn đó tìm được nhiều nhất bao nhiêu số thoả mãn yêu cầu?</p>
+<p class="align-justify"><strong>Bài 35:</strong> Tìm số <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> biết số đó chia cho 2 còn chia cho 5 và 9 cùng dư là 1</p>
+<p class="align-justify"><strong>Bài 36:</strong> Có bao nhiêu số có 3 chữ số khác nhau mà các số đó đều không chia hết cho 5?</p>
+<p class="align-justify"><strong>Bài 37:</strong> Hãy viết thêm 3 chữ số vào bên phải số 567 để được số lẻ có 6 chữ số khác nhau, khi chia số đó cho 5 và 9 đều dư 1.</p>
+<p class="align-justify"><strong>Bài 38:</strong> Từ các chữ số: 0, 2, 3, 5, 6, 7, có thể lập được bao nhiêu số chẵn gồm 4 chữ số khác nhau?</p>
+<p class="align-justify"><strong>Bài 39:</strong> Từ các số tự nhiên: 2, 3, 7, 9, a, b bạn Bình đã ghép chúng thành tất cả các số có 6 chữ số khác nhau. Bình cho biết tổng của tất cả các số có 6 chữ số khác nhau này có chữ số 6 ở hàng đơn vị, Bình nhờ các bạn tìm giúp hai số tự nhiên a, b?</p>
+<p class="align-justify"><strong>Bài 40:</strong> Nếu <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> là số có ba chữ số thỏa mãn: 1: <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:33.8pt;height:19.5pt;" /> = a + b + c thì <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> là bao nhiêu?</p>
+<p class="align-justify"><strong>Bài 41:</strong> Tìm số có 2 chữ số. Biết rằng số đó gấp 21 lần hiệu của chữ số hàng chục và chữ số hàng đơn vị.</p>
+<p class="align-justify"><strong>Bài 42:</strong> Tổng của hai số là 2017, giữa hai số trên có 5 số lẻ. Tìm hai số.</p>
+<p class="align-justify"><strong>Bài 43:</strong> Số này nằm trong phạm vi các số tự nhiên từ 1 đến 58. Khi viết &quot;nó&quot; không sử dụng các chữ số 1; 2; 3. Ngoài ra &quot;nó&quot; là số lẻ và không chia hết cho các số 3; 5; 7. Vậy &quot;nó&quot; là số nào?</p>
+<p class="align-justify"><strong>Bài 44:</strong> Tìm số tự nhiên nhỏ nhất được viết bởi các chữ số khác nhau và tổng các chữ số của nó bằng 25.</p>
+<p class="align-justify"><strong>Bài 45:</strong> Tìm số lớn nhất được viết bởi các chữ số khác nhau và tổng các chữ số của nó bằng 23.</p>
+<p class="align-justify"><strong>Bài 46:</strong> Tìm số tự nhiên bé nhất khác 0 và chia hết cho 2; 3; 4; 5 và 6.</p>
+<p class="align-justify"><strong>Bài 47:</strong> Tìm số tự nhiên bé nhất khác 1 và khi chia số đó cho 2; 3; 4; 5 và 6 thì cùng có số dư bằng 1.</p>
+<p class="align-justify"><strong>Bài 48:</strong> Tìm số tự nhiên bé nhất sao cho khi chia số đó cho 2; 3; 4; 5 và 6 thì được số dư lần lượt là 1; 2; 3; 4 và 5.</p>
+<p class="align-justify"><strong>Bài 49:</strong> Hai số có tổng bằng 839, biết nếu xóa chữ số 3 ở hàng đơn vị của số lớn thì được số bé. Tìm số bé.</p>
+<p class="align-justify"><strong>Bài 50:</strong> Có bao nhiêu số có các chữ số khác nhau chia hết cho 5 được lập từ các chữ số: 4, 7, 8, 6, 5</p>
+<p class="align-justify"><strong>Bài 51:</strong> Hai số có tổng là 344. Nếu gấp 3 lần số thứ nhất và gấp 4 lần số thứ hai thì được tổng là 1194. Tìm số thứ nhất.</p>
+<p class="align-justify"><strong>Bài 52:</strong> Có tất cả bao nhiêu số chẵn có 2 chữ số?</p>
+<p class="align-justify"><strong>Bài 53: </strong>Có tất cả bao nhiêu số lẻ có 2 chữ số khác nhau?</p>
+<p class="align-justify"><strong>Bài 54:</strong> Muốn viết các số từ 1000 đến 2017 cần bao nhiêu chữ số 8?</p>
+<p class="align-justify"><strong>Bài 55:</strong> Để viết các số từ 100 đến 999 cần bao nhiêu chữ số 9 ?</p>
+<p class="align-justify"><strong>Bài 56:</strong> Tìm một số có 5 chữ số. Biết nếu viết thêm số 2 vào đằng sau số cần tìm được một số bằng số cần tìm viết thêm 2 vào trước số cần tìm rồi nhân 3.</p>
+<p class="align-justify"><strong>Bài 57:</strong> Chia các số tự nhiên từ 1 đến 100 thành hai lớp: lớp số chẵn và lớp số lẻ. Như vậy tổng các chữ số của hai lớp hơn kém nhau … đơn vị.</p>
+<p class="align-justify"><strong>Bài 58: </strong>Cho số 1895. Số này sẽ thay đổi như thế nào nếu:</p>
+<p class="align-justify">a) Xóa đi chữ số 5</p>
+<p class="align-justify">b) Xóa đi hai chữ số cuối.</p>
+<p class="align-justify">c) Viết thêm chữ số 0 vào chính giữa số đó.</p>
+<p class="align-justify"><strong>Bài 59:</strong> Số tự nhiên lớn nhất có các chữ số khác nhau mà tích các chữ số của nó bằng 840 là số....</p>
+<p class="align-justify"><strong>Bài 60:  </strong>Có thể viết được bao nhiêu số có 3 chữ số khác nhau</p>
+<p class="align-justify">a) Các chữ số của chúng đều là số lẻ?</p>
+<p class="align-justify">b) Các chữ số của chúng đều là số chẵn?</p>
+<p class="align-justify"><strong>Bài 61:</strong></p>
+<p class="align-justify">a) Tìm số tự nhiên bé nhất có 5 chữ số viết từ 3 chữ số khác nhau</p>
+<p class="align-justify">b) Tìm số tự nhiên lớn nhất có 5 chữ số viết từ 3 chữ só khác nhau</p>
+<p class="align-justify"><strong>Bài 62:  </strong>Tìm số tự nhiên có 2 chữ số nhỏ nhất mà hiệu hai chữ số bằng 6?</p>
+<p class="align-justify"><strong>Bài 63:</strong> Tìm số tự nhiên có 2 chữ số lớn nhất mà tổng 2 chữ số của chúng bằng 9?</p>
+<p class="align-justify"><strong>Bài 64:</strong> Tìm số tự nhiên có hai chữ số lớn nhất mà tổng các chữ số của nó bằng 13?</p>
+<p class="align-justify"><strong>Bài 65:</strong> Có bao nhiêu số tự nhiên lớn hơn 42 và nhỏ hơn 78?</p>
+<p class="align-justify"><strong>Bài 66</strong>: Cho dãy số 30 ,32, 34,.....,x.Tìm  x để chữ số của dãy gấp 7/2 lần x .</p>
+<p class="align-justify"><strong>Bài 66: </strong>Một cuốn sách có 200 trang đánh số thứ tự là 1, 2, 3, 4, ...,199, 200. Hỏi chữ số 1 được xuất hiện bao nhiêu lần trên cuốn sách?</p>
+<p class="align-justify"><strong>Bài 67: </strong>Tìm hai số có tổng bằng 71. Biết rằng nếu ta lấy số lớn ghép vào bên phải, bên trái số bé ta được hai số có đều có 4 chữ số và hiệu là 2079.</p>
+<p class="align-justify"><strong>Bài 68:</strong> Cho số tự nhiên có hai chữ số. Cùng một lúc ta thêm chữ số 1 vào bên phải và bên trái số đó sẽ được một số có bốn chữ số gấp 23 lần số đã cho. Hãy tìm số </p>
+<p class="align-justify"><strong>Bài 69:</strong> Bốn số tự nhiên liên tiếp là các chữ số hàng nghìn, trăm, chục, đơn vị của 1 số có 4 chữ số. Viết các chữ số của số đó theo thứ tự ngược lại ta sẽ được 1 số mới có 4 chữ số lớn hơn số ban đầu bao nhiêu đơn vị?</p>
+<p class="align-justify"><strong>Bài 70</strong> Tìm một số tự nhiên. Biết khi cộng số tự nhiên đó với tổng các chữ số của số nó ta được kết quả là 1159. </p>
+<p class="align-justify"><strong>Bài 71:</strong> Cho 4 chữ số a, b, 1, 2 khác nhau và khác 0. Biết tổng các số có 3 chữ số khác nhau được lập từ 4 chữ số đã cho là 7326. Tìm chữ số a, b.</p>
+<p class="align-justify"><strong>Bài 72:</strong> Cho hai số tự nhiên có tổng bằng 54. Nếu ghép số lớn vào bên trái số bé hoặc ghép số lớn vào bên phải số bé ta đều được số có bốn chữ số. Hiệu của hai số có bốn chữ số này bằng 1584. Tìm hai số đã cho.</p>
+<p class="align-justify"><strong>Bài 73:</strong> Biết <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> bằng 1,75 lần <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />. Hỏi <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  bằng bao nhiêu lần tổng các chữ số của nó.</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p><strong>Bài 1:</strong> Cho các chữ số: 0; 1; 2; 3. Lập được bao nhiêu số có 4 chữ số khác nhau.<br /><strong>Hướng dẫn</strong> </p>
+<p>- Hàng nghìn có 3 cách chọn (khác 0)<br />- Hàng trăm có 3 cách chọn (khác chữ số hàng nghìn đã chọn)<br />- Hàng chục có 2 cách chọn (khác chữ số hàng nghìn, hàng trăm đã chọn)<br />- Hàng đơn vị có 1 cách chọn (khác chữ số hàng nghìn, hàng trăm, hàng chục đã chọn)<br />Số số có 4 chữ số khác nhau lập được là:   3 x 3 x 2 x 1 = <strong>18 (số)</strong></p>
+<p><strong>Điền 18</strong></p>
+<p><strong>Bài 2</strong>: Có bao nhiêu số có 3 chữ số khác nhau chia hết cho 5<br /><strong>Hướng dẫn</strong> </p>
+<p>Số chia hết cho 5 thì có tận cùng bằng 0 hoặc bằng 5.<br />TH1: Tận cùng bằng 0:<br />- Có 1 cách chọn chữ số hàng đơn vị (là 0)<br />- Có 9 cách chọn chữ số hàng trăm.<br />- Có 8 cách chọn chữ số ngành chục.<br />Vậy lập được:  1 x 9 x 8 = 72 (số)</p>
+<p>TH2: Tận cùng bằng 5:<br />- Có 1 cách chọn chữ số hàng đơn vị (là 5).<br />- Có 8 cách chọn chữ số hàng trăm (khác 0 và 5)<br />- Có 8 cách chọn chữ số hàng chục.<br />Vậy lập được:   1 x 8 x 8 = 64 (số)<br />Số số có 3 chữ số khác nhau chia hết cho 5 là:  72 + 64 = <strong>136 (số)</strong></p>
+<p><strong>Điền 136 </strong></p>
+<p><strong>Bài 3:</strong> Cho năm chữ số 1, 2, 3, 4, 5. <br />            a) Có thể lập được tất cả bao nhiêu số có 4 chữ số khác nhau mà mỗi số chia hết cho 5? <br />            b) Tính tổng các số vừa lập được<br /><strong>Hướng dẫn</strong> </p>
+<p>a) Để chia hết cho 5 thì hàng đơn vị phải là 5<br /> - Có 4 cách chọn hàng nghìn<br /> - Có 3 cách chọn hàng trăm<br /> - Có 2 cách chọn hàng chục<br />   Vậy có tất cả:  1 x 4 x 3 x 2 = <strong>24 (số)</strong><br />b) Có 24 số nên ở các hàng: nghìn, trăm, chục thì các chữ số 1; 2; 3; 4 đều xuất hiện: 24 : 4 = 6 (lần). Riêng chữ số 5 xuất hiện 24 lần ở hàng đơn vị.</p>
+<p>   Ta có: 1 + 2 + 3 + 4 = 10<br />Tổng 24 số trên là:<br />   10 x 6 x 1000 + 10 x 6 x 100 + 10 x 6 x 10 + 5 x 24 = <strong>66720 </strong><br /><strong>Đáp số: a) 24 số, b) 66720</strong></p>
+<p><strong>Bài 4:</strong> Tính tổng tất cả các số có 3 chữ số khác nhau mà các chữ số đều chẵn.</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Các chữ số đều chẵn gồm: 0; 2; 4; 6; 8</p>
+<p>Số có 3 chữ số đều chẵn (tính cả chữ số 0 ở đầu):</p>
+<p>- Có 5 cách chọn hàng trăm </p>
+<p>- Có 4 cách chọn hàng chục (khác chữ số hàng nghìn đã chọn).</p>
+<p>- Có 3 cách chọn hàng đơn vị (khác 2 chữ số hàng trăm và hàng chục đã chọn)</p>
+<p>Số số có 3 chữ số đều chẵn là:  5 x 4 x 3 = 60 (số)</p>
+<p>Có 5 chữ số nên mỗi chữ số xuất hiện ở mỗi hàng: 60 : 5 = 12 (lần)</p>
+<p>Ta có: 0 + 2 + 4 + 6 + 8 = 20</p>
+<p>Tổng các số lập được là: </p>
+<p class="align-center">20 x 12 x 100 + 20 x 12 x 10 + 20 x 12 x 1 = 26640</p>
+<p>Các số có 3 chữ số mà chữ số 0 đứng đầu là:</p>
+<p>024; 026; 028; 042; 046; 048; 062; 064; 068; 082; 084; 086</p>
+<p>Có 12 số, mỗi chữ số 2; 4; 6; 8 được lặp lại: 12 : 4 = 3 lần ở hàng chục, hàng đơn vị.</p>
+<p>Tổng của 12 số trên là: 20 x 3 x 10 + 20 x 3 = 660</p>
+<p>Vậy tổng các số có 3 chữ số mà các chữ số đều chẵn là: </p>
+<p class="align-center">26640 – 660 = 25980</p>
+<p><strong>Đáp số: 25980</strong></p>
+<p><strong>Bài 5:</strong> Có bao nhiêu số có 4 chữ số mà tổng các chữ số của mỗi số đều bằng 4.</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có: 4 = (4 + 0 + 0 + 0) = (3 + 1 + 0 + 0) = (2 + 2 + 0 + 0) </p>
+<p>= (2 + 1 + 1 + 0) = (1 + 1 + 1 + 1)</p>
+<p>Chọn số 4 làm hàng nghìn thì có: 4000<br />Chọn số 3 làm hàng nghìn thì có: 3100; 3010; 3001<br />Chọn số 2 làm hàng nghìn thì có: 2200; 2020; 2002; 2110; 2101; 2011<br />Chọn số 1 làm hàng nghìn thì có: 1300; 1210; 1201; 1120; 1102; 1111; 1030; 1003; 1021; 1012<br />Vậy có tất cả <strong>20 số</strong> thỏa mãn</p>
+<p><strong>Đáp số: 20</strong></p>
+<p><strong>Bài 6:</strong> Hãy cho biết trong dãy số tự nhiên liên tiếp: 1; 2; 3; 4; ...2017 có tất cả bao nhiêu chữ số 5.</p>
+<p><strong>Hướng dẫn</strong> <br />&emsp;Xét chữ số 5 ở hàng đơn vị có: (2015 – 5) : 10 + 1 = 202 (số)</p>
+<p>&emsp;Xét chữ số 5 ở hàng chục: Cứ 100 số lại có 10 chữ số 5 ở hàng chục.</p>
+<p>&emsp;Từ 1 đến 2000 có số chữ số 5 ở hàng chục là: 2000 : 100 x 10 = 200 (số)</p>
+<p>&emsp;Xét chữ số 5 ở hàng trăm: Cứ 1000 số lại có 100 chữ số 5 ở hàng trăm.</p>
+<p>&emsp;Từ 1 đến 2000 có số chữ số 5 ở hàng trăm là: </p>
+<p class="align-center">2000 : 1000 x 100 = 200 (số)</p>
+<p>&emsp;Vậy trong dãy số tự nhiên liên tiếp: 1; 2; 3; 4; ...2017 có tất cả số chữ số 5 là: &emsp;&emsp;202 + 200 + 200 = 602 (số)</p>
+<p><strong>Đáp số: 602 số</strong><br /><strong>Bài 7:</strong> Hãy cho biết trong dãy số tự nhiên liên tiếp 1; 2; 3....; 2017 có tất tất cả nhiêu chữ số 0.</p>
+<p><strong>Hướng dẫn</strong> </p>
+<p>Cách 1: <br />&emsp;Xét chữ số 0 ở hàng đơn vị có: (2010 – 10) : 10 + 1 = 201 (số)</p>
+<p>&emsp;Xét chữ số 0 ở hàng chục: Cứ 100 số lại có 10 chữ số 0 ở hàng chục.</p>
+<p>&emsp;Từ 100 đến 2000 có số chữ số 0 ở hàng chục là: </p>
+<p class="align-center">(2000 – 100) : 100 x 10 = 190 (số)</p>
+<p>&emsp;Từ 2000 đến 2009 có số chữ số 0 ở hàng chục là: 10 số</p>
+<p>&emsp;Xét chữ số 0 ở hàng trăm: Cứ 1000 số lại có 100 chữ số 0 ở hàng trăm.</p>
+<p>&emsp;Từ 1000 đến 2000 có số chữ số 0 ở hàng trăm là: </p>
+<p class="align-center">(2000 – 1000) : 1000 x 1000 + 1 = 101 (số)</p>
+<p>&emsp;Từ 2001 đến 2017 có: 17 chữ số 0 đứng ở hàng trăm nữa.</p>
+<p>&emsp;Vậy trong dãy số tự nhiên liên tiếp: 1; 2; 3; 4; ...2017 có tất cả số chữ số 0 là: &emsp;&emsp;201 + 190 + 10 + 101 + 17 = 519 (số)</p>
+<p>Cách 2: </p>
+<p>Nhóm 1 : Từ 1 đến 999</p>
+<p>Nếu ta tính từ 000 đến 999 có 1000 số có 3 chữ số có số chữ số là:  </p>
+<p class="align-center">1000 x 3 = 3000 (chữ số)</p>
+<p>Mà các chữ số từ 0 đến 9 đều có vai trò như nhau (được viết số lần giống nhau)</p>
+<p>Vậy mỗi chữ số được viết số lần là: 3000 : 10 = 300 (lần)</p>
+<p>Vậy từ chữ số 1 đến chữ số 9 viết số lần là: 300 x 9 = 2700 (lần)</p>
+<p>Từ 1 đến 999 có số chữ số là: 9 x 1 + 90 x 2 + 900 x 3 = 2889 (chữ số)</p>
+<p>Vậy số 0 được viết số lần là: 2889 - 2700 = 189 (lần)</p>
+<p>Nhóm 2: Từ 1000 đến 1999. Vì từ 1000 đến 1999 luôn có số 1 đứng đầu nên các chữ số xuất hiện tại 000 đến 999 là như nhau.</p>
+<p>Tương tự như cách lập luận trên ta được:</p>
+<p>Số chữ số 0 được viết là: 3000 : 10 = 300 (lần)</p>
+<p>Nhóm 3: Từ 2000 đến 2017 chữ số 0 được viết 30 lần.</p>
+<p>Vậy từ 1; 2; 3; ... 2017 có số chữ số 0 là: 189 + 300 + 30 = 519 (chữ số)</p>
+<p><strong>Đáp số: 519 số</strong></p>
+<p><strong>Bài 8:</strong> Cho T = 2 x 2 x 2 x … x 2 x 2 (tích có 2017 thừa số 2). T có chũa số tận cùng là mấy?</p>
+<p>Hướng dẫn </p>
+<p>&emsp;Nhóm 4 thừa số với 2 với nhau ta được 1 tích có tận cùng là 6 mà các số có tận cùng là 6 nhân với nhau đều có tận cùng là 6.</p>
+<p>Ta có: 2017 : 4 = 504 (nhóm)  dư 1 nên tích trên sẽ có tận cùng bằng tận cùng của tích: 6 x 2 = 12.</p>
+<p>Vậy T có chữ số tận cùng là 2.</p>
+<p><strong>Đáp số: 2</strong></p>
+<p><strong>Bài 9:</strong> Để đánh số trang của một quyển sách người ta cần dùng 143 chữ số. Hỏi quyển sách đó dày bao nhiêu trang?</p>
+<p>Hướng dẫn </p>
+<p>Trang có 1 chữ số từ 1 đến 9 có 9 trang có: 9 x 1 = 9 (chữ số)</p>
+<p>Số chữ số còn lại là: 143 – 9 = 134 (chữ số) &lt; 180 nên các trang còn lại có 2 chữ số.</p>
+<p>Số trang 2 chữ số là:  134 : 2 = 67 (trang)</p>
+<p>Số trang của quyển sách:  9 + 67 = 76 (trang)</p>
+<p><strong>Đáp số: 76 trang</strong></p>
+<p><strong>Bài 10:</strong> Hãy cho biết có tất cả bao nhiêu số có 3 chữ số mà các chữ số của các số đó đều lẻ.</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Các chữ số lẻ là 1; 3; 5; 7; 9</p>
+<p>Để lập các số có 3 chữ số đều lẻ thì:</p>
+<p>- Có 5 cách chọn hàng nghìn</p>
+<p>- Có 5 cách chọn chữ số hàng trăm.</p>
+<p>- Có 5 cách chọn chữ số hàng đơn vị.</p>
+<p>Số các số lẻ có 3 chữ số đều lẻ:   5 x 5  x 5 = 125 (số)</p>
+<p><strong>Đáp số: 125 số</strong></p>
+<p class="align-justify"><strong>Bài 11:</strong> Tìm số a và b để số <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> là số có 4 chữ số nhỏ nhất mà khi chia cho 2; 3 và 5 đều dư 1?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">  &emsp;<img src="./media/img-0016.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" />  chia cho 2; 3 và 5 đều dư  1 suy ra bớt đi 1 thì <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:33.0pt;height:19.5pt;" />sẽ chia hết cho 2 cho 3 và cho 5.</p>
+<p class="align-justify">Số chia hết cho 2 và cho 5 thì tận cùng bằng 0. Ta được:  <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /></p>
+<p class="align-justify">Để số này nhỏ nhất chia hết cho 3 thì a = 3. </p>
+<p class="align-justify">Ta được số chia hết cho 2; 3 và 5 là  3090                       </p>
+<p class="align-justify">Số cần tìm là:  <strong>3091</strong></p>
+<p class="align-justify"><strong>Bài 12:</strong> Tìm số a và b để số <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> là số có 4 chữ số lớn nhất mà khi chia cho 2; 3 và 5 đều dư 1?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify"> &emsp;Vì  <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" />  chia có 2; 3; 5 đều dư 1 nên <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> trừ đi 1 sẽ chia hết cho 2; 3; 5.        <br />         Số chia hết cho 2 và 5 thì có tận cùng bằng 0. Ta được:  <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /></p>
+<p class="align-justify">Và để số này lớn nhất chia hết cho 3 thì a = 9. </p>
+<p class="align-justify">Số lớn nhất chia hết cho 2; 3; 5 là 9450</p>
+<p class="align-justify">Số cần tìm là:  <strong>9451</strong></p>
+<p class="align-justify"><strong>Bài 13: </strong>Tìm số tự nhiên có hai chữ số biết số đó chia cho tổng các chữ số của nó được 7 dư 9?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Gọi số cần tìm là <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> (a &gt; 0 và a + b &gt; 9). Ta được:</p>
+<p class="align-justify"><img src="./media/img-0024.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" />: (a + b) = 7 (dư 9)</p>
+<p class="align-justify"><img src="./media/img-0025.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" />= (a + b) x 7 + 9</p>
+<p class="align-justify">10 x a + b = 7 x a + 7 x b + 9</p>
+<p class="align-justify">3 x a = 6 x b + 9</p>
+<p class="align-justify">Hay    a = 2 x b + 3</p>
+<p class="align-justify">Suy ra b &lt; 4</p>
+<p class="align-justify">Nếu b = 1 thì a = 5. Số đó là 51 (Ta có: 51 : (5 + 1) = 8 dư 3 – loại)</p>
+<p class="align-justify">Nếu b = 2 thì a = 7. Số đó là 72 (Ta có: 72 : (7 + 2) = 8 – loại)</p>
+<p class="align-justify">Nếu b = 3 thì a = 9. Số đó là <strong>93</strong> (Ta có: 93 : (9 + 3) = 7 dư 9 – thỏa mãn)</p>
+<p class="align-justify">&emsp;Vậy số cần tìm là 93</p>
+<p class="align-justify"><br /><strong>Bài 14:</strong> Tổng của bốn số tự nhiên là 2235. Nếu xóa chữ số hàng đơn vị của số thứ nhất ta được số thứ hai, xóa chữ số hàng đơn vị của số thứ hai ta được số thứ ba, xóa chữ số hàng đơn vị của số thứ ba ta được số thứ tư. Tìm số thứ nhất.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Gọi a là số thứ 4 có 1 chữ số</p>
+<p class="align-justify">Số thứ 3 bằng a x 10 + b hay <img src="./media/img-0026.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> (số có 2 chữ số)</p>
+<p class="align-justify">Số thứ 2 bằng <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x 10 + c hay <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> (số có 3 chữ số)</p>
+<p class="align-justify">Số thứ nhất bằng <img src="./media/img-0029.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> x 10 + d hay <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /> (số có 4 chữ số)</p>
+<p class="align-justify">Ta có:  <img src="./media/img-0031.png" alt="" class="inline-eq" style="width:103.5pt;height:19.5pt;" /> + a = 2235</p>
+<p class="align-justify">hay    1111 x a + 111 x b + 11 x c + d = 2235</p>
+<p class="align-justify">Suy ra a = 2<em> (vì a = 3 thì lớn hơn 2235, a = 1 thì b,c,d lớn nhất cũng nhỏ hơn 2235)</em></p>
+<p class="align-justify">2222 + 111 x b + 11 x c + d = 2235</p>
+<p class="align-justify">Suy ra b = 0 <em> (vì b = 1 thì lớn hơn 2235)</em></p>
+<p class="align-justify">2222 +  0 + 11 x c + d = 2235</p>
+<p class="align-justify">Suy ra: c = 1<em> (vì c = 2 thì lớn hơn và c = 0 thì bé hơn 2235)</em></p>
+<p class="align-justify">2222 + 0 + 11 + d = 2235</p>
+<p class="align-justify">Suy ra: d = 2 </p>
+<p class="align-justify">Vậy số thứ nhất: <strong>2012</strong></p>
+<p class="align-justify"><strong>Bài 15:</strong> Cho 4 chữ số khác nhau và khác 0. Tính tổng tất cả các số có 4 chữ số khác nhau lập được từ 4 chữ số đó, biết tổng của số lớn nhất và số bé nhất trong các số lập được bằng 9889.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">               Gọi 4 chữ số đó lần lượt từ lớn đến nhỏ là a; b; c; d</p>
+<p class="align-justify">Từ 4 chữ số này ta sẽ viết được 24 số mỗi số có 4 chữ số từ các chữ số đã nêu.</p>
+<p class="align-justify">Theo đó mỗi chữ số a; b; c; d sẽ xuất hiện ở mỗi hàng nghìn, trăm, chục và đơn bị 6 lần</p>
+<p class="align-justify">Hay ta có tổng là :</p>
+<p class="align-justify">(a + b + c + d) x 1000 x 6 </p>
+<p class="align-justify">(a + b + c + d) x 100 x 6</p>
+<p class="align-justify">(a + b + c + d) x 10x 6</p>
+<p class="align-justify">(a + b + c + d) x 1 x 6</p>
+<p class="align-justify">Theo bài ra thì <img src="./media/img-0032.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> + <img src="./media/img-0033.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /> = 9889</p>
+<p class="align-justify"><em>Ta có a + d = 9 và b + c = 8 Suy ra a + b + c + d = 9 + 8 =17</em></p>
+<p class="align-justify"><em>Thay (a + b + c + d) vào các biểu thức trên ta có Tổng là :</em></p>
+<p class="align-justify">17 x 1000 x 6 + 17 x 100 x 6 + 17 x 10 x 6 + 17 x 1 x 6<em> = </em><em><strong>113322</strong></em></p>
+<p class="align-justify"><strong>Bài 16:</strong> Tổng hai số là 43. Nếu đem số thứ nhất gấp lên 4 lần và số thứ hai gấp lên 2 lần thì được tổng mới là 122. Tìm hai số đó.    </p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Số thứ nhất và số thứ hai đều gấp lên 2 lần thì tổng là:  43 x 2 = 86</p>
+<p class="align-justify">Hai lần số thứ nhất:  122 – 86 = 36</p>
+<p class="align-justify">Số thứ nhất:  36 : 2 = <strong>18</strong></p>
+<p class="align-justify">Số thứ hai:   43 – 18 = <strong>25</strong></p>
+<p class="align-justify"><strong>Bài 17:</strong> Từ các chữ số 0; 1; 2; 6; 9 hãy viết số bé nhất có 4 chữ số khác nhau, chia hết cho 3 nhưng không chia hết cho 9</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Để có số bé nhất thì ở hàng cao nhất phải có giá trị bé nhất có thể.</p>
+<p class="align-justify">Ta chọn được 3 chữ số ở các hàng cao nhất:  <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:33.0pt;height:19.5pt;" /></p>
+<p class="align-justify">Nếu dấu * là số 6 thì được 1026. Vừa chia hết cho 3, vừa chia hết cho 9.</p>
+<p class="align-justify">Vậy số cần tìm là:  <strong>1029 </strong></p>
+<p class="align-justify"><strong>Bài 18:</strong> Tìm 4 số tự nhiên có tổng bằng 2013. Biết rằng nếu xóa chữ số hàng đơn vị của số thứ nhất ta được số thứ 2. Nếu xóa bỏ chữ số hàng đơn vị của số thứ 2 ta được số thứ 3. Nếu xóa bỏ chữ số hàng đơn vị của số thứ 3 ta được số thứ 4. </p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Theo đề bài cho ta biết số thứ nhất có 4 chữ số.</p>
+<p class="align-justify">Gọi số thứ nhất là <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" />, số thứ hai là <img src="./media/img-0036.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" />, số thứ ba là <img src="./media/img-0037.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />, số thứ tư là a    (a khác 0)</p>
+<p class="align-justify">Ta được: </p>
+<p class="align-justify">    a b c d                     1 8 c d                   1 8 1 d</p>
+<p class="align-justify">                 +        a b c             +         1 8 c           +         1 8 1</p>
+<p class="align-justify">                              a b                          1 8                         1 8</p>
+<p class="align-justify">               <u>                  a  </u>                <u>          1  </u>               <u>           1</u></p>
+<p class="align-justify">                        2 0 1 3                     2 0 1 3                   2 0 1 3</p>
+<p class="align-justify"> &emsp;a = 1 <em>(a khác 0 nên không thể bằng 2)</em>  nên b = 8 <em>(b không thể bằng 9. Vì như thế hàng chục và hàng trăm đều có nhớ)</em>.</p>
+<p class="align-justify">Nếu b = 8 thì c = 1 <em>(vì tổng các chữ số hàng đơn vị phải bằng 13, không thể bằng 23, vì c&lt;=2)</em>.  Vậy d = 3. </p>
+<p class="align-justify">         Ta được số thứ nhất: <strong>1813; số thứ hai, thứ ba, thứ tư </strong>lần lượt là<strong>: 181; 18; 1.</strong></p>
+<p class="align-justify"><strong>Bài 19:</strong> Tìm số tự nhiên. Biết nếu viết thêm chữ số 7 vào bên phải thì được số mới hơn số phải tìm 1807 đơn vị.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Khi viết thêm chữ số 7 vào bên phải một số tự nhiên ta được số mới gấp 10 lần số cũ và 7 đơn vị.</p>
+<p class="align-justify">9 lần số cũ là:  1807 - 7 = 1800</p>
+<p class="align-justify">Số cần tìm là:   1800 : 9  = 200</p>
+<p class="align-justify"><strong>Bài 20:</strong>Tìm số tự nhiên. Biết nếu xóa chữ số 8 ở hàng đơn vị thì nó giảm đi 1808 đơn vị.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Xóa chữ số 8 ở hàng đơn vị thì số đó giảm đi 8 đơn vị và giảm 10 lần phần còn lại.</p>
+<p class="align-justify">Hiệu số phần bằng nhau là: 10 – 1 = 9 (phần)</p>
+<p class="align-justify">Số mới là:   (1808 – 8) : 9 = 200</p>
+<p class="align-justify">Số cần tìm là:  <strong>2008</strong></p>
+<p class="align-justify"><strong>Bài 21:</strong> Hãy cho biết có tất cả bao nhiêu số có 4 chữ số khác nhau, mà chữ số 6 đứng liền trước chữ số 8.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">&emsp;Số cần tìm có dạng: <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:30.8pt;height:19.5pt;" />; <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" />; <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> </p>
+<p class="align-justify">&emsp;TH1: <img src="./media/img-0041.png" alt="" class="inline-eq" style="width:30.8pt;height:19.5pt;" /> (a khác 0, a, b khác 6; 8)</p>
+<p class="align-justify">a có 7 cách chọn</p>
+<p class="align-justify">b có 7 cách chọn</p>
+<p class="align-justify">Có: 7 x 7 = 49 (số)</p>
+<p class="align-justify">TH1: <img src="./media/img-0042.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> (a khác 0, a, b khác 6; 8)</p>
+<p class="align-justify">a có 7 cách chọn</p>
+<p class="align-justify">b có 7 cách chọn</p>
+<p class="align-justify">Có: 7 x 7 = 49 (số)</p>
+<p class="align-justify">TH1: <img src="./media/img-0043.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> (a khác 0, a, b khác 6; 8)</p>
+<p class="align-justify">a có 8 cách chọn</p>
+<p class="align-justify">b có 7 cách chọn</p>
+<p class="align-justify">Có: 8 x 7 = 56 (số)</p>
+<p class="align-justify">Số số thỏa mãn yêu cầu đề bài là: 49 + 49 + 56 = 154 (số)</p>
+<p class="align-justify"><strong>Đáp số: 154 số</strong></p>
+<p class="align-justify"><strong>Bài 22</strong>: Tuất đố Giáp: Tại sao từ số có 3 chữ số <img src="./media/img-0044.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> nếu ta lập tất cả các số có 2 chữ số khác nhau. Cộng tất cả các số lập được như vậy, rồi chia cho 22 thì được thương bằng tổng các chữ số của số ban đầu.</p>
+<p class="align-justify">            Em hãy giải câu đố của Tuất.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Số có ba chữ số:  <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" />     ( a # 0)</p>
+<p class="align-justify">Tổng các số có hai chữ số khác nhau lập được:</p>
+<p class="align-justify">       A =  <img src="./media/img-0046.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> + <img src="./media/img-0047.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  + <img src="./media/img-0048.png" alt="" class="inline-eq" style="width:12.8pt;height:18.8pt;" /> + <img src="./media/img-0049.png" alt="" class="inline-eq" style="width:12.8pt;height:18.8pt;" />+ <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:13.5pt;height:19.5pt;" /> + <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:13.5pt;height:19.5pt;" /></p>
+<p class="align-justify">       A = a x 20 + a x 2 + b x 20 + b x 2 + c x 20 + c x 2</p>
+<p class="align-justify">       A = a x 22 + b x 22 + c x 22</p>
+<p class="align-justify">       A = (a + b + c) x 22</p>
+<p class="align-justify">Vậy A : 22 = (a + b + c)  (Đpcm)</p>
+<p class="align-justify"><strong>Bài 23: </strong>Cho các chữ số 1, 3, 6 và 8. Hỏi lập được tất cả bao nhiêu số có 3 chữ số khác nhau từ các chữ số đó?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Có 4 cách chọn hàng trăm</p>
+<p class="align-justify">Có 3 cách chọn hàng chục </p>
+<p class="align-justify">Có 2 cách chọn hàng đơn vị.</p>
+<p class="align-justify">Vậy lập được số số thỏa mãn là:   4 x 3 x 2 = <strong>24 (số)</strong> </p>
+<p class="align-justify"><strong>Đáp số: 24 số</strong></p>
+<p class="align-justify"><strong>Bài 24: </strong>Cho các chữ số 1, 3, 6 và 8. Hỏi lập được tất cả bao nhiêu số có 3 chữ số từ các chữ số đó?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Có 4 cách chọn hàng trăm; </p>
+<p class="align-justify">Có 4 cách chọn hàng chục </p>
+<p class="align-justify">Có 4 cách chọn hàng đơn vị.</p>
+<p class="align-justify">Vậy lập được số số thỏa mãn là:   4 x 4 x 4 = <strong>64 (số) </strong></p>
+<p class="align-justify"><strong>Đáp số: 64 số</strong></p>
+<p class="align-justify"><strong>Bài 25: </strong>Cho các chữ số 0, 3, 6 và 9. Hỏi lập được tất cả bao nhiêu số có 3 chữ số từ các chữ số đó?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Có 3 cách chọn hàng trăm <em>(khác 0)</em></p>
+<p class="align-justify">Có 4 cách chọn hàng chục</p>
+<p class="align-justify">Có 4 cách chọn hàng đơn vị.</p>
+<p class="align-justify">Vậy số số lập được thỏa mãn đề bài là: 3 x 4 x 4 = <strong>48 (số</strong>) </p>
+<p class="align-justify"><strong>Đáp số: 48 số</strong></p>
+<p class="align-justify"><strong>Bài 26:</strong> Hãy cho biết có bao nhiêu số tự nhiên nhỏ hơn 2017.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Các số tự nhiên nhỏ hơn 2017 là:  0, 1, 2, 3, ………, 2015, 2016</p>
+<p class="align-justify">&emsp;Có số số thỏa mãn là: 2016 + 1 = 2017 (số)</p>
+<p class="align-justify"><strong>Đáp số: 2017 số</strong></p>
+<p class="align-justify"><strong>Bài 27:</strong> Hãy cho biết có bao nhiêu số tự nhiên lẻ nhỏ hơn 2017.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Các số tự nhiên nhỏ hơn 2017 là:  1, 3, 5, ………2013, 2015</p>
+<p class="align-justify">&emsp;Có số số thỏa mãn là: (2015 + 1) : 2 + 1 = 1009 (số)</p>
+<p class="align-justify"><strong>Đáp số: 1009 số</strong></p>
+<p class="align-justify"><strong>Bài 28:</strong> Hãy cho biết có bao nhiêu số số chẵn có 4 chữ số nhỏ hơn 2017?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Các số tự nhiên chẵn có 4 chữ số nhỏ hơn 2017 là:  1000, 1002, 1004, ……, 2014, 2016.</p>
+<p class="align-justify">Có:    (2016 – 1000) : 2 + 1 =  <strong>509 (số)</strong></p>
+<p class="align-justify"><strong>Đáp số: 509 số</strong></p>
+<p class="align-justify"><strong>Bài 29: </strong>Cho M là 1 số tự nhiên có 2 chữ số, N là tổng 2 chữ số của M. Tìm M biết M – N = P + 24 với P là tổng các chữ số của N.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Gọi M = <img src="./media/img-0052.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />                                   (a khác 0)</p>
+<p class="align-justify">Ta có N = a + b                                    (N &lt; 19)</p>
+<p class="align-justify"><img src="./media/img-0053.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> – (a+b) = P + 24                          (0 &lt; P &lt; 10) </p>
+<p class="align-justify">10 x a + b – a – b = P + 24</p>
+<p class="align-justify">9 x a = P + 24            (1)      </p>
+<p class="align-justify">Suy ra:   24 &lt; P + 24 &lt; 34         </p>
+<p class="align-justify">hay    24  &lt;  9 x a  &lt;  34</p>
+<p class="align-justify">Vậy  a = 3</p>
+<p class="align-justify">Ta được:   9 x 3 = P + 24</p>
+<p class="align-justify">Suy ra: P = 3</p>
+<p class="align-justify">P là  tổng các chữ số của N, mà N &lt; 19</p>
+<p class="align-justify">Suy ra: N = 3  hoặc  N = 12</p>
+<p class="align-justify">N = 3 và a = 3 suy ra: b = 0</p>
+<p class="align-justify">N = 12 và a = 3  suy ra:  b = 9</p>
+<p class="align-justify"><strong>Vậy M = 30 hoặc M = 39</strong></p>
+<p class="align-justify"><u>Thử lại</u>:</p>
+<p class="align-justify">M = 30      N = 3</p>
+<p class="align-justify">M – N = 30 – 3 = 27</p>
+<p class="align-justify">P = 3   =&gt; P + 24 = 27</p>
+<p class="align-justify">M - N = P + 24 = 27       (đúng)       </p>
+<p class="align-justify">  &emsp;M = 39      N = 3+9 = 12</p>
+<p class="align-justify">M – N = 39 – 12 = 27</p>
+<p class="align-justify">P = 1 + 2 = 3   =&gt; P + 24 = 27</p>
+<p class="align-justify">M - N = P + 24 = 27       (đúng)          </p>
+<p class="align-justify"><strong>Bài 30:</strong> Hãy tìm số có hai chữ số biết rằng nếu thêm chữ số 3 vào giữa số đó thì được số mới gấp 9 lần số cũ.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Gọi số có 2 chữ số cần tìm là <img src="./media/img-0054.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /></p>
+<p class="align-justify">Theo đề bài ta có:      <img src="./media/img-0055.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> = <img src="./media/img-0056.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> x 9</p>
+<p class="align-justify">100 x a + 30 + b = (a x 10 + b) x 9 </p>
+<p class="align-justify">100 x a + 30 + b = 90 x a + 9 x b</p>
+<p class="align-justify">a x 10 + 30 = b x 8      (bớt 2 vế đi 90 x a + b)</p>
+<p class="align-justify">5 x a + 15 = 4 x b          (chia 2 vế cho 2)</p>
+<p class="align-justify">5 x (a + 3) = 4 x b</p>
+<p class="align-justify">5 x (a + 3) chia hết cho 5 nên 4 x b cũng phải chia hết cho 5. Suy ra b = 0 hoặc b = 5.</p>
+<p class="align-justify">b không thể bằng 0 vậy b = 5  </p>
+<p class="align-justify">Suy ra a = 1</p>
+<p class="align-justify">Số cần tìm là:  <strong>15</strong> </p>
+<p class="align-justify"><strong>Đáp số: 15</strong></p>
+<p class="align-justify"><strong>Bài 31:</strong> Cho số có 2 chữ số, nếu lấy tổng các chữ số cộng với tích các chữ số của số đã cho thì bằng chính số đó. Tìm chữ số hàng đơn vị của số đã cho.<br />Hướng dẫn </p>
+<p class="align-justify">Gọi số có 2 chữ số phải tìm là <img src="./media/img-0057.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> (a &gt; 0, a, b &lt; 10)</p>
+<p class="align-justify">Theo đề bài ta có:   <img src="./media/img-0058.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" />= a + b + a x b</p>
+<p class="align-justify">a x 10 + b = a + b + a x b</p>
+<p class="align-justify">      &emsp; a x 10 = a + a x b</p>
+<p class="align-justify">      &emsp; a x 10 = a x (1 + b) (chia cả hai vế cho a)</p>
+<p class="align-justify">            10 = 1 + b</p>
+<p class="align-justify">   b = 10 – 1</p>
+<p class="align-justify">              b = 9</p>
+<p class="align-justify"><strong>Đáp số: 9 </strong></p>
+<p class="align-justify"><strong>Bài 32:</strong> Cho một số tự nhiên M được tạo thành bằng cách ghép các số tự nhiên liên tiếp từ 1 đến 2017: 123456789101112……2014201520162017. Tính tổng các chữ số của M.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Ta chia các số tự nhiên từ 1 đến 2017 thành 3 nhóm: từ 000 đến 999 và 1000 đến 1999 và từ 2000 đến 2017.</p>
+<p class="align-justify">Ta thấy: từ 000 đến 999 có: 999 + 1 = 1000 (số) và có 3 x 1000 = 3000 (chữ số) được chia đều cho 10 chữ số từ 0 đến 9.</p>
+<p class="align-justify">Số lần xuất hiện của mỗi chữ số là: 3000 : 10 = 300 (lần)</p>
+<p class="align-justify">Tổng các chữ số từ 000 đến 999 là:  </p>
+<p class="align-justify">(0 + 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9) x 300 = 13500</p>
+<p class="align-justify">Tương tự như vậy cho các số từ 1000 đến 2017 lại có thêm 1000 chữ số 1.</p>
+<p class="align-justify">Tổng của nhóm 2 là: 1000 + 13500 = 14500</p>
+<p class="align-justify">Tổng của nhóm 3 là: </p>
+<p class="align-justify">2 x 18 + (1 + 2 + … + 9) +  1 x 8 + (1 + 2 + … + 7) = 117</p>
+<p class="align-justify">Tổng các chữ số của M là:  14500 + 13500 + 117 = <strong>28117</strong>. </p>
+<p class="align-justify"><strong>Đáp số: 28117</strong></p>
+<p class="align-justify"><strong>Bài 33:</strong> Cho các số <img src="./media/img-0059.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> và <img src="./media/img-0060.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> với a – b = 1; b – c = 2. Số <img src="./media/img-0061.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> hơn số <img src="./media/img-0062.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> bao nhiêu đơn vị?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">        Với a - b = 1; b – c = 2 thì a – c = 1 + 2 = 3</p>
+<p class="align-justify">&emsp;Ta có: <img src="./media/img-0063.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> - <img src="./media/img-0064.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> = 100 x a + 10 x b + c – 100 x c – 10 x a – b</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;= 100 x (a – c) – 10 x (a – b) – (b – c)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;= 100 x 3 – 10 x 1 – 2 = 300 – 10 – 2 = 288</p>
+<p class="align-justify">Đáp số:<strong>  288</strong> </p>
+<p class="align-justify"><strong>Bài 34:</strong> Một bạn tìm tất cả các số có năm chữ số biết tổng các chữ số của nó là 41 và số đó không thay đổi nếu viết các chữ số của nó theo thứ tự ngược lại. Hỏi bạn đó tìm được nhiều nhất bao nhiêu số thoả mãn yêu cầu?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Số có năm chữ số biết tổng các chữ số của nó là 41 và số đó không thay đổi nếu viết các chữ số của nó theo thứ tự ngược lại. Cho ta biết chữ số ở giữa không thay đổi và là số lẻ &gt; hoặc = 5 <em>(vì 4 chữ số còn lại có tổng lớn nhất 9 </em>x <em>4=36)</em>, chữ số hàng chục nghìn và hàng đơn vị giống nhau, hàng nghìn và hàng chục giống nhau.</p>
+<p class="align-justify">Nếu số ở giữ là 5, ta có  99599</p>
+<p class="align-justify">Nếu số ở giữa là 7 thì tổng 4 số còn lại phải là 41 – 7 = 34. Hai chữ số hàng đơn vị và hàng chục có tổng bằng 34 : 2 =17. Ta có 8 và 9. Các số đó là: 89798; 98789.</p>
+<p class="align-justify">Nếu số ở giữa là 9 thì tổng 4 số còn lại phải là 41 – 9 = 32. Hai chữ số hàng đơn vị và hàng chục có tổng bằng 32 : 2 = 16. Ta có 8 và 8 hoặc 9 và 7. Các số đó là: 88988; 79997; 97979</p>
+<p class="align-justify">Các số đó là: <strong>99599; 89798; 98789; 88988; 79997 và 97979</strong> </p>
+<p class="align-justify">Vậy bạn đó tìm được nhiều nhất 6 số thỏa mãn đề bài.</p>
+<p class="align-justify">Đáp số: 6 số</p>
+<p class="align-justify"><strong>Bài 35:</strong> Tìm số <img src="./media/img-0065.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> biết số đó chia cho 2 còn chia cho 5 và 9 cùng dư là 1<br />Hướng dẫn </p>
+<p class="align-justify">Chia hết cho 2 là số chẵn, chia 5 dư 1 nên số đó có chữ số tận cùng là b = 6. Ta được: <img src="./media/img-0066.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /></p>
+<p class="align-justify">Để số này chia 9 dư 1 khi tổng các chữ số của nó chia cho 9 cũng dư 1. </p>
+<p class="align-justify">Mà 4 + 8 + 6 = 18 chia hết cho 9 vậy a = 1.</p>
+<p class="align-justify">Số đó là <strong>4186</strong> </p>
+<p class="align-justify">Đáp số: 4186</p>
+<p class="align-justify"><strong>Bài 36:</strong> Có bao nhiêu số có 3 chữ số khác nhau mà các số đó đều không chia hết cho 5?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Các số có 3 chữ số khác nhau là: 9 x 9 x 8 = 648 (số)</p>
+<p class="align-justify">Các số có 3 chữ số khác nhau chia hết cho 5 là:</p>
+<p class="align-justify">Có chữ số 5 ở hàng đơn vị: có 8 cách chọn hàng trăm <em>(số 0 không ở hàng trăm)</em>, 8 cách chọn hàng chục. Nên có  8 x 8 = 64 (số)</p>
+<p class="align-justify">Có chữ số 0 ở hàng đơn vị: có 9 cách chọn hàng trăm, 8 cách chọn hàng chục. Nên có 9 x 8 = 72 (số) </p>
+<p class="align-justify">Các số có 3 chữ số khác nhau mà không chia hết cho 5 có:  </p>
+<p class="align-center">648 - (64 + 72) = <strong>512 (số)</strong></p>
+<p><strong>Đáp số: 512 số</strong></p>
+<p class="align-justify"><strong>Bài 37:</strong> Hãy viết thêm 3 chữ số vào bên phải số 567 để được số lẻ có 6 chữ số khác nhau, khi chia số đó cho 5 và 9 đều dư 1.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Số lẻ mà chia cho 5 dư 1 phải có chữ số tận cùng là 1. Ta được <img src="./media/img-0067.png" alt="" class="inline-eq" style="width:51.0pt;height:19.5pt;" /></p>
+<p class="align-justify">Để chia cho 9 dư 1 thì tổng các chữ số cũng chia 9 dư 1.</p>
+<p class="align-justify">Tổng các chữ số là:  5 + 6 + 7 + * + * + 1 = 19 + * + *</p>
+<p class="align-justify">19 đã chia cho 9 dư 1 nên * + * phải chia hết cho 9</p>
+<p class="align-justify">Hai số có một chữ số khác nhau và khác 5;6;7;1có tổng chia hết cho 9 phải là 0 và 9.</p>
+<p class="align-justify">Số đó là:   <strong>567091 hoặc 567901</strong> </p>
+<p class="align-justify"><strong>Bài 38:</strong> Từ các chữ số: 0, 2, 3, 5, 6, 7, có thể lập được bao nhiêu số chẵn gồm 4 chữ số khác nhau?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">TH1: Hàng đơn vị là chữ số 0:</p>
+<p class="align-justify">Có 5 cách chọn chữ số hàng nghìn, 4 cách chọn chữ số hàng trăm, 3 cách chọn chữ số hàng chục.</p>
+<p class="align-justify">Có thể lập được:   5 x 4 x 3 = 60 (số)</p>
+<p class="align-justify">TH2: Hàng đơn vị là 2 hoặc 6:</p>
+<p class="align-justify">Có 4 cách chọn chữ số hàng nghìn, 4 cách chọn chữ số hàng trăm, 3 cách chọn chữ số hàng chục.</p>
+<p class="align-justify">Có thể lập được: 4 x 4 x 3 x 2 = 96 (số)</p>
+<p class="align-justify">Số số chẵn có 4 chữ số khác nhau lập được từ các chữ số đã cho là:</p>
+<p class="align-center">60 + 96 =  <strong>156 (số)</strong></p>
+<p class="align-justify"><br /><strong>Bài 39:</strong> Từ các số tự nhiên: 2, 3, 7, 9, a, b bạn Bình đã ghép chúng thành tất cả các số có 6 chữ số khác nhau. Bình cho biết tổng của tất cả các số có 6 chữ số khác nhau này có chữ số 6 ở hàng đơn vị, Bình nhờ các bạn tìm giúp hai số tự nhiên a, b?<br />Hướng dẫn</p>
+<p class="align-justify">Có 6 chữ số khác nhau nên có số cách lựa chọn như sau:.<br /><u><strong>Trường hợp 1</strong></u>: Nếu a và b khác 0.</p>
+<p class="align-justify">Hàng trăm nghìn: có 6 cách chọn; Hàng chục nghìn: có 5 cách chọn; Hàng nghìn: có 4 cách chọn; Hàng trăm: có 3 cách chọn; Hàng chục: có 2 cách chọn; Hàng đơn vị: có 1 cách chọn</p>
+<p class="align-justify">Vậy có thể lập được:   6 x 5 x 4 x 3 x 2 x 1 = 720 (số)</p>
+<p class="align-justify">Mỗi hàng, mỗi chữ số xuất hiện:  720 : 6 =  120 (lần)</p>
+<p class="align-justify">Tổng của hàng đơn vị: (2 + 3 + 7 + 9 + a + b) x 120  là số tròn chục <em>(120 có tận cùng là 0_</em><em><strong>loại</strong></em><em>)</em>.</p>
+<p class="align-justify"><u><strong>Trường hợp 2</strong></u>: Nếu a và b có 1 là chữ số 0  <em>(giả sử a = 0)</em></p>
+<p class="align-justify">Hàng trăm nghìn: có 5 cách chọn; Hàng chục nghìn: có 5 cách chọn; Hàng nghìn: có 4 cách chọn; Hàng trăm: có 3 cách chọn; Hàng chục: có 2 cách chọn; Hàng đơn vị: có 1 cách chọn</p>
+<p class="align-justify">Có thể lập được:   5 x 5 x 4 x 3 x 2 x 1 = 600 (số)</p>
+<p class="align-justify">Giảm đi 720 – 600 = 120 (số) do không có chữ số 0 ở hàng cao nhất nên số chữ số hàng đơn vị được chia ra 120 chữ số 0 và (600 - 120) : 5 = 96 mỗi chữ số còn lại.  <em>(không có chữ số 0 ở 120 số này nên 120 số 0 ở các số có hàng cao nhất khác 0)</em></p>
+<p class="align-justify">Tổng của hàng đơn vị: (2 + 3 + 7 + 9 + b) x 96 = (21 + b) x 96 có chữ số tận cùng là 6.</p>
+<p class="align-justify">Suy ra: (21 + b) có chữ số tận cùng là 1 hoặc là 6.</p>
+<p class="align-justify">Nếu là 1 thì b = 0 <em>(21 + 0 = 21 _ </em><em><strong>loại vì a = 0</strong></em><em>)</em>.</p>
+<p class="align-justify">Vậy 21 + b có tận cùng là 6 nên b = 5               <em>(21 + 5 = 26)</em></p>
+<p class="align-justify">Đáp số: <strong>a = 0 và b = 5</strong> <em>(hoặc ngược lại)</em> </p>
+<p class="align-justify"><br /><strong>Bài 40:</strong> Nếu <img src="./media/img-0068.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> là số có ba chữ số thỏa mãn: 1: <img src="./media/img-0069.png" alt="" class="inline-eq" style="width:33.8pt;height:19.5pt;" /> = a + b + c thì <img src="./media/img-0070.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> là bao nhiêu?<br />Hướng dẫn</p>
+<p class="align-justify">Ta có:     1: <img src="./media/img-0071.png" alt="" class="inline-eq" style="width:36.8pt;height:19.5pt;" />= a + b + c  hay</p>
+<p class="align-justify">(a + b + c) x <img src="./media/img-0072.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> = 1000</p>
+<p class="align-justify">Hay     1000 : <img src="./media/img-0073.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> = a + b + c</p>
+<p class="align-justify">1000 chia hết  cho số có 3 chữ số có các trường hợp</p>
+<p class="align-justify">125 x 8 = 1000  Suy ra:  a = 1; b = 2; c = 5</p>
+<p class="align-justify">250 x 4 = 1000 <em>(loại)</em></p>
+<p class="align-justify">500 x 2 = 1000 <em>(loại)</em></p>
+<p class="align-justify">Vậy:  <img src="./media/img-0074.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> = <strong>125</strong> </p>
+<p class="align-justify"><strong>Bài 41:</strong> Tìm số có 2 chữ số. Biết rằng số đó gấp 21 lần hiệu của chữ số hàng chục và chữ số hàng đơn vị.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Gọi số cần tìm là <img src="./media/img-0075.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" />. Theo đề bài ta có:</p>
+<p class="align-justify"><img src="./media/img-0076.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> = 21 x (a - b)</p>
+<p class="align-justify">10 x a + b = 21 x a – 21 x b</p>
+<p class="align-justify">11 x a = 22 x b</p>
+<p class="align-justify">Suy ra:  a = b x 2</p>
+<p class="align-justify">Các số thỏa mãn yêu cầu đề bài là:  <strong>21; 42; 63; 84 </strong></p>
+<p class="align-justify"><strong>Bài 42:</strong> Tổng của hai số là 2017, giữa hai số trên có 5 số lẻ. Tìm hai số.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Tổng 2 số tự nhiên là lẻ, tức phải có 1 chẵn và 1 lẻ. Giữa chúng có 5 số lẻ nên hiệu hai số là:    5 x 2 + 1 = 11.</p>
+<p class="align-justify">Số bé:              (2017 – 11) : 2 = 1003</p>
+<p class="align-justify">Số lớn:              2017 – 1003 = 1014</p>
+<p class="align-justify">Đáp số:    <strong>1003 và  1014</strong></p>
+<p class="align-justify"><strong>Bài 43:</strong> Số này nằm trong phạm vi các số tự nhiên từ 1 đến 58. Khi viết &quot;nó&quot; không sử dụng các chữ số 1; 2; 3. Ngoài ra &quot;nó&quot; là số lẻ và không chia hết cho các số 3; 5; 7. Vậy &quot;nó&quot; là số nào?</p>
+<p class="align-justify">Hướng dẫn   </p>
+<p class="align-justify">Nó là số lẻ nằm trong phạm vi các số tự nhiên từ 1 đến 58, khi viết nó không sử dụng các chữ số 1; 2; 3 và không chia hết cho 5 nên chữ số tận cùng của nó là 7 hoặc 9.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      </p>
+<p class="align-justify">Các số có thể là: 7; 9; 47; 49 và 57.</p>
+<p class="align-justify">Không chia hết cho 3; 5; 7 nên trong các số trên chỉ có số 47 là thỏa mãn điều kiện.</p>
+<p class="align-justify">Vậy nó là số <strong>47</strong>. </p>
+<p class="align-justify"><strong>Bài 44:</strong> Tìm số tự nhiên nhỏ nhất được viết bởi các chữ số khác nhau và tổng các chữ số của nó bằng 25.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Số nhỏ nhất khi có ít chữ số nhất, giá trị từng chữ số lớn nhất có thể và chữ số nhỏ nhất đứng ở vị trí cao nhất.</p>
+<p class="align-justify">Ta có: 25 = 9 + 8 + 7 + 1</p>
+<p class="align-justify">Số đó là:  <strong>1789</strong></p>
+<p class="align-justify"><strong>Bài 45:</strong> Tìm số lớn nhất được viết bởi các chữ số khác nhau và tổng các chữ số của nó bằng 23.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Số lớn nhất khi có nhiều chữ số nhất, giá trị từng chữ số nhỏ nhất có thể và chữ số lớn nhất ở hàng cao nhất.</p>
+<p class="align-justify">Ta có: 23 = 0 + 1 + 2 + 3 + 4 + 5 + 8</p>
+<p class="align-justify"> Số lớn nhất đó là:   <strong>8543210</strong></p>
+<p class="align-justify"><strong>Bài 46:</strong> Tìm số tự nhiên bé nhất khác 0 và chia hết cho 2; 3; 4; 5 và 6.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Số chia hết cho 6 thì chia hết cho 2 và cho 3.</p>
+<p class="align-justify">Số bé nhất vừa chia hết cho 4, vừa chia hết cho 6 là: 2 x 2 x 3 = 12</p>
+<p class="align-justify">Số cần tìm là:  12 x 5 = <strong>60</strong></p>
+<p class="align-justify"><strong>Đáp số: 60</strong></p>
+<p class="align-justify"><strong>Bài 47:</strong> Tìm số tự nhiên bé nhất khác 1 và khi chia số đó cho 2; 3; 4; 5 và 6 thì cùng có số dư bằng 1.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Số cần tìm trừ đi 1 sẽ chia hết cho 2; 3; 4; 5; và 6.</p>
+<p class="align-justify">Số chia hết cho 6 thì chia hết cho 2 và cho 3.</p>
+<p class="align-justify">Số bé nhất vừa chia hết cho 4, vừa chia hết cho 6 là: 2 x 2 x 3 = 12</p>
+<p class="align-justify">Số cần tìm là:  12 x 5 + 1 = <strong>61</strong></p>
+<p class="align-justify"><strong>Đáp số: 61</strong></p>
+<p class="align-justify"><strong>Bài 48:</strong> Tìm số tự nhiên bé nhất sao cho khi chia số đó cho 2; 3; 4; 5 và 6 thì được số dư lần lượt là 1; 2; 3; 4 và 5.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Số cần tìm cộng thêm 1 sẽ chia hết cho 2; 3; 4; 5; 6.</p>
+<p class="align-justify">Số chia hết cho 6 thì chia hết cho 2 và cho 3.</p>
+<p class="align-justify">Số bé nhất vừa chia hết cho 4, vừa chia hết cho 6 là: 2 x 2 x 3 = 12</p>
+<p class="align-justify">Số cần tìm là:  12 x 5 - 1 = <strong>59</strong></p>
+<p class="align-justify"><strong>Đáp số: 59</strong></p>
+<p class="align-justify"><strong>Bài 49:</strong> Hai số có tổng bằng 839, biết nếu xóa chữ số 3 ở hàng đơn vị của số lớn thì được số bé. Tìm số bé.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Cách 1: Làm theo tổng tỉ</p>
+<p class="align-justify">Số lớn gấp 10 lần số bé cộng thêm 3 đơn vị. Như vậy bớt 3 đơn vị ở số lớn thì số lớn sẽ gấp 10 lần số bé. Lúc này tổng sẽ còn   839 – 3 = 836</p>
+<p class="align-justify">Tổng số phần bằng nhau:  10 + 1 = 11 (phần)</p>
+<p class="align-justify">Số bé là:    836 : 11 = 76</p>
+<p class="align-justify">Cách 2: Làm theo cấu tạo số.</p>
+<p class="align-justify">&emsp;Vì tổng của hai số bằng 839 và xóa chữ số 3 ở hàng đơn vị của số lớn ta được số bé nên số bé là số có hai chữ số và số lớn có 3 chữ số.</p>
+<p class="align-justify">&emsp;Gọi số cần tìm là: <img src="./media/img-0077.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> thì số lớn là <img src="./media/img-0078.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" />.</p>
+<p class="align-justify">&emsp;Theo bài ta ta có: <img src="./media/img-0079.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + <img src="./media/img-0080.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> = 839</p>
+<p class="align-justify">&emsp;&emsp;&emsp;<img src="./media/img-0081.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + 10 x <img src="./media/img-0082.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + 3 = 839</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;11 x <img src="./media/img-0083.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> = 836</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0084.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> = 836 : 11</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0085.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> = 76</p>
+<p class="align-justify"><strong>Đáp số: 76</strong></p>
+<p class="align-justify"><strong>Bài 50:</strong> Có bao nhiêu số có các chữ số khác nhau chia hết cho 5 được lập từ các chữ số: 4, 7, 8, 6, 5</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">- Số số có 1 chữ số là 1 (số 5)</p>
+<p class="align-justify">- Số số có 2 chữ số là: 4 x 1 = 4 (số)</p>
+<p class="align-justify">- Số số có 3 chữ số có:   4 x 3 = 12 (số)</p>
+<p class="align-justify">- Số số có 4 chữ số có:   4 x 3 x 2 = 24 (số)</p>
+<p class="align-justify">- Số số có 5 chữ số có:   4 x 3 x 2 x 1 = 24 (số)</p>
+<p class="align-justify">&emsp;Vậy tổng số các số thỏa mãn điều kiện là: 1 + 4 + 12 + 24 + 24 = 65 (số)</p>
+<p class="align-justify"><strong>Đáp số: 65 số</strong></p>
+<p class="align-justify"><strong>Bài 51:</strong> Hai số có tổng là 344. Nếu gấp 3 lần số thứ nhất và gấp 4 lần số thứ hai thì được tổng là 1194. Tìm số thứ nhất.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Nếu gấp cả 2 số lên 3 lần thì tổng mới sẽ là:  344 x 3 = 1032</p>
+<p class="align-justify">Số thứ hai:        1914 – 1032 = 162</p>
+<p class="align-justify">Số thứ nhất:      344 – 162  = 182</p>
+<p class="align-justify"><strong>Đáp số: 182</strong></p>
+<p class="align-justify"><strong>Bài 52:</strong> Có tất cả bao nhiêu số chẵn có 2 chữ số?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Cách 1: </p>
+<p class="align-justify">Từ 10 đến 99 có: 99 – 10 + 1 = 90 (số). </p>
+<p class="align-justify">Trong đó có  90 : 2 = 45 (số) chẵn và 45 số lẻ.</p>
+<p class="align-justify">Cách 2:  Số chẵn có 2 chữ số thì hàng đơn vị có thể là: 0; 2; 4; 6; 8.</p>
+<p class="align-justify">Mỗi chữ số ở hàng đơn vị ta có 9 cách chọn chữ số hàng chục.</p>
+<p class="align-justify">Số số chẵn có 2 chữ số là:  5 x 9 = 45 (số)</p>
+<p class="align-justify"><strong>Đáp số: 45 số</strong></p>
+<p class="align-justify"><strong>Bài 53: </strong>Có tất cả bao nhiêu số lẻ có 2 chữ số khác nhau?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Số lẻ có 2 chữ số thì hàng đơn vị có thể là: 1; 3; 5; 7; 9</p>
+<p class="align-justify">Mỗi chữ số ở hàng đơn vị ta có 8 cách chọn chữ số hàng chục (không chọn chữ số 0 và chữ số ở hàng đơn vị).</p>
+<p class="align-justify">Số số lẻ có 2 chữ số khác nhau là:  5 x 8 = 40 (số)</p>
+<p class="align-justify"><strong>Đáp số:  40 số</strong></p>
+<p class="align-justify"><strong>Bài 54:</strong> Muốn viết các số từ 1000 đến 2017 cần bao nhiêu chữ số 8?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Cách 1: </p>
+<p class="align-justify">&emsp;Xét chữ số 8 ở hàng đơn vị có: (2008 – 1008) : 10 + 1 = 101 (chữ số)</p>
+<p class="align-justify">&emsp;Xét chữ số 8 ở hàng chục: Cứ 100 số lại có 10 chữ số 8 ở hàng chục</p>
+<p class="align-justify">Từ 1000 đến 2000 có: 1000 : 100 x 10 = 100 (chữ số)</p>
+<p class="align-justify">Xét chữ số 8 ở hàng trăm: Cứ 1000 số lại có 100 chữ số ở hàng trăm.</p>
+<p class="align-justify">Từ 1000 đến 2000 có: 1000 : 1000 x 100 = 100 (chữ số)</p>
+<p class="align-justify">Từ 2000 đến 2017 không có chữ số 8 ở hàng trăm, hàng chục</p>
+<p class="align-justify">Số chữ số 8 từ 1000 đến 2017 là: 101 + 100 + 100 = 301 (chữ số)</p>
+<p class="align-justify">Cách 2:</p>
+<p class="align-justify">Từ 1000 đến 2017 không có chữ số 8 ở hàng nghìn</p>
+<p class="align-justify">Ta xét từ 000 đến 999 có 1000 số  (999 – 000 + 1 = 1000) có số chữ số là:  </p>
+<p class="align-justify">3 x 1000 = 3000 (chữ số) được chia đều cho 10 chữ số từ 0 đến 9.</p>
+<p class="align-justify">Số chữ số 8 là:   3000 : 10 = 300 (chữ số)</p>
+<p class="align-justify">Ở số 2008 có 1 chữ số 8.</p>
+<p class="align-justify">Nên số chữ số 8 có trong các số từ 1000 đến 2017 là:  </p>
+<p class="align-center">300 + 1 = 301 (chữ số)</p>
+<p class="align-justify"><strong>Đáp số:  301 chữ số 8</strong></p>
+<p class="align-justify"><strong>Bài 55:</strong> Để viết các số từ 100 đến 999 cần bao nhiêu chữ số 9 ?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify"><strong>Cách 1: </strong></p>
+<p class="align-justify">Ta xét từ 00 (viết cho đủ 2 chữ số) đến 99 có 100 số. </p>
+<p class="align-justify">Có 100 x 2 = 200 (chữ số) được chia đều cho 10 chữ số (từ 0 đến 9) nên có 200 : 10 = 20 (chữ số 9)</p>
+<p class="align-justify">Từ 000 đến 999 có 1000 số. Có 3 x 1000= 3000 (chữ số) được chia đều cho 10 chữ số (từ 0 đến 9). Vậy trong 1000 số này có:  3000 : 10 = 300 (chữ số 9)</p>
+<p class="align-justify">Từ 100 đến 999 có:  300 – 20 = 280 (chữ số 9)</p>
+<p class="align-justify"><strong>Cách 2:</strong> </p>
+<p class="align-justify">Xét chữ số 9 ở hàng đơn vị có: (999 – 109) : 10 + 1 = 90 (chữ số)</p>
+<p class="align-justify">&emsp;Xét chữ số 9 ở hàng chục. Cứ 100 số lại có 10 chữ số 9 ở hàng chục</p>
+<p class="align-justify">&emsp;Từ 100 đến 999 có: 900 : 100 x 10 = 90 (chữ số)</p>
+<p class="align-justify">&emsp;Xét chữ số 9 ở hàng trăm có: (999 – 900) : 1 + 1 = 100 (chữ số)</p>
+<p class="align-justify">&emsp;Vậy từ 100 đến 999 có số chữ số 9 là: 90 + 90 + 100 = 280 (chữ số)</p>
+<p class="align-justify"><strong>Đáp số: 280 chữ số 9</strong></p>
+<p class="align-justify"><strong>Bài 56:</strong> Tìm một số có 5 chữ số. Biết nếu viết thêm số 2 vào đằng sau số cần tìm được một số bằng số cần tìm viết thêm 2 vào trước số cần tìm rồi nhân 3.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Gọi số cần tìm có dạng: <img src="./media/img-0086.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" />.</p>
+<p class="align-justify">&emsp;Theo đề bài ta có: <img src="./media/img-0087.png" alt="" class="inline-eq" style="width:44.2pt;height:19.5pt;" /> = <img src="./media/img-0088.png" alt="" class="inline-eq" style="width:45.0pt;height:19.5pt;" /> x 3</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0089.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> x 10 + 2 = (200000 + <img src="./media/img-0090.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" />) x 3</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0091.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> x 10 + 2 = 600000 + 3 x <img src="./media/img-0092.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;7 x <img src="./media/img-0093.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> = 599998</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0094.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> = 599998 : 7</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0095.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> = 85714</p>
+<p class="align-justify"><strong>Đáp số: 85714</strong></p>
+<p class="align-justify"><strong>Bài 57:</strong> Chia các số tự nhiên từ 1 đến 100 thành hai lớp: lớp số chẵn và lớp số lẻ. Như vậy tổng các chữ số của hai lớp hơn kém nhau … đơn vị.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Từ 0 đến 99 có 100 số: 50 số chẵn (kể cả số 0) và 50 số lẻ.</p>
+<p class="align-justify">Số chẵn:</p>
+<p class="align-justify">  &emsp; Hàng đơn vị được chia đều cho 5 chữ số: 0; 2; 4; 6; 8. </p>
+<p class="align-justify">   &emsp; Tổng chúng là: (2 + 4 + 6 + 8) x 50 : 5 = 200</p>
+<p class="align-justify">   &emsp; Hàng chục: (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9) x 10 : 2 = 225</p>
+<p class="align-justify">   &emsp;Số 1 ở số 100</p>
+<p class="align-justify">    &emsp;Tổng các chữ số của các số chẵn là: 200 + 225 + 1 = 426.</p>
+<p class="align-justify">Số lẻ: </p>
+<p class="align-justify">   &emsp; Hàng đơn vị được chia đều cho 5 chữ số:1; 3; 5; 7; 9. </p>
+<p class="align-justify">   &emsp;Tổng chúng là: (1 + 3 + 5 + 7 + 9) x 50 : 5 = 250</p>
+<p class="align-justify">   &emsp;Hàng chục: (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9) x 10 : 2 = 225</p>
+<p class="align-justify">  &emsp; Tổng các chữ số của các số lẻ là: 250 + 225 = 475</p>
+<p class="align-justify">        Chúng hơn kém nhau:  475 – 426 = 49 (đơn vị)</p>
+<p class="align-justify"><strong>Đáp số: 49</strong></p>
+<p class="align-justify"><strong>Bài 58: </strong>Cho số 1895. Số này sẽ thay đổi như thế nào nếu:</p>
+<p class="align-justify">a) Xóa đi chữ số 5</p>
+<p class="align-justify">b) Xóa đi hai chữ số cuối.</p>
+<p class="align-justify">c) Viết thêm chữ số 0 vào chính giữa số đó.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">a) Xóa đi chữ số 5: </p>
+<p class="align-justify">Số mới là: 189</p>
+<p class="align-justify">Ta có: (1895 – 5) : 10 = 189</p>
+<p class="align-justify">Số kém số ban đầu 10 lần và 5 đơn vị.</p>
+<p class="align-justify">b) Xóa đi hai chữ số cuối.</p>
+<p class="align-justify">Số mới là: 18</p>
+<p class="align-justify">Ta có: (1895 – 95) : 100 = 18</p>
+<p class="align-justify">Số kém số ban đầu 100 lần và 95 đơn vị.</p>
+<p class="align-justify">c) Viết thêm chữ số 0 vào chính giữa số đó.</p>
+<p class="align-justify">1895 thêm chữ số 0 vào chính giữa ta được 18095.</p>
+<p class="align-justify">Số đó tăng thêm: 18095 – 1895 = 16200 (đơn vị)</p>
+<p class="align-justify"><strong>Bài 59:</strong> Số tự nhiên lớn nhất có các chữ số khác nhau mà tích các chữ số của nó bằng 840 là số....</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">&emsp;Số lớn nhất khi có nhiều số nhất và số lớn nhất ở vị trí cao nhất.</p>
+<p class="align-justify">Ta có: 840 = 1 x 2 x 3 x 4 x 5 x 7</p>
+<p class="align-justify">Số lớn nhất đó là:<strong>754321</strong></p>
+<p class="align-justify"><strong>Bài 60:  </strong>Có thể viết được bao nhiêu số có 3 chữ số khác nhau</p>
+<p class="align-justify">a) Các chữ số của chúng đều là số lẻ?</p>
+<p class="align-justify">b) Các chữ số của chúng đều là số chẵn?</p>
+<p class="align-justify">                Giải</p>
+<p class="align-justify">Số có 3 chữ số khác nhau được viết bởi các chữ số: 1; 3; 5; 7; 9</p>
+<p class="align-justify">Có 5 cách chọn chữ số hàng trăm; 4 cách chọn chữ số hàng chục và 3 cách chọn chữ số hàng đơn vị.</p>
+<p class="align-justify">Vậy số số lập được thỏa mãn đề bài là: 5 x 4 x 3 = 60 (số)</p>
+<p class="align-justify">Số có 3 chữ số khác nhau được viết bởi các chữ số: 0; 2; 4; 6; 8</p>
+<p class="align-justify">Có 4 cách chọn chữ số hàng trăm; 4 cách chọn chữ số hàng chục và 3 cách chọn chữ số hàng đơn vị.</p>
+<p class="align-justify">Vậy số số lập được thỏa mãn điều kiện là: 4 x 4 x 3 = 48 (số)</p>
+<p class="align-justify"><strong>Đáp số: a) 60 số; b) 48 số</strong></p>
+<p class="align-justify"><strong>Bài 61:</strong></p>
+<p class="align-justify">a) Tìm số tự nhiên bé nhất có 5 chữ số viết từ 3 chữ số khác nhau</p>
+<p class="align-justify">b) Tìm số tự nhiên lớn nhất có 5 chữ số viết từ 3 chữ só khác nhau</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">a) Số tự nhiên bé nhất có 5 chữ số viết từ 3 chữ số khác nhau là  10002</p>
+<p class="align-justify">b) Số tự nhiên lớn nhất có 5 chữ số viết từ 3 chữ số khác nhau là  99987</p>
+<p class="align-justify"><strong>Bài 62:  </strong>Tìm số tự nhiên có 2 chữ số nhỏ nhất mà hiệu hai chữ số bằng 6?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Số có 2 chữ số nhỏ nhất thì hàng chục là 1. </p>
+<p class="align-justify">Chữ số hàng đơn vị là: 1 + 6 = 7.</p>
+<p class="align-justify">Số đó là  17</p>
+<p class="align-justify"><strong>Bài 63:</strong> Tìm số tự nhiên có 2 chữ số lớn nhất mà tổng 2 chữ số của chúng bằng 9?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Số lớn nhất khi chữ số hàng chục lớn nhất có thể.</p>
+<p class="align-justify">Chọn chữ số hàng chục là 9.</p>
+<p class="align-justify">&emsp;Chữ số hàng đơn vị là: 9  - 9 = 0</p>
+<p class="align-justify">&emsp;Số cần tìm là 90.</p>
+<p class="align-justify"><strong>Bài 64:</strong> Tìm số tự nhiên có hai chữ số lớn nhất mà tổng các chữ số của nó bằng 13?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Số lớn nhất khi chữ số hàng chục lớn nhất có thể.</p>
+<p class="align-justify">Chọn chữ số hàng chục là 9.</p>
+<p class="align-justify">&emsp;Chữ số hàng đơn vị là: 13  - 9 = 4</p>
+<p class="align-justify">&emsp;Số cần tìm là 94</p>
+<p class="align-justify"><strong>Bài 65:</strong> Có bao nhiêu số tự nhiên lớn hơn 42 và nhỏ hơn 78?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Các số tự nhiên lớn hơn 42 và nhỏ hơn 78 là các số tự nhiên từ 43 đến 77 và  có:&emsp;&emsp;77 – 43 + 1 = 35 (số)</p>
+<p class="align-justify"><strong>Bài 66</strong>: Cho dãy số 30 ,32, 34,.....,x.Tìm  x để chữ số của dãy gấp 7/2 lần x .</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Chữ số của dãy gấp 7/2 = 3,5 lần x.</p>
+<p class="align-justify">Các số chẵn có 2 chữ số từ:  30 đến 98 có (98 – 30) : 2 + 1= 35 số. </p>
+<p class="align-justify">Mỗi số còn thiếu 3,5 – 2 = 1,5 (chữ số). </p>
+<p class="align-justify">Vậy còn thiếu  35 x 1,5 = 52,5 (chữ số)</p>
+<p class="align-justify">Số chẵn có 3 chữ số từ 100 đến 998 có (998 - 100) : 2 + 1 = 450 số</p>
+<p class="align-justify">Mỗi số còn thiếu 3,5 – 3 = 0,5 (chữ số)</p>
+<p class="align-justify">Vậy còn thiếu  450 x 0,5 = 225 (chữ số)</p>
+<p class="align-justify">Như vậy còn thiếu tất cả:  225 + 52,5 = 277,5 (chữ số)</p>
+<p class="align-justify">Số chẵn có 4 chữ số từ 1000 đến 9998 có 4500 số. </p>
+<p class="align-justify">Mỗi số thừa 4 – 3,5 = 0,5 (chữ số)</p>
+<p class="align-justify">Số có 4 chữ số cần có là:  277,5 : 0,5 = 555 (số)</p>
+<p class="align-justify">x = (555 - 1) x 2 + 1000 = 2108</p>
+<p class="align-justify"><strong>Bài 66: </strong>Một cuốn sách có 200 trang đánh số thứ tự là 1, 2, 3, 4, ...,199, 200. Hỏi chữ số 1 được xuất hiện bao nhiêu lần trên cuốn sách?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Cách 1:</p>
+<p class="align-justify">Chữ số 1 ở hàng đơn vị của các số: 1; 11; 21; 31;…….;181; 191</p>
+<p class="align-justify">            có  (191 – 1) : 10 + 1 = 20 (chữ số)</p>
+<p class="align-justify">Chữ số 1 ở hàng chục của các chục số: Cứ 100 số lại có 10 chữ số 1 ở hàng chục.</p>
+<p class="align-justify">Từ 1 đến 200 có: 200 : 100 x 10 = 20 (chữ số)</p>
+<p class="align-justify">Chữ số 1 ở hàng trăm của các số: 100;101;102;……;198;199. Có 100 số.</p>
+<p class="align-justify">Số chữ số 1 có tất cả:  20 + 20 + 100 = 140 (chữ số 1)</p>
+<p class="align-justify">Cách 2:</p>
+<p class="align-justify">Ta viết từ 00 đến 99 có 100 số, có 2 x 100 = 200 chữ số được chia đều cho 10 chữ số.Số chữ số 1 là :  200 : 10 = 20 (chữ số 10</p>
+<p class="align-justify">Tương tự từ 100 đến 199 có 20 chữ số 1 ở hàng chục và hàng đơn vị và 100 chữ số 1 ở hàng trăm.</p>
+<p class="align-justify">Số chữ số 1 có tất cả:  20 + 20 + 100 = 140 (chữ số 1)</p>
+<p class="align-justify"><strong>Đáp số: 40 chữ số 1</strong></p>
+<p class="align-justify"><strong>Bài 67: </strong>Tìm hai số có tổng bằng 71. Biết rằng nếu ta lấy số lớn ghép vào bên phải, bên trái số bé ta được hai số có đều có 4 chữ số và hiệu là 2079.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Gọi 2 số cần tìm có dạng <img src="./media/img-0096.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> và <img src="./media/img-0097.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> (giả sử: <img src="./media/img-0098.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> &gt; <img src="./media/img-0099.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />).</p>
+<p class="align-justify">Theo đề bài ta có:  <img src="./media/img-0100.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" />– <img src="./media/img-0101.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> = 2079</p>
+<p class="align-justify"><img src="./media/img-0102.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> x 100 + <img src="./media/img-0103.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> – <img src="./media/img-0104.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x 100 – <img src="./media/img-0105.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> = 2079</p>
+<p class="align-justify"><img src="./media/img-0106.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> x 99 – <img src="./media/img-0107.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" />x 99 = 2079</p>
+<p class="align-justify">(<img src="./media/img-0108.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> – <img src="./media/img-0109.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />) x 99 = 2079</p>
+<p class="align-justify">Hiệu của 2 số là:  2079 : 99 = 21</p>
+<p class="align-justify">Số lớn là:  (71 + 21) : 2 = 46</p>
+<p class="align-justify">Số bé là:  71 – 46 = 25</p>
+<p class="align-justify">Đáp số:  46 và 25</p>
+<p class="align-justify"><strong>Bài 68:</strong> Cho số tự nhiên có hai chữ số. Cùng một lúc ta thêm chữ số 1 vào bên phải và bên trái số đó sẽ được một số có bốn chữ số gấp 23 lần số đã cho. Hãy tìm số ban đầu.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Gọi số cần tìm là <img src="./media/img-0110.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> , số mới là: <img src="./media/img-0111.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /></p>
+<p class="align-justify">Theo đề bài ta có: <img src="./media/img-0112.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> = <img src="./media/img-0113.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x 23</p>
+<p class="align-justify">1001 + <img src="./media/img-0114.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x 10 = <img src="./media/img-0115.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> x 23</p>
+<p class="align-justify">1001 = <img src="./media/img-0116.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x 13</p>
+<p class="align-justify">1001 : 13 = <img src="./media/img-0117.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /></p>
+<p class="align-justify"><img src="./media/img-0118.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> = 77</p>
+<p class="align-justify">Vậy số cần tìm là 77</p>
+<p class="align-justify"><strong>Đáp số: 77</strong></p>
+<p class="align-justify"><strong>Bài 69:</strong> Bốn số tự nhiên liên tiếp là các chữ số hàng nghìn, trăm, chục, đơn vị của 1 số có 4 chữ số. Viết các chữ số của số đó theo thứ tự ngược lại ta sẽ được 1 số mới có 4 chữ số lớn hơn số ban đầu bao nhiêu đơn vị?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Hai số có dạng: <img src="./media/img-0119.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /> và <img src="./media/img-0120.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" />, với  d = a + 3; c = a + 2; b = a + 1</p>
+<p class="align-justify">Phân tích ta được: </p>
+<p class="align-justify"><img src="./media/img-0121.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" />  = 1000 x a + 100 x b + 10 x c + d  (1)</p>
+<p class="align-justify"><img src="./media/img-0122.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /> = 1000 x d + 100 x c + 10 x b + a   (2)</p>
+<p class="align-justify">Thay giá trị ở trên vào (2) ta được:</p>
+<p class="align-justify">1000 x (a + 3) + 100 x (a + 2) + 10 x (a + 1) + a = 1111 x a + 3210</p>
+<p class="align-justify">Thay giá trị ở trên vào (1) ta được:</p>
+<p class="align-justify">1000 x a + 100 x (a + 1) + 10 x (a + 2) + a + 3 = 1111 x a + 123</p>
+<p class="align-justify"><img src="./media/img-0123.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" />  - <img src="./media/img-0124.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /> = 3210 – 123 = 3087</p>
+<p class="align-justify"><strong>Đáp số:  3087</strong></p>
+<p class="align-justify"><strong>Bài 70</strong> Tìm một số tự nhiên. Biết khi cộng số tự nhiên đó với tổng các chữ số của số nó ta được kết quả là 1159. </p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Số tự nhiên cần tìm có 4 chữ số. Vì nếu có 3 chữ số thì số lớn nhất là 999. Có:  999 + 27 = 1026 &lt; 1159.</p>
+<p class="align-justify">Gọi số cần tìm là: <img src="./media/img-0125.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /></p>
+<p class="align-justify">Theo đề bài ta có: <img src="./media/img-0126.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /> + a + b + c + d = 1159</p>
+<p class="align-justify">1001 x a + 101 x b + 11 x c + 2 x d = 1159</p>
+<p class="align-justify">Suy ra: a = 1 và b = 1 (vì a không thể bằng 0 và phải bé hơn 2; nếu b = 0 thì 11 x c + 2 x d &lt; 158 và phải bé hơn 2).</p>
+<p class="align-justify">1001 + 101 + 11 x c + 2 x d = 1159</p>
+<p class="align-justify">11 x c + 2 x d = 1159 – (1001+101)</p>
+<p class="align-justify">11 x c + 2 x d = 57</p>
+<p class="align-justify">Ta thấy 57 là số lẻ, 2 x d là số chẵn nên 11 x c phải lẻ hay c phải lẻ và ≤ 5.</p>
+<p class="align-justify">Nếu c = 3 thì 11 x 3 + 2 x d &lt; 57  (33 + 18 = 51 &lt; 57) – Loại.</p>
+<p class="align-justify">Vậy c = 5 thì  55 + 2 x d = 57 suy ra d = 1</p>
+<p class="align-justify">Vậy số cần tìm là: 1151          </p>
+<p class="align-justify"><strong>Đáp số: 1151</strong></p>
+<p class="align-justify"><strong>Bài 71:</strong> Cho 4 chữ số a, b, 1, 2 khác nhau và khác 0. Biết tổng các số có 3 chữ số khác nhau được lập từ 4 chữ số đã cho là 7326. Tìm chữ số a, b.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Với 4 chữ số a, b, 1, 2 khác 0 ta lập được  4 x 3 x 2 = 24 (số có 3 chữ số khác nhau)</p>
+<p class="align-justify">Mỗi chữ số ở mỗi hàng đều được xuất hiện số lần là:</p>
+<p class="align-justify">24 : 4 = 6 (lần)</p>
+<p class="align-justify">Tổng chúng sẽ là: (a + b + 1 + 2) x 111 x 6 = 7326</p>
+<p class="align-justify">666 x a + 666 x b + 666 + 1332 = 7326</p>
+<p class="align-justify">666 x (a + b) = 5328</p>
+<p class="align-justify"> a + b = 5328 : 666 = 8</p>
+<p class="align-justify">Vì a + b = 8 mà a, b ≠ 0; 1; 2 nên a = 3; b = 5 hoặc a = 5; b = 3</p>
+<p class="align-justify">Đáp số: 3; 5</p>
+<p class="align-justify"><strong>Bài 72:</strong> Cho hai số tự nhiên có tổng bằng 54. Nếu ghép số lớn vào bên trái số bé hoặc ghép số lớn vào bên phải số bé ta đều được số có bốn chữ số. Hiệu của hai số có bốn chữ số này bằng 1584. Tìm hai số đã cho.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Gọi 2 số cần tìm có dạng <img src="./media/img-0127.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> và <img src="./media/img-0128.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> (giả sử: <img src="./media/img-0129.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> &gt; <img src="./media/img-0130.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />).</p>
+<p class="align-justify">Theo đề bài ta có:  <img src="./media/img-0131.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" />– <img src="./media/img-0132.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> = 1584</p>
+<p class="align-justify"><img src="./media/img-0133.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> x 100 + <img src="./media/img-0134.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> – <img src="./media/img-0135.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x 100 – <img src="./media/img-0136.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> = 1584&emsp;</p>
+<p class="align-justify"><img src="./media/img-0137.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> x 99 – <img src="./media/img-0138.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" />x 99 = 1584</p>
+<p class="align-justify">(<img src="./media/img-0139.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> – <img src="./media/img-0140.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />) x 99 = 1584</p>
+<p class="align-justify">Hiệu của 2 số là:  1584 : 99 = 16</p>
+<p class="align-justify">Số lớn là:  (54 + 16) : 2 = 35</p>
+<p class="align-justify">Số bé là:  54 – 35 = 19</p>
+<p class="align-justify"><strong>Đáp số:  35 và 19</strong></p>
+<p class="align-justify"><strong>Bài 73:</strong> Biết <img src="./media/img-0141.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> bằng 1,75 lần <img src="./media/img-0142.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />. Hỏi <img src="./media/img-0143.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  bằng bao nhiêu lần tổng các chữ số của nó.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Theo đề bài ta có: <img src="./media/img-0144.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  = <img src="./media/img-0145.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  x 1,75</p>
+<p class="align-justify">100 x <img src="./media/img-0146.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  = 175 x <img src="./media/img-0147.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /></p>
+<p class="align-justify">1000 x a + 100 x b = 1750 x b + 175 x a</p>
+<p class="align-justify">825 x a = 1650 x b</p>
+<p class="align-justify">a = b x 2 (chia cả hai vế cho 825)</p>
+<p class="align-justify">Tổng các chữ số của <img src="./media/img-0148.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> là: a + b = 2 x b + b = 3 x b  </p>
+<p class="align-justify">Ta có: <img src="./media/img-0149.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> : (3 x b) = (10 x b + a) : (3 x b) = (10 x b + 2 x b) : ( 3 x b) </p>
+<p class="align-justify">&emsp;= (12 x b) : (3 x b) = 4</p>
+<p class="align-justify"><strong>Đáp số: 4 lần</strong></p>
+    </main>
+  </article>
+</body>
+</html>

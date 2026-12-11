@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #F59E0B;
+  --color-on-secondary: #0F172A;
+  --color-accent: #EC4899;
+  --color-on-accent: #FFFFFF;
+  --color-success: #16A34A;
+  --color-destructive: #DC2626;
+  --color-background: #EFF6FF;
+  --color-foreground: #0F172A;
+  --color-card: #FFFFFF;
+  --color-muted: #F1F5FD;
+  --color-muted-foreground: #475569;
+  --color-border: #DCE7FE;
+  --font-heading: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  --font-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+}
+
+button, a, [role="button"], select {
+  cursor: pointer;
+}
+
+@layer components {
+  /* Soft Claymorphism Card */
+  .clay-card {
+    background-color: var(--color-card);
+    border: 2px solid var(--color-border);
+    border-radius: 20px;
+    box-shadow:
+      0 8px 20px -6px rgba(37, 99, 235, 0.12),
+      0 2px 6px -1px rgba(15, 23, 42, 0.05),
+      inset 0 -3px 0 0 rgba(219, 234, 254, 0.7);
+    transition: transform 180ms ease-out, box-shadow 180ms ease-out, border-color 180ms ease-out;
+  }
+
+  .clay-hero {
+    background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 55%, #3B82F6 100%);
+    color: #FFFFFF;
+    border: 2px solid #1D4ED8;
+    border-radius: 22px;
+    box-shadow:
+      0 12px 28px -8px rgba(37, 99, 235, 0.35),
+      inset 0 -4px 0 0 rgba(15, 23, 42, 0.18);
+  }
+
+  .clay-card-interactive:hover {
+    transform: translateY(-2px);
+    border-color: #93C5FD;
+    box-shadow:
+      0 14px 26px -8px rgba(37, 99, 235, 0.18),
+      0 4px 10px -2px rgba(15, 23, 42, 0.06),
+      inset 0 -3px 0 0 rgba(191, 219, 254, 0.9);
+  }
+
+  .clay-btn {
+    border-radius: 14px;
+    font-weight: 600;
+    transition: transform 150ms ease-out, box-shadow 150ms ease-out, background-color 150ms ease-out;
+    box-shadow: 0 4px 0 0 rgba(15, 23, 42, 0.12);
+  }
+
+  .clay-btn:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 0 rgba(15, 23, 42, 0.12);
+  }
+
+  .clay-btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    box-shadow: 0 4px 0 0 #1D4ED8;
+  }
+
+  .clay-btn-primary:hover:not(:disabled) {
+    background-color: var(--color-primary-hover);
+  }
+
+  .clay-btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-on-secondary);
+    box-shadow: 0 4px 0 0 #D97706;
+  }
+
+  .clay-btn-secondary:hover:not(:disabled) {
+    background-color: #FBBF24;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Quiz inline MathType equations and geometry diagrams */
+.quiz-inline-eq {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: none;
+  margin: 0 2px;
+}
+
+.quiz-diagram {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 260px;
+  object-fit: contain;
+  margin: 12px auto 4px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: #ffffff;
+  padding: 6px;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EFF6FF;
+}
+::-webkit-scrollbar-thumb {
+  background: #BFDBFE;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #93C5FD;
+}

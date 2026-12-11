@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toán Tỉ số phần trăm</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Toán Tỉ số phần trăm</h1>
+      <span class="doc-banner-meta">Toán Tỉ số phần trăm • Toán</span>
+    </header>
+    <main class="doc-content">
+<p><u><strong>Bài 1</strong></u><u>:</u> Một hộp có 30% số bi là bi đỏ, 25% số bi là bi vàng, còn lại là bi xanh.       Hỏi:</p>
+<p>     a. Tổng số bi đỏ và bi vàng chiếm bao nhiêu phần trăm số bi cả hộp?</p>
+<p>     b. Số bi xanh chiếm bao nhiêu phần trăm số bi cả hộp?</p>
+<p><u><strong>Bài 2</strong></u><u>:</u> Một cửa hàng đặt kế hoạch tháng này bán được 12 tấn gạo, nhưng thực tế cửa hàng bán được 15 tấn gạo. Hỏi:</p>
+<p>a. Cửa hàng đă thực hiện được bao nhiêu phần trăm kế hoạch?</p>
+<p>b. Cửa hàng đã vượt mức kế hoạch bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 3:</strong></u> Cuối năm học, một cửa hàng hạ giá bán vở 20%. Hỏi với cùng một số tiền như cũ, một học sinh sẽ mua thêm được bao nhiêu phần trăm số vở?</p>
+<p><u><strong>Bài 4:</strong></u> Lớp 5A có 30 học sinh trong đó số học sinh nữ chiếm 60%. Hỏi số học sinh nữ có bao nhiêu em.   </p>
+<p><u><strong>Bài 5</strong></u>: Một cửa hàng mua về một số nước mắm, ngày thứ nhất cửa hàng bán được 78 lít, chiếm 60% tổng số nước mắm, ngày thứ hai bán 42 lít. Hỏi sau hai ngày cửa hàng còn lại bao nhiêu lít nước mắm?</p>
+<p><u><strong>Bài 6</strong></u>:<span style="color:#C00000"> </span>Trong trường có 68% số học sinh biết tiếng Nga, 5% biết cả tiếng Anh lẫn tiếng Nga. Số còn lại chỉ biết tiếng Anh. Hỏi có bao nhiêu phần trăm số học sinh trong trường biết tiếng Anh?</p>
+<p><u><strong>Bài 7</strong></u>: Trong kế hoạch năm năm 2001- 2005, công nhân nông trường A trồng được 720ha rừng; trong đó, năm 2005 trồng được 144ha. Hỏi diện tích rừng trồng được trong năm 2005: </p>
+<p>Bằng bao nhiêu phần trăm diện tích rừng trồng được trong bốn năm đầu?</p>
+<p>Bằng bao nhiêu phần trăm diện tích rừng trồng được trong năm năm?</p>
+<p> <u><strong>Bài 8</strong></u>: Một nhà máy được giao kế hoạch sản xuất 12500 sản phẩm. Sau 6 tháng, nhà máy đã sản xuất được 15000 sản phẩm. Hỏi nhà máy đó phải sản xuất được thêm bao nhiêu sản phẩm nữa thì vượt mức 25% kế hoạch được giao?</p>
+<p><u><strong>Bài 9</strong></u>: Giá bán một máy thu thanh là 425000 đồng. Sau 2 lần giảm giá liên tiếp, mỗi lần giảm 10% giá trước đó thì giá bán của máy thu thanh còn bao nhiêu đồng?</p>
+<p><u><strong>Bài 10</strong></u>: Nguyên liệu để muối dưa cải gồm: rau cải, hành tươi, đường và muối. Khối lượng hành, đường, muối theo thứ tự chiếm 5%; 0,4%; 0,6% trong tổng lượng dưa cải muối. Vậy nếu muối 1,88kg rau cải thì cần bao nhiêu kg hành tươi?</p>
+<p><u><strong>Bài 11</strong></u>: Trong tháng vừa rồi, nhà máy sản xuất được 450 sản phẩm, tính ra nhà máy đã vượt mức 12,5% kế hoạch. Hỏi theo kế hoạch nhà máy phải sản xuất bao nhiêu sản phẩm?</p>
+<p><u><strong>Bài 12</strong></u>: Hai bao đường chứa tổng cộng 52,2kg, biết tỉ số phần trăm số đường của bao thứ nhất và bao thứ hai là 25%. Hỏi mỗi bao chứa bao nhiêu ki – lô- gam đường?</p>
+<p><u><strong>Bài 13</strong></u>: Trong kho có 20 tấn gạo tẻ và gạo nếp, số gạo nếp chiếm 5% tổng số gạo của kho. Hỏi phải đưa vào kho thêm bao nhiêu tấn gạo tẻ nữa để trong kho có số gạo nếp bằng 2% tổng số gạo trong kho?</p>
+<p><u><strong>Bài 14</strong></u>:Một miếng đất hình chữ nhật có diện tích 50m<sup>2</sup>, người ta tăng chiều dài miếng đất thêm 10% và giảm chiều rộng 10%. Hỏi diện tích miếng đất tăng hay giảm bao nhiêu mét vuông?</p>
+<p><u><strong>Bài 15</strong></u>:Một người mua 4 quyển sách cùng loại, vì được giảm 15% giá bìa nên chỉ phải trả 30600 đồng. Hỏi giá bìa mỗi quyển sách là bao nhiêu?</p>
+<p><u><strong>Bài 16</strong></u><span style="color:#303030">: </span>Nhà máy luyện thép hiện có sẵn hai loại thép chứa 10% Cacbon và loại thép chứa 20% Cacbon. Giả sử trong quá trình luyện thép các nguyên liệu không bị hao hút. Tính khối lượng thép mỗi loại cần dùng để tạo ra 1000 tấn thép chứa 16% Cacbon từ hai loại thép trên.</p>
+<p><u><strong>Bài 17</strong></u><span style="color:#303030">: </span>Năm ngoái 2 tổ làm được 700 sản phẩm. Năm nay tổ 1 vượt 20%, tổ 2 vượt 15% nên hai tổ làm được 830 sản phẩm. Hỏi năm ngoái mỗi tổ làm được bao nhiêu sản phẩm?</p>
+<p><u><strong>Bài 18</strong></u>: Tháng trước hai tổ làm được 1000 sản phẩm. Tháng này tổ 1 giảm 15%, tổ 2 tăng 15% nên hai tổ làm được 1030 sản phẩm. Hỏi tháng này mỗi tổ làm được bao nhiêu sản phẩm?</p>
+<p><u><strong>Bài 19</strong></u>: Một nhà thầu xây dựng nhận xây cất một ngôi nhà với chi phí là 360 000 000 đồng nhưng chủ nhà xin hạ bớt 2,5%, nhà thầu đồng ý. Tính số tiền nhà thầu nhận xây nhà?</p>
+<p><u><strong>Bài 20</strong></u>: Một người bán lẻ mua một số hộp sữa bột với giá 24 000 đồng/hộp, khi thanh toán tiền chủ hàng đã giảm cho người mua hàng một số tiền bằng 12,5% giá tiền một hộp. Sau đố người ấy bán lại số tiền sữa trên với tiền lãi bằng 33% giá vốn sau khi đã giảm bớt 20% trên giá niêm yết. Hỏi giá niêm yết trên một hộp sữa là bao nhiêu đồng?</p>
+<p><u><strong>Bài 21</strong></u>: Một tấm vải sau khi giặt xong bị co mất 2% chiều dài ban đầu. Giặt xong tấm vải chỉ còn 24,5m. Hỏi trước khi giặt tấm vải dài bao nhiêu mét?</p>
+<p><u><strong>Bài 22</strong></u>: Sản lượng thu hoạch cam của vườn nhà bác An hơn vườn nhà bác Cúc là 26% mặc dù diện tích vườn của bác An chỉ hơn vườn nhà bác Cúc là 5%. Hỏi năng suất thu hoạch của vườn nhà bác An hơn năng suất thu hoạch của vườn nhà bác Cúc là bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 23:</strong></u> Hai xí nghiệp theo kế hoạch phải làm tổng cộng 350 dụng cụ. Nhờ sắp xếp hợp lí, dây chuyền sản xuất nền xí nghiệp I đã vượt mức 12% kế hoạch, xí nghiệp II đã vượt mức 10% kế hoạch, do đó cả hai xí nghiệp đã làm được 400 dụng cụ. Tìm số dụng cụ mỗi xí nghiệp phải làm theo kế hoạch.</p>
+<p><u><strong>Bài 24:</strong></u> Hai trường A và B có 1000 học sinh dự thi. Số học sinh thi đỗ của cả hai trường là 86%, trong đó riêng trường A đỗ 80%, trường B đỗ 90%. Hỏi số học sinh thi đỗ của mỗi trường là bao nhiêu?</p>
+<p><u><strong>Bài 25</strong></u>: Một người muốn vay tiền mua nhà trong thời hạn 1 năm sẽ trả. Có 2 ngân hàng cho vay đô la ($). Ngân hàng A cho vay 5800$ Với lãi suất 12% một năm. Ngân hàng B cho vay 5500$ với lãi suất là 11% một năm. Hỏi sau 1 năm người đó phải trả cho ngân hàng nào nhiều tiền lãi hơn và nhiều hơn bao nhiêu?</p>
+<p><u><strong>Bài 26</strong></u>: Bố mua 2 đôi giày cho Tiến nhưng đều bị nhỏ nên mẹ phải mang bán 2 đội giày đó đi. Mỗi đôi giày đều bán với giá 300 000 đồng. Trong đó một đôi bán nhiều hơn giá mua 20%, đôi kia bán ít hơn giá mua 20%. Hỏi mẹ Tiến bán được lãi hay lỗ bao nhiêu tiền?</p>
+<p><u><strong>Bài 27</strong></u>: Hai trường A và B có 780 học sinh thi đỗ và đạt tỉ lệ 78%. Biết số học sinh thi đỗ của trường A là 75% và của trường B là 80%. Tính số học sinh dự thi và số học sinh thi đỗ của mỗi trường.</p>
+<p><u><strong>Bài 28</strong></u>: Một số sau khi giảm đi 20% thì phải tăng thêm bao nhiêu phần trăm số mới để lại được số cũ.</p>
+<p><u><strong>Bài 29</strong></u>. Một cửa hàng định giá mua hàng bằng 75% giá bán. Hỏi cửa hàng đó định giá bán bằng bao nhiêu phần trăm giá mua?</p>
+<p> <u><strong>Bài 30</strong></u>: Một chiếc xe đạp giá 1 700 000 đồng, nay hạ giá 15%. Hỏi giá chiếc xe đạp bây giờ là bao nhiêu?</p>
+<p><u><strong>Bài 31</strong></u><strong>.</strong> Người ta trồng sen trong một cái hồ, ngày sau lá sen tăng diện tích gấp đôi ngày trước và sau 30 ngày thì lá sen phủ kín mặt hồ. Hỏi đến ngày thứ 29 thì lá sen phủ mấy phần trăm diện tích mặt hồ?</p>
+<p><u><strong>Bài 32</strong></u><strong>: </strong>Một miếng đất hình chữ nhật có diện tích là 100 m<sup>2</sup> được mở rộng mỗi chiều thêm 10% thì diện tích tăng thêm bao nhiêu phần trăm? Diện tích tăng thêm bao nhiêu mét vuông?</p>
+<p><u><strong>Bài 33</strong></u><strong>.</strong> Một cửa hàng tính rằng khi giảm giá bán 5% thì lượng hàng bán được đã tăng 30%. Hỏi sau chiến dịch giảm giá cửa hàng sẽ thu được nhiều hơn hay ít hơn bao nhiêu phần trăm so với không thực hiện giảm giá?</p>
+<p><u><strong>Bài 34</strong></u><span style="color:#444444">. </span>Nguyên giá một cuốn sách là 20.000đ. Sau đó người ta giảm giá xuống còn 15.000đ. Hỏi phần trăm giảm giá của cuốn sách là bao nhiêu?</p>
+<p><u><strong>Bài 35</strong></u><em><strong>.</strong></em>Mỗi tháng mẹ Hà lãnh được 7000.000đ tiền lương. Mẹ Hà dành 5.600.000đ để mua thực phẩm cho gia đình. Hỏi Mẹ Hà đã dành bao nhiêu % tiền lương để mua thực phẩm.</p>
+<p><u><strong>Bài 36</strong></u>. Năm ngoái hai nông trường Bình Minh và Đức Thắng có 500 con bò. Năm nay số bò của nông trường Bình Minh tăng 25%, số bò của nông truờng Đức Thắng tăng 12,5% do đó số bò của cả hai nông trường tăng 20%. Tính số bò năm ngoái của mỗi nông trường?</p>
+<p><u><strong>Bài 37</strong></u>. Khối lượng công việc tăng 43%. Hỏi phải tăng số người lao động thêm bao nhiêu phần trăm để năng suất lao động tăng 10%?</p>
+<p><u><strong>Bài 37</strong></u>. Một người mua 10 quả trứng gà và 5 quả trứng vịt hết 35000 đồng. Tính giá tiền một quả trứng mỗi loại. Biết rằng số tiền mua 5 quả trứng gà nhiều hơn số  tiền mua 2 quả trứng vịt là 8500 đồng.</p>
+<p><u><strong>Bài 42</strong></u>: Tìm hai số, biết 25% số thứ nhất bằng 1/3 số thứ hai và hiệu của hai số là 15/37.</p>
+<p><u><strong>Bài 43.</strong></u>  Một ô tô du lịch ngày thứ nhất đi được 28%, ngày thứ hai đi được 32% toàn bộ quảng đường dự định, ngày thứ ba đi nốt 240km còn lại. Hỏi trong ba ngày ô tô đó đã đi được quãngng đường dài bao nhiêu?</p>
+<p><u><strong>Bài 44</strong></u>: Năm ngoái 2 tổ làm được 900 sản phẩm. Năm nay tổ 1 giảm 15%, tổ 2 giảm 25% nên hai tổ làm được 750 sản phẩm. Hỏi năm ngoái mỗi tổ làm được bao nhiêu sản phẩm?</p>
+<p><u><strong>Bài 45</strong></u>: Tính nhanh:   + 75% + + 7,5%</p>
+<p><u><strong>Bài 46</strong></u><strong> .</strong> Khi trả bài kiểm tra toán của lớp 5A, cô giáo nói: &quot;Số điểm 10 chiếm 25%, số điểm 9 ít hơn 5%&quot;. Biết rằng có tất cả 18 điểm 9 và 10. Hỏi lớp 5A có bao nhiêu bạn?</p>
+<p><u><strong>Bài 47</strong></u>: Một lớp có 25% học sinh giỏi, 55% học sinh khá còn lại là học sinh trung bình. Tính số học sinh của lớp đó biết số học sinh trung bình là 5 bạn?</p>
+<p><u><strong>Bài 48</strong></u>: Tìm <em>m</em> biết : 75% x <em>m</em> + x <em>m</em> + <em>m</em> = 30</p>
+<p><u><strong>Bài 49</strong></u>: Một người vay 10 000 000 đồng với lãi suất 1% tháng. Hỏi sau 3 tháng người đó phải trả bao nhiêu tiền?(Biết lãi được nhập vốn để tính lãi tiếp tháng sau).</p>
+<p><u><strong>Bài 50</strong></u>: Giá xăng từ 20 000 đồng lên 21 700 đồng một lít. Hỏi giá xăng tăng bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 51</strong></u>: Cả phân xưởng A và phân xưởng B sản xuất đươc 325 dụng cụ. Nếu phân xưởng A thêm 25 dụng cụ và số dụng cụ của phân xưởng B giảm đi 5% thì tổng số dụng cụ của 2 phân xưởng là 341. Hỏi phân xưởng B sản xuất được bao nhiêu dụng cụ?</p>
+<p><u><strong>Bài 52</strong></u>: Hữu hòa tan 10g đường vào 490g nước lã. Hỏi Hữu đã tạo được dung dịch mấy phần trăm đường?</p>
+<p><u><strong>Bài 53</strong></u><strong>.</strong> Một thư viện có  6 000 quyển sách. Cứ sau mỗi năm số sách thư viện lại tăng thêm 20% ( so với năm trước). Hỏi sau hai năm thư viện có tất cả bao nhiêu quyển sách?</p>
+<p><u><strong>Bài 54</strong></u><strong>.</strong> Một người gửi 10 000 000 đ vào ngân hàng với lãi suất 7% một năm. Sau 2 năm người ấy mới rút hết tiền ra. Hỏi người đó nhận được bao nhiêu tiền?</p>
+<p><u><strong>Bài 55</strong></u>: Một cửa hàng buôn bán hoa quả đặt hàng 4,5 tấn cam với giá 18000 đồng một kilôgam. Tiền vận chuyển là 1 600 000 đồng. Giả sử 10% số cam bị hỏng trong quá trình vận chuyển và tất cả số cam đều bán được. Hãy tính xem mỗi kg cam cần bán với giá bao nhiêu để thu lãi 8%?</p>
+<p><u><strong>Bài 56</strong></u><span style="color:#C00000">: </span>Một cửa hàng bán thực phẩm sau khi bán hết hàng đã thu về số tiền là</p>
+<p>24 200 000 đồng. Tính ra được lãi 21% so với vốn đã bỏ ra. Hỏi cửa hàng đã bỏ ra bao nhiêu vốn để mua hàng?</p>
+<p><u><strong>Bài 57</strong></u>: Bố nói với con: «10 năm trước đây tuổi bố gấp 10 lần tuổi con, 22 năm sau nữa tuổi con sẽ bằng 50% tuổi bố». Tính tuổi con hiện nay.</p>
+<p><u><strong>Bài 58</strong></u>: Cạnh hình vuông tăng lên 20% thì chu vi hình vuông tăng thêm bao nhiêu phần trăm? Diện tích hình vuông tăng bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 59</strong></u><strong>. </strong>Một can chứa dầu cân nặng 20kg, trong đó lượng dầu chiếm 90% toàn bộ khối lượng can dầu đó. Sau khi người ta lấy ra một số lít dầu thì lượng dầu còn lại chiếm 87,5% khối lượng can dầu lúc đó. Hỏi người ta đã lấy ra mấy lít dầu, biết mỗi lít dầu nặng 0,8kg?</p>
+<p><u><strong>Bài 60.</strong></u>Một cửa hàng bán một cái quạt với giá 1 980 000 đồng, tính ra lãi 10% tiền vốn. Hỏi để lãi 10% giá bán thì cửa hàng phải bán cái quạt đó bao nhiêu tiền?</p>
+<p><u><strong>Bài 61.</strong></u>Vòi nước thứ nhất mỗi giờ chảy vào được 1/6 thể tích của bể, vòi nước thứ hai mỗi giờ chảy vào được 1/3 thể tích của bể. Hỏi cả hai vòi nước cùng chảy vào bể trong một giờ thì được bao nhiêu phần trăm thể tích của bể?</p>
+<p><u><strong>Bài 62.</strong></u><span style="color:#FF0000"> </span>Một số sau khi giảm đi 20% thì phải tăng thêm bao nhiêu phần trăm số mới để lại được số cũ.</p>
+<p><u><strong>Bài 63.</strong></u><span style="color:#FF0000"> </span>Một số tăng thêm 25% thì phải giảm đi bao nhiêu phần trăm để lại được số cũ.</p>
+<p><u><strong>Bài 64.</strong></u> Nước biển chứa 4% muối. Cần đổ thêm bao nhiêu gam nước lã vào 400 gam nước biển để tỉ lệ muối trong dung dịch là 2%.</p>
+<p><u><strong>Bài 65.</strong></u><span style="color:#FF0000"> </span>Diện tích của 1 hình chữ nhật sẽ thay đổi thế nào nếu tăng chiều dài của nó lên 10 % và bớt chiều rộng của nó đi 10 %</p>
+<p><u><strong>Bài 66.</strong></u><span style="color:#FF0000"> </span>Một cửa sách, hạ giá 10% giá sách nhân ngày 1/6 tuy vậy cửa hàng vẫn còn lãi 8%. Hỏi ngày thường thì cửa hàng được lãi bao nhiêu phần trăm ?</p>
+<p><u><strong>Bài 67.</strong></u><span style="color:#FF0000"> </span>Một người bán hàng được lời 15% giá bán. Hỏi người ấy được lời bao nhiêu phần trăm giá mua?</p>
+<p><u><strong>Bài 68.</strong></u><span style="color:#FF0000"> </span>Một cửa hàng bán gạo được lãi 25% giá mua. Hỏi cửa hàng được lãi bao nhiêu phần trăm giá bán.</p>
+<p><u><strong>Bài 69.</strong></u><span style="color:#FF0000"> </span>Cuối năm học, một cửa hàng hạ giá bán vở 20%. Hỏi với cùng một số tiền như cũ, một học sinh sẽ mua thêm được bao nhiêu phần trăm số vở.</p>
+<p><u><strong>Bài 70.</strong></u><span style="color:#FF0000"> </span>Tìm diện tích hình chữ nhật, biết rằng nếu chiều dài tăng 20% số đo và chiều rộng giảm 20% số đo thì diện tích bị giảm đi 30m<sup>2</sup></p>
+<p><u><strong>Bài 71.</strong></u><span style="color:#FF0000"> </span>Mức lương của công nhân tăng 20%, giá hàng giảm 20%. Hỏi với mức lương mới này thì lượng hàng mới sẽ mua được nhiều hơn hàng cũ bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 72</strong></u>: Giá giấy viết năm nay bằng 120% giá giấy năm ngoái. Hỏi với số tiền mua được 150 tập giấy ở thời điểm năm ngoái thì năm nay mua được bao nhiêu tập giấy?</p>
+<p><u><strong>Bài 73</strong></u>: Cô giáo đem chia táo cho học sinh. Nếu mỗi em 9 quả thì thiếu 9 quả. Nếu chia mối em 10 quả thì thiếu 25% số táo ban đầu. Tính số táo cô đem chia và số học sinh được chia táo.</p>
+<p><u><strong>Bài 74</strong></u>: Một người đem trứng đi bán: buổi sáng bán được 50% số trứng, buổi chiều bán được 20% số trứng còn lại. Sau đó người đó lại buôn thêm 40 quả nữa.Tối về người đó lại thấy rằng số trứng đem về bằng 120% số trứng mang đi. Hỏi người ấy mang đi mấy quả trứng?</p>
+<p><u><strong>Bài 75</strong></u>: Lượng muối chứa trong nước biển là 5%. Cần phải đổ thêm vào 200kg nước biển bao nhiêu kg nước lã để được một loại dung dịch chứa 2% muối?</p>
+<p><u><strong>Bài 76</strong></u>: Nhân ngày 26-3, một cửa hàng bán đồ lưu niệm bán hạ giá 10% so với ngày thường. Tuy vậy họ vẫn lãi 8% so với giá vốn. Hỏi ngày thường họ lãi bao nhiêu phần trăm so với giá vốn?</p>
+<p><u><strong>Bài 77</strong></u>: Một chất lỏng A bị bốc hơi theo quy luật: Cứ 4 giờ 10 phútthì mất 50% dung lượng của chất lỏng đó. Hỏi nếu cho bốc hơi 256 lít chất lỏng A thì sau 1 ngày, 1 giờ chất lỏng A còn bao nhiêu lít?</p>
+<p><u><strong>Bài 78</strong></u>: Một người dùng số vốn của mình để kinh doanh và lãi được 12%. Dùng số vốn của mình để kinh doanh mặt hàng khác thì người ấy lãi 10%. Số vốn còn lại người bị lỗ trong lần kinh doanh thứ ba là 8%. Tính gộp cả ba lần kinh doanh, người ấy lãi được 2296000 đồng. Hỏi số vốn của người đó là bao nhiêu?</p>
+<p><u><strong>Bài 79:</strong></u><strong> </strong>Lượng nước trong cỏ tươi là 55%, trong cỏ khô là 10%. Hỏi phơi 100kg cỏ tươi ta được bao nhiêu kg cỏ khô?</p>
+<p><u><strong>Bài 80:</strong></u><strong> </strong>Giá hoa ngày Tết tăng 20% so với giá hoa tháng 11, giá hoa tháng giêng giảm 20% so với giá hoa ngày Tết. Hỏi giá hoa tháng giêng tăng hay giảm bao nhiêu phần trăm so với giá hoa tháng 11?</p>
+<p><u><strong>Bài 81</strong></u>: Cửa hàng A và cửa hàng B cùng bán một loại sản phẩm với giá như nhau. Để thu hút khách hàng, cửa hàng A hạ giá 10% so với giá ban đầu, cửa hàng B đã hạ giá hai lần, mỗi lần 5% so với giá trước đó. Nếu là khách hàng, em sẽ chọn cửa hàng nào để mua được hàng với giá rẻ hơn?</p>
+<p><u><strong>Bài 82</strong></u>: Nhân dịp khai trương, một cửa hàng bán quần áo may sẵn đã giảm giá 20% tất cả các loại mặt hàng, vì vậy một chiếc áo sơ -mi chỉ mua hết 190000 đồng. Hỏi:</p>
+<p>       a. Giá ban đầu (khi chưa hạ giá) của chiếc áo sơ-mi đó là bao nhiêu?</p>
+<p>       b. Sau khai trương, muốn bán chiếc áo ấy với giá ban đầu thì phải tăng giá thêm bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 83</strong></u>: Đầu năm 2013, tổng số bò của 2 nông trường Hòa Bình và Hoa Mai là 500 con. Trong năm 2013, số bò của nông trường Hòa Bình tăng thêm 25%, số bò của nông trường Hoa Mai tăng thêm 12,5%. Do đó cuối năm 2013, tổng số bò của hai nông trường tăng thêm 20% so với đầu năm. Tính số bò đầu năm 2013 của mỗi nông trường?</p>
+<p><u><strong>Bài 84</strong></u>: Nếu thêm 60% vào của một số đã cho thì được một số gấp đôi số đó. Hỏi số đã cho là số nào?</p>
+<p><u><strong>BÀI 85</strong></u>: Một cửa hàng còn một số mứt không bán hết trong dịp Tết, cửa hàng bèn hạ giá 15%. Vẫn không bán được, cửa hàng lại hạ giá15% giá đã hạ và bán hết số mứt đó. Tuy vậy cửa hàng vẫn lãi 15,6%. Hỏi trong nếu không hạ giá cửa hàng đó lãi bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 86</strong></u>: Một mảnh vườn hình chữ nhật, người ta mở rộng chiều dài 30%, mở rộng chiều rộng 20%. Hỏi diện tích mảnh vường tăn bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 87</strong></u>: Cây gỗ tươi có khối lượng là 160kg, trong đó có 80% là nước. Sau khi phơi dưới nắng, nước bốc hơi và khối lượng nước chỉ còn lại 50%. Hỏi sau khi phơi, cây gỗ này còn nặng bao nhiêu kilôgam?</p>
+<p><u><strong>Bài 88</strong></u>: Một người có 24 000 000 đồng, một phần gửi tiết kiệm với lãi suất 1,2%/tháng và một phần gửi tín dụng với lãi suất 1,5%/tháng. Hàng tháng người đó nhân được số tiền lãi là 333 000 đồng. Hỏi mỗi phần tiền gửi của người đó là bao nhiêu?</p>
+<p><u><strong>Bài 89</strong></u>: Một sản phẩm trong siêu thị đợt đầu bán với giá 20 000 đồng. Đợt sau do hạ giá nên người mua sản phẩm đó tăng thêm 25% và doanh thu cũng tăng thêm 12,5% so với đợt đầu. Hỏi đợt sau giá sản phẩm đó là bao nhiêu?</p>
+<p><u><strong>Bài 90</strong></u>: Tính tuổi của hai anh em hiện nay biết rằng: 52,5% tuổianh hơn 75% tuổi em là 2 tuổi và 50% tuổi anh hơn 37,5% tuổi em là 7 tuổi.</p>
+<p><u><strong>Bài 91</strong></u>: Một trại nuôi gà có số gà trống bằng 25% số gà mái. Sau đó trại mua thêm 72 con gà trống nữa thì số gà trống bằng 40% số gà mái. Hỏi lúc đầu trại nuôi bao nhiêu con gà?</p>
+<p><u><strong>Bài 92</strong></u>: Tủ sách thư viện của nhà trường có 2 ngăn: ngăn thứ nhất có số sách bằng 40% của tủ sách. Nếu xếp thêm vào ngăn thứ nhất 80 cuốn và ngăn  thứ hai 40 cuốn sách thì số sách ở ngăn thứ nhất bằng 75% số sách ngăn thứ hai. Hỏi mỗi ngăn tủ có bao nhiêu cuốn sách?</p>
+<p><u><strong>Bài 93</strong></u><strong>.</strong> Lượng nước trong hạt tươi là 16 %. Người ta lấy 200 kg hạt tươi đem phơi khô thì lượng hạt đó giảm đi 20 kg. Tính tỉ số phần trăm lượng nước trong hạt phơi khô?</p>
+<p><u><strong>Bài 94</strong></u>:  Một người bán thực phẩm được lãi 25% theo giá bán. Lần 1 người đó bán 1kg đường và 1kg gạo được 10500 đồng. Lần 2 bán 1kg đường và 1kg đậu xanh được 19000 đồng. Lần 3 bán 1kg đậu xanh và 1kg gạo được 15500 đồng. Hỏi giá mua 1kg mỗi loại cửa hàng đó là bao nhiêu đồng?</p>
+<p><u><strong>Bài 95</strong></u>: Cuối học kì I, học sinh lớp 5A đều đạt học lực khá hoặc giỏi, trong đó số học sinh giỏi bằng 60% số học sinh khá. Nhưng chỉ tiêu phấn đấu của lớp là cuối năm số học sinh giỏi đạt 60%, do đó so với cuối học kì I, lớp 5A phải có thêm 9 học sinh nữa đạt học lực giỏi. Hỏi lớp 5A có bao nhiêu học sinh? (Biết rằng trong cả năm học lớp 5A không có thay đổi về sĩ số).</p>
+<p><u><strong>Bài 96</strong></u>: Một người mua 11 thùng bánh, mỗi thùng 12 gói bánh, giá mua tất cả là 396000 đồng, người ấy đã để lại một số gói bánh cho  gia đình ăn, số còn lại đem bán với giá 4500 đồng một gói. Tính ra số tiền bán bánh bằng 125% số tiền mua bánh. Hỏi người đó đã để lại mấy gói bánh cho gia đình ăn?</p>
+<p><u><strong>Bài 97</strong></u><strong>. </strong>Một lớp có 22 nữ sinh và 18 nam sinh. Hãy tính tỉ số phần trăm của nữ sinh so với tổng số học sinh cả lớp, tỉ số phần trăm của nam sinh so với tổng số học sinh của cả lớp.</p>
+<p><u><strong>Bài 98.</strong></u><strong> </strong>Lượng nước trong hạt tươi là 20%. Có 200 kg hạt tươi sau khi phơi khô nhẹ đi 30 kg.Tính tỉ số % nước trong hạt đã phơi khô.</p>
+<p><u><strong>Bài 99.</strong></u> Giá hoa ngày tết tăng 20% so với tháng 11. Tháng giêng giá hoa lại hạ 20%. Hỏi giá hoa tháng giêng so với giá hoa tháng 11 thì tháng nào đắt hơn và đắt hơn bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 100.</strong></u> Một người mua một kỳ phiếu loại 3 tháng với lãi xuất 1,9% 1 tháng và giá trị kỳ phiếu 6000 000 đồng. Hỏi sau 3 tháng người đó lĩnh về bao nhiêu tiền cả vốn lẫn lãi. Biết rằng, tiền vốn tháng trước nhập thành vốn của tháng sau.</p>
+<p><u><strong>Bài 101.</strong></u> Giá các loại rau tháng 3 thường đắt hơn tháng hai là 10%. Giá rau tháng 4 lại rẻ hơn tháng 3 là 10%. Giá rau tháng 2 đắt hay rẻ hơn giá rau tháng 4?</p>
+<p><u><strong>Bài 102</strong></u>. Sản lượng lúa của khu vực A hơn khu vực B là 26% mặc dù diện tích của khu vực A chỉ lớn hơn khu vực B là 5 %. Hỏi năng suất thu hoạch của khu vực A nhiều hơn khu vực B là mấy phần trăm?</p>
+<p><u><strong>Bài 103.</strong></u> Khối lượng công việc tăng 80%. Hỏi phải tăng số người lao động thêm bao nhiêu phần trăm để năng suất lao động tăng 20%?</p>
+<p><u><strong>Bài 104</strong></u>: Khối lượng công việc tăng 32%. Hỏi phải tăng số người lao động thêm bao nhiêu phần trăm để năng suất lao động tăng 10%.</p>
+<p><u><strong>Bài 105</strong></u>:  Tìm diện tích hình chữ nhật, biết rằng nếu chiều dài tăng 20% số đo và chiều rộng giảm 15% số đo thì diện tích tăng thêm 20% diện tích.</p>
+<p><u><strong>Bài 106</strong></u>: Một sản phẩm đã hạ giá bán 20% hỏi muốn bán sản phẩm đó với giá ban đầu thì phải tăng giá thêm bao nhiêu phần trăm?</p>
+<p><u><strong>Bài 107</strong></u>: Một cửa hàng bán thực phẩm sau khi bán hết hàng đã thu về số tiền là</p>
+<p>24 200 000 đồng. Tính ra được lãi 21% so với vốn đã bỏ ra. Hỏi cửa hàng đã bỏ ra bao nhiêu vốn để mua hàng?</p>
+<p><u><strong>Bài 108</strong></u>: Nước biển chứa 4% muối. Cần đổ thêm bao nhiêu gam nước lã vào 400 gam nước biển để tỉ lệ muối trong dung dịch là 2%?</p>
+<p><u><strong>Bài 109</strong></u>:Một chất lỏng A bị bốc hơi theo quy luật sau: “Cứ 4 giờ 10 phút thì bị mất 50% thể tích của chất lỏng đó”. Hỏi nếu cho bốc hơi 256 lít chất lỏng A thì sau 1 ngày 1 giờ chất lỏng A còn bao nhiêu lít?</p>
+<p><u><strong>Bài 110.</strong></u> Tìm x, biết:</p>
+<p><strong>          </strong>100%: x - 50% : x + 40%: x = 18 +30% : x</p>
+<p><u><strong>Bài 11</strong></u><strong> :</strong> Có ba thùng đựng nước nhưng chưa đầy. Nếu đựng đầy, thùng I chứa được 145 lít, thùng II chứa được 75 lít, thùng III chứa được 50 lít. Nếu đổ nước từ thùng III sang cho đầy thùng I và thùng II thì thùng III còn lại 4 lít nước. Nếu đổ nước từ thùng I sang thùng II và thùng III cho đầy thì trong thùng I còn lại 90% lượng nước ban đầu. Hỏi lúc đầu mỗi thùng có bao nhiêu lít nước, biết rằng nếu đổ 12 lít nước ở thùng II sang thùng III thì lượng nước ở hai thùng này bằng nhau?</p>
+<p><u><strong>Bài 112</strong></u><u>.</u> Khối lượng công việc tăng 43%. Hỏi phải tăng năng suất lao động thêm bao nhiêu phần trăm để số người lao động tăng 10%?</p>
+<p><span style="color:#FF0000"> II: TRẮC NGHIỆM</span></p>
+<p><span style="color:#333333"><u>Câu 1</u></span><span style="color:#333333">: Lớp 5A có 46 học sinh. Tỉ số phần trăm giữa số học sinh nam và số học sinh nữ lớp đó là 100%. Lớp đó có bao nhiêu học sinh nam? Bao nhiêu học sinh nữ?</span><span style="color:#333333"><br /></span>A. 23 học sinh nam, 23 học sinh nữ<span style="color:#333333">                        B. Không có đáp số</span><span style="color:#333333"><br />C. 25 học sinh nữ, 21 học sinh nam                        D. 26 học sinh nam, 20 học sinh nữ</span></p>
+<p><span style="color:#333333"><u>Câu 2</u></span><span style="color:#333333">:  Giá bán 1kg gạo hôm qua là 16000 đồng. Hôm nay giá gạo giảm 10%. Hỏi hôm nay mua 10kg gạo phải trả bao nhiêu tiền?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Hôm nay mua 10kg gạo phải trả … đồng.</span><span style="color:#333333"><br />A. 154000                       B. 14400                        </span></p>
+<p><span style="color:#333333">C. 15400                         </span>D. 144000</p>
+<p><span style="color:#333333"><u>Câu 3</u></span><span style="color:#333333">:  Tăng mỗi cạnh của hình chữ nhật thêm 20% số đo của nó thì diện tích hình chữ nhật tăng thêm bao nhiêu phần trăm?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích hình chữ nhật tăng …</span><span style="color:#333333"><br />A. 20%                           </span>B. 44%<span style="color:#333333">                           </span></p>
+<p><span style="color:#333333">C. 144%                          D. 40%</span></p>
+<p><span style="color:#333333"><u>Câu 4</u></span><span style="color:#333333">: Số gạo tẻ trong kho bằng 120% số gạo nếp. Hỏi phải bán bao nhiêu phần trăm số gạo tẻ để số gạo còn lại của hai loại gạo bằng nhau.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Muốn số gạo còn lại của hai loại gạo bằng nhau, phải bán … % gạo tẻ.</span><span style="color:#333333"><br /></span>A.<span style="color:#333333">                             B. 10                              </span></p>
+<p><span style="color:#333333">C. Đáp số khác                D. 20</span></p>
+<p><span style="color:#333333"><u>Câu 5</u></span><span style="color:#333333">: Lãi suất tiết kiệm là 0,65%/tháng. Để sau một tháng nhận được tiền lãi là 832000 đồng thì khách hàng phải gửi số tiền gốc là bao nhiêu?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Số tiền gốc phải gửi là …</span><span style="color:#333333"><br />A. Đáp số khác               B. 5408000 đồng        </span></p>
+<p><span style="color:#333333">C. 12800000 đồng     </span>D. 128000000 đồng</p>
+<p><span style="color:#333333"><u>Câu 6</u></span><span style="color:#333333">: Một cửa hàng bán một chiếc ti vi giá 9600000 đồng, như vậy lãi 20% so với giá nhập chiếc ti vi đó. Hỏi cửa hàng đã nhập chiếc ti vi đó giá bao nhiêu?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Giá nhập chiếc ti vi đó là … đồng.</span><span style="color:#333333"><br /></span>A. 8000000                     <span style="color:#333333">B. Đáp số khác               </span></p>
+<p><span style="color:#333333">C. 11520000                   D. 768000</span></p>
+<p><span style="color:#333333"><u>Câu 7</u></span><span style="color:#333333">: Diện tích thửa ruộng thứ nhất bằngdiện tích thửa ruộng thứ hai. Hỏi tỉ số phần trăm giữa diện tích thửa ruộng thứ hai và thửa ruộng thứ nhất là bao nhiêu?</span><span style="color:#333333"><br />A. 45,45                          B. Đáp số khác               </span></p>
+<p>C. 120<span style="color:#333333">                             D. 83,33</span></p>
+<p><span style="color:#333333"><u>Câu 8</u></span><span style="color:#333333">: Một hình chữ nhật có chiều dài 48cm, chiều rộng 30cm. Tính tỉ số phần trăm của chiều dài so với chiều rộng.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Tỉ số phần trăm của chiều dài so với chiều rộng là …… %. </span></p>
+<p><span style="color:#333333"><u>Câu 9</u></span><span style="color:#333333">: Lớp 5A có 45 học sinh. Số học sinh nữ chiếm 60% số học sinh cả lớp. Hỏi số học sinh nam lớp đó là bao nhiêu em?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Số học sinh nam là … em.</span><span style="color:#333333"><br /></span>A. 18<span style="color:#333333">                             B. Đáp số khác                 </span></p>
+<p><span style="color:#333333">C. 27                             D. 21</span></p>
+<p><span style="color:#333333"><u>Câu 10</u></span><span style="color:#333333">: Tăng chiều dài 20% số đo của nó, đồng thời giảm chiều rộng 20% số đo của nó thì diện tích hình chữ nhật đó thay đổi thế nào?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích hình đó:</span><span style="color:#333333"><br />A. Giảm 96%                  </span>B. Giảm 4%<span style="color:#333333">                   </span></p>
+<p><span style="color:#333333">C. Không đổi                  D. Tăng 4%</span></p>
+<p><span style="color:#333333"><u>Câu 11</u></span><span style="color:#333333">: Lớp 5A có 45 học sinh trong đó có 18 học sinh nữ. Tính tỉ số phần trăm của số học sinh nam so với số học sinh nữ.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Tỉ số phần trăm của số học sinh nam so với số học sinh nữ là:</span><span style="color:#333333"><br />A. 66,66%                      B. 60%                           </span></p>
+<p>C. 150%<span style="color:#333333">                          D. 40%</span></p>
+<p><span style="color:#333333"><u>Câu 12</u></span><span style="color:#333333">: Một người bán chiếc quạt với giá 375000 đồng thì được lãi 12% so với giá bán. Hỏi để lãi 15% so với giá gốc thì phải bán chiếc quạt đó giá bao nhiêu?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Phải bán chiếc quạt đó giá ……………. đồng. </span></p>
+<p><span style="color:#333333"><u>Câu 13</u></span><span style="color:#333333">: Lớp 5A có 45 học sinh, trong đó có 18 học sinh nam. Hỏi số học sinh nữ bằng bao nhiêu phần trăm số học sinh nam?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Số học sinh nữ bằng ……. % số học sinh nam. </span></p>
+<p><span style="color:#333333"><u>Câu 14</u></span><span style="color:#333333">: Một người bán một món hàng với giá 407000 đồng thì được lãi 10% so với giá gốc. Hỏi để lãi 15% so với giá gốc thì người ta phải bán món hàng đó với giá bao nhiêu?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Để lãi 15% so với giá gốc thì phải bán món hàng đó với giá là … đồng.</span></p>
+<p><span style="color:#333333"><u>Câu 15</u></span><span style="color:#333333">: Phải đổ thêm bao nhiêu gam muối vào một bình đựng 300g dung dịch 2% muối để nhận được một bình đựng dung dịch 4% muối.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Phải đổ thêm ……….. g muối. </span><span style="color:#FF0000"><br /></span><span style="color:#333333">(Viết kết quả dưới dạng số thập phân gọn nhất)</span></p>
+<p><span style="color:#333333"><u>Câu 16</u></span><span style="color:#333333">: </span><span style="color:#333333">Sau khi giảm giá 25% thì giá một chiếc xe đạp là 757500 đồng. Hỏi ban đầu giá một chiếc xe đạp là bao nhiêu?</span><span style="color:#333333"><br />A. 760000 đồng                                  </span>B. 1010000 đồng<span style="color:#333333">                                                                                               </span></p>
+<p><span style="color:#333333">C. 950000 đồng                                  D. 943750 đồng</span></p>
+<p><span style="color:#333333"><u>Câu 17</u></span><span style="color:#333333">: Một cửa hàng bán lương thực đã bán được 20% số gạo trong kho. Hỏi phải nhập thêm bao nhiêu phần trăm số gạo còn lại để trong kho vẫn có số gạo như lúc đầu có?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Phải nhập … % số gạo còn lại.</span><span style="color:#333333"><br />A. Đáp số khác               B. 20                              </span></p>
+<p><span style="color:#333333">C. 15                               </span>D. 25</p>
+<p><span style="color:#333333"><u>Câu 18</u></span><span style="color:#333333">: 25% của 1 = …</span><span style="color:#333333"><br />A. 0,5                              B. 25                              </span></p>
+<p><span style="color:#333333">C. 2,5                              </span>D. 0,25</p>
+<p><span style="color:#333333"><u>Câu 19</u></span><span style="color:#333333">: Một cửa hàng định giá mua bằng 75% giá bán. Hỏi nếu cửa hàng mua một mặt hàng với giá 4500000 đồng thì sẽ bán mặt hàng đó với giá bao nhiêu?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: bán mặt hàng đó với giá … đồng.</span><span style="color:#333333"><br />A. 3275000                     </span>B. 6000000<span style="color:#333333"> đồng           </span></p>
+<p><span style="color:#333333">C. 3375000                     D. 6000000</span></p>
+<p><span style="color:#333333"><u>Câu 20</u></span><span style="color:#333333">: Có 60 bông hoa, trong đó có 12 bông màu hồng, 20 bông màu vàng, 13 bông màu tím và 15 bông màu trắng. Như vậy 25% số bông hoa trong 60 bông hoa trên có màu:</span><span style="color:#333333"><br /></span>A. Trắng<span style="color:#333333">                         B. Vàng                     C. Hồng                      D. Tím</span></p>
+<p><span style="color:#333333"><u>Câu 21</u></span><span style="color:#333333">: 1% của một số bằng. Số đó là:</span><span style="color:#333333"><br />A.                               B.                              </span>C. 50<span style="color:#333333">                                   D. 5</span></p>
+<p><span style="color:#333333"><u>Câu 22</u></span><span style="color:#333333">: Buổi sáng, mẹ An đem thóc ra phơi, chiều thu lại được 117,8kg. Tính ra hao mất 5%. Hỏi buổi sáng mẹ An đã phơi bao nhiêu ki-lô-gam thóc?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Buổi sáng, mẹ An đã phơi … kg thóc.</span><span style="color:#333333"><br /></span>A. 124<span style="color:#333333">                             B. Đáp số khác               </span></p>
+<p><span style="color:#333333">C. 120                             D. 124,5</span></p>
+<p><span style="color:#333333"><u>Câu 23</u></span><span style="color:#333333">: Giá bán một cái bút chì là 2000 đồng. Nếu giảm 10% giá bán thì mua chiếc bút chì đó phải trả bao nhiêu tiền?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Phải trả … đồng.</span><span style="color:#333333"><br />A. 200                             B. 1200                          </span></p>
+<p><span style="color:#333333">C. 1000                           </span>D. 1800</p>
+<p><span style="color:#333333"><u>Câu 24</u></span><span style="color:#333333">: Trung bình mỗi tháng, một cô công nhân làm được 480 sản phẩm. Do cải tiến kĩ thuật, năng suất tăng lên 25% nên một tháng cô công nhân đó làm được …… sản phẩm. </span>(600)</p>
+<p><span style="color:#333333"><u>Câu 25</u></span><span style="color:#333333">: Tính diện tích một mảnh đất biết nếu bớt đi 2,5 m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333"> thì 25% diện tích mảnh đất đó bằng 130,75 m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích mảnh đất đó là ………. m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">. </span><span style="color:#333333"><br />(Viết kết quả dưới dạng số thập phân gọn nhất)</span></p>
+<p><span style="color:#333333"><u>Câu 26</u></span><span style="color:#333333">: Một cửa hàng sau khi bán đi 450kg gạo thì số gạo còn lại bằng 37,5% số gạo cửa hàng có. Hỏi lúc đầu cửa hàng có bao nhiêu ki-lô-gam gạo?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Lúc đầu cửa hàng đó có ……… kg gạo. </span></p>
+<p><span style="color:#333333"><u>Câu 27</u></span><span style="color:#333333">: Giá tiền một bộ sách giáo khoa lớp 5 là 208000 đồng. Nhân ngày 1 tháng 6, cửa hàng giảm giá 10%. Hỏi mua hai bộ sách giáo khoa lớp 5 phải trả bao nhiêu tiền?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Mua hai bộ sách giáo khoa lớp 5 phải trả …………… đồng.</span></p>
+<p><span style="color:#333333"><u>Câu 28</u></span><span style="color:#333333">: Tăng chiều rộng một hình chữ nhật lên 20% số đo của nó và giảm chiều dài hình chữ nhật đó đi 20% số đo của nó. Hãy tính tỉ số phần trăm diện tích hình chữ nhật mới và diện tích hình chữ nhật cũ.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích hình chữ nhật mới bằng ……. % diện tích hình chữ nhật ban đầu. </span></p>
+<p><span style="color:#333333"><u>Câu 29</u></span><span style="color:#333333">: Trong 80kg nước biển có 2,5kg muối. Tìm tỉ số phần trăm của lượng muối trong nước biển.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Tỉ số phần trăm của lượng muối trong nước biển là ………. %. </span><span style="color:#333333"><br />(Viết kết quả dưới dạng số thập phân gọn nhất)</span></p>
+<p><span style="color:#333333"><u>Câu 30</u></span><span style="color:#333333">: 25% diện tích căn phòng là 5,25m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">. Diện tích căn phòng đó là ……. m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">.</span></p>
+<p><span style="color:#333333"><u>Câu 31</u></span><span style="color:#333333">: 35,2%  chiều dài sợi dây là 4,224m. Sợi dây đó dài bao nhiêu mét?</span><span style="color:#333333"><br />A. 148,6848                    B. 1,2                             </span></p>
+<p><span style="color:#333333">C. 0,12                            D. 12</span></p>
+<p><span style="color:#333333"><u>Câu 33</u></span><span style="color:#333333">: Một hình tam giác có cạnh đáy bằng chiều dài hình chữ nhật, chiều cao bằng  chiều rộng hình chữ nhật đó. Hỏi diện tích hình tam giác bằng bao nhiêu phần trăm diện tích hình chữ nhật?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích tam giác bằng … % diện tích hình chữ nhật.</span><span style="color:#333333"><br />A. 100                             B. 20                              </span></p>
+<p><span style="color:#333333">C. 50                               D. 25</span></p>
+<p><span style="color:#333333"><u>Câu 34</u></span><span style="color:#333333">: Biết của một số là 125,4. Tìm 63% của số đó.</span><span style="color:#333333"><br />A. 15,8004                      B. 995,2                         </span></p>
+<p><span style="color:#333333">C. 394,01                        D. 395,01</span></p>
+<p><span style="color:#333333"><u>Câu 35</u></span><span style="color:#333333">: Trong vườn nhà bác Cường có 500 cây ăn quả gồm hai loại cam và bưởi trong đó có 49,4% là bưởi. Hỏi có bao nhiêu cây cam?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Có …….. cây cam.</span></p>
+<p><span style="color:#333333"><u>Câu 36</u></span><span style="color:#333333">: Lãi suất tiết kiệm là 0,68% một tháng. Bác Tâm gửi tiết kiệm 30000000 đồng thì sau một tháng bác có bao nhiêu tiền cả gốc lẫn lãi?</span><span style="color:#FF0000"> </span><span style="color:#FF0000"><strong><br /></strong></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Sau một tháng, cả gốc lẫn lãi bác Tâm có …………….. đồng.</span></p>
+<p><span style="color:#333333"><u>Câu 37</u></span><span style="color:#333333">: Một cửa hàng nhập về 12,5 tấn gạo. Cửa hàng đó đã bán được 32% số gạo và 1,1 tạ gạo. Hỏi cửa hàng còn lại bao nhiêu tấn gạo?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Cửa hàng còn lại ………. tấn gạo. </span><span style="color:#333333"><br />(Viết kết quả dưới dạng số thập phân gọn nhất)</span></p>
+<p><span style="color:#333333"><u>Câu 38</u></span><span style="color:#333333">: Tính diện tích một mảnh đất, biết 33,5% diện tích mảnh đất đó bằng 281,4 m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích mảnh đất đó là …….. m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">.</span></p>
+<p><span style="color:#333333"><u>Câu 39</u></span><span style="color:#333333">: Diện tích một hình chữ nhật là 25,8 cm</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">. Tính diện tích hình chữ nhật đó khi tăng số đo chiều dài của nó thêm 10%.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích hình chữ nhật mới là …….. cm</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">. </span><span style="color:#333333"><br />(Viết kết quả dưới dạng số thập phân gọn nhất) </span></p>
+<p><span style="color:#333333"><u>Câu 40</u></span><span style="color:#333333">: Một người bán hàng bị lỗ 70000 đồng, bằng 10% tiền vốn bỏ ra. Hỏi tiền vốn của</span><span style="color:#333333"><br />người đó là bao nhiêu?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Tiền vốn của người đó là ……………. đồng. </span></p>
+<p><span style="color:#333333"><u>Câu 41</u></span><span style="color:#333333">: Tỉ số phần trăm của 5,53 và 15,8 là …</span><span style="color:#333333"><br />A. 35,8%                        B. 3,58%                        </span></p>
+<p><span style="color:#333333">C. 35%                            D. 0,35%</span></p>
+<p><span style="color:#333333"><u>Câu 42</u></span><span style="color:#333333">: Số thập phân 0,3234 viết dưới dạng tỉ số phần trăm là…</span><span style="color:#333333"><br />A. 3,324%                      B. 32,34%                      </span></p>
+<p><span style="color:#333333">C. 323,4%                       D. 3234%</span></p>
+<p><span style="color:#333333"><u>Câu 43</u></span><span style="color:#333333">: Hiện nay, cha hơn con 30 tuổi. 5 năm nữa, tuổi con bằng 40% tuổi cha. Hãy tính tuổi con hiện nay.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Tuổi con hiện nay là … tuổi.</span><span style="color:#333333"><br />A. 25                               B. 50                              </span></p>
+<p><span style="color:#333333">C. 15                               D. 20</span></p>
+<p><span style="color:#333333"><u>Câu 44</u></span><span style="color:#333333">: Trên một mảnh vườn hình thang có đáy lớn 75,6m, đáy nhỏ 62,4m, chiều cao kém đáy nhỏ 22,4m. Người ta lấy 40% diện tích đất trồng khoai, diện tích đất trồng lạc, còn lại trồng ngô. Hãy tính diện tích trồng ngô.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích trồng ngô là … m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">.</span><span style="color:#333333"><br />A. 4048                           B. 1472                          </span></p>
+<p><span style="color:#333333">C. 736                             D. 2024</span></p>
+<p><span style="color:#333333"><u>Câu 45</u></span><span style="color:#333333">: Sau khi giảm giá 20% thì giá một cuốn sách là 96000 đồng. Hỏi lúc đầu giá của cuốn sách là bao nhiêu tiền?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Lúc đầu giá của cuốn sách là … đồng.</span><span style="color:#333333"><br />A. 80000                         B. 115200                      </span></p>
+<p><span style="color:#333333">C. 76800                         D. 120000</span></p>
+<p><span style="color:#333333"><u>Câu 46</u></span><span style="color:#333333">: Biết 65% số sách trên giá là 520 quyển. Hỏi 85% số sách trên giá đó là bao nhiêu quyển?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: 85% số sách trên giá là … quyển.</span><span style="color:#333333"><br />A. 800                             B. 608                            </span></p>
+<p><span style="color:#333333">C. 680                             D. 442</span></p>
+<p><span style="color:#333333"><u>Câu 47</u></span><span style="color:#333333">: Một cửa hàng đã bán 25% số hàng hiện có và thu được 37500000 đồng. Hỏi khi bán hết số hàng trên với giá như đã bán thì cửa hàng thu được bao nhiêu tiền?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Cửa hàng thu được … đồng.</span><span style="color:#333333"><br />A. Đáp số khác               B. 9375000                    </span></p>
+<p><span style="color:#333333">C. 150000000                 D. 46875000</span></p>
+<p><span style="color:#333333"><u>Câu 48</u></span><span style="color:#333333">: Tìm tỉ số phần trăm số nam so với số nữ của lớp 5A biết lớp 5A có 35 học sinh và số học sinh năm bằng số học sinh cả lớp.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Tỉ số phần trăm số học sinh nam so với số học sinh nữ là: …….. %  </span></p>
+<p><span style="color:#333333"><u>Câu 49</u></span><span style="color:#333333">: 34% của 27 là ……..</span><span style="color:#333333"><br />(Viết đáp án dưới dạng số thập phân gọn nhất)</span></p>
+<p><span style="color:#333333"><u>Câu 50</u></span><span style="color:#333333">: 32,5% của số A là 91 thì số A là …….. </span></p>
+<p><span style="color:#333333"><u>Câu 51</u></span><span style="color:#333333">: Một người bán hàng bỏ ra 800000 đồng tiền vốn và bị lỗ 6%. Hỏi người đó đã lỗ bao nhiêu tiền?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Người đó đã lỗ …………… đồng. </span></p>
+<p><span style="color:#333333"><u>Câu 52</u></span><span style="color:#333333">: Tìm diện tích hình chữ nhật biết rằng nếu chiều dài tăng 15% số đo và chiều rộng tăng 20% số đo thì diện tích tăng 76m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">.</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Diện tích hình chữ nhật đó là ……… m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">. </span></p>
+<p><span style="color:#333333"><u>Câu 53</u></span><span style="color:#333333">: Số thập phân 0,36 được viết dưới dạng tỉ số phần trăm là:</span><span style="color:#333333"><br />A. 360%                         B. 306%                         </span></p>
+<p><span style="color:#333333">C. 3,6%                           D. 36%</span></p>
+<p><span style="color:#333333"><u>Câu 54</u></span><span style="color:#333333">: Đội bóng của một trường học đã thi đấu 15 trận, thắng 9 trận. Vậy tỉ số phần trăm các trận thắng của đội bóng đó là …….. %. </span></p>
+<p><span style="color:#333333"><u>Câu 55</u></span><span style="color:#333333">: Trong một thị trấn, 60% số hộ gia đình ở đó có trẻ nhỏ, 20% số hộ gia đình có người già và 30% số hộ gia đình không có cả trẻ nhỏ và người già. Vậy tỉ số phần trăm số hộ gia đình trong thị trấn đó có cả người già và trẻ nhỏ là ……… %. </span></p>
+<p><span style="color:#333333"><u>Câu 56</u></span><span style="color:#333333">: Tỉ số phần trăm diện tích được tô màu của hình bên là ……. %. </span><span style="color:#333333"><br />(Biết rằng các hình tam giác to giống hệt nhau</span></p>
+<p><span style="color:#333333"> và các hình tam giác nhỏ giống hệt nhau)</span></p>
+<p><span style="color:#333333"><u>Câu 57</u></span><span style="color:#333333">: 20% của 5m</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333"> là …….. dm</span><span style="color:#333333"><sup>2</sup></span><span style="color:#333333">  </span></p>
+<p><span style="color:#333333"><u>Câu 58</u></span><span style="color:#333333">: 5% của một số là 15.Vậy số đó là ……. </span></p>
+<p><span style="color:#333333"><u>Câu 59</u></span><span style="color:#333333">: Một lớp học có 27 học sinh nam, số học sinh nữ chiếm 25% số học sinh cả lớp.</span><span style="color:#333333"><br />Vậy số học sinh của lớp đó là: ….. học sinh. </span></p>
+<p><span style="color:#333333"><u>Câu 60</u></span><span style="color:#333333">: Nếu mỗi cạnh của một hình lập phương tăng thêm 20% số đo độ dài của nó thì thể tích hình lập phương tăng thêm ……. %. </span><span style="color:#333333"><br />(Viết kết quả là số thập phân gọn nhất)</span></p>
+<p><span style="color:#333333"><u>Câu 61</u></span><span style="color:#333333">: 25% của 5dm</span><span style="color:#333333"><sup>3</sup></span><span style="color:#333333"> là:</span><span style="color:#333333"><br />A. 1250cm</span><span style="color:#333333"><sup>3</sup></span><span style="color:#333333">                     B. 125cm</span><span style="color:#333333"><sup>3</sup></span><span style="color:#333333">                      </span></p>
+<p><span style="color:#333333">C. 1dm</span><span style="color:#333333"><sup>3</sup></span><span style="color:#333333">                           D. 0,1dm</span><span style="color:#333333"><sup>3</sup></span><span style="color:#333333">                      </span></p>
+<p><span style="color:#333333"><u>Câu 62</u></span><span style="color:#333333">: Giá của một mặt hàng vào tháng hai tăng 5% so với giá của mặt hàng đó vào tháng một. Vào tháng ba, giá của mặt hàng đó lại giảm 5% so với tháng hai. Vậy so với tháng một, giá của mặt hàng đó vào tháng ba:</span><span style="color:#333333"><br />A. không thay đổi           B. giảm 0,25%               </span></p>
+<p><span style="color:#333333">C. tăng 0,75%                 D. tăng 0,25%</span></p>
+<p><span style="color:#333333"><u>Câu 63</u></span><span style="color:#333333">: Tăng số A thêm 60% giá trị của nó ta được số B. Vậy phải giảm số B đi ….. % giá trị của nó để được số A.</span><span style="color:#333333"><br />(Nếu kết quả là số thập phân thì viết dưới dạng gọn nhất)</span></p>
+<p><span style="color:#333333"><u>Câu 64</u></span><span style="color:#333333">: 65% số học sinh của một trường học là 910 học sinh.</span><span style="color:#333333"><br />Vậy 45% số học sinh của trường đó là …… học sinh. </span></p>
+<p><span style="color:#333333"><u>Câu 65</u></span><span style="color:#333333">: Khi sấy một loại quả tươi chứa 40% nước ta được một loại quả khô chứa 10% nước. Vậy để có được 50kg loại quả khô đó thì ta cần …… kg quả tươi. </span></p>
+<p><span style="color:#333333"><u>Câu 66</u></span><span style="color:#333333">: Tỉ số phần trăm của phần diện tích         </span><span style="color:#333333"><br />được tô màu so với diện tích hình tròn ở         </span><span style="color:#333333"><br />hình bên là ……. %. </span></p>
+<p><span style="color:#333333"> </span></p>
+<p><span style="color:#333333"><u>Câu 67</u></span><span style="color:#333333">: Một chiếc túi đựng hai loại bi: bi xanh và bi đỏ. Biết rằng 75% số bi trong túi đó là bi xanh và có 6 viên bi đỏ. Số bi xanh là ….. viên bi. </span></p>
+<p><span style="color:#333333"><u>Câu 68</u></span><span style="color:#333333">: Một cửa hàng niêm yết giá bán một chiếc ti vi là 13400000 đồng. Nếu bán chiếc ti vi này bằng 50% giá niêm yết thì lãi 25% so với tiền vốn. Hỏi phải bán chiếc ti vi đó với giá bao nhiêu thì được lãi 50% so với tiền vốn?</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Để được lãi 50% so với tiền vốn thì giá bán chiếc ti vi đó là … đồng.</span><span style="color:#333333"><br />A. 1608000                     B. 804000                      </span></p>
+<p><span style="color:#333333">C. 16080000                   D. 8040000</span></p>
+<p><span style="color:#333333"><u>Câu 69</u></span><span style="color:#333333">: Tìm k, biết: 37,5% k + 248,5 : 5 = 50</span><span style="color:#333333"><br /></span><span style="color:#333333"><u>Trả lời</u></span><span style="color:#333333">: Giá trị của k là …</span><span style="color:#333333"><br />A. 0,5625                        B. 0,1125                       </span></p>
+<p><span style="color:#333333">C. 4                                  D. 0,8</span></p>
+<p><u>Câu 70</u>: Có 2562 học sinh lớp 5 tham gia thi Violympic vòng thi cấp Quốc gia. Trong đó số học sinh đạt huy chương Bạc gấp hai lần số học sinh đạt huy chương Vàng, số học sinh đạt huy chương Đồng gấp hai lần số học sinh đạt huy chương Bạc, số học sinh đạt Khuyến khích gấp hai lần số học sinh đạt huy chương Đồng và số học sinh không đạt giải là 1602 em. Biết rằng có 12,5% số học sinh đạt huy chương Vàng có điểm tuyệt đối 300 điểm. Hỏi có bao nhiêu học sinh đạt 300 điểm?<br /><u>Trả lời</u>: Có ….. học sinh đạt 300 điểm. </p>
+    </main>
+  </article>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 14: CAC BAI TOAN VE SO THAP PHAN</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 14: CAC BAI TOAN VE SO THAP PHAN</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center">CHUYÊN ĐỀ<strong> </strong>14. SỐ THẬP PHÂN</p>
+<p><strong>Bài 1:</strong> Từ các số 0 ; 2 ; 4 ; 6. Hỏi viết được tất cả bao nhiêu số thập phân có 4 chữ số khác nhau mà chỉ có 2 chữ số ở phần nguyên.</p>
+<p><strong>Bài 2:</strong> Hãy cho biết có bao nhiêu số thập phân có 2 chữ số ở phần thập phân mà lớn hơn 24 và nhỏ hơn 25?</p>
+<p><strong>Bài 3:</strong> Hãy cho biết có bao nhiêu số thập phân có 1 chữ số ở phần thập phân mà lớn hơn 68 và nhỏ hơn 70?</p>
+<p><strong>Bài 4:</strong> Hãy cho biết có bao nhiêu số thập phân có <em>1 chữ số ở phần thập phân</em> mà lớn hơn 97 và nhỏ hơn 100?</p>
+<p><strong>Bài 5: </strong>Có 3 bao đường, bao thứ nhất nặng 42,6kg, bao thứ hai nặng hơn bao thứ nhất 14,5kg, bao thứ ba bằng 3/5 bao thứ hai. Hỏi ba bao nặng bao nhiêu kilogam?</p>
+<p><strong>Bài 6: </strong>Có ba tổ công nhân tham gia đắp đường. Số mét đường của tổ một và tổ hai đắp được là 23,4m, số mét đường của tổ hai và tổ ba đắp được là 20,5m, cả ba tổ đắp được 36,2m. Hỏi mỗi tổ đắp được bao nhiêu mét đường?</p>
+<p><strong>Bài 7: </strong>Một cửa hàng có 32,8 tạ gạo, ngày thứ nhất cửa hàng bán được ¾ số gạo, ngày thứ hai cửa hàng bán được ¾ số gạo còn lại. Hỏi cửa hàng còn lại bao nhiêu kg gạo chưa bán?</p>
+<p><strong>Bài 5: </strong>Ở một xí nghiệp may, trung bình cứ may 12 bộ quần áo thì phải dùng 45m vải. Hỏi xí nghiệp muốn may 38 bộ quần áo thì phải dùng đến bao nhiêu mét vải?</p>
+<p><strong>Bài 8: </strong>Có ba sợi dây, sợi dây thứ nhất dài 12,6m, sợi dây thứ hai dài bằng 3/5 sợi dây thứ nhất, sợi dây thứ ba dài gấp 1,5 lần sợi dây thứ hai. Hỏi trung bình mỗi sợi dây dài bao nhiêu mét?</p>
+<p><strong>Bài 9: </strong>Một người trung bình mỗi phút hít thở 15 lần, mỗi lần hít thở 0,55 lít không khí, biết 1 lít không khí nặng 1,3g. Hãy tính khối lượng không khí 6 người hít thở trong 1 giờ?</p>
+<p><strong>Bài 10: </strong>Hai khúc vải dài tổng cộng 74,9m, biết rằng nếu khúc vải thứ nhất bớt đi 4,5m thì sẽ dài bằng 1/3 tấm vải thứ hai. Hỏi mỗi khúc vải dài bao nhiêu mét?</p>
+<p><strong>Bài 11: </strong>Một kho lương thực nhập vào kho ba đợt gạo được 12,52 tấn. Đợt thứ nhất nhập số gạo bằng ¾ đợt thứ hai, đợt thứ ba nhập số gạo nhiều hơn tổng số gạo hai đợt đầu là 1,32 tấn. Hỏi mỗi đợt nhập bao nhiêu tấn gạo?</p>
+<p><strong>Bài 12: </strong>Bao gạo thứ nhất nặng gấp 3 lần bao gạo thứ hai, biết rằng nếu thêm vào bao gạo thứ nhất 6,4 kg thì bao gạo thứ nhất nặng hơn bao gạo thứ hai 18,8 kg. Hỏi mỗi bao gạo nặng bao nhiêu kg?</p>
+<p class="align-justify"><strong>Bài 13:</strong> Hai xe chở hàng hóa, chở tổng cộng 948,6 kg. Nếu chuyển ½ số hàng hóa ở xe thứ nhất sang xe thứ hai thì xe thứ hai chở gấp 3 lần xe thứ nhất. Hỏi mỗi xe chở bao nhiêu kg hàng hóa? </p>
+<p class="align-justify"><strong>Bài 14:</strong> Một công trường xây dựng cần chuyển về 35,7 tấn sắt. Lần đầu chở được 2/7 số sắt đó về bằng xe tải, mỗi xe tải chở được 1,7 tấn sắt, lần thứ hai chở hết số sắt còn lại với số xe tải bằng ½ số xe lúc đầu. Hỏi mỗi xe lúc sau chở được bao nhiêu tấn sắt? </p>
+<p class="align-justify"><strong>Bài 15: </strong>Một cửa hàng có một số đường. Ngày thứ nhất cửa hàng bán 9,5 tạ đường, số còn lại cửa hàng chia đều thành 18 bao. Ngày thứ hai cửa hàng bán ra 12 bao, và cửa hàng hàng còn lại 3,12 tạ đường. Hỏi trước khi bán cửa hàng có bao nhiêu tạ đường? </p>
+<p class="align-justify"><strong>Bài 16:</strong> Khi thực hiện phép cộng hai số thập phân, bạn An đã viết nhầm dấu phẩy của một số hạng sang bên phải một chữ số, do đó dẫn đến kết quả sai là 692,22. Em tìm xem bạn An đã cộng hai số nào? Biết tổng đúng là 100,56?</p>
+<p class="align-justify"><strong>Bài 17: </strong>Khi thực hiện phép trừ một số tự nhiên cho một số thập phân mà phần thập phân có một chữ số, bạn Bình đã chép thiếu dấu phẩy nên đã tiến hành trừ hai số tự nhiên và tìm được kết quả là 164. Em hãy viết phép trừ ban đầu, biết hiệu đúng của phép trừ là 328,7. </p>
+<p class="align-justify"><strong>Bài 18:</strong> Trong một phép trừ, biết tổng của số bị trừ, số trừ và hiệu là 65,4. Số trừ lớn hơn hiệu là 4,3. Tìm số bị trừ, số trừ của phép trừ đó? </p>
+<p class="align-justify"><strong>Bài 19: </strong>Cho một số thập phân, dời dấu phẩy của số đó sang bên trái hai chữ số ta được số thứ hai. Lấy số ban đầu trừ đi số thứ hai ta được hiệu bằng 261,657. Hãy tìm số thập phân ban đầu. </p>
+<p><strong>Bài 20:</strong>  Hiệu hai số thập phân là 22,2.Khi cộng hai số thập phân đó với nhau, bạn Lý dã dịch nhầm dấu phẩy của số bé sang trái 1 chữ số nên tổng tìm được là 92,93.Tìm tổng đúng của hai số thập phân đó.<br /></p>
+<hr class="page-break" />
+<p class="align-center">HƯỚNG DẪN GIẢI</p>
+<p><strong>Bài 1:</strong> Từ các số 0 ; 2 ; 4 ; 6. Hỏi viết được tất cả bao nhiêu số thập phân có 4 chữ số khác nhau mà chỉ có 2 chữ số ở phần nguyên.<br />Hướng dẫn </p>
+<p>Có 3 lựa chọn ở hàng chục <em>(hàng chục không thể bằng 0)</em>.<br />Có 3 lựa chọn ở hàng đơn vị.<br />Có 2 lựa chọn ở hàng phần 10.<br />Có 1 lựa chọn ở hàng phần 100.<br />Như vậy có tất cả: 3 x 3 x 2 x 1 = <strong>18 (số)</strong> </p>
+<p><strong>Đáp số: 18 số</strong></p>
+<p><strong>Bài 2:</strong> Hãy cho biết có bao nhiêu số thập phân có 2 chữ số ở phần thập phân mà lớn hơn 24 và nhỏ hơn 25?<br />Hướng dẫn </p>
+<p>- Số thập phân có 2 chữ số ở phần thập phân bé nhất là: 01.<br />- Số thập phân có 2 chữ số lớn nhất ở phần thập phân là 99.<br />- Từ 01 đến 99 có 99 số.<br /><strong> </strong>Vậy có tất cả 99 số thập phân có 2 chữ số ở phần thập phân lớn hơn 24 và bé hơn 25</p>
+<p><strong>Đáp số: 99</strong></p>
+<p><strong>Bài 3:</strong> Hãy cho biết có bao nhiêu số thập phân có 1 chữ số ở phần thập phân mà lớn hơn 68 và nhỏ hơn 70?</p>
+<p>Hướng dẫn </p>
+<p>- Số thập phân có 1 chữ số ở phần thập phân lớn hơn 68 là 68,1</p>
+<p>- Số thập phân có 1 chữ số ở phần thập phân bé hơn 70 là 69,9</p>
+<p>- Từ 68,1 đến 69,9 có 19 số</p>
+<p>Đáp số: <strong>19 số</strong></p>
+<p><strong>Bài 4:</strong> Hãy cho biết có bao nhiêu số thập phân có <em>1 chữ số ở phần thập phân</em> mà lớn hơn 97 và nhỏ hơn 100?</p>
+<p>Hướng dẫn </p>
+<p>- Số thập phân có 1 chữ số ở phần thập phân lớn hơn 97 là 97,1</p>
+<p>- Số thập phân có 1 chữ số ở phần thập phân bé hơn 100 là 99,9</p>
+<p>+ Từ 97,1 đến 97,9  có  9 số</p>
+<p>+ Từ 98 đến 98,9 có 10 số</p>
+<p>+ Từ 99 đến 99,9 có 10 số</p>
+<p><strong>Vậy có tất cả 29 số</strong></p>
+<p><strong>Đáp số: 29 số</strong></p>
+<p><strong>Bài 5: </strong>Có 3 bao đường, bao thứ nhất nặng 42,6kg, bao thứ hai nặng hơn bao thứ nhất 14,5kg, bao thứ ba bằng 3/5 bao thứ hai. Hỏi ba bao nặng bao nhiêu kilogam?</p>
+<p>Hướng dẫn </p>
+<p>Bao thứ hai nặng số kg là: 42,6 + 14,5 = 57,1 (kg)</p>
+<p>Bao thứ ba nặng số kg là: 57,1 × 3/5 = 34,26 (kg)</p>
+<p>Ba bao đường nặng số kg là: 42,6 + 57,1 + 34,26 = 133,96 (kg)</p>
+<p>Đáp số: 133,96 kg </p>
+<p><strong>Bài 6: </strong>Có ba tổ công nhân tham gia đắp đường. Số mét đường của tổ một và tổ hai đắp được là 23,4m, số mét đường của tổ hai và tổ ba đắp được là 20,5m, cả ba tổ đắp được 36,2m. Hỏi mỗi tổ đắp được bao nhiêu mét đường?</p>
+<p>Hướng dẫn </p>
+<p>Số mét đường tổ một đắp được là: 36,2 – 20,5 = 15,7 (m)</p>
+<p>Số mét đường tổ hai đắp được là: 23,4 – 15,7 = 7,7 (m)</p>
+<p>Số mét đường tổ ba đắp được là: 20,5 – 7,7 = 12,8 (m)</p>
+<p>Đáp số: 15,7m – 7,7m – 12,8m</p>
+<p><strong> Bài 7: </strong>Một cửa hàng có 32,8 tạ gạo, ngày thứ nhất cửa hàng bán được ¾ số gạo, ngày thứ hai cửa hàng bán được ¾ số gạo còn lại. Hỏi cửa hàng còn lại bao nhiêu kg gạo chưa bán?</p>
+<p>Hướng dẫn </p>
+<p>Số gạo cửa hàng bán ngày thứ nhất là: 32,8 x ¾ = 24,6 (tạ)</p>
+<p>Số gạo còn lại sau ngày thứ nhất là: 32,8 – 24,6 = 8,2 (tạ)</p>
+<p>Số gạo cửa hàng bán ngày thứ hai là: 8,2 x ¾ = 6,15 (tạ)</p>
+<p>Số gạo cửa hàng chưa bán là: 8,2 – 6,15 = 2,05 (tạ) = 205 (kg)</p>
+<p>Đáp số: 205 kg.</p>
+<p><strong>Bài 5: </strong>Ở một xí nghiệp may, trung bình cứ may 12 bộ quần áo thì phải dùng 45m vải. Hỏi xí nghiệp muốn may 38 bộ quần áo thì phải dùng đến bao nhiêu mét vải?</p>
+<p>Hướng dẫn </p>
+<p>Số mét vải để may 1 bộ quần áo là: 45 : 12 = 3,75 (m)</p>
+<p>Số mét vải để may 38 bộ quần áo là: 38 x 3,75 = 142,5 (m)</p>
+<p>Đáp số: 142,5m.</p>
+<p><strong>Bài 8: </strong>Có ba sợi dây, sợi dây thứ nhất dài 12,6m, sợi dây thứ hai dài bằng 3/5 sợi dây thứ nhất, sợi dây thứ ba dài gấp 1,5 lần sợi dây thứ hai. Hỏi trung bình mỗi sợi dây dài bao nhiêu mét?</p>
+<p>Hướng dẫn </p>
+<p>Sợi dây thứ hai dài là: 12,6 x 3/5 = 7,56 (m)</p>
+<p>Sợi dây thứ ba dài là: 7,56 x 1,5 = 11,34 (m)</p>
+<p>Ba sợi dây dài số m là: 12,6 + 7,56 + 11,34 = 31,5 (m)</p>
+<p>Trung bình mỗi sợi dây dài số mét là: 31,5 : 3 = 10,5 (m)</p>
+<p>Đáp số: 10,5 m.</p>
+<p><strong>Bài 9: </strong>Một người trung bình mỗi phút hít thở 15 lần, mỗi lần hít thở 0,55 lít không khí, biết 1 lít không khí nặng 1,3g. Hãy tính khối lượng không khí 6 người hít thở trong 1 giờ?</p>
+<p>Hướng dẫn </p>
+<p>Đổi 1 giờ = 60 phút</p>
+<p>Số lần hít thở của một người trong 1 giờ là: 15 x 60 = 900 (lần).</p>
+<p>Số lần hít thở của sáu người trong 1 giờ là: 6 x 900 = 5400 (lần).</p>
+<p>Số lít không khí sáu người hít thở trong 1 giờ là: 5400 x 0,55 = 2970 (lít)</p>
+<p>Khối lượng không khí sáu người hít thở trong 1 giờ là: </p>
+<p class="align-center">2970 x 1,3 = 3861 (gam)</p>
+<p><strong>Đáp số: 3861 (gam)</strong></p>
+<p><strong>Bài 10: </strong>Hai khúc vải dài tổng cộng 74,9m, biết rằng nếu khúc vải thứ nhất bớt đi 4,5m thì sẽ dài bằng 1/3 tấm vải thứ hai. Hỏi mỗi khúc vải dài bao nhiêu mét?</p>
+<p>Hướng dẫn </p>
+<p>Khi bớt đi khúc vải thứ nhất 4,5m thì độ dài hai tấm vải là:</p>
+<p>74,9 – 4,5 = 70,4 (m).</p>
+<p>Tấm vải thứ hai dài là: 70,4 : (1 + 3) x 3 = 52,8 (m).</p>
+<p>Tấm vải thứ nhất dài là: 74,9 – 52,8 = 22,1 (m).</p>
+<p><strong>Đáp số: Tấm thứ nhất: 22,1 m – tấm thứ hai: 52,8 m.</strong></p>
+<p><strong>Bài 11: </strong>Một kho lương thực nhập vào kho ba đợt gạo được 12,52 tấn. Đợt thứ nhất nhập số gạo bằng ¾ đợt thứ hai, đợt thứ ba nhập số gạo nhiều hơn tổng số gạo hai đợt đầu là 1,32 tấn. Hỏi mỗi đợt nhập bao nhiêu tấn gạo?</p>
+<p>Hướng dẫn </p>
+<p>Số gạo nhập vào đợt ba là: (12,52 + 1,32) : 2 = 6,92 (tấn)</p>
+<p>Số gạo nhập vào hai đợt đầu là: 12,52 – 6,92 = 5,6 (tấn)</p>
+<p>Số gạo nhập vào đợt một là: 5,6 : (3 + 4) x 3 = 2,4 (tấn)</p>
+<p>Số gạo nhập vào đợt hai là: 5,6 – 2,4 = 3,2 (tấn)</p>
+<p>Đáp số: Đợt 1: 2,4 tấn – Đợt 2: 3,2 tấn – Đợt 3: 6,92 tấn.</p>
+<p><strong>Bài 12: </strong>Bao gạo thứ nhất nặng gấp 3 lần bao gạo thứ hai, biết rằng nếu thêm vào bao gạo thứ nhất 6,4 kg thì bao gạo thứ nhất nặng hơn bao gạo thứ hai 18,8 kg. Hỏi mỗi bao gạo nặng bao nhiêu kg?</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Bao gạo thứ nhất nặng hơn bao gạo thứ hai số kg là: 18,8 – 6,4 = 12,4 (kg)</p>
+<p>Bao gạo thứ nhất nặng số kg là: 12,4 : (3 - 1) x 3 = 18,6 (kg)</p>
+<p>Bao gạo thứ hai nặng số kg là: 18,6 : 3 = 6,2 (kg)</p>
+<p>Đáp số: Bao thứ nhất: 18,6 kg – Bao thứ hai: 6,2 kg.</p>
+<p class="align-justify"><strong>Bài 13:</strong> Hai xe chở hàng hóa, chở tổng cộng 948,6 kg. Nếu chuyển ½ số hàng hóa ở xe thứ nhất sang xe thứ hai thì xe thứ hai chở gấp 3 lần xe thứ nhất. Hỏi mỗi xe chở bao nhiêu kg hàng hóa? </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Khi chuyển ½ số hàng hóa ở xe thứ nhất sang xe thứ hai thì, xe thứ nhất chở số kg hàng hóa là: 948,6 : (1 + 3) x 1 = 237,15 (kg) </p>
+<p class="align-justify">Thực sự: Số kg hàng hóa xe thứ nhất chở là: 237,15 : ½ = 474,3 (kg) </p>
+<p class="align-justify">Số kg hàng hóa xe thứ hai chở là: 948,6 – 474,3 = 474,3 (kg) </p>
+<p class="align-right">Đáp số: 474,3 kg và 474,3 kg.</p>
+<p class="align-justify"><strong>Bài 14:</strong> Một công trường xây dựng cần chuyển về 35,7 tấn sắt. Lần đầu chở được 2/7 số sắt đó về bằng xe tải, mỗi xe tải chở được 1,7 tấn sắt, lần thứ hai chở hết số sắt còn lại với số xe tải bằng ½ số xe lúc đầu. Hỏi mỗi xe lúc sau chở được bao nhiêu tấn sắt? </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Số tấn sắt lần đầu chở được là: 35,7 x 2/7 = 10,2 (tấn) </p>
+<p class="align-justify">Số tấn sắt chở lần 2 hai: 35,7 – 10,2 = 25,5 (tấn) </p>
+<p class="align-justify">Số xe tải sử dụng lần đầu là: 10,2 : 1,7 = 6 (xe) </p>
+<p class="align-justify">Số xe tải sử dụng lần hai là: 6 x ½ = 3 (xe) </p>
+<p class="align-justify">Mỗi xe lúc sau chở được số tấn sắt là: 25,5 : 3 = 8,5 (tấn) </p>
+<p class="align-right">Đáp số: 8,5 tấn. </p>
+<p class="align-justify"><strong>Bài 15: </strong>Một cửa hàng có một số đường. Ngày thứ nhất cửa hàng bán 9,5 tạ đường, số còn lại cửa hàng chia đều thành 18 bao. Ngày thứ hai cửa hàng bán ra 12 bao, và cửa hàng hàng còn lại 3,12 tạ đường. Hỏi trước khi bán cửa hàng có bao nhiêu tạ đường? </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Số bao đường còn lại sau khi bán là: 18 – 12 = 6 (bao đường) </p>
+<p class="align-justify">Mỗi bao đường nặng là: 3,12 : 6 = 0,52 (tạ) 18 bao đường nặng là:</p>
+<p class="align-center">0,52 x18 = 9,36 (tạ)</p>
+<p class="align-justify">Số đường cửa hàng có trước khi bán là: 9,5 + 9,36 = 18,86 (tạ) </p>
+<p class="align-right">Đáp số: 18,86 tạ </p>
+<p class="align-justify"><strong>Bài 16:</strong> Khi thực hiện phép cộng hai số thập phân, bạn An đã viết nhầm dấu phẩy của một số hạng sang bên phải một chữ số, do đó dẫn đến kết quả sai là 692,22. Em tìm xem bạn An đã cộng hai số nào? Biết tổng đúng là 100,56?</p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Khi viết nhầm dấu phẩy của một số thập phân sang bên phải một chữ số thì số đó tăng lên 10 lần hay ta được một số mới hơn số ban đầu một số bằng 9 lần số ban đầu. </p>
+<p class="align-justify">Vậy tổng sai sẽ hơn tổng đúng một số bằng 9 lần số hạng bị viết nhầm. </p>
+<p class="align-justify">9 lần số hạng bị viết nhầm là: 692,22 – 100,56 = 591,66 </p>
+<p class="align-justify">Số hạng bị viết nhầm là: 591,66 : 9 = 65,74 </p>
+<p class="align-justify">Số hạng còn lại là: 100,56 – 65,74 = 34,82. </p>
+<p class="align-right">Đáp số: 65,74 và 34,82 </p>
+<p class="align-justify"><strong>Bài 17: </strong>Khi thực hiện phép trừ một số tự nhiên cho một số thập phân mà phần thập phân có một chữ số, bạn Bình đã chép thiếu dấu phẩy nên đã tiến hành trừ hai số tự nhiên và tìm được kết quả là 164. Em hãy viết phép trừ ban đầu, biết hiệu đúng của phép trừ là 328,7. </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Bình viết nhầm dấu phẩy nên số trừ tăng lên 10 lần. </p>
+<p class="align-justify">9 lần số trừ là: 328,7 – 164 = 164,7 </p>
+<p class="align-justify">Số trừ là: 164,7 : 9 = 18,3 </p>
+<p class="align-justify">Số bị trừ là: 18,3 + 328,7 = 347 </p>
+<p class="align-right">Đáp số: 347 – 183</p>
+<p class="align-justify"><strong>Bài 18:</strong> Trong một phép trừ, biết tổng của số bị trừ, số trừ và hiệu là 65,4. Số trừ lớn hơn hiệu là 4,3. Tìm số bị trừ, số trừ của phép trừ đó? </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Do số bị trừ bằng tổng số trừ và hiệu nên số bị trừ là: 65,4 : 2 = 32,7. </p>
+<p class="align-justify">Số trừ là: (32,7 + 4,3) : 2 = 18,5 </p>
+<p class="align-right">Đáp số: 32,7 và 18,5</p>
+<p class="align-justify"><strong>Bài 19: </strong>Cho một số thập phân, dời dấu phẩy của số đó sang bên trái hai chữ số ta được số thứ hai. Lấy số ban đầu trừ đi số thứ hai ta được hiệu bằng 261,657. Hãy tìm số thập phân ban đầu. </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Dời dấu phẩy của một số thập phân sang bên trái hai chữ số sẽ được số mới kém số thứ nhất 100 lần hay số ban đầu hơn số mới một số bằng 99 lần số mới. </p>
+<p class="align-justify">99 lần số mới là: 261,657 : 99 =2,643 </p>
+<p class="align-justify">Số thập phân ban đầu là: 2,643 x 100 = 264,3 </p>
+<p class="align-right">Đáp số: 264,3</p>
+<p class="ascii-diagram"><strong>Bài 20:</strong>  Hiệu hai số thập phân là 22,2.Khi cộng hai số thập phân đó với nhau, bạn Lý dã dịch nhầm dấu phẩy của số bé sang trái 1 chữ số nên tổng tìm được là 92,93.Tìm tổng đúng của hai số thập phân đó.<br /><strong>Hướng dẫn</strong> </p>
+<p class="ascii-diagram">Do dịch chuyển dấu phẩy sang trái 1 chữ số thì số đó giảm đi 10 lần.<br />Số lớn:    |<strong>------------------------------------</strong>|..22,2..|<br />Số bé:     |<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<strong>---</strong>|<br />Đã giảm số bé 10 lần<br />Số lớn:    |<strong>------------------------------------</strong>|..22,2..|<br />Số bé:     |<strong>---</strong>|                                                             Tổng 92,93 <br />Tổng số phần bằng nhau: 10 + 1 = 11 (phần)<br />Số bé là:    (92,93-22,2) : 11 x10 = 64,3<br />Số lớn:  64,3 + 22,2 = 86,5<br />Tổng đúng:     86,5 + 64,3 = <strong>150,8</strong> </p>
+    </main>
+  </article>
+</body>
+</html>

@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 4: CAC BAI TOAN HIEU - TI</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 4: CAC BAI TOAN HIEU - TI</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ</strong> <strong>4.HIỆU - TỈ</strong></p>
+<p>Bài 1: Nếu bớt 1 cạnh của hình vuông đi 7m và bớt 1 cạnh khác đi 25m thì được một hình chữ nhật có chiều dài gấp 3 lần chiều rộng. Tính diện tích hình vuông.</p>
+<p>Bài 2: Một nhà máy sản xuất trong quý I được số sản phẩm kém quý II 3 lần. Nếu quý I sản xuất tăng lên 152 sản phẩm thì chỉ kém quý II 500 sản phẩm. Tính số sản phẩm nhà máy sản xuất trong mỗi quý?<em>    </em></p>
+<p>Bài 3: Hiệu hai số thập phân là 22,2. Khi cộng hai số thập phân đó với nhau, bạn Lý dã dịch nhầm dấu phẩy của số bé sang trái 1 chữ số nên tổng tìm được là 92,93.Tìm tổng đúng của hai số thập phân đó.</p>
+<p>Bài 4: Cho hai số có hiệu bằng 30. Biết nếu bớt mỗi số đi 4 đơn vị thì được hai số mới mà số này bằng <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số kia. Tìm 2 hai số đó.</p>
+<p>Bài 5: Có 3 nhóm học sinh đi lao động. Nếu lấy <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số học sinh của nhóm thứ nhất chia đều cho 2 nhóm kia thì số học sinh của 3 nhóm sẽ bằng nhau. Nếu bớt ở nhóm thứ nhất 3 em thì số học sinh còn lại của nhóm này sẽ bằng tổng số học sinh của 2 nhóm kia. Tính số học sinh đi lao động?</p>
+<p>Bài 6: Hiệu hai số bằng 4104, biết rằng nếu xóa chữ số 0 ở hàng đơn vị của số bị trừ thì được số trừ. Tìm hai số đó?</p>
+<p>Bài 7: Một học sinh đang giải toán, đáng lẽ phải chia một số chia hết cho 3 rồi cộng thương với 8, thì lại lấy số đó nhân với 3 rồi lấy tích trừ đi 8.Mặc dù vậy, đáp số vẫn đúng. Hãy tìm số đã cho.</p>
+<p>Bài 8: Hiệu của 2 số bằng 41. Biết nếu giảm số bé đi 19 đơn vị và thêm vào số lớn 12 đơn vị thì số bé bằng <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn. Tìm số lớn.</p>
+<p>Bài 9: Hiệu của 2 số bằng 161. Biết rằng nếu tăng số lớn thêm 8 đơn vị và giảm số bé đi 3 đơn vị thì số lớn gấp 3 lần số bé. Tìm số bé.<br />Bài 10: Hiệu của hai số là 12 biết nếu nhân số bé cho 3 rồi trừ đi số lớn ta được 18. Tìm tổng của hai số? </p>
+<p>Bài 11: Có hai kho thóc, kho A chứa nhiều hơn kho B 60 tấn. Biết sau khi chuyển từ kho A sang kho B 50 tấn thì số thóc còn lại trong kho A bằng <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thóc trong kho B. Vậy lúc đầu mỗi kho chưa bao nhiêu tấn thóc?<br />Bài 12: Có hai kho thóc. Kho A chứa nhiều hơn kho B 50 tấn. Sau khi chuyển từ kho A sang kho B 10 tấn thì số thóc còn lại trong kho A bằng <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thóc kho B.Vậy lúc đầu kho A chứa...tấn thóc.</p>
+<p>Bài 13: Tìm một số có 2 chữ số biết rằng nếu viết thêm chữ số 0 vào bên phải số đó ta được một số hơn số đã cho 504 đơn vị.</p>
+<p>Bài 14: Tìm 1 số tự nhiên biết rằng nếu viết thêm một số vào bên phải thì được số mới lớn hơn số phải tìm 1678 đơn vị</p>
+<p>Bài 15: Hiệu hai số bằng 111.Tìm 2 số đó, nếu bớt đi 9 đơn vị ở số bé thì số mới bằng <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn.<br />Bài 16:  Hiệu của hai số đó bằng 93 biết số thứ nhất nhân với 4 bằng số thứ hai nhân với 5. Tìm hai số đó.</p>
+<p>Bài 17: Hiệu hai số bằng 97.Tìm số bé biết nếu cùng thêm vào mỗi số 21 đơn vị thì số bé bằng <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn.</p>
+<p>Bài 18:  Một cửa hàng có số bút chì xanh gấp 3 lần số bút chì đỏ. Sau khi cửa hàng bán đi 12 bút chì xanh và 7 bút chì đỏ thì phần còn lại số bút chì xanh hơn số bút chì đỏ là 51 cây. Hỏi trước khi bán mỗi loại bút chì có bao nhiêu chiếc?</p>
+<p>Bài 19: Cho hai số có hiệu bằng 12,8 và biết nếu đem số thứ nhất chia cho 0,5; số thứ hai nhân với 3 thì được hai kết quả bằng nhau. Tìm 2 số đó.</p>
+<p>Bài 20: Tìm một số tự nhiên. Biết nếu xóa đi chữ số hàng đơn vị của nó thì ta được số mới kém hơn số phải tìm là 1814 đơn vị.</p>
+<p>Bài 21: Tìm một số tự nhiên có hai chữ số. Biết nếu viết thêm chữ số 6 vào bên phải số đó thì ta được một số mới hơn số phải tìm là 771 đơn vị.</p>
+<p>Bài 22: Hiệu hai số là 2013. Nếu viết thêm số 33 vào tận cùng bên phải của số bé thì được số lớn. Tìm hai số đó</p>
+<p>Bài 23: Cho ba số tự nhiên, trong đó 2 lần số thứ nhất bằng 3 lần số thứ hai và bằng 5 lần số thứ ba. Tìm số thứ hai, biết rằng hiệu của số lớn nhất và số bé nhất bằng 72</p>
+<p class="align-justify"><u>Bài 24:</u> Hình chữ nhật có chiều dài bằng 3/2 chiều rộng. Nếu tăng chiều rộng 20m thì hình chữ nhật trở thành hình vuông. Tính diện tích của hình chữ nhật?</p>
+<p class="align-justify"><u>Bài 25:</u> Có hai thùng dầu, thùng thứ nhất đựng ít thùng thứ hai 24 lít dầu. 5 lần thùng thứ nhất bằng 3 lần thùng thứ hai. Hỏi mỗi thùng đựng bao nhiêu lít dầu?</p>
+<p class="align-justify"><u>Bài 26:</u>  Hiện nay, An 8 tuổi và chị Mai 28 tuổi. Sau bao nhiêu năm nữa thì 1/3 tuổi An bằng 1/7 tuổi chị Mai?</p>
+<p class="align-justify"><u>Bài 27:</u> Năm nay tuổi mẹ gấp gấp 4 lần tuổi con. Hai năm trước tuổi mẹ hơn tuổi con là 24 tuổi. Tuổi mẹ hiện nay là:… tuổi; tuổi con hiện nay là: … tuổi.</p>
+<p class="align-justify"><u>Bài 28:</u> Năm nay con kém mẹ 30 tuổi và tuổi con bằng 1/4 tuổi mẹ. Tuổi con năm nay là : …tuổi.</p>
+<p class="align-justify"><u>Bài 29:</u> Một trại nuôi gà có số gà mái hơn số gà trống là 350 con. Sau khi mua thêm 70 con gà trống thì số gà trống bằng 3/7 số gà mái. Tổng số gà lúc đầu là:... con. </p>
+<p class="align-justify"><u>Bài 30:</u> Tổ 1 trồng nhiều hơn tổ 2 là 20 cây. Nếu tổ 1 trồng thêm 4 cây và tổ 2 bớt đi 3 cây thì tỉ số cây trồng được của 2 tổ là 7/4.Tổ 1 trồng được : ….cây; Tổ 2 trồng được :….cây</p>
+<p class="align-justify"><u>Bài 31:</u> Số thứ nhất hơn số thứ hai là 50. Nếu thêm 10 đơn vị vào số thứ nhất thì số thứ nhất gấp 4 lần thứ hai. Số thứ nhất là:…..; số thứ hai là: …..  </p>
+<p class="align-justify"><u>Bài 32:</u> Hiệu của hai số là 60, thương của hai số là 7. Tổng của hai số là: ….</p>
+<p class="align-justify"><u>Bài 33:</u> Mai có ít hơn Đào 27000 đồng. Biết số tiền của Đào gấp 3 số tiền của Mai. Hỏi mỗi bạn có bao nhiêu tiền ?</p>
+<p class="align-justify"><u>Bài 34:</u> Có hai mảnh vườn. Mảnh 1 có diện tích bằng 2/5 diện tích mảnh 2 và kém mảnh 2 là 1350 m<sup>2</sup>. Tính diện tích mỗi mảnh vườn.</p>
+<p class="align-justify"><u>Bài 35:</u> Tìm hai số có hiệu là 72, biết số lớn bằng 5/2 số bé.</p>
+<p class="align-justify"><u>Bài 36:</u> Dũng có nhiều hơn Hùng 57 viên bi, biết số bi của Dũng bằng 7/4 số bi của Hùng. Hỏi mỗi bạn có bao nhiêu viên bi?</p>
+<p class="align-justify"><u>Bài 37:</u> Tìm hai số biết tỉ số của chúng bằng 4/7 và nếu lấy số lớn trừ đi số bé thì được kết quả bằng 360.</p>
+<p class="align-justify"><u>Bài 38:</u> Dũng có nhiều hơn Minh 36 viên bi. Biết 3/7 số bi của Dũng thì bằng số bi của Minh. Hỏi mỗi bạn có bao nhiêu viên bi?</p>
+<p class="align-justify"><u>Bài 39:</u> Hai lớp 4A và 4B cùng tham gia trồng cây. Biết lớp 4A có 32 học sinh, lớp 4B có 36 học sinh, mỗi học sinh đều trồng được số cây bằng nhau vì thế lớp 4A đã trồng ít hơn lớp 4B là 12 cây. Hỏi mỗi lớp trồng được bao nhiêu cây ?</p>
+<p class="align-justify"><u>Bài 40:</u> Sân trường em hình chữ nhật có chiều rộng bằng 3/5 chiều dài và kém chiều dài 26m. Tính chu vi và diện tích của sân trường. </p>
+<p class="align-justify"><u>Bài 41:</u> Tìm hai số có hiệu là 516, biết rằng nếu lấy số lớn chia cho số bé thì được thương là 4.</p>
+<p class="align-justify"><u>Bài 42:</u> Hai số có hiệu bằng 216, biết rằng nếu thêm một chữ số 0 vào bên phải số bé thì được số lớn.</p>
+<p class="align-justify"><u>Bài 43:</u> Tìm hai số có hiệu là 36. Nếu thêm vào số trừ 14 đơn vị và bớt ở số bị trừ đi 8 đơn vị thì số trừ sẽ bằng 3/5 số bị trừ. </p>
+<p class="align-justify"><u>Bài 44:</u> Tìm hai số, biết số thứ nhất hơn số thứ hai 83 đơn vị và nếu thêm vào số thứ nhất 37 đơn vị thì được số mới bằng 8/3 số thứ hai. </p>
+<p class="align-justify"><u>Bài 45:</u> Hiệu 2 số là số chẵn lớn nhất có 2 chữ số. Số bé bằng 3/5 số lớn. Tìm mỗi số.</p>
+<p class="align-justify"><u>Bài 46:</u> Tìm hai số, biết số bé bằng 5/7 số lớn, và nếu lấy số lớn trừ số bé rồi cộng với hiệu của chúng thì được kết quả là 64.</p>
+<p class="align-justify"><u>Bài 47:</u> Mẹ sinh Hà năm mẹ 25 tuổi. Hiện nay số tuổi của Hà bằng 2/7 số tuổi của mẹ. Tính số tuổi hiện nay của mỗi người.</p>
+<p class="align-justify"><u>Bài 48:</u> Một đàn trâu bò có số trâu bằng 4/7 số bò. Nếu bán mỗi loại 15 con thì số bò hơn số trâu là 24 con. Hỏi đàn trâu bò có tất cả bao nhiêu con ?</p>
+<p class="align-justify"><u>Bài 49:</u> Một cửa hàng có số gạo tẻ gấp 3 lần số gạo nếp, cửa hàng đã bán 12kg gạo tẻ và 7 kg gạo nếp thì phần còn lại của số gạo tẻ hơn số gạo nếp là 51 kg. Hỏi trước khi bán, cửa hàng có bao nhiêu kg gạo mỗi loại ?</p>
+<p class="align-justify"><u>Bài 50:</u> Hoa và Hương có một số tiền. Biết số tiền của Hoa bằng 3/8 số tiền của Hương. Nếu Hoa tiêu hết 9000 đồng và Hương tiêu hết 15000 đồng thì Hương còn nhiều hơn Hoa 39000 đồng. Hỏi lúc đầu mỗi bạn có bao nhiêu tiền ?</p>
+<p class="align-justify"><u>Bài 51:</u> Một lớp học có số học sinh nữ gấp đôi số học sinh nam. Nếu chuyển đi 3 học sinh nữ thì số học sinh nữ hơn số học sinh nam là 10 em. Lớp học đó có số học sinh là: …… học sinh.</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p>Bài 1: Nếu bớt 1 cạnh của hình vuông đi 7m và bớt 1 cạnh khác đi 25m thì được một hình chữ nhật có chiều dài gấp 3 lần chiều rộng. Tính diện tích hình vuông.<br />Hướng dẫn </p>
+<p>Sau khi bớt sẽ thành hình chữ nhật và hiệu 2 của dài và rộng là:  </p>
+<p class="align-center">25 – 7 = 18 (m)</p>
+<p class="ascii-diagram">Ta có sơ đồ chiều dài và chiều rộng lúc sau như sau:  </p>
+<p class="ascii-diagram">Dài:        |--------|--------|--------| <br />          Rộng:     |--------|&emsp;  18m<br />Hiệu số phần bằng nhau là:   3 – 1 = 2 (phần)<br />Cạnh hình vuông ban đầu là:  18 : 2 x 1 + 25 = 34 (m)<br />Diện tích hình vuông:     34 x 34 = 1156 (m<sup>2</sup>)    </p>
+<p class="ascii-diagram">Bài 2: Một nhà máy sản xuất trong quý I được số sản phẩm kém quý II 3 lần. Nếu quý I sản xuất tăng lên 152 sản phẩm thì chỉ kém quý II 500 sản phẩm. Tính số sản phẩm nhà máy sản xuất trong mỗi quý?<em>    </em><br />Hướng dẫn </p>
+<p>Số sản phẩm quý II hơn quý I là:   152 + 500 = 652 (sản phẩm)</p>
+<p class="ascii-diagram">Ta có sơ đồ:  </p>
+<p class="ascii-diagram">Quý II:        |--------|--------|--------| <br />          Quý I:         |--------|     652sp</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau là:   3 – 1 = 2 (phần)</p>
+<p>Sản phẩm quý I sản xuất được là:   652 : 2 =<strong>326 (sản phẩm)</strong></p>
+<p>Sản phẩm quý II sản xuất được là:   326 x 3 = <strong>978 (sản phẩm) </strong> <br /><br />Bài 3: Hiệu hai số thập phân là 22,2. Khi cộng hai số thập phân đó với nhau, bạn Lý dã dịch nhầm dấu phẩy của số bé sang trái 1 chữ số nên tổng tìm được là 92,93.Tìm tổng đúng của hai số thập phân đó.<br />Hướng dẫn </p>
+<p>Do dịch chuyển dấu phẩy sang trái 1 chữ số thì số đó giảm đi 10 lần.</p>
+<p class="ascii-diagram">Ta có sơ đồ: </p>
+<p class="ascii-diagram">Số lớn:    |-----------------------------------|--------|<br />Số bé:     |---|---|---|---|---|---|---|---|---|---| 22,2<br />Đã giảm số bé 10 lần<br />Số lớn:    |-----------------------------------|--------|<br />Số bé:     |---|                                                               92,93<br />Tổng số phần bằng nhau: 10 + 1 = 11 (phần)<br />Số bé là:    (92,93 - 22,2) : 11 x10 = 64,3<br />Số lớn:  64,3 + 22,2 = 86,5<br />Tổng đúng:     86,5 + 64,3 = <strong>150,8</strong> </p>
+<p class="ascii-diagram"><br />Bài 4: Cho hai số có hiệu bằng 30. Biết nếu bớt mỗi số đi 4 đơn vị thì được hai số mới mà số này bằng <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số kia. Tìm 2 hai số đó.<br />Hướng dẫn </p>
+<p>Bớt đi ở mỗi số 4 đơn vị thì hiệu không đổi và vẫn bằng 30</p>
+<p>Coi số bé mới gồm 2 phần thì số lớn mới gồm 5 phần</p>
+<p>Hiệu số phần bằng nhau là: 5 – 2 = 3 (phần)<br />Số bé:   30 : 3 x 2 + 4 = 24<br />Số lớn:  24 + 30 = 54</p>
+<p>Bài 5: Có 3 nhóm học sinh đi lao động. Nếu lấy <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số học sinh của nhóm thứ nhất chia đều cho 2 nhóm kia thì số học sinh của 3 nhóm sẽ bằng nhau. Nếu bớt ở nhóm thứ nhất 3 em thì số học sinh còn lại của nhóm này sẽ bằng tổng số học sinh của 2 nhóm kia. Tính số học sinh đi lao động?<br />Hướng dẫn </p>
+<p class="ascii-diagram">Nhóm 1 có 5 phần, bớt đi 2 phần chia cho mỗi nhóm 1 phần thì 3 nhóm bằng nhau. Nên nhóm 2 và 3 có 2 phần. Tổng nhóm 2 và 3 có 4 phần.<br />Ta có sơ đồ:                            &emsp;&emsp;  3 học sinh</p>
+<p class="ascii-diagram">Nhóm 1:           <strong>|-----|-----|-----|-----|-----|</strong></p>
+<p class="ascii-diagram">Nhóm 2:           <strong>|-----|-----|</strong>…..|</p>
+<p class="ascii-diagram">Nhóm 3:           <strong>|-----|-----|</strong>…..|<br />Tổng số phần bằng nhau:  5 + 2 + 2 = 9 (phần)<br />Số học sinh đi lao động:   3 x 9 = 27 (học sinh)</p>
+<p class="ascii-diagram">Đáp số:  <strong>27 học sinh</strong> <br />Bài 6: Hiệu hai số bằng 4104, biết rằng nếu xóa chữ số 0 ở hàng đơn vị của số bị trừ thì được số trừ. Tìm hai số đó?<br />Hướng dẫn </p>
+<p>Xóa chữ số 0 ở số bị trừ được số trừ, cho ta biết số bị trừ gấp 10 lần số trừ. </p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Số bị trừ:     |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|</p>
+<p class="ascii-diagram">Số trừ:         |-----|&emsp;&emsp;&emsp;4104</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau:   10 - 1 = 9 (phần)</p>
+<p>Số trừ là:   4104 : 9 = 456</p>
+<p>Số bị trừ là:     456 + 4104 = 4560</p>
+<p>Đáp số:   <strong>4560</strong> và <strong>456</strong></p>
+<p>Bài 7: Một học sinh đang giải toán, đáng lẽ phải chia một số chia hết cho 3 rồi cộng thương với 8, thì lại lấy số đó nhân với 3 rồi lấy tích trừ đi 8.Mặc dù vậy, đáp số vẫn đúng. Hãy tìm số đã cho.<br />Hướng dẫn </p>
+<p>Chia cho 3 thì số đó giảm đi 3 lần.</p>
+<p>Nhân với 3 thì số đó tăng lên 3 lần.</p>
+<p>Như vậy nhân với 3 sẽ gấp chia cho 3 là: 3 x 3 = 9 (lần)</p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Số cần tìm:      |-----|-----|-----|</p>
+<p class="ascii-diagram">Chia 3:             |-----|&emsp;8&emsp;&emsp;&emsp;8&emsp;&emsp;</p>
+<p class="ascii-diagram">Nhân 3:            |-----|-----|-----|-----|-----|-----|-----|-----|-----|</p>
+<p class="ascii-diagram">Khi nhân với 3 thì hơn chia cho 3: 8 + 8 = 16</p>
+<p>Hiệu số phần bằng nhau là: 9 – 1 = 8 (phần)</p>
+<p>Số cần tìm là: (16 : 8) x 3 = 6<br />Đáp số:  <strong>6</strong>                    </p>
+<p>Bài 8: Hiệu của 2 số bằng 41. Biết nếu giảm số bé đi 19 đơn vị và thêm vào số lớn 12 đơn vị thì số bé bằng <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn. Tìm số lớn.<br />Hướng dẫn </p>
+<p>Nếu giảm số bé đi 19 đơn vị và thêm vào số lớn 12 đơn vị thì hiệu lúc này sẽ là:&emsp;&emsp;&emsp;41 + 19 + 12 = 72</p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Số lớn: |-----|-----|-----|-----|-----|</p>
+<p class="ascii-diagram">Số bé:  |-----|-----|-----|  72</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau:   5 – 3 = 2 (phần)</p>
+<p>Giá trị mỗi phần :  72 : 2 = 36</p>
+<p>Số lớn sau khi thêm vào 12 đơn vị:     36 x 5 = 180</p>
+<p>Số lớn cần tìm:  180 – 12 = 168<br />Đáp số:  <strong>168</strong> <br />Bài 9: Hiệu của 2 số bằng 161. Biết rằng nếu tăng số lớn thêm 8 đơn vị và giảm số bé đi 3 đơn vị thì số lớn gấp 3 lần số bé. Tìm số bé.<br />Hướng dẫn </p>
+<p>Hiệu 2 số sau thêm và bớt:  161 + 8 + 3 = 172</p>
+<p class="ascii-diagram">Ta có sơ đồ sau khi thêm và bớt:</p>
+<p class="ascii-diagram">Số lớn:             |---------|---------|---------|</p>
+<p class="ascii-diagram">Số bé:              |---------|&emsp;&emsp;172</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau:  3 – 1 = 2 (phần)</p>
+<p>Số bé sau khi giảm:   172 : 2 = 86</p>
+<p>Số bé là:   86 + 3 = 89<br />Đáp số:   <strong>89</strong> <br />Bài 10: Hiệu của hai số là 12 biết nếu nhân số bé cho 3 rồi trừ đi số lớn ta được 18. Tìm tổng của hai số? </p>
+<p>Hướng dẫn </p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Số lớn: |------------|--12--|……18 ……….</p>
+<p class="ascii-diagram">Số bé:  |------------|…………...|………….|</p>
+<p class="ascii-diagram">Hai lần số bé: 12 + 18 = 30</p>
+<p>Số bé: 30 : 2 = 15</p>
+<p>Số lớn: 15 + 12 = 27</p>
+<p>Tổng 2 số: 15 + 27 = 42<br /></p>
+<p>Bài 11: Có hai kho thóc, kho A chứa nhiều hơn kho B 60 tấn. Biết sau khi chuyển từ kho A sang kho B 50 tấn thì số thóc còn lại trong kho A bằng <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thóc trong kho B. Vậy lúc đầu mỗi kho chưa bao nhiêu tấn thóc?<br />Hướng dẫn </p>
+<p>Sau khi chuyển 50 tần thóc từ kho A sang kho B thì kho B sẽ nhiều hơn kho A là:&emsp;&emsp;50 x 2 – 60 = 40 (tấn)</p>
+<p>Hiệu số phần bằng nhau:  5 – 4 = 1 (phần)</p>
+<p>Số thóc kho A hiện nay là: 40 : 1 x 4 = 160 (tấn)</p>
+<p>Số thóc kho A ban đầu là: 160 + 50 = 210 (tấn)</p>
+<p>Số thóc kho B là:  210 – 60 = 150 (tấn)<br />Đáp số:   <strong>Kho A  210 tấn</strong><br /><strong>               Kho B   150 tấn.</strong><br /><br />Bài 12: Có hai kho thóc. Kho A chứa nhiều hơn kho B 50 tấn. Sau khi chuyển từ kho A sang kho B 10 tấn thì số thóc còn lại trong kho A bằng <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thóc kho B.Vậy lúc đầu kho A chứa...tấn thóc.<br />Hướng dẫn </p>
+<p>Sau khi chuyền 10 tấn thóc từ kho A sang kho B thì lúc này kho A còn nhiều hơn kho B là: 50 – 10 x 2 = 30 (tấn)       </p>
+<p>Hiệu số phần bằng nhau là:  4 – 3 = 1 (phần)</p>
+<p>Số thóc ở kho A lúc này là: 30 : 1 x 4 = 120 (tấn)</p>
+<p>Số thóc kho A lúc đầu là: 120 + 10 = 130 (tấn)<br />Đáp số:   <strong>130 tấn.</strong> <br />Bài 13: Tìm một số có 2 chữ số biết rằng nếu viết thêm chữ số 0 vào bên phải số đó ta được một số hơn số đã cho 504 đơn vị.<br />Hướng dẫn </p>
+<p>Thêm chữ số 0 vào bên phải một số tự nhiên thì được số mới hơn số cũ gấp 10 lần.</p>
+<p>Hiệu số phần bằng nhau:   10 – 1 = 9 (phần)</p>
+<p>Số cần tìm là:   504 : 9 = 56<br />Đáp số:   <strong>56</strong><br /><br />Bài 14: Tìm 1 số tự nhiên biết rằng nếu viết thêm một số vào bên phải thì được số mới lớn hơn số phải tìm 1678 đơn vị</p>
+<p>Hướng dẫn</p>
+<p>Khi viết thêm bên phải 1 chữ số thì số đó lớn hơn số cũ 10 lần và số đơn vị bằng số thêm vào.</p>
+<p class="ascii-diagram">Gọi số thêm vào là T, ta có sơ đồ:</p>
+<p class="ascii-diagram">Số mới:             |---|---|---|---|---|---|---|---|---|---|..T..</p>
+<p class="ascii-diagram">Số cũ:               |---|  ……….1678 ………………..</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau:  10 – 1 = 9 (phần)</p>
+<p>Hiệu bớt đi T sẽ chia hết cho 9.</p>
+<p>Tổng các chữ số của hiệu:  1 + 6 + 7 + 8 = 22</p>
+<p>Vậy T = 4 vì 22 – 4 = 18 chia hết cho 9.</p>
+<p>Số cần tìm là:   (1678 - 4) : 9 = 186</p>
+<p>Đáp số:  <strong>186</strong><br />Bài 15: Hiệu hai số bằng 111.Tìm 2 số đó, nếu bớt đi 9 đơn vị ở số bé thì số mới bằng <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn.<br />Hướng dẫn </p>
+<p>Khi bớt ở số bé đi 9 đơn vị thì hiệu mới là: 111 + 9 = 120</p>
+<p> Hiệu số phần bằng nhau:  5 – 3 = 2 (phần)</p>
+<p>Số bé là:   120 : 2 x 3 + 9 = 189</p>
+<p>Số lớn là:  189 + 111 = 300<br />Đáp số:  <strong>189 và 300</strong><br /><br />Bài 16:  Hiệu của hai số đó bằng 93 biết số thứ nhất nhân với 4 bằng số thứ hai nhân với 5. Tìm hai số đó.<br />Hướng dẫn </p>
+<p>Số thứ nhất có 5 phần số thứ hai có 4 phần.</p>
+<p>Hiệu số phần bằng nhau:  5 – 4 = 1 (phần)</p>
+<p>Số thứ nhất:  93 x 5 = 465</p>
+<p>Số thứ hai:   465 - 93 = 372<br />Đáp số:  <strong>465 và 372</strong></p>
+<p>Bài 17: Hiệu hai số bằng 97.Tìm số bé biết nếu cùng thêm vào mỗi số 21 đơn vị thì số bé bằng <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn.</p>
+<p>Hướng dẫn </p>
+<p>Khi cùng thêm 2 số một số đơn vị như nhau thì hiệu vẫn không đổi.</p>
+<p>Hiệu số phần bằng nhau:   4 – 3 = 1 (phần) </p>
+<p>Số bé sau khi thêm: 97 x 3 = 291</p>
+<p>Số bé là: 291 – 21 = 270</p>
+<p>Đáp số:  <strong>270</strong><br />Bài 18:  Một cửa hàng có số bút chì xanh gấp 3 lần số bút chì đỏ. Sau khi cửa hàng bán đi 12 bút chì xanh và 7 bút chì đỏ thì phần còn lại số bút chì xanh hơn số bút chì đỏ là 51 cây. Hỏi trước khi bán mỗi loại bút chì có bao nhiêu chiếc?</p>
+<p>Hướng dẫn </p>
+<p>Số bút chì xanh hơn bút chỉ đỏ là: 51 + (12 – 7) = 56 (cây)</p>
+<p>Hiệu số phần bằng nhau: 3 – 1 = 2 (phần)</p>
+<p>Số bút chì đỏ: 56 : 2 = 28 (chì đỏ)</p>
+<p>Số bút chì xanh: 28 x 3 = 84 (chì xanh)<br />Đáp số:  <strong>28 đỏ; 84 xanh</strong></p>
+<p>Bài 19: Cho hai số có hiệu bằng 12,8 và biết nếu đem số thứ nhất chia cho 0,5; số thứ hai nhân với 3 thì được hai kết quả bằng nhau. Tìm 2 số đó.</p>
+<p>Hướng dẫn </p>
+<p>Chia với 0,5 tức là nhân với 2. </p>
+<p>Cho ta biết số thứ nhất có 3 phần thì số thứ hai có 2 phần</p>
+<p>Hiệu số phần bằng nhau:  3 – 2 = 1 (phần)</p>
+<p>Số thứ nhất là: 12,8 x 3 = 38,4</p>
+<p>Số thứ hai là: 38,4 – 12,8 = 25,6</p>
+<p>Đáp số :  <strong>38,4 và 25,6</strong></p>
+<p>Bài 20: Tìm một số tự nhiên. Biết nếu xóa đi chữ số hàng đơn vị của nó thì ta được số mới kém hơn số phải tìm là 1814 đơn vị.</p>
+<p>Hướng dẫn</p>
+<p class="ascii-diagram">Khi xóa chữ số hàng đơn vị của một số tự nhiên thì số đó mất đi số đơn vị đó rồi giảm đi 10 lần.</p>
+<p class="ascii-diagram">Số cần tìm: &emsp;|---|---|---|---|---|---|---|---|---|---|đv|</p>
+<p class="ascii-diagram">Số đã xóa:&emsp;|---| …………1814………….|…|</p>
+<p class="ascii-diagram">Hiệu số phần: 10 - 1 = 9 (phần)</p>
+<p>Số sau khi đã xóa chữ số hàng đơn vị: 1814 : 9 = 201 (dư 5)</p>
+<p>Số ban đầu: 201 x 10 + 5 = 2015</p>
+<p>Đáp số:  2015</p>
+<p>Bài 21: Tìm một số tự nhiên có hai chữ số. Biết nếu viết thêm chữ số 6 vào bên phải số đó thì ta được một số mới hơn số phải tìm là 771 đơn vị.</p>
+<p>Hướng dẫn </p>
+<p class="ascii-diagram">Khi viết thêm 1 chữ số 6 vào bên phải một số tự nhiên thì số đó tăng lên gấp 10 lần và thêm 6 đơn vị.</p>
+<p class="ascii-diagram">Số cần tìm:&emsp;&emsp;|---| ………….771 đv ………...|</p>
+<p class="ascii-diagram">Sau khi thêm:&emsp;|---|---|---|---|---|---|---|---|---|---|6</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau: 10 – 1 = 9 (phần)</p>
+<p>9 lần số cần tìm là: 771 – 6 = 765</p>
+<p>Số cần tìm là:&emsp;765 : 9 = <strong>85</strong></p>
+<p>Bài 22: Hiệu hai số là 2013. Nếu viết thêm số 33 vào tận cùng bên phải của số bé thì được số lớn. Tìm hai số đó</p>
+<p>Hướng dẫn</p>
+<p>Khi thêm 33 vào bên phải thì số bé tăng lên gấp 100 lần và 33 đơn vị.</p>
+<p>Giảm số lớn đi 33 đơn vị thì số lớn gấp 100 lần số bé và hiệu sẽ là:</p>
+<p>2013 – 33 = 1980</p>
+<p>Hiệu số phần bằng nhau: 100 – 1 = 99 (phần)</p>
+<p>Số bé là: 1980 : 99 = 20</p>
+<p>Số lớn là : 20 + 2013 = 2033</p>
+<p>Đáp số :  <strong>20 và 2033</strong></p>
+<p>Bài 23: Cho ba số tự nhiên, trong đó 2 lần số thứ nhất bằng 3 lần số thứ hai và bằng 5 lần số thứ ba. Tìm số thứ hai, biết rằng hiệu của số lớn nhất và số bé nhất bằng 72</p>
+<p> Hướng dẫn</p>
+<p>Số thứ nhất bằng <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ hai và bằng <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ ba.</p>
+<p>=&gt;    <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />số thứ nhất bằng <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số thứ hai và bằng <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> số thứ ba.</p>
+<p>Hay số thứ nhất có 15 phần, số thứ hai có 10 phần và số thứ ba có 6 phần bằng nhau.</p>
+<p>Hiệu số phần của số lớn nhất và bé nhất là: 15 – 6 = 9 (phần)</p>
+<p>Giá trị 1 phần là: 72 : 9 = 8</p>
+<p>Số thứ hai là: 8 x 10 = <strong>80</strong></p>
+<p class="align-justify"><u>Bài 24:</u> Hình chữ nhật có chiều dài bằng 3/2 chiều rộng. Nếu tăng chiều rộng 20m thì hình chữ nhật trở thành hình vuông. Tính diện tích của hình chữ nhật?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">Nếu tăng chiều rộng 20m thì hình chữ nhật trở thành hình vuông nên chiều dài hơn chiều rộng 20m. Ta có sơ đồ sau: </p>
+<p class="align-justify ascii-diagram">     Chiều rộng: |-------|-------|  20m</p>
+<p class="align-justify ascii-diagram">     Chiều dài:   |-------|-------|-------|</p>
+<p class="align-justify ascii-diagram">     Hiệu số phần bằng nhau là: 3 – 2 = 1 (phần)</p>
+<p class="align-justify">     Chiều rộng của hình chữ nhật là: 20 : 1 x 2 = 40 (m)</p>
+<p class="align-justify">     Chiều dài của hình chữ nhật là: 40 + 20 = 60 (m)</p>
+<p class="align-justify">     Diện tích của hình chữ nhật là: 40 x 60 = 2400 (m<sup>2</sup>)</p>
+<p class="align-justify"><u>Bài 25:</u> Có hai thùng dầu, thùng thứ nhất đựng ít thùng thứ hai 24 lít dầu. 5 lần thùng thứ nhất bằng 3 lần thùng thứ hai. Hỏi mỗi thùng đựng bao nhiêu lít dầu?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">     Hiệu hai thùng là: 24 lít</p>
+<p class="align-justify">     Thùng thứ nhất x 5 = thùng thứ hai x 3</p>
+<p class="align-justify">     Thùng thứ nhất = thùng thứ hai x 3 : 5</p>
+<p class="align-justify">Hay thùng thứ nhất = 3/5 thùng thứ hai</p>
+<p class="align-justify ascii-diagram">     Vẽ sơ đồ:</p>
+<p class="align-justify ascii-diagram">     Thùng 1: |-------|-------|-------|       24<em>l</em></p>
+<p class="align-justify ascii-diagram">     Thùng 2: |-------|-------|-------|-------|-------|</p>
+<p class="align-justify ascii-diagram">     Hiệu số phần bằng nhau là: 5 – 3 = 2 (phần)</p>
+<p class="align-justify">     Thùng thứ nhất đựng số lít dầu là: 24 : 2 x 3 = 36 (lít)</p>
+<p class="align-justify">     Thùng thứ hai đựng số lít dầu là: 36 + 24 = 60 (lít)</p>
+<p class="align-justify"><u>Bài 26:</u>  Hiện nay, An 8 tuổi và chị Mai 28 tuổi. Sau bao nhiêu năm nữa thì 1/3 tuổi An bằng 1/7 tuổi chị Mai?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">       Chị Mai hơn An số tuổi là: 28 – 8 = 20 (tuổi)</p>
+<p class="align-justify">&emsp;1/3 tuổi An bằng 1/7 tuổi chị Mai thì tuổi An bằng 3/7 tuổi của chị Mai</p>
+<p class="align-justify ascii-diagram">     Vẽ sơ đồ:</p>
+<p class="align-justify ascii-diagram">     An:   |-------|-------|-------|                20 tuổi</p>
+<p class="align-justify ascii-diagram">     Mai:  |-------|-------|-------|-------|-------|-------|-------|</p>
+<p class="align-justify ascii-diagram">       Hiệu số phần bằng nhau là: 7 – 3 = 4 (phần)</p>
+<p class="align-justify">     Tuổi An khi đó là: 20 : 4 x 3 = 15 (tuổi)</p>
+<p class="align-justify">     Số năm để 1/3 tuổi An bằng 1/7 tuổi Mai là: 15 – 8 = 7 (năm)</p>
+<p class="align-justify"><u>Bài 27:</u> Năm nay tuổi mẹ gấp gấp 4 lần tuổi con. Hai năm trước tuổi mẹ hơn tuổi con là 24 tuổi. Tuổi mẹ hiện nay là:… tuổi; tuổi con hiện nay là: … tuổi.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">     Vẽ sơ đồ:</p>
+<p class="align-justify ascii-diagram">     Tuổi con: |----------|          24 tuổi</p>
+<p class="align-justify ascii-diagram">     Tuổi mẹ:  |----------|----------|----------|----------|</p>
+<p class="align-justify ascii-diagram">     Mẹ hơn con 24 tuổi</p>
+<p class="align-justify">     Hiệu số phần bằng nhau là: 4 – 1 = 3 (phần)</p>
+<p class="align-justify">     Tuổi con hn là: 24 : 3 x 1 = 8 (tuổi)</p>
+<p class="align-justify">     Tuổi mẹ hn là: 8 x 4 = 32 (tuổi)</p>
+<p class="align-justify"><u>Bài 28:</u> Năm nay con kém mẹ 30 tuổi và tuổi con bằng 1/4 tuổi mẹ. Tuổi con năm nay là : …tuổi.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">     Vẽ sơ đồ:</p>
+<p class="align-justify ascii-diagram">     Tuổi con: |----------|          30 tuổi</p>
+<p class="align-justify ascii-diagram">     Tuổi mẹ:  |----------|----------|----------|----------|</p>
+<p class="align-justify ascii-diagram">     Hiệu số phần bằng nhau là: 4 – 1 = 3 (tuổi)</p>
+<p class="align-justify">     Tuổi con hiện nay là: 30 : 3 x 1 = 10 (tuổi)</p>
+<p class="align-justify"><u>Bài 29:</u> Một trại nuôi gà có số gà mái hơn số gà trống là 350 con. Sau khi mua thêm 70 con gà trống thì số gà trống bằng 3/7 số gà mái. Tổng số gà lúc đầu là:... con. </p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">       Sau khi mua thêm 25 con gà trống thì gà mái nhiều hơn gà trống số con là:</p>
+<p class="align-justify">                                      350 – 70 = 280 (con)</p>
+<p class="align-justify ascii-diagram">      Ta có sơ đồ gà trống và gà mái sau khi mua thêm 25 con gà trống như sau:</p>
+<p class="align-justify ascii-diagram">      Gà trống: |-------|-------|-------|          280 con</p>
+<p class="align-justify ascii-diagram">      Gà mái:    |-------|-------|-------|-------|-------|-------|-------|</p>
+<p class="align-justify ascii-diagram">     Hiệu số phần bằng nhau là: 7 – 3 = 4 (phần)</p>
+<p class="align-justify">     Số gà trống ban đầu là: 280 : 4 x 3 – 70 = 140 (con)</p>
+<p class="align-justify">     Số gà mái ban đầu là: 350 + 140  = 490 (con)</p>
+<p class="align-justify">     Tổng số gà ban đầu là: 140 + 490 = 630 (con)</p>
+<p class="align-justify"><u>Bài 30:</u> Tổ 1 trồng nhiều hơn tổ 2 là 20 cây. Nếu tổ 1 trồng thêm 4 cây và tổ 2 bớt đi 3 cây thì tỉ số cây trồng được của 2 tổ là 7/4.Tổ 1 trồng được : ….cây; Tổ 2 trồng được :….cây</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">     Hiệu mới số cây trồng được của hai tổ là: 20 + 4 + 3 = 27 (cây)</p>
+<p class="align-justify ascii-diagram">     Ta có sơ đồ số cây trồng được của hai tổ lúc sau là: </p>
+<p class="align-justify ascii-diagram">    Tổ 2: |-------|-------|-------|-------|          27 cây</p>
+<p class="align-justify ascii-diagram">    Tổ 1: |-------|-------|-------|-------|-------|-------|-------|</p>
+<p class="align-justify ascii-diagram">     Hiệu số phần bằng nhau là: 7 – 4 = 3 (phần)</p>
+<p class="align-justify">     Số cây tổ 1 lúc sau là: 27 : 3  x 7 = 63 (cây)</p>
+<p class="align-justify">     Số cây tổ 1 thực tế trồng được là: 63 – 4 = 59 (cây)</p>
+<p class="align-justify">     Số cây tổ 2 thực tế trồng được là: 59 – 20 = 39 (cây)</p>
+<p class="align-justify"><u>Bài31:</u> Số thứ nhất hơn số thứ hai là 50. Nếu thêm 10 đơn vị vào số thứ nhất thì số thứ nhất gấp 4 lần thứ hai. Số thứ nhất là:…..; số thứ hai là: …..  </p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Nếu thêm 18 đơn vị vào số thứ nhất thì số thứ nhất hơn số thứ hai số đơn vị là:     50 + 10 = 60</p>
+<p class="align-justify">    Coi số thứ nhất là 4 phần số thứ hai là 1 phần</p>
+<p class="align-justify">     Hiệu số phần bằng nhau là: 4 – 1 = 3 (phần)</p>
+<p class="align-justify">     Số thứ hai là: 60 : 3 x 1 = 20</p>
+<p class="align-justify">     Số thứ nhất là: 50 + 20 = 70</p>
+<p class="align-justify"><u>Bài 32:</u> Hiệu của hai số là 60, thương của hai số là 7. Tổng của hai số là: ….</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">     Thương hai số là 7 suy ra số bé =1/7 số lớn</p>
+<p class="align-justify ascii-diagram">Vẽ sơ đồ:</p>
+<p class="align-justify ascii-diagram">    số bé:   |-------|&emsp;&emsp;&emsp;60</p>
+<p class="align-justify ascii-diagram">    số lớn:  |-------|-------|-------|-------|-------|-------|-------|</p>
+<p class="align-justify ascii-diagram">     Hiệu số phần bằng nhau là: 7 – 1 = 6 (phần)</p>
+<p class="align-justify">     Số bé là: 60 : 6 x 1 = 10</p>
+<p class="align-justify">     Số lớn là: 60 + 10 = 70</p>
+<p class="align-justify">     Tổng của hai số là: 70 + 10 = 80</p>
+<p class="align-justify"><u>Bài 33:</u> Mai có ít hơn Đào 27000 đồng. Biết số tiền của Đào gấp 3 số tiền của Mai. Hỏi mỗi bạn có bao nhiêu tiền?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">Coi số tiền của Mai là 1 phần thì số tiền của Đào là 3 phần</p>
+<p class="align-justify">Hiệu số phần bằng nhau là: 3  - 1 = 2 (phần)</p>
+<p class="align-justify">Số tiền của Mai là: 27000 : 2 x 1 = 13500 (đồng)</p>
+<p class="align-justify">Số tiền của Đào là: 27000 + 13500 = 40500 (đồng)</p>
+<p class="align-justify"><u>Bài 34:</u> Có hai mảnh vườn. Mảnh 1 có diện tích bằng 2/5 diện tích mảnh 2 và kém mảnh 2 là 1350 m<sup>2</sup>. Tính diện tích mỗi mảnh vườn.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Coi diện tích mảnh 1 là 2 phần thì diện tích mảnh 2 là 5 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 5 – 2 = 3 (phần)</p>
+<p class="align-justify">&emsp;Diện tích mảnh 1 là: 1350 : 3 x 1 = 900 (m<sup>2</sup>)</p>
+<p class="align-justify">&emsp;Diện tích mảnh 2 là: 900 + 1350 = 2250 (m<sup>2</sup>)</p>
+<p class="align-justify"><u>Bài 35:</u> Tìm hai số có hiệu là 72, biết số lớn bằng 5/2 số bé.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Coi số bé là 2 phần thì số lớn là 5 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 5 – 2 = 3 (phần)</p>
+<p class="align-justify">&emsp;Số bé là: 72 : 3 x 2 = 48</p>
+<p class="align-justify">&emsp;Số lớn là: 72 + 48 = 120</p>
+<p class="align-justify"><u>Bài 36:</u> Dũng có nhiều hơn Hùng 57 viên bi, biết số bi của Dũng bằng 7/4 số bi của Hùng. Hỏi mỗi bạn có bao nhiêu viên bi?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Coi số bi của Dũng là 7 phần thì số bi của Hùng là 4 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 7 – 4 = 3 (phần)</p>
+<p class="align-justify">&emsp;Dũng có số bi là: 57 : 3 x 7 = 133 (viên)</p>
+<p class="align-justify">&emsp;Hùng có số bi là: 133 – 57 = 76 (viên)</p>
+<p class="align-justify"><u>Bài 37:</u> Tìm hai số biết tỉ số của chúng bằng 4/7 và nếu lấy số lớn trừ đi số bé thì được kết quả bằng 360.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 7 – 4 = 3 (phần)</p>
+<p class="align-justify">&emsp;Số lớn là: 360 : 3 x 7 = 840</p>
+<p class="align-justify">&emsp;Số bé là: 840 - 360 = 480 </p>
+<p class="align-justify"><u>Bài 38:</u> Dũng có nhiều hơn Minh 36 viên bi. Biết 3/7 số bi của Dũng thì bằng số bi của Minh. Hỏi mỗi bạn có bao nhiêu viên bi?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp; Coi số bi của Dũng là 7 phần thì số bi của Minh là 3 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 7 – 3 = 4 (phần)</p>
+<p class="align-justify">&emsp;Dũng có số bi là: 36 : 4 x 7 = 63 (viên)</p>
+<p class="align-justify">&emsp;Minh có số bi là: 63 – 36 =  27(viên)</p>
+<p class="align-justify"><u>Bài 39:</u> Hai lớp 4A và 4B cùng tham gia trồng cây. Biết lớp 4A có 32 học sinh, lớp 4B có 36 học sinh, mỗi học sinh đều trồng được số cây bằng nhau vì thế lớp 4A đã trồng ít hơn lớp 4B là 12 cây. Hỏi mỗi lớp trồng được bao nhiêu cây?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Số học sinh lớp 4A ít hơn lớp 4B là: 36 – 32 = 4 (học sinh)</p>
+<p class="align-justify">&emsp;Một học sinh trồng được số cây là: 12 : 4 = 3 (cây)</p>
+<p class="align-justify">&emsp;Lớp 4A trồng được số cây là: 32 x 3 = 96 (cây)</p>
+<p class="align-justify">&emsp;Lớp 4B trồng được số cây là: 36 x 3 = 108 (cây)</p>
+<p class="align-justify"><u>Bài 40:</u> Sân trường em hình chữ nhật có chiều rộng bằng 3/5 chiều dài và kém chiều dài 26m. Tính chu vi và diện tích của sân trường. </p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Coi chiều rộng là 3 phần thì chiều dài là 5 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 5 – 3 = 2 (phần)</p>
+<p class="align-justify">&emsp;Chiều rộng là: 26 : 2 x 3 = 39 (m)</p>
+<p class="align-justify">&emsp;Chiều dài là: 39 + 26 = 65 (m)</p>
+<p class="align-justify">&emsp;Chu vi sân trường là: (39 + 65) x 2 = 208 (m)</p>
+<p class="align-justify">&emsp;Diện tích sân trường là: 39 x 65 = 2535 (m<sup>2</sup>)<em><strong>.</strong></em></p>
+<p class="align-justify"><u>Bài 41:</u> Tìm hai số có hiệu là 516, biết rằng nếu lấy số lớn chia cho số bé thì được thương là 4.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 4 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 4 – 1 = 3 (phần)</p>
+<p class="align-justify">&emsp;Số bé là: 516 : 3 x 1 = 172</p>
+<p class="align-justify">&emsp;Số lớn là: 172 x 4 =688</p>
+<p class="align-justify"><u>Bài 42:</u> Hai số có hiệu bằng 216, biết rằng nếu thêm một chữ số 0 vào bên phải số bé thì được số lớn.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Theo đề bài ta có số lớn gấp 10 lần số bé</p>
+<p class="align-justify">&emsp;Coi số bé là 1 phần thì số lớn là 10 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 10 – 1 = 9 (phần)</p>
+<p class="align-justify">&emsp;Số bé là: 216 : 9 x 1 = 24</p>
+<p class="align-justify">&emsp;Số lớn là: 24 x 10 = 240</p>
+<p class="align-justify"><u>Bài 43:</u> Tìm hai số có hiệu là 36. Nếu thêm vào số trừ 14 đơn vị và bớt ở số bị trừ đi 8 đơn vị thì số trừ sẽ bằng 3/5 số bị trừ. </p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Hiệu mới là: 36  - 8 – 14 = 14</p>
+<p class="align-justify">&emsp;Coi số trừ mới là 3 phần thì số bị trừ mới là 5 phần.</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 5 – 3 = 2 (phần)</p>
+<p class="align-justify">&emsp;Số trừ mới là: 14 : 2 x 3 = 21</p>
+<p class="align-justify">&emsp;Số trừ là: 21 – 14 = 7</p>
+<p class="align-justify">&emsp;Số bị trừ là: 7 + 36 = 43</p>
+<p class="align-justify"><u>Bài 44:</u> Tìm hai số, biết số thứ nhất hơn số thứ hai 83 đơn vị và nếu thêm vào số thứ nhất 37 đơn vị thì được số mới bằng 8/3 số thứ hai. </p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Hiệu mới là: 83 + 37 = 120</p>
+<p class="align-justify">&emsp;Coi số thứ nhất mới là 8 phần thì thứ hai là 3 phần</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 8 – 3 = 5 (phần)</p>
+<p class="align-justify">&emsp;Số thứ hai là: 120 : 5 x 3 = 72</p>
+<p class="align-justify">&emsp;Số thứ nhất là: 72 + 83 = 155</p>
+<p class="align-justify"><u>Bài 45:</u> Hiệu 2 số là số chẵn lớn nhất có 2 chữ số. Số bé bằng 3/5 số lớn. Tìm mỗi số.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Hiệu hai số là: 98</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 5 – 3 = 2 (phần)</p>
+<p class="align-justify">&emsp;Số bé là: 98 : 2 x 3 = 147</p>
+<p class="align-justify">&emsp;Số lớn là: 147 + 98 = 245</p>
+<p class="align-justify"><u>Bài 46:</u> Tìm hai số, biết số bé bằng 5/7 số lớn, và nếu lấy số lớn trừ số bé rồi cộng với hiệu của chúng thì được kết quả là 64.</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Hiệu hai số là: 64 : 2 = 32</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 7 – 5 = 2 (phần)</p>
+<p class="align-justify">&emsp;Số bé là: 32 : 2 x 5 = 80</p>
+<p class="align-justify">&emsp;Số lớn là: 80 + 32 = 112</p>
+<p class="align-justify"><u>Bài 47:</u> Mẹ sinh Hà năm mẹ 25 tuổi. Hiện nay số tuổi của Hà bằng 2/7 số tuổi của mẹ. Tính số tuổi hiện nay của mỗi người.</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 7 – 2 = 5 (phần)</p>
+<p class="align-justify">&emsp;Tuổi Hà hiện nay là: 25 : 5 x 2 = 10 (tuổi)</p>
+<p class="align-justify">&emsp;Tuổi mẹ hiện nay là: 10 + 25 = 35 (tuổi)</p>
+<p class="align-justify"><u>Bài 48:</u> Một đàn trâu bò có số trâu bằng 4/7 số bò. Nếu bán mỗi loại 15 con thì số bò hơn số trâu là 24 con. Hỏi đàn trâu bò có tất cả bao nhiêu con?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 7 – 4 = 3 (phần)</p>
+<p class="align-justify">&emsp;Số trâu là: 24 : 3 x 4 = 32 (con)</p>
+<p class="align-justify">&emsp;Số bò là: 32 + 24 = 56 (con)</p>
+<p class="align-justify">&emsp;Tổng số trâu và bò là: 32 + 56 = 88 (con)</p>
+<p class="align-justify"><u>Bài 49:</u> Một cửa hàng có số gạo tẻ gấp 3 lần số gạo nếp, cửa hàng đã bán 12kg gạo tẻ và 7 kg gạo nếp thì phần còn lại của số gạo tẻ hơn số gạo nếp là 51kg. Hỏi trước khi bán, cửa hàng có bao nhiêu kg gạo mỗi loại?</p>
+<p class="align-justify">Hd:</p>
+<p class="align-justify">&emsp;Trước khi bán gạo tẻ nhiều hơn gạo nếp số kg là: 51 + 12 – 7 = 56 (kg)&emsp;</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 3 – 1 = 2 (phần)</p>
+<p class="align-justify">&emsp;Số gạo nếp là: 56 : 2 x 1 = 28 (kg)</p>
+<p class="align-justify">&emsp;Số gạo tẻ là: 28 x 3 = 84 (kg)</p>
+<p class="align-justify"><u>Bài 50:</u> Hoa và Hương có một số tiền. Biết số tiền của Hoa bằng 3/8 số tiền của Hương. Nếu Hoa tiêu hết 9000 đồng và Hương tiêu hết 15000 đồng thì Hương còn nhiều hơn Hoa 39000 đồng. Hỏi lúc đầu mỗi bạn có bao nhiêu tiền ?</p>
+<p class="align-justify">hd:</p>
+<p class="align-justify">&emsp;lúc đầu Hương nhiều hơn Hoa số tiền là: </p>
+<p class="align-center">39000 + 15000 – 9000 = 45000 (đồng)</p>
+<p class="align-justify">&emsp;Hiệu số phần bằng nhau là: 8 – 3 = 5 (phần)</p>
+<p class="align-justify">&emsp;Lúc đầu Hoa có số tiền là: 45000 : 5 x 3 = 27000 (đồng)</p>
+<p class="align-justify">&emsp;Số tiền của Hương lúc đầu là: 27000 + 45000 = 72000 (đồng)</p>
+<p class="align-justify"><u>Bài 51:</u> Một lớp học có số học sinh nữ gấp đôi số học sinh nam. Nếu chuyển đi 3 học sinh nữ thì số học sinh nữ hơn số học sinh nam là 10 em. Lớp học đó có số học sinh là: …… học sinh.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">     Số hs nữ hơn số hs nam ban đầu là: 10  + 3 = 13 (bạn)</p>
+<p class="align-justify ascii-diagram">Ta có sơ đồ: </p>
+<p class="align-justify ascii-diagram">     Hs nữ:    |----------|----------|</p>
+<p class="align-justify ascii-diagram">     Hs nam:  |----------| 13 bạn</p>
+<p class="align-justify ascii-diagram">     Hiệu số phần bằng nhau là: 2 – 1 = 1 (phần)</p>
+<p class="align-justify">     Số hs nữ lớp đó là: 13 : 1 x 2 = 26 (bạn)</p>
+<p class="align-justify">     Số hs nam là: 26 : 2 = 13 (bạn)</p>
+<p class="align-justify">     Tổng số hs lớp đó là: 26 + 13 = 39 (bạn)</p>
+    </main>
+  </article>
+</body>
+</html>

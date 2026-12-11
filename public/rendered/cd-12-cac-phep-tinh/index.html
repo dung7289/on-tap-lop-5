@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 12: CAC PHEP TINH</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 12: CAC PHEP TINH</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ 12. CÁC PHÉP TÍNH</strong></p>
+<p><strong>Bài 1:</strong> Tính: A : B, biết:  A = 2016 + 2017 x 2018;   B = 2018 x 2019 – 2020</p>
+<p><strong>Bài 2:</strong> Tổng của bốn số tự nhiên là 2235. Nếu xóa chữ số hàng đơn vị của số thứ nhất ta được số thứ hai, xóa chữ số hàng đơn vị của số thứ hai ta được số thứ ba, xóa chữ số hàng đơn vị của số thứ ba ta được số thứ tư. Tìm số thứ nhất.</p>
+<p><strong>Bài 3.</strong> Tích: 8 x 18 x 28 x 38 x …x 2008 x 2018. Tìm kết quả có chữ số tận cùng?</p>
+<p><strong>Bài 4.</strong> Tổng của 2 số bằng 397,8. Nếu đem số thứ nhất nhân với 3; số thứ hai nhân với 3,5 ta được 2 tích bằng nhau. Tìm hai số đó?<br /><strong>Bài 5:</strong> Tổng hai số là 43. Nếu đem số thứ nhất gấp lên 4 lần và số thứ hai gấp lên 2 lần thì được tổng mới là 122. Tìm hai số đó.<br /><strong>Bài 6.</strong> Thương của hai số gấp 4 lần số chia và bằng <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bị chia. Thương của hai số là...<br /><strong>Bài 7.</strong> Tích: 3 x 13 x 23 x 33 x ... x 2003 x 2013 có tận cùng là chữ số nào?<br /><strong>Bài 8.</strong> Tính nhanh</p>
+<p>            999999999 : 81 – 123456789 : 10 + 11111111,1     </p>
+<p><strong>Bài 9:</strong> Tích sau đây có tận cùng bằng chữ số nào?</p>
+<p class="align-center">2 x 2 x 2 x 2 x ....... x 2 x 2 x 2 (có 2017 thừa số 2)</p>
+<p><strong>Bài 10:</strong> Tìm hai số sao cho nếu lấy <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />của tổng hai số đó trừ đi hiệu của hai số đó thì được 32, còn nếu lấy <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />hiệu hai số đó nhân với 6 thì bằng tổng hai số đó.<br /><strong>Bài 11:</strong> Một học sinh đang giải toán, đáng lẽ phải chia một số chia hết cho 3 rồi cộng thương với 8, thì lại lấy số đó nhân với 3 rồi lấy tích trừ đi 8.Mặc dù vậy, đáp số vẫn đúng. Hãy tìm số đã cho.<br /><strong>Bài 12:</strong> Tìm hai số có tổng bằng 140, biết rằng nếu gấp số hạng thứ nhất lên 5 lần và gấp số hạng thứ hai lên 3 lần thì tổng mới là 508.</p>
+<p><strong>Bài 13:</strong> Hiệu của hai số là 3,58. Nếu gấp số trừ lên 3 lần thì được số mới lớn hơn số bị trừ là 7,2. Tìm hai số đó.<br /><strong>Bài 14:</strong> Tích sau có tận cùng là bao nhiêu chữ số 0 :     1 x 2 x 3 x 4 x ..... x 50<br /><strong>Bài 15:</strong> Cho số có ba chữ số <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:24.0pt;height:19.5pt;" />biết c - a = 4. Tính <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:60.8pt;height:19.5pt;" /> <br /><strong>Bài 16:</strong> Điền chữ số thích hợp vào phép tính:  a x <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> = 2004<br /><strong>Bài 17:</strong> Chứng tỏ rằng kết quả của phép nhân sau:     3 x 3 x 3 x ... x 3   (2000 thừa số 3) là số có ít hơn 1001 chữ số.<br /><strong>Bài 18:</strong> Bạn Toàn nhân một số với 2002 nhưng “đãng trí” quên viết 2 chữ số 0 của số 2002 nên kết quả “bị” giảm đi 3965940 đơn vị. Toàn đã định nhân số nào với 2002?<br /><strong>Bài 19:</strong> Tìm 3 số tự nhiên chẵn liên tiếp biết tích của 3 số đó bằng 97152<br /><strong>Bài 20:</strong> Cho một số tự nhiên có năm chữ số. Biết rằng khi nhân số đó với 4 thì ta được một số mới, được viết bằng chính các chữ số của số ban đầu nhưng theo thứ tự ngược lại. Số ban đầu là ....</p>
+<p><strong>Bài 21:</strong> Tổng 2 số là 285, số hạng thứ hai lớn hơn 38. Nếu tăng số hạng thứ nhất 62 đơn vị và giảm số hạng thứ hai 38 đơn vị thì tổng mới là bằng bao nhiêu....<br /><strong>Bài 22:</strong> Hiệu của hai số là 59. Nếu giảm số bị trừ 16 đơn vị và tăng số trừ lên 28 đơn vị. Hỏi hiệu mới bằng bao nhiêu...<br /><strong>Bài 23</strong>: Khi nhân một số với 245, một bạn sơ ý đã đặt các tích riêng thẳng cột như trong phép cộng nên tìm được kết quả là 4257.Tích đúng của phép chia đó là...<br /><strong>Bài 24:</strong> Cho A = 2017 x 627 và B =  677 x 2017. Tính hiệu B – A mà không tính tích riêng A và tích riêng B.<br /><strong>Bài 25:</strong> Khi nhân 1 số tự nhiên với 6789, bạn Mận đã đặt tất cả các tích riêng thẳng cột với nhau như trong phép cộng nên được kết quả là 296 280. Hãy tìm tích đúng của phép nhân đó.<br /><strong>Bài 26: </strong>Tìm số nhỏ nhất biết số đó bớt đi 8 chia hết cho 7 bớt đi 9 chia hết cho 8 bớt đi 10 chia hết cho 9</p>
+<p><strong>Bài 27:</strong> Tìm một số, biết lấy số đó nhân với 0,25 rồi cộng với 75 thì cũng được kết quả khi lấy số đó chia cho 0,25 rồi trừ đi 75.</p>
+<p><strong>Bài 28:</strong> Cho số tự nhiên có 3 chữ số biết c - a = 5. Hỏi nếu viết số đó theo thứ tự ngược lại thì được số mới hơn số đã cho bao nhiêu đơn vị? </p>
+<p>Trả lời: Số mới hơn số đã cho….đơn vị.</p>
+<p class="align-justify"><strong>Bài 29:</strong> Tìm thương của một phép chia, biết nó bằng <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bị chia và gấp 4 lần số chia.</p>
+<hr class="page-break" />
+<p class="align-center"><span style="color:#ff0000"><strong>HƯỚNG DẪN GIẢI</strong></span></p>
+<p><strong>Bài 1:</strong> Tính: A : B, biết:  A = 2016 + 2017 x 2018;   B = 2018 x 2019 – 2020</p>
+<p>Hướng dẫn <br /><em>        </em>A<em> = </em>2016 + 2017 x 2018 = 2018 + 2017 x 2018 – 2 </p>
+<p><em>= </em>2018 x (2017 + 1) – 2 = 2018 x 2018 - 2<em>        </em></p>
+<p>B = 2018 x 2019 – 2020<em> = </em> 2018 x 2019 – 2018 – 2</p>
+<p>   = 2018 x (2019 – 1) – 2 = 2018 x 2018 - 2<em>          </em></p>
+<p><em> </em>Vậy  A : B <em>= </em><img src="./media/img-0009.png" alt="" class="inline-eq" style="width:101.2pt;height:40.5pt;" /><em> </em>= 1</p>
+<p><strong>Đáp số: 1</strong></p>
+<p><strong>Bài 2:</strong> Tổng của bốn số tự nhiên là 2235. Nếu xóa chữ số hàng đơn vị của số thứ nhất ta được số thứ hai, xóa chữ số hàng đơn vị của số thứ hai ta được số thứ ba, xóa chữ số hàng đơn vị của số thứ ba ta được số thứ tư. Tìm số thứ nhất.</p>
+<p>Hướng dẫn </p>
+<p>Gọi a là số thứ 4 có 1 chữ số</p>
+<p>Số thứ 3 bằng a x10 + b hay <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> (số có 2 chữ số)</p>
+<p>Số thứ 2 bằng <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  x10 + c hay <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" />  (số có 3 chữ số)</p>
+<p>Số thứ 1 bằng <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" />  x 10 + d hay <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" />  (số có 4 chữ số)<br />Ta có:  <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:28.5pt;height:19.5pt;" /> + <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" />  + <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  + a = 2235<br />hay    1111 x a + 111 x b + 11 x c + d = 2235<br />Suy ra: a = 2  (vì với b, c, d = 9 thì tổng vẫn bé hơn 2235)<br />2222 + 111 x b + 11 x c + d = 2235<br />Suy ra: b = 0 (vì với b = 1 thì tổng sẽ lớn hơn 2235)<br /> 2222 + 000 + 11 x c + d = 2235<br />Suy ra: c = 1 (vì c = 0 và d = 9 thì tổng chỉ bằng 2232)<br />2222 + 000 + 11 + d = 2235<br />Suy ra: d = 2<br />Vậy số thứ nhất là: <strong>2012</strong>  </p>
+<p><strong>Bài 3.</strong> Tích: 8 x 18 x 28 x 38 x …x 2008 x 2018. Tìm kết quả có chữ số tận cùng?</p>
+<p>Hướng dẫn </p>
+<p>Mỗi nhóm tích 4 thừa số thì có chữ số tận cùng là 6 (8 x 8 x 8 x 8 = ***6). Tích các nhóm này đều có thừa số là 6.</p>
+<p>Dãy số trên có số số các thừa số là: (2018 - 8) : 10 + 1 = 202 (thừa số)</p>
+<p>Mà 202 : 4 = 50 (nhóm _ dư 2 thừa số)</p>
+<p>Vậy tích trên có tận cùng bằng tận cùng của tích: 6 x 8 x 8 = *4</p>
+<p>Vậy tích trên có chữ số tận cùng là <strong>4.</strong></p>
+<p><strong>Bài 4.</strong> Tổng của 2 số bằng 397,8. Nếu đem số thứ nhất nhân với 3; số thứ hai nhân với 3,5 ta được 2 tích bằng nhau. Tìm hai số đó?<br />Hướng dẫn </p>
+<p>Gấp 3 lần số thứ nhất bằng gấp 3,5 lần số thứ hai<br />hay <em>gấp số thứ nhất lên 6 (3 </em>x <em>2) thì bằng số thứ hai gấp lên 7 (3,5 </em>x <em>2) lần</em>.<br />Coi số thứ nhất gồm 7 phần thì số thứ hai gồm 6 phần<br />Tổng số phần bằng nhau là:       6 + 7 = 13 (phần)<br />Số thứ nhất là:      397,8 : 13 x 7 = 214,2<br />Số thứ hai là:        397,8 – 214,2 = 183,6</p>
+<p>Đáp số: Số thứ nhất:   <strong>214,2</strong>;  Số thứ hai:  <strong>183,6</strong> <br /><strong>Bài 5:</strong> Tổng hai số là 43. Nếu đem số thứ nhất gấp lên 4 lần và số thứ hai gấp lên 2 lần thì được tổng mới là 122. Tìm hai số đó.<br />Hướng dẫn</p>
+<p>Số thứ nhất và số thứ hai đều gấp lên 2 lần thì tổng là:  43 x 2 = 86<br />Hai lần số thứ nhất:  122 – 86 = 36<br />Số thứ nhất:  36 : 2 = <strong>18</strong><br />Số thứ hai:   43 – 18 = <strong>25</strong> </p>
+<p><strong>Bài 6.</strong> Thương của hai số gấp 4 lần số chia và bằng <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bị chia. Thương của hai số là...<br />Hướng dẫn </p>
+<p>Thương của hai số bằng <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bị chia nên số chia là: 7</p>
+<p>Thương của hai số là: 4 x 7 = 28<br />Đáp số: 28<br /><strong>Bài 7.</strong> Tích: 3 x 13 x 23 x 33 x ... x 2003 x 2013 có tận cùng là chữ số nào?<br />Hướng dẫn </p>
+<p>Số thừa số của tích: (2013 - 3) : 10 + 1 = 202 (thừa số)<br />Mỗi thừa số tận cùng là 3 nên tích nhóm 4 thừa số có tận cùng là 1 </p>
+<p>(3 x 3 x 3 x 3 =  81)<br />Ta có:      202 : 4 = 50 (nhóm) thừa 2 thừa số<br />Tích trên có tận cùng bằng tận cùng của tích: 1 x 9 x 9 = 81<br />Vậy tích trên có <em><strong>chữ số tận cùng là 9</strong></em> </p>
+<p><strong>Bài 8.</strong> Tính nhanh</p>
+<p>            999999999 : 81 – 123456789 : 10 + 11111111,1     </p>
+<p>Hướng dẫn <br />   999999999 : 81 – 123456789 : 10 + 11111111,1    </p>
+<p>= 999999999 : 9 : 9 – 123456789 : 10 + 111111111 : 10</p>
+<p>= 111111111 : 9 – (123456789 – 111111111) : 10</p>
+<p>= 11111111 : 9 – 12345678 : 10<br />= 12345679    –    1234567,8</p>
+<p>= 11111111,2</p>
+<p><strong>Bài 9:</strong> Tích sau đây có tận cùng bằng chữ số nào?</p>
+<p class="align-center">2 x 2 x 2 x 2 x ....... x 2 x 2 x 2 (có 2017 thừa số 2)</p>
+<p>Hướng dẫn </p>
+<p>Tích các chữ số 2, ta chia làm các nhóm như sau:<br />2                                  (nhóm 1)<br />2 x 2 = 4                      (nhóm 2)<br />2 x 2 x 2 = 8                (nhóm 3)<br />2 x 2 x 2 x 2 = 16         (nhóm 4)<br />Trong đó chữ số 6 tận cùng nhân với nhau cũng có chữ số tận cùng là 6.<br />Mà 2017 : 4 = 504 (nhóm 4)_dư 1 thừa số 2.<br />Ta có 6 x 2 = 12<br />Tận cùng của tích trên là <strong>chữ số 2 </strong></p>
+<p><strong>Bài 10:</strong> Tìm hai số sao cho nếu lấy <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />của tổng hai số đó trừ đi hiệu của hai số đó thì được 32, còn nếu lấy <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />hiệu hai số đó nhân với 6 thì bằng tổng hai số đó.<br />Hướng dẫn </p>
+<p>Vì nếu lấy <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />hiệu hai số đó nhân với 6 thì bằng tổng hai số đó nên tổng của hai số đó gấp 3 lần hiệu của hai số đó.</p>
+<p>Nếu lấy <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />của tổng hai số đó hay lấy 2 lần hiệu của hai số đó trừ đi hiệu của hai số đó thì được 32.</p>
+<p>Vậy hiệu của hai số đó là 32.</p>
+<p>Tổng hai số đó là: 32 x 3 = 96</p>
+<p>Số lớn là: (96 + 32) : 2 = 64</p>
+<p>Số bé là: 64 – 32 = 32 <br /><strong>Bài 11:</strong> Một học sinh đang giải toán, đáng lẽ phải chia một số chia hết cho 3 rồi cộng thương với 8, thì lại lấy số đó nhân với 3 rồi lấy tích trừ đi 8.Mặc dù vậy, đáp số vẫn đúng. Hãy tìm số đã cho.<br />Hướng dẫn</p>
+<p class="ascii-diagram">Chia cho 3 thì số đó giảm đi 3 lần.<br />Nhân với 3 thì số đó tăng lên 3 lần.<br />Như vậy nhân với 3 sẽ gấp chia cho 3 là: 3 x 3 = 9 (lần)</p>
+<p class="ascii-diagram">Khi nhân với 3 thì hơn chia cho 3: 8 + 8 = 16<br />Ta có sơ đồ:<br />Số cần tìm:       |-------|-------|-------|<br />Chia 3:             |-------|&emsp;&emsp;&emsp;&emsp;16<br />Nhân 3:            |-------|-------|-------|-------|-------|-------|-------|-------|-------|<br />Hiệu số phần bằng nhau là: 9 – 1 = 8 (phần)<br />Số cần tìm: (16 : 8) x 3 = 6</p>
+<p class="ascii-diagram">Đáp số: <strong> 6</strong><br /><br /><strong>Bài 12:</strong> Tìm hai số có tổng bằng 140, biết rằng nếu gấp số hạng thứ nhất lên 5 lần và gấp số hạng thứ hai lên 3 lần thì tổng mới là 508.</p>
+<p>Hướng dẫn </p>
+<p>Ba lần tổng của 2 số:  140 x 3 = 420</p>
+<p>2 lần số thứ nhất:   508 - 420 = 88</p>
+<p>Số thứ nhất:    88 : 2 = 44</p>
+<p>Số thứ hai:   140 - 44 = 96</p>
+<p>Đáp số:   <strong>44 và 96</strong></p>
+<p class="ascii-diagram"><strong>Bài 13:</strong> Hiệu của hai số là 3,58. Nếu gấp số trừ lên 3 lần thì được số mới lớn hơn số bị trừ là 7,2. Tìm hai số đó.<br />Hướng dẫn <br />Ta có sơ đồ:</p>
+<p class="ascii-diagram">Số bị trừ:        |--------------------|----------------|<br />Số trừ:            |--------------------|&emsp;     3,58&emsp;&emsp;  7,2<br />3 lần số trừ:  <strong>  </strong>|--------------------|-----------------|---|--------------------|</p>
+<p class="ascii-diagram">Theo sơ đồ ta thấy 2 lần số trừ là: 3,58 + 7,2 = 10,78<br />Số trừ là: 10,78 : 2 = 5,39<br />Số bị trừ là: 5,39 + 3,58 = 8,97</p>
+<p>Đáp số: 5,39; 8,97<br /><strong>Bài 14:</strong> Tích sau có tận cùng là bao nhiêu chữ số 0 :     1 x 2 x 3 x 4 x ..... x 50<br />Hướng dẫn </p>
+<p>Trong tích: 1 x 2 x 3 x 4 x ... x 50 có các thừa số sau chia hết cho 5:<br />5; 10; 15; ... 45; 50.<br />Ta phân tích thành các tích:<br />5 = 1 x 5<br />10 = 2 x 5<br />15 = 3 x 5<br />...</p>
+<p>25 = 5 x 5</p>
+<p>….<br />50 = 2 x 5 x 5<br />Mỗi thừa số 5 nhân với 1 số chẵn được 1 số tròn chục. Tích trên có 12 thừa số 5 nên Tích sẽ có <strong>12 chữ số 0 </strong></p>
+<p><strong>Bài 15:</strong> Cho số có ba chữ số <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:24.0pt;height:19.5pt;" />biết c - a = 4. Tính <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:60.8pt;height:19.5pt;" /> <br />Hướng dẫn <br />Ta có:<img src="./media/img-0026.png" alt="" class="inline-eq" style="width:64.5pt;height:19.5pt;" /> = (c x 100 + b x 10 + a) – (a x 100 + b x 10 + c) </p>
+<p>= c x 100 – a x 100 +  a – c =  100 x (c - a) – (c – a) =  400 – 4 = 396<br />Đáp số:  <strong>396</strong> </p>
+<p><strong>Bài 16:</strong> Điền chữ số thích hợp vào phép tính:  a x <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> = 2004<br />Hướng dẫn </p>
+<p>a = 1 (do <img src="./media/img-0029.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:24.0pt;height:19.5pt;" />&lt; hoặc bằng 2004)<br />Ta được:  1 x <img src="./media/img-0031.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> x <img src="./media/img-0032.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" /> =&gt;  <img src="./media/img-0033.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> x <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" /> = 2004<br />b x d có chữ số tận cùng là 4 nên b và d có thể là: 2 và 7; 3 và 8; 4 và 6 <em>(ngược lại)</em>.<br />Giả sử b = 2; d = 7. Ta có phép nhân:  12 x <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:24.8pt;height:19.5pt;" />= 2004<br /><img src="./media/img-0036.png" alt="" class="inline-eq" style="width:24.8pt;height:19.5pt;" /> = 2004 : 12 = 167. Vậy c = 6 (thỏa mãn)<br />Giả sử: b = 7 thì d = 2. Ta có: 2004 : 17 = 117 dư 15 (loại)</p>
+<p>Giả sử b = 3 thì d = 8. Ta có: 2004 : 13 = 154 dư 2 (loại)</p>
+<p>Giả sử b = 8 thì d = 3. Ta có: 2004 : 18 = 111 dư 6 (loại)</p>
+<p>Giả sử b = 4 thì d = 6. Ta có: 2004 : 14 = 143 dư dư 2 (loại)</p>
+<p>Giả sử b = 6 thì d = 4. Ta có: 2004 : 16 = 125 dư 4 (loại)</p>
+<p>Vậy:  a = 1; b = 2; c = 6; d = 7<br />Thay vào phép tính: 1 x 12 x 167 = <strong>2004</strong></p>
+<p><strong>Bài 17:</strong> Chứng tỏ rằng kết quả của phép nhân sau:     3 x 3 x 3 x ... x 3   (2000 thừa số 3) là số có ít hơn 1001 chữ số.<br />Hướng dẫn </p>
+<p>Trong tích số A = 3 x 3 x 3 x ... x 3 gồm 2000 thừa số 3, kết hợp từng cặp số 3 được A = (3 x 3) (3 x 3) ... (3 x 3) = 9 x 9 x ... x 9 gồm 1000 thừa số 9.<br />Xét số B = 9 x 10 x ...x 10 có 999 thừa số 10 nên số B = 90...0 có 999 chữ số 0 và 1 chữ số 9, nghĩa là có 1000 chữ số.<br />Vì 9 &lt; 10 nên A = 9 x 9 x ... x 9 &lt; B = 9 x10 x ... x 10<br />Vậy số A có ít hơn 1001 chữ số.  (Đpcm)</p>
+<p><strong>Bài 18:</strong> Bạn Toàn nhân một số với 2002 nhưng “đãng trí” quên viết 2 chữ số 0 của số 2002 nên kết quả “bị” giảm đi 3965940 đơn vị. Toàn đã định nhân số nào với 2002?<br />Hướng dẫn </p>
+<p>Vì &quot;đãng trí&quot; nên bạn Toàn đã nhân nhầm số đó với 22.<br />Thừa số thứ hai bị giảm đi số đơn vị là : 2002 - 22 = 1980 (đơn vị).<br />Do đó kết quả bị giảm đi 1980 lần thừa số thứ nhất, và bằng 3965940 đơn vị.<br />Vậy thừa số thứ nhất là: 3965940 : 1980 = 2003.</p>
+<p>Đáp số:   <strong>2003 </strong></p>
+<p><strong>Bài 19:</strong> Tìm 3 số tự nhiên chẵn liên tiếp biết tích của 3 số đó bằng 97152<br />Hướng dẫn </p>
+<p>Tích 3 số chẵn liên tiếp là 97152 cho ta thấy 3 số ấy nhỏ hơn 50 </p>
+<p>(vì 50 x 50 x 50 = 125000) và lớn hơn 40 (40 x 40 x 40 = 64000)<br />Mà tích 3 số chẵn liên tiếp có chữ số tận cùng là 2 khi 3 số đó có chữ số tận cùng là  4; 6 và 8<br />Vậy 3 số đó là: <strong>44 ; 46 và 48</strong> </p>
+<p><strong>Bài 20:</strong> Cho một số tự nhiên có năm chữ số. Biết rằng khi nhân số đó với 4 thì ta được một số mới, được viết bằng chính các chữ số của số ban đầu nhưng theo thứ tự ngược lại. Số ban đầu là ....</p>
+<p>Hướng dẫn</p>
+<p>&emsp;Gọi số cần tìm là: <img src="./media/img-0037.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" />.</p>
+<p>&emsp;Theo đề bài ta có: <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> x 4 =  <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /></p>
+<p>0 &lt; a &lt; 3 (vì a = 3 thì <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> nhân 4 sẽ thành số có 6 chữ số) Suy ra:  a = 1 hoặc 2. Do <img src="./media/img-0041.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> là số chẵn nên a = 2.</p>
+<p>e x 4= <img src="./media/img-0042.png" alt="" class="inline-eq" style="width:17.2pt;height:19.5pt;" /> nên e = 3 hoặc e = 8. Vì a x 4 = e nên e = 8.</p>
+<p>                       <img src="./media/img-0043.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> </p>
+<p>                       <u>  x    4</u></p>
+<p>                       <img src="./media/img-0044.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /></p>
+<p>Suy ra: b &lt; 3 vì nếu b ≥ 3 thì e &gt; 8</p>
+<p>Vậy: b = 0; 1 hoặc 2</p>
+<p>Ta có: d x 4 + 3 = b mà d x 4 là số chẵn nên b phải là số lẻ. Suy ra b = 1</p>
+<p>b = 1 thì d = 7 vì 4 x 7 = 28, nhớ 3 bằng 31 để có b=1   (31 nhớ 3)</p>
+<p>                       <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /> </p>
+<p>                       <u>  x    4</u></p>
+<p>                       <img src="./media/img-0046.png" alt="" class="inline-eq" style="width:37.5pt;height:19.5pt;" /></p>
+<p>Suy ra c = 9 để 4 x 9 = 36 với 3 là 39</p>
+<p>Số tự nhiên đó là:  <strong>21978</strong> </p>
+<p><strong>Bài 21:</strong> Tổng 2 số là 285, số hạng thứ hai lớn hơn 38. Nếu tăng số hạng thứ nhất 62 đơn vị và giảm số hạng thứ hai 38 đơn vị thì tổng mới là bằng bao nhiêu....<br />Hướng dẫn </p>
+<p>Tổng mới sẽ là:   285 + 62 – 38 = 309<br />Đáp số:  <strong>309</strong><br /><strong>Bài 22:</strong> Hiệu của hai số là 59. Nếu giảm số bị trừ 16 đơn vị và tăng số trừ lên 28 đơn vị. Hỏi hiệu mới bằng bao nhiêu...<br />Hướng dẫn </p>
+<p>Hiệu mới là: 59 – 16 – 28 = 15<br />Đáp số:  <strong>15</strong> </p>
+<p><strong>Bài 23</strong>: Khi nhân một số với 245, một bạn sơ ý đã đặt các tích riêng thẳng cột như trong phép cộng nên tìm được kết quả là 4257.Tích đúng của phép chia đó là...<br />Hướng dẫn </p>
+<p>Do đặt tích riệng thẳng cột nên khi nhân với 245 sẽ có kết quả phép nhân số đó với: 2 + 4 + 5 = 11<br />Thừa số còn lại là:  4257 : 11 =  387<br />Tích đúng là:   387 x 245 = 94815</p>
+<p>Đáp số:  <strong>94815</strong><br /><br /><strong>Bài 24:</strong> Cho A = 2017 x 627 và B =  677 x 2017. Tính hiệu B – A mà không tính tích riêng A và tích riêng B.<br />Hướng dẫn </p>
+<p>B - A = 677 x 2017 –  2017 x 627 = 2017 x (677 – 627) </p>
+<p>= 2017 x 50 = <strong>100850</strong> </p>
+<p>Đáp số: 100850<br /><strong>Bài 25:</strong> Khi nhân 1 số tự nhiên với 6789, bạn Mận đã đặt tất cả các tích riêng thẳng cột với nhau như trong phép cộng nên được kết quả là 296 280. Hãy tìm tích đúng của phép nhân đó.<br />Hướng dẫn </p>
+<p>Khi đặt các tích riêng thẳng cột với nhau như trong phép cộng tức là bạn Mận đã lấy thừa số thứ nhất lần lượt nhân với 9, 8, 7 và 6 rồi cộng kết quả lại. Do<br />            9 + 8 + 7 + 6 = 30</p>
+<p>Nên tích sai lúc này bằng 30 lần thừa số thứ nhất.<br />Vậy thừa số thứ nhất là:  296280 : 30 = 9876<br />Tích đúng là: 9876 x 6789 = <strong>67048164</strong></p>
+<p><strong>Bài 26: </strong>Tìm số nhỏ nhất biết số đó bớt đi 8 chia hết cho 7 bớt đi 9 chia hết cho 8 bớt đi 10 chia hết cho 9</p>
+<p>Hướng dẫn </p>
+<p>Số đó chia cho 7, cho 8 và cho 9 đều dư 1 (8 – 7 = 9 – 8 = 10 – 9 = 1) nên nếu bớt đi 1 đơn vị thì chia hết cho 7 cho 8 và cho 9.</p>
+<p>Số nhỏ nhất đó là: 7 x 8 x 9 + 1 = 505</p>
+<p>Đáp số:  <strong>505</strong></p>
+<p><strong>Bài 27:</strong> Tìm một số, biết lấy số đó nhân với 0,25 rồi cộng với 75 thì cũng được kết quả khi lấy số đó chia cho 0,25 rồi trừ đi 75.</p>
+<p>Hướng dẫn </p>
+<p>Vậy số đó chia cho 0,25 sẽ lớn hơn nhân với 0,25 là:</p>
+<p>75 + 75 = 150</p>
+<p>Chia cho 0,25 tức là nhân với 4.</p>
+<p>Nhân với 0,25 tức là chia cho 4.</p>
+<p>Số đó chia cho 0,25 gấp so nhân với 0,25: 4 x 4 = 16 (lần)</p>
+<p>Hiệu số phần bằng nhau: 16 – 1 = 15 (phần)</p>
+<p>Số sau khi nhân với 0,25 là: 150 : 15 = 10</p>
+<p>Số cần tìm là: 10 : 0,25 = 40</p>
+<p>Đáp số:  <strong>40</strong></p>
+<p><strong>Bài 28:</strong> Cho số tự nhiên có 3 chữ số biết c - a = 5. Hỏi nếu viết số đó theo thứ tự ngược lại thì được số mới hơn số đã cho bao nhiêu đơn vị? </p>
+<p>Trả lời: Số mới hơn số đã cho….đơn vị.</p>
+<p>Hướng dẫn </p>
+<p>&emsp;Gọi số cần tìm có dạng: <img src="./media/img-0047.png" alt="" class="inline-eq" style="width:22.5pt;height:19.5pt;" /> thì số mới là: <img src="./media/img-0048.png" alt="" class="inline-eq" style="width:22.5pt;height:19.5pt;" />.</p>
+<p>&emsp;Ta có: <img src="./media/img-0049.png" alt="" class="inline-eq" style="width:22.5pt;height:19.5pt;" /> - <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:22.5pt;height:19.5pt;" /> = 100 x c + 10 x b + a – 100 x a – 10 x b – c</p>
+<p>&emsp;&emsp;&emsp;&emsp;= 100 x (c – a) – (c – a)</p>
+<p>&emsp;&emsp;&emsp;&emsp;= 100 x 5 – 5 = 495</p>
+<p class="align-justify"><strong>Đáp số: 495</strong></p>
+<p class="align-justify"><strong>Bài 29:</strong> Tìm thương của một phép chia, biết nó bằng <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số bị chia và gấp 4 lần số chia.</p>
+<p>Hướng dẫn </p>
+<p><img src="./media/img-0052.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> số bị chia thì gấp 4 lần số chia.</p>
+<p>Số bị chia gấp số chia: 4 : 5 = 20 (lần)</p>
+<p>Thương bằng: 20 : 1 = 20</p>
+<p>Đáp số:  <strong>20</strong></p>
+    </main>
+  </article>
+</body>
+</html>
