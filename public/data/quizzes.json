@@ -197,7 +197,8 @@
           "text": "head"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "teach /iː/, meat /iː/, eat /iː/, riêng head đọc là /e/ → chọn D."
     },
     {
       "id": "quiz-ta-lqd-24-25-q2",
@@ -230,7 +231,8 @@
           "text": "kind"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "kite /k/, karate /k/, kind /k/, riêng know có âm \"k\" câm (đọc là /nəʊ/) → chọn A."
     },
     {
       "id": "quiz-ta-lqd-24-25-q3",
@@ -263,7 +265,8 @@
           "text": "mother"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "dozen /ʌ/, money /ʌ/, mother /ʌ/, riêng soccer đọc là /ɒ/ → chọn C."
     },
     {
       "id": "quiz-ta-lqd-24-25-q4",
@@ -296,7 +299,8 @@
           "text": "happy"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "hungry /i/, body /i/, happy /i/, riêng fly đọc là /aɪ/ → chọn B."
     },
     {
       "id": "quiz-ta-lqd-24-25-q5",
@@ -329,7 +333,8 @@
           "text": "carry"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "country /k/, corner /k/, carry /k/, riêng city đọc là /s/ → chọn C."
     },
     {
       "id": "quiz-ta-lqd-24-25-q6",
@@ -362,7 +367,8 @@
           "text": "character"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "driver (tài xế), teacher (giáo viên), worker (công nhân) đều là danh từ chỉ nghề nghiệp; riêng character (nhân vật / tính cách) không phải nghề nghiệp → chọn D."
     },
     {
       "id": "quiz-ta-lqd-24-25-q7",
@@ -395,7 +401,8 @@
           "text": "snowy"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "cloudy (có mây), windy (có gió), snowy (có tuyết) đều là tính từ chỉ thời tiết; riêng healthy (khỏe mạnh) là tính từ chỉ sức khỏe → chọn B."
     },
     {
       "id": "quiz-ta-lqd-24-25-q8",
@@ -428,7 +435,8 @@
           "text": "banana"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "apple (quả táo), grape (quả nho), banana (quả chuối) đều là danh từ chỉ trái cây; riêng milk (sữa) là đồ uống → chọn C."
     },
     {
       "id": "quiz-ta-lqd-24-25-q9",
@@ -461,7 +469,8 @@
           "text": "visiting"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "swimming (bơi lội), walking (đi bộ), visiting (đi thăm) đều là động từ thêm -ing chỉ hoạt động; riêng exciting (thú vị) là tính từ → chọn A."
     },
     {
       "id": "quiz-ta-lqd-24-25-q10",
@@ -494,7 +503,8 @@
           "text": "tenth"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "fourth (thứ tư), second (thứ hai), tenth (thứ mười) đều là số thứ tự; riêng three (số ba) là số đếm → chọn B."
     },
     {
       "id": "quiz-ta-lqd-24-25-q11",
@@ -527,7 +537,8 @@
           "text": "How often"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu trả lời \"It’s about one kilometer.\" (Khoảng một ki-lô-mét) nói về khoảng cách nên dùng từ hỏi \"How far\" (Bao xa). Dịch: Từ nhà bạn đến trường bao xa? – Khoảng một ki-lô-mét."
     },
     {
       "id": "quiz-ta-lqd-24-25-q12",
@@ -560,7 +571,8 @@
           "text": "any"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Danh từ số ít \"artist\" (họa sĩ) bắt đầu bằng nguyên âm /ɑː/ (chữ \"a\") nên phải dùng mạo từ \"an\". Dịch: Tony muốn trở thành một họa sĩ trong tương lai."
     },
     {
       "id": "quiz-ta-lqd-24-25-q13",
@@ -593,7 +605,8 @@
           "text": "to"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Cụm giới từ cố định \"next to\" có nghĩa là \"bên cạnh, kế bên\". Dịch: Có một hiệu sách ở bên cạnh siêu thị."
     },
     {
       "id": "quiz-ta-lqd-24-25-q14",
@@ -626,7 +639,8 @@
           "text": "boring"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "\"not interesting\" (không thú vị) đồng nghĩa với \"boring\" (nhàm chán). Các từ còn lại: nice (hay/đẹp), exciting (hào hứng), funny (buồn cười). Dịch: Câu chuyện không thú vị, có nghĩa là câu chuyện nhàm chán."
     },
     {
       "id": "quiz-ta-lqd-24-25-q15",
@@ -659,7 +673,8 @@
           "text": "dwarf"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Trong truyện cổ tích, \"prince\" (hoàng tử) thường kết hôn với \"princess\" (công chúa). Các từ khác: queen (nữ hoàng), king (vua), dwarf (chú lùn). Dịch: Cuối cùng, hoàng tử đã cưới công chúa."
     },
     {
       "id": "quiz-ta-lqd-24-25-q16",
@@ -692,7 +707,8 @@
           "text": "because"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Vế sau nêu nguyên nhân cho vế trước nên dùng liên từ \"because\" (bởi vì). Dịch: Cậu ấy nên đi nha sĩ bởi vì cậu ấy bị đau răng."
     },
     {
       "id": "quiz-ta-lqd-24-25-q17",
@@ -725,7 +741,8 @@
           "text": "Yes, I would like"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Để đáp lại lời mời lịch sự \"Would you like to...?\" (Bạn có muốn... không?), ta dùng mẫu câu \"Yes, I’d love to.\" (Vâng, mình rất thích.). Dịch: \"Bạn có muốn đi chơi không?\" – \"Có, mình rất thích.\""
     },
     {
       "id": "quiz-ta-lqd-24-25-q18",
@@ -758,7 +775,8 @@
           "text": "easier"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Cấu trúc so sánh hơn với tính từ dài là \"more + tính từ + than\", nên chọn \"expensive\" (đắt). Các từ cheaper, faster, easier đã có đuôi \"-er\" nên không đi cùng \"more\". Dịch: Đi bằng taxi thì đắt hơn đi bằng xe buýt."
     },
     {
       "id": "quiz-ta-lqd-24-25-q19",
@@ -791,7 +809,8 @@
           "text": "some"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"orange juice\" (nước cam) là danh từ không đếm được (loại a, an) và đây là câu hỏi nên dùng \"any\" thay cho \"some\". Dịch: Có chút nước cam nào trong tủ lạnh không?"
     },
     {
       "id": "quiz-ta-lqd-24-25-q20",
@@ -824,7 +843,8 @@
           "text": "buys"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Sau động từ \"want\" ta dùng động từ nguyên mẫu có \"to\" (want to + V: muốn làm gì), nên chọn \"to buy\". Dịch: Mẹ mình đã đi siêu thị vì mẹ muốn mua một ít trứng."
     },
     {
       "id": "quiz-ta-lqd-23-24-q1",
@@ -857,7 +877,8 @@
           "text": "lived"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "opened /d/, played /d/, lived /d/, riêng watched đọc là /t/ (vì đứng sau âm /tʃ/) → chọn B."
     },
     {
       "id": "quiz-ta-lqd-23-24-q2",
@@ -890,7 +911,8 @@
           "text": "bed"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "better /e/, internet /e/, bed /e/, riêng answer đọc là /ə/ → chọn C."
     },
     {
       "id": "quiz-ta-lqd-23-24-q3",
@@ -923,7 +945,8 @@
           "text": "went"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "week /w/, were /w/, went /w/, riêng write có âm \"w\" câm (đọc là /raɪt/) → chọn A."
     },
     {
       "id": "quiz-ta-lqd-23-24-q4",
@@ -956,7 +979,8 @@
           "text": "lights"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "pens /z/, flowers /z/, pagodas /z/, riêng lights đọc là /s/ (vì đứng sau âm /t/) → chọn D."
     },
     {
       "id": "quiz-ta-lqd-23-24-q5",
@@ -989,7 +1013,8 @@
           "text": "architect"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Christmas /k/, school /k/, architect /k/, riêng church đọc là /tʃ/ → chọn C."
     },
     {
       "id": "quiz-ta-lqd-23-24-q6",
@@ -1022,7 +1047,8 @@
           "text": "teacher"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "beautiful (xinh đẹp), expensive (đắt đỏ), modern (hiện đại) đều là tính từ; riêng teacher (giáo viên) là danh từ chỉ nghề nghiệp → chọn D."
     },
     {
       "id": "quiz-ta-lqd-23-24-q7",
@@ -1055,7 +1081,8 @@
           "text": "plane"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "coach (xe khách), underground (tàu điện ngầm), plane (máy bay) đều là danh từ chỉ phương tiện giao thông; riêng drive (lái xe) là động từ → chọn C."
     },
     {
       "id": "quiz-ta-lqd-23-24-q8",
@@ -1088,7 +1115,8 @@
           "text": "had"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "took (đã lấy), went (đã đi), had (đã có) đều là động từ ở thì quá khứ đơn; riêng meet (gặp gỡ) là động từ nguyên mẫu → chọn B."
     },
     {
       "id": "quiz-ta-lqd-23-24-q9",
@@ -1121,7 +1149,8 @@
           "text": "science"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "history (lịch sử), music (âm nhạc), science (khoa học) đều là danh từ chỉ môn học; riêng programme (chương trình) không phải môn học → chọn B."
     },
     {
       "id": "quiz-ta-lqd-23-24-q10",
@@ -1154,7 +1183,8 @@
           "text": "city"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "village (làng), town (thị trấn), city (thành phố) đều là danh từ chỉ khu dân cư cụ thể; riêng place (địa điểm, nơi chốn) mang nghĩa chỉ chung → chọn A."
     },
     {
       "id": "quiz-ta-lqd-23-24-q11",
@@ -1187,7 +1217,8 @@
           "text": "played"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Sau động từ khuyết thiếu \"shouldn’t\" (không nên) luôn là động từ nguyên mẫu không \"to\", nên chọn \"play\". Dịch: Bạn không nên chơi với dao vì nó rất sắc."
     },
     {
       "id": "quiz-ta-lqd-23-24-q12",
@@ -1220,7 +1251,8 @@
           "text": "with"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Cụm từ cố định \"in my free time\" nghĩa là \"vào thời gian rảnh của tôi\", luôn đi với giới từ \"in\". Dịch: Tôi thường đi câu cá vào thời gian rảnh."
     },
     {
       "id": "quiz-ta-lqd-23-24-q13",
@@ -1253,7 +1285,8 @@
           "text": "How much"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "\"milk\" (sữa) là danh từ không đếm được nên dùng từ hỏi \"How much\" (Bao nhiêu). Dịch: Bạn muốn uống bao nhiêu sữa?"
     },
     {
       "id": "quiz-ta-lqd-23-24-q14",
@@ -1286,7 +1319,8 @@
           "text": "Yes, I like"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Để từ chối lịch sự lời mời \"Would you like...?\" (Bạn có muốn... không?), ta dùng \"No, thanks.\" (Không, cảm ơn.). Dịch: Tim: Bạn có muốn ăn gà rán không? – Daisy: Không, cảm ơn."
     },
     {
       "id": "quiz-ta-lqd-23-24-q15",
@@ -1319,7 +1353,8 @@
           "text": "much"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Đây là câu hỏi với danh từ đếm được số nhiều \"friends\" (những người bạn) nên dùng \"any\" (không dùng some trong câu hỏi thông thường, không dùng much với danh từ đếm được). Dịch: Bạn có người bạn nào ở trường mới không?"
     },
     {
       "id": "quiz-ta-lqd-23-24-q16",
@@ -1352,7 +1387,8 @@
           "text": "busier"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Câu hỏi so sánh giữa 2 địa điểm (Hà Nội và Quảng Ninh) nên dùng so sánh hơn. Tính từ \"busy\" có 2 âm tiết kết thúc bằng \"-y\" nên đổi \"y\" thành \"i\" rồi thêm \"-er\" thành \"busier\". Dịch: Nơi nào nhộn nhịp hơn, Hà Nội hay Quảng Ninh?"
     },
     {
       "id": "quiz-ta-lqd-23-24-q17",
@@ -1385,7 +1421,8 @@
           "text": "when"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Vế sau nêu lý do cho vế trước nên dùng liên từ \"because\" (bởi vì). Dịch: Môn học yêu thích của Lan là âm nhạc bởi vì bạn ấy thích hát."
     },
     {
       "id": "quiz-ta-lqd-23-24-q18",
@@ -1418,7 +1455,8 @@
           "text": "now"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Động từ \"went\" chia ở thì quá khứ đơn (đã đi) nên cần trạng từ chỉ thời gian quá khứ là \"yesterday\" (hôm qua). Dịch: Mẹ tôi đã đi siêu thị GO ở thành phố Bắc Giang vào hôm qua."
     },
     {
       "id": "quiz-ta-lqd-23-24-q19",
@@ -1451,7 +1489,8 @@
           "text": "warm"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Vào mùa đông (\"in the winter\"), thời tiết thường lạnh (\"cold\"). Các từ còn lại: hot (nóng), cool (mát), warm (ấm). Dịch: Thời tiết thường lạnh vào mùa đông."
     },
     {
       "id": "quiz-ta-lqd-23-24-q20",
@@ -1484,7 +1523,8 @@
           "text": "our"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chủ ngữ là \"Hoa and Quan\" (2 người, số nhiều) nên dùng tính từ sở hữu \"their\" (của họ). Dịch: Hoa và Quân cần tiếng Anh cho công việc của họ trong tương lai."
     },
     {
       "id": "quiz-ta-ndd-24-25-q1",
@@ -1517,7 +1557,8 @@
           "text": "wonderful"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "wonderful nhấn âm 1 (/ˈwʌndəfl/); các từ còn lại nhấn âm 2: exciting (/ɪkˈsaɪtɪŋ/), important (/ɪmˈpɔːtnt/), attractive (/əˈtræktɪv/) → chọn D."
     },
     {
       "id": "quiz-ta-ndd-24-25-q2",
@@ -1550,7 +1591,8 @@
           "text": "before"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "after nhấn âm 1 (/ˈɑːftə(r)/); các từ còn lại nhấn âm 2: about (/əˈbaʊt/), between (/bɪˈtwiːn/), before (/bɪˈfɔː(r)/) → chọn B."
     },
     {
       "id": "quiz-ta-ndd-24-25-q3",
@@ -1583,7 +1625,8 @@
           "text": "hoped"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "practiced /t/, asked /t/, hoped /t/, riêng invited đọc là /ɪd/ (vì động từ invite kết thúc bằng âm /t/) → chọn C."
     },
     {
       "id": "quiz-ta-ndd-24-25-q4",
@@ -1616,7 +1659,8 @@
           "text": "these"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "weather /ð/, gather /ð/, these /ð/, riêng healthy đọc là /θ/ → chọn A."
     },
     {
       "id": "quiz-ta-ndd-24-25-q5",
@@ -1649,7 +1693,8 @@
           "text": "boxes"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "classes /ɪz/, finishes /ɪz/, boxes /ɪz/, riêng potatoes đọc là /z/ → chọn C."
     },
     {
       "id": "quiz-ta-ndd-24-25-q6",
@@ -1682,7 +1727,8 @@
           "text": "vacation"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "action /ʃn/, nation /ʃn/, vacation /ʃn/, riêng question đọc là /tʃən/ → chọn A."
     },
     {
       "id": "quiz-ta-ndd-24-25-q7",
@@ -1715,7 +1761,8 @@
           "text": "happy"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Sau động từ nối \"looks\" (trông có vẻ) cần một tính từ để miêu tả trạng thái, nên chọn \"happy\" (vui vẻ). Các từ happily/unhappily là trạng từ, happiness là danh từ. Dịch: Cô ấy trông rất vui vì hôm nay là sinh nhật cô ấy."
     },
     {
       "id": "quiz-ta-ndd-24-25-q8",
@@ -1748,7 +1795,8 @@
           "text": "How far"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Câu trả lời \"For two weeks.\" (Trong hai tuần) chỉ khoảng thời gian nên dùng từ hỏi \"How long\" (Bao lâu). Dịch: Năm ngoái bạn đã ở Nha Trang bao lâu? – Trong hai tuần."
     },
     {
       "id": "quiz-ta-ndd-24-25-q9",
@@ -1781,7 +1829,8 @@
           "text": "turn off"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Sau giới từ \"by\" phải dùng động từ thêm \"-ing\" (by + V-ing: bằng cách làm gì), và để tiết kiệm điện ta cần tắt đèn (\"turn off\"), nên chọn \"turning off\". Dịch: Chúng ta có thể tiết kiệm điện bằng cách tắt hết đèn trước khi ra ngoài."
     },
     {
       "id": "quiz-ta-ndd-24-25-q10",
@@ -1814,7 +1863,8 @@
           "text": "from"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Trước cụm từ chỉ kỳ nghỉ \"your summer holiday\" ta dùng giới từ \"on\". Dịch: Bạn dự định làm gì vào kỳ nghỉ hè của mình?"
     },
     {
       "id": "quiz-ta-ndd-24-25-q11",
@@ -1847,7 +1897,8 @@
           "text": "What does your neighbour like?"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu trả lời miêu tả tính cách (\"kind and sociable\": tốt bụng và hòa đồng) nên dùng mẫu câu hỏi tính cách \"What is + chủ ngữ + like?\". Dịch: \"Hàng xóm của bạn là người như thế nào?\" – \"Ông ấy tốt bụng và hòa đồng.\""
     },
     {
       "id": "quiz-ta-ndd-24-25-q12",
@@ -1880,7 +1931,8 @@
           "text": "most careful"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Có mạo từ \"the\" và phạm vi \"in the family\" (trong gia đình) nên dùng so sánh nhất. Với tính từ dài \"careful\", dạng so sánh nhất là \"most careful\" (cẩn thận nhất). Dịch: Mẹ tôi là người cẩn thận nhất trong gia đình."
     },
     {
       "id": "quiz-ta-ndd-24-25-q13",
@@ -1913,7 +1965,8 @@
           "text": "minute-forty"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Khi làm tính từ ghép đứng trước danh từ (\"English test\"), đơn vị thời gian phải ở dạng số ít và nối với số đếm bằng dấu gạch nối: \"forty-minute\" (40 phút). Dịch: Thứ Hai tới, chúng mình sẽ có một bài kiểm tra tiếng Anh 40 phút."
     },
     {
       "id": "quiz-ta-ndd-24-25-q14",
@@ -1946,7 +1999,8 @@
           "text": "were"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu có trạng từ quá khứ \"yesterday morning\" (sáng hôm qua) và cụm \"the matter\" là số ít nên động từ to be chia ở quá khứ số ít là \"was\". Dịch: Sáng hôm qua bạn bị làm sao vậy?"
     },
     {
       "id": "quiz-ta-ndd-24-25-q15",
@@ -1979,7 +2033,8 @@
           "text": "must"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Biển báo ghi \"Stop!\" (Dừng lại!) nghĩa là không được phép đi thẳng, nên dùng \"mustn’t\" (không được phép). Dịch: Biển báo này ghi \"Dừng lại!\". Chúng ta không được đi thẳng về phía trước."
     },
     {
       "id": "quiz-ta-ndd-24-25-q16",
@@ -2012,7 +2067,8 @@
           "text": "a lot"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đây là câu phủ định (\"aren’t\") với danh từ đếm được số nhiều \"apples\" nên dùng \"any\". Dịch: Không có quả táo nào trong tủ lạnh cả."
     },
     {
       "id": "quiz-ta-ndd-24-25-q17",
@@ -2045,7 +2101,8 @@
           "text": "seven to a quarter"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Cách nói giờ kém chuẩn trong tiếng Anh là \"a quarter to seven\" (7 giờ kém 15, tức 6 giờ 45). Các phương án khác sai trật tự từ. Dịch: Chúng tôi thường về nhà lúc 7 giờ kém 15 vào buổi tối."
     },
     {
       "id": "quiz-ta-ndd-24-25-q18",
@@ -2078,7 +2135,8 @@
           "text": "go camping"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Sau động từ \"enjoy\" (thích) luôn dùng động từ thêm \"-ing\" (enjoy + V-ing), và cụm đi cắm trại là \"go camping\", nên chọn \"going camping\". Dịch: Tất cả học sinh đều thích đi cắm trại vào cuối tuần."
     },
     {
       "id": "quiz-ta-ndd-24-25-q19",
@@ -2111,7 +2169,8 @@
           "text": "actor"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Nghề thiết kế các tòa nhà (\"design buildings\") là kiến trúc sư (\"architect\"), đồng thời \"architect\" bắt đầu bằng nguyên âm nên phù hợp với mạo từ \"an\". Dịch: Mình muốn trở thành một kiến trúc sư vì mình thích thiết kế các tòa nhà."
     },
     {
       "id": "quiz-ta-ndd-24-25-q20",
@@ -2144,7 +2203,8 @@
           "text": "Yes, I could."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Khi đáp lại lời nhờ vả lịch sự \"Could you please...?\" (Bạn làm ơn... được không?), cách trả lời đồng ý tự nhiên là \"Sure. Here you are.\" (Chắc chắn rồi. Của bạn đây.). Dịch: Mary: \"Bạn làm ơn đưa cho mình quyển từ điển của mình được không?\" – Linda: \"Chắc chắn rồi. Của bạn đây.\""
     },
     {
       "id": "quiz-ta-ndd-22-23-q5",
@@ -2177,7 +2237,8 @@
           "text": "toes"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Một bàn tay (\"one hand\") có năm ngón tay (\"fingers\"). Các từ còn lại: arms (cánh tay), feet (bàn chân), toes (ngón chân). Dịch: Có năm ngón tay trên một bàn tay."
     },
     {
       "id": "quiz-ta-ndd-22-23-q6",
@@ -2210,7 +2271,8 @@
           "text": "Yes, I’m doing anything tonight."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu hỏi \"Are you doing anything tonight?\" (Tối nay bạn có làm gì không?) trả lời tự nhiên nhất là \"No, I’m completely free tonight.\" (Không, tối nay mình hoàn toàn rảnh.). Các đáp án khác sai ngữ pháp hoặc thiếu tân ngữ. Dịch: \"Tối nay bạn có làm gì không?\" – \"Không, tối nay mình hoàn toàn rảnh.\""
     },
     {
       "id": "quiz-ta-ndd-22-23-q7",
@@ -2243,7 +2305,8 @@
           "text": "in"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Cụm cố định \"far from\" có nghĩa là \"xa (nơi nào đó)\", luôn đi với giới từ \"from\". Dịch: Căn hộ của anh ấy ở xa trung tâm thành phố."
     },
     {
       "id": "quiz-ta-ndd-22-23-q8",
@@ -2276,7 +2339,8 @@
           "text": "What"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Câu trả lời nói về hành động đã làm (\"She went to the supermarket.\": Cô ấy đã đi siêu thị) nên câu hỏi phải dùng từ hỏi \"What\" (Làm gì). Dịch: Sáng hôm qua cô ấy đã làm gì? – Cô ấy đã đi siêu thị."
     },
     {
       "id": "quiz-ta-ndd-22-23-q9",
@@ -2309,7 +2373,8 @@
           "text": "capital"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (population: dân số) vì cụm từ \"have a population of...\" có nghĩa là \"có dân số là...\". Các từ còn lại là city (thành phố), country (đất nước), capital (thủ đô) không phù hợp với con số \"3.5 million\" (3,5 triệu). Dịch: Thành phố Hồ Chí Minh có dân số 3,5 triệu người."
     },
     {
       "id": "quiz-ta-ndd-22-23-q10",
@@ -2342,7 +2407,8 @@
           "text": "does - help"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (do – helps) vì trong câu hỏi đã có trợ động từ \"does\" nên động từ chính \"do\" giữ ở dạng nguyên thể; ở câu trả lời chủ ngữ là ngôi thứ ba số ít \"She\" ở thì hiện tại đơn nên động từ \"help\" phải thêm \"s\" thành \"helps\". Dịch: Mẹ bạn thường làm gì vào buổi tối? - Mẹ thường giúp mình làm bài tập về nhà."
     },
     {
       "id": "quiz-ta-ndd-22-23-q11",
@@ -2375,7 +2441,8 @@
           "text": "going"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (are going) vì \"next week\" (tuần tới) diễn tả kế hoạch tương lai gần theo cấu trúc \"be going + ...\", và chủ ngữ \"the children\" (những đứa trẻ) là danh từ số nhiều nên đi với \"are\". Dịch: Sau kỳ nghỉ hè, các bạn nhỏ sẽ quay lại trường vào tuần tới."
     },
     {
       "id": "quiz-ta-ndd-22-23-q12",
@@ -2408,7 +2475,8 @@
           "text": "visiting"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (to visit) vì sau cấu trúc \"would like\" ('d like) ta luôn dùng động từ nguyên thể có \"to\" (would like + to V: muốn làm gì). Dịch: Mình muốn đi thăm đảo Phú Quốc."
     },
     {
       "id": "quiz-ta-ndd-22-23-q13",
@@ -2441,7 +2509,8 @@
           "text": "on"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (at) vì khi nói đến địa chỉ cụ thể có số nhà (178 Quang Trung Street) ta dùng giới từ \"at\" (còn \"on\" chỉ dùng khi có tên đường không có số nhà). Dịch: Cô giáo của mình sống ở số 178 đường Quang Trung."
     },
     {
       "id": "quiz-ta-ndd-22-23-q14",
@@ -2474,7 +2543,8 @@
           "text": "How much"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (How far: bao xa) vì cấu trúc \"How far is it from A to B?\" dùng để hỏi khoảng cách từ địa điểm này đến địa điểm khác. Dịch: Từ đây đến nhà bạn bao xa?"
     },
     {
       "id": "quiz-ta-ndd-22-23-q15",
@@ -2507,7 +2577,8 @@
           "text": "to be eaten"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (to eat) vì sau các đại từ bất định như \"anything\", \"something\" ta dùng động từ nguyên thể có \"to\" (anything to eat: cái gì đó để ăn). Dịch: Mình đói rồi. Có gì để ăn không?"
     },
     {
       "id": "quiz-ta-ndd-22-23-q16",
@@ -2540,7 +2611,8 @@
           "text": "slow"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (slowly: một cách chậm rãi) vì sau động từ thường \"ate\" (quá khứ của \"eat\") cần một trạng từ chỉ cách thức để bổ nghĩa cho hành động ăn. Dịch: Những con gấu trúc đã làm gì khi bạn ở đó? - Chúng ăn rất chậm rãi."
     },
     {
       "id": "quiz-ta-ndd-22-23-q17",
@@ -2573,7 +2645,8 @@
           "text": "building"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (build) vì sau động từ khuyết thiếu \"will\" (sẽ) ta luôn dùng động từ ở dạng nguyên thể không \"to\". Dịch: Họ sẽ xây một cây cầu mới ở tỉnh này vào năm tới."
     },
     {
       "id": "quiz-ta-ndd-22-23-q18",
@@ -2606,7 +2679,8 @@
           "text": "more taller"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (taller) vì đây là câu so sánh hơn (có từ \"than\") với tính từ ngắn \"tall\", nên ta thêm đuôi \"-er\" thành \"taller\" (không dùng \"more taller\"). Dịch: Jim cao hơn Tom 5 xăng-ti-mét."
     },
     {
       "id": "quiz-ta-ndd-22-23-q19",
@@ -2639,7 +2713,8 @@
           "text": "complete"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (listen /ˈlɪs.ən/: lắng nghe) vì từ này có trọng âm rơi vào âm tiết thứ 1. Các từ còn lại đều có trọng âm rơi vào âm tiết thứ 2: design /dɪˈzaɪn/ (thiết kế), repeat /rɪˈpiːt/ (lặp lại), complete /kəmˈpliːt/ (hoàn thành)."
     },
     {
       "id": "quiz-ta-ndd-22-23-q20",
@@ -2672,7 +2747,8 @@
           "text": "sausage"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (cartoon /kɑːˈtuːn/: phim hoạt hình) vì từ này có trọng âm rơi vào âm tiết thứ 2. Các từ còn lại đều có trọng âm rơi vào âm tiết thứ 1: healthy /ˈhel.θi/ (khỏe mạnh), careful /ˈkeə.fəl/ (cẩn thận), sausage /ˈsɒs.ɪdʒ/ (xúc xích)."
     },
     {
       "id": "quiz-ta-ndd-22-23-q21",
@@ -2705,7 +2781,8 @@
           "text": "speak"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (knife /naɪf/: con dao) vì chữ \"k\" đứng đầu trước \"n\" là âm câm (không phát âm). Ở các từ còn lại, chữ \"k\" đều được phát âm là /k/: keep /kiːp/ (giữ), breakfast /ˈbrek.fəst/ (bữa sáng), speak /spiːk/ (nói)."
     },
     {
       "id": "quiz-ta-ndd-22-23-q22",
@@ -2738,7 +2815,8 @@
           "text": "brushed"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (watered /ˈwɔː.təd/: đã tưới nước) vì âm cuối trước \"-ed\" là âm hữu thanh nên đuôi \"-ed\" được phát âm là /d/. Các từ còn lại kết thúc bằng các âm vô thanh /p/, /k/, /ʃ/ nên đuôi \"-ed\" phát âm là /t/: helped /helpt/, cooked /kʊkt/, brushed /brʌʃt/."
     },
     {
       "id": "quiz-ta-ndd-22-23-q23",
@@ -2771,7 +2849,8 @@
           "text": "friends"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (grandparents /ˈɡræn.peə.rənts/: ông bà) vì chữ \"s\" đứng sau âm vô thanh /t/ nên được phát âm là /s/. Các từ còn lại kết thúc bằng âm hữu thanh nên chữ \"s\" phát âm là /z/: noodles /ˈnuː.dəlz/ (mì), doctors /ˈdɒk.təz/ (bác sĩ), friends /frendz/ (bạn bè)."
     },
     {
       "id": "quiz-ta-ndd-22-23-q24",
@@ -2804,7 +2883,8 @@
           "text": "study"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (surf /sɜːf/: lướt sóng/lướt web) vì phần gạch chân \"u\" được phát âm là /ɜː/. Các từ còn lại phần gạch chân \"u\" đều phát âm là /ʌ/: up /ʌp/ (lên), bus /bʌs/ (xe buýt), study /ˈstʌd.i/ (học)."
     },
     {
       "id": "quiz-ta-ndd-19-20-q1",
@@ -2837,7 +2917,8 @@
           "text": "roofs"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (tables /ˈteɪ.bəlz/: những cái bàn) vì chữ \"s\" đứng sau âm hữu thanh /l/ nên được phát âm là /z/. Các từ còn lại kết thúc bằng các âm vô thanh /t/, /k/, /f/ nên chữ \"s\" phát âm là /s/: hats /hæts/, books /bʊks/, roofs /ruːfs/."
     },
     {
       "id": "quiz-ta-ndd-19-20-q2",
@@ -2870,7 +2951,8 @@
           "text": "house"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (four /fɔː/: số bốn) vì phần gạch chân \"ou\" được phát âm là /ɔː/. Các từ còn lại phần gạch chân \"ou\" đều được phát âm là /aʊ/: cloudy /ˈklaʊ.di/ (nhiều mây), about /əˈbaʊt/ (về), house /haʊs/ (ngôi nhà)."
     },
     {
       "id": "quiz-ta-ndd-19-20-q3",
@@ -2903,7 +2985,8 @@
           "text": "hoped\nChọn đáp án đúng nhất A, B, C hoặc D để hoàn thành câu."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (called /kɔːld/: đã gọi) vì đuôi \"-ed\" đứng sau âm hữu thanh /l/ nên được phát âm là /d/. Các từ còn lại kết thúc bằng các âm vô thanh /tʃ/, /k/, /p/ nên đuôi \"-ed\" phát âm là /t/: watched /wɒtʃt/, looked /lʊkt/, hoped /həʊpt/."
     },
     {
       "id": "quiz-ta-ndd-19-20-q4",
@@ -2936,7 +3019,8 @@
           "text": "much"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (than) vì trong câu có \"more beautiful\" là dạng so sánh hơn của tính từ dài, cần đi với từ \"than\" (hơn). Dịch: Nó đẹp hơn những gì mình mong đợi."
     },
     {
       "id": "quiz-ta-ndd-19-20-q5",
@@ -2969,7 +3053,8 @@
           "text": "am"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (are) vì chủ ngữ \"My father and my mother\" (bố và mẹ của mình) gồm 2 người nên là chủ ngữ số nhiều, đi với động từ to be \"are\". Dịch: Bố và mẹ mình đang ở trong phòng khách."
     },
     {
       "id": "quiz-ta-ndd-19-20-q6",
@@ -3002,7 +3087,8 @@
           "text": "dressed"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (dressed) vì cụm động từ cố định \"get dressed\" có nghĩa là \"mặc quần áo\". Dịch: Mình mặc quần áo lúc 6 giờ mỗi sáng, sau đó mình đi học."
     },
     {
       "id": "quiz-ta-ndd-19-20-q7",
@@ -3035,7 +3121,8 @@
           "text": "fished"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (fish) vì danh từ \"fish\" (con cá) có dạng số ít và số nhiều thông thường giống nhau đều là \"fish\". Dịch: Nhà mình có một bể cá lớn ở phòng khách. Có rất nhiều cá ở trong đó."
     },
     {
       "id": "quiz-ta-ndd-19-20-q8",
@@ -3068,7 +3155,8 @@
           "text": "Yes, that’s very kind of you."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (Yes, that’s very kind of you.: Vâng, bạn thật tốt bụng.) vì đây là cách đáp lại lịch sự khi người khác ngỏ ý giúp đỡ mình. Dịch: Tom: \"Mình có thể giúp bạn không?\" - Peter: \"Vâng, bạn thật tốt bụng.\""
     },
     {
       "id": "quiz-ta-ndd-19-20-q9",
@@ -3101,7 +3189,8 @@
           "text": "first"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (first: thứ nhất/đầu tiên) vì theo quy ước lịch học tập phổ biến ở tiểu học, thứ Hai (Monday) được tính là ngày đầu tiên của tuần. Dịch: Ngày đầu tiên trong tuần là thứ Hai."
     },
     {
       "id": "quiz-ta-ndd-19-20-q10",
@@ -3134,7 +3223,8 @@
           "text": "ruler - mine"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (rulers - mine) vì động từ to be là \"are\" và đại từ \"they\" (số nhiều) nên danh từ phải là số nhiều \"rulers\"; ở chỗ trống thứ hai không có danh từ theo sau nên dùng đại từ sở hữu \"mine\" (của mình). Dịch: Chúng là những chiếc thước kẻ của ai vậy? Chúng là của mình."
     },
     {
       "id": "quiz-ta-ndd-19-20-q11",
@@ -3167,7 +3257,8 @@
           "text": "on"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (at) vì trước địa chỉ cụ thể có kèm số nhà (34 Le Loi Street) ta dùng giới từ \"at\". Dịch: Bạn sống ở đâu? - Mình sống ở số 34 đường Lê Lợi."
     },
     {
       "id": "quiz-ta-ndd-19-20-q12",
@@ -3200,7 +3291,8 @@
           "text": "didn’t go - were"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (didn’t go - was) vì câu có trạng từ quá khứ \"yesterday\" (hôm qua) nên cả hai vế đều chia ở thì quá khứ đơn: phủ định động từ thường dùng \"didn’t go\" và chủ ngữ số ít \"he\" đi với \"was\". Dịch: Hôm qua Ba đã không đi dự tiệc sinh nhật bạn vì cậu ấy bị ốm."
     },
     {
       "id": "quiz-ta-ndd-19-20-q13",
@@ -3233,7 +3325,8 @@
           "text": "a"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (a) vì danh từ số ít \"university\" tuy viết bắt đầu bằng chữ \"u\" nhưng phiên âm bắt đầu bằng phụ âm /j/ (/ˌjuː.nɪˈvɜː.sə.ti/), nên ta dùng mạo từ \"a\" chứ không dùng \"an\". Dịch: Anh trai mình đang học tại một trường đại học ở Hà Nội."
     },
     {
       "id": "quiz-ta-ndd-19-20-q14",
@@ -3266,7 +3359,8 @@
           "text": "Which"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (Where: ở đâu) vì câu trả lời nêu vị trí \"on the third floor\" (ở tầng ba), nên câu hỏi cần từ để hỏi nơi chốn. Dịch: Phòng học của bạn ở đâu vậy Nam? - Nó ở tầng ba."
     },
     {
       "id": "quiz-ta-ndd-19-20-q15",
@@ -3299,7 +3393,8 @@
           "text": "long"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (much) vì \"wine\" (rượu) là danh từ không đếm được, nên ta dùng cụm \"How much\" để hỏi số lượng (bao nhiêu). Dịch: Ông ấy có thể uống bao nhiêu rượu?"
     },
     {
       "id": "quiz-ta-ndd-19-20-q16",
@@ -3332,7 +3427,8 @@
           "text": "last night"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (last night: tối qua) vì câu hỏi có trợ động từ \"did\" chia ở thì quá khứ đơn, nên trạng từ chỉ thời gian phải ở quá khứ. Các đáp án còn lại chỉ tương lai hoặc hiện tại. Dịch: Tối qua bạn đã đi đâu?"
     },
     {
       "id": "quiz-ta-ndd-19-20-q17",
@@ -3365,7 +3461,8 @@
           "text": "cook Chọn từ hoặc cụm từ được gạch chân cần phải sửa để được câu đúng."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (cooking) vì sau động từ chỉ sở thích \"like\" ta dùng động từ thêm đuôi \"-ing\" (like + V-ing: thích làm gì). Dịch: Cô ấy thích nấu các bữa ăn cho gia đình vào cuối tuần."
     },
     {
       "id": "quiz-ta-ndd-19-20-q22",
@@ -3398,7 +3495,8 @@
           "text": "never"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (after: sau khi) vì đây là giới từ/liên từ chỉ thời gian. Các từ còn lại đều là trạng từ chỉ tần suất: always (luôn luôn), usually (thường xuyên), never (không bao giờ)."
     },
     {
       "id": "quiz-ta-ndd-19-20-q23",
@@ -3431,7 +3529,8 @@
           "text": "farmer"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (cooker: cái nồi cơm điện/bếp nấu) vì đây là từ chỉ đồ vật (người làm nghề đầu bếp là \"cook\"). Các từ còn lại đều là danh từ chỉ nghề nghiệp: footballer (cầu thủ bóng đá), doctor (bác sĩ), farmer (nông dân)."
     },
     {
       "id": "quiz-ta-ndd-19-20-q24",
@@ -3464,7 +3563,8 @@
           "text": "English"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (English: tiếng Anh / người Anh) vì đây là tên ngôn ngữ (hoặc quốc tịch). Các từ còn lại đều là tên quốc gia: Vietnam (Việt Nam), Japan (Nhật Bản), Korea (Hàn Quốc)."
     },
     {
       "id": "quiz-ta-ndd-21-22-q9",
@@ -3497,7 +3597,8 @@
           "text": "exciting"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (boring: nhàm chán) vì \"uninteresting\" (không thú vị) đồng nghĩa với \"boring\". Các từ còn lại là nice (hay/đẹp), funny (buồn cười), exciting (thú vị/hào hứng). Dịch: Câu chuyện thật không thú vị chút nào, điều đó có nghĩa là câu chuyện rất nhàm chán."
     },
     {
       "id": "quiz-ta-ndd-21-22-q10",
@@ -3530,7 +3631,8 @@
           "text": "flew"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (flew) vì câu có từ \"last week\" (tuần trước) nên động từ chia ở thì quá khứ đơn; \"fly\" là động từ bất quy tắc có dạng quá khứ là \"flew\" (không thêm \"-ed\"). Dịch: Tuần trước Long đã bay vào Vũng Tàu để thăm chị gái."
     },
     {
       "id": "quiz-ta-ndd-21-22-q11",
@@ -3563,7 +3665,8 @@
           "text": "at / up"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (at / for) vì cụm \"look at\" có nghĩa là \"nhìn vào\" ai/cái gì, còn \"look for\" có nghĩa là \"tìm kiếm\" ai/cái gì. Dịch: Hãy nhìn người đàn ông kia kìa. Ông ấy đang tìm Mary nhưng cô ấy không ở đây."
     },
     {
       "id": "quiz-ta-ndd-21-22-q12",
@@ -3596,7 +3699,8 @@
           "text": "open"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (closing) vì sau cấu trúc lời nhờ vả lịch sự \"Would you mind + V-ing...?\" (Bạn có phiền làm gì đó không?) động từ phải ở dạng đuôi \"-ing\". Dịch: Bạn có phiền đóng giúp mình cánh cửa được không?"
     },
     {
       "id": "quiz-ta-ndd-21-22-q13",
@@ -3629,7 +3733,8 @@
           "text": "He is fine, thanks."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (Poor him!: Tội nghiệp cậu ấy quá!) vì khi nghe tin không vui về người khác (Nam bị gãy chân), ta dùng câu cảm thán này để bày tỏ sự cảm thông. Dịch: Hoa: \"Nam bị gãy chân khi trèo cây.\" - Mai: \"Tội nghiệp cậu ấy quá!\"."
     },
     {
       "id": "quiz-ta-ndd-21-22-q14",
@@ -3662,7 +3767,8 @@
           "text": "shines / sing"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (is shining / are singing) để diễn tả những hành động đang diễn ra ngay tại thời điểm nói (thì hiện tại tiếp diễn): \"The sun\" (số ít) đi với \"is shining\", còn \"the birds\" (số nhiều) đi với \"are singing\". Dịch: Thật là một buổi sáng đẹp trời. Mặt trời đang tỏa nắng và những chú chim đang hót."
     },
     {
       "id": "quiz-ta-ndd-21-22-q15",
@@ -3695,7 +3801,8 @@
           "text": "quiet"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (quieter) vì câu có từ \"than\" (so sánh hơn) và \"quiet\" được xem là tính từ ngắn (kết thúc bằng -et), nên ta thêm đuôi \"-er\" thành \"quieter\" (không dùng \"more quieter\"). Dịch: Cuộc sống ở nông thôn yên tĩnh hơn cuộc sống ở thành phố."
     },
     {
       "id": "quiz-ta-ndd-21-22-q16",
@@ -3728,7 +3835,8 @@
           "text": "Let’s"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (What about) vì sau \"What about\" ta dùng động từ đuôi \"-ing\" (What about + V-ing...?) để đưa ra lời gợi ý; còn \"Why don't we\" và \"Let's\" đi với động từ nguyên thể. Dịch: Thế còn việc đi vịnh Hạ Long thì sao?"
     },
     {
       "id": "quiz-ta-ndd-21-22-q17",
@@ -3761,7 +3869,8 @@
           "text": "bakery"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (bakery: tiệm bánh) vì câu sau nêu mục đích \"want to buy some bread\" (muốn mua một ít bánh mì). Các nơi khác là post office (bưu điện), drugstore (hiệu thuốc), toy store (cửa hàng đồ chơi). Dịch: Bây giờ mình đang đi đến tiệm bánh. Mình muốn mua một ít bánh mì."
     },
     {
       "id": "quiz-ta-ndd-21-22-q18",
@@ -3794,7 +3903,8 @@
           "text": "an"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (a) vì danh từ số ít \"uniform\" (bộ đồng phục) tuy viết bắt đầu bằng chữ \"u\" nhưng phát âm bắt đầu bằng phụ âm /j/ (/ˈjuː.nɪ.fɔːm/), nên ta dùng mạo từ \"a\" chứ không dùng \"an\". Dịch: Hôm qua mẹ cậu ấy đã mua cho cậu ấy một bộ đồng phục."
     },
     {
       "id": "quiz-ta-ndd-21-22-q19",
@@ -3827,7 +3937,8 @@
           "text": "for / by"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (by / with) vì trước tên phương tiện giao thông không có mạo từ ta dùng \"by\" (by car: bằng ô tô), và đi cùng với ai ta dùng giới từ \"with\" (with his father: cùng với bố). Dịch: Cậu ấy thường đi lại bằng ô tô cùng với bố mình."
     },
     {
       "id": "quiz-ta-ndd-21-22-q20",
@@ -3860,7 +3971,8 @@
           "text": "is"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (is) vì chủ ngữ chính của câu là \"your pair\" (một đôi - danh từ số ít) và không có động từ thường nên ta dùng động từ to be số ít \"is\" trong mẫu câu hỏi giá \"How much is...?\". Dịch: Đôi giày của bạn giá bao nhiêu tiền?"
     },
     {
       "id": "quiz-ta-ndd-21-22-q21",
@@ -3893,7 +4005,8 @@
           "text": "watches"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (listens) vì động từ đi với \"to the radio\" là \"listen\", và chủ ngữ \"She\" ở thì hiện tại đơn nên động từ phải thêm \"s\" thành \"listens\". Dịch: Cô ấy nghe đài vào buổi sáng."
     },
     {
       "id": "quiz-ta-ndd-21-22-q22",
@@ -3926,7 +4039,8 @@
           "text": "were"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (were) vì câu có trạng từ quá khứ \"yesterday\" (hôm qua) nên động từ to be chia ở quá khứ đơn, và chủ ngữ \"you\" đi với \"were\". Dịch: Hôm qua bạn ở đâu? - Mình đã ở nhà."
     },
     {
       "id": "quiz-ta-ndd-21-22-q23",
@@ -3959,7 +4073,8 @@
           "text": "aren’t"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (isn’t) vì \"milk\" (sữa) là danh từ không đếm được nên đi với động từ to be số ít, kết hợp với từ \"any\" trong câu phủ định nên chọn \"isn't\". Dịch: Không còn chút sữa nào trong chai cả."
     },
     {
       "id": "quiz-ta-ndd-21-22-q24",
@@ -3992,7 +4107,8 @@
           "text": "travel"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (travelling) vì sau động từ \"enjoy\" (thích thú) ta luôn dùng động từ đuôi \"-ing\" (enjoy + V-ing). Dịch: Hầu hết chúng ta đều thích đi du lịch đến những nơi khác nhau ở Việt Nam và trên thế giới."
     },
     {
       "id": "quiz-ta-ndd-20-21-q7",
@@ -4025,7 +4141,8 @@
           "text": "likely"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (like) vì mẫu câu \"What + be + S + like?\" dùng để hỏi về tính cách hoặc đặc điểm của ai đó (câu trả lời là \"tốt bụng và chăm chỉ\"). Dịch: Chị gái bạn là người như thế nào? - Chị ấy tốt bụng và chăm chỉ."
     },
     {
       "id": "quiz-ta-ndd-20-21-q8",
@@ -4058,7 +4175,8 @@
           "text": "Yes, it is"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (I’m very happy you like it: Mình rất vui vì bạn thích nó) vì đây là lời đáp tự nhiên và lịch sự khi Mary cảm ơn về món quà mà Julia tặng. Dịch: Mary: \"Cảm ơn món quà đáng yêu của bạn nhé, Julia.\" - Julia: \"Mình rất vui vì bạn thích nó.\""
     },
     {
       "id": "quiz-ta-ndd-20-21-q9",
@@ -4091,7 +4209,8 @@
           "text": "took"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (are going to take) vì câu có cụm từ chỉ tương lai \"next week\" (tuần tới), diễn tả kế hoạch sắp tới với cấu trúc \"be going to + V\". Dịch: Chúng mình sẽ làm bài kiểm tra vào tuần tới."
     },
     {
       "id": "quiz-ta-ndd-20-21-q10",
@@ -4124,7 +4243,8 @@
           "text": "Ø"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (Ø - không điền giới từ) vì trước từ \"home\" đi sau các động từ chỉ sự di chuyển như \"come home\" hay \"go home\" ta không dùng giới từ. Dịch: Mình đi làm về nhà lúc 5 giờ 30 chiều mỗi ngày."
     },
     {
       "id": "quiz-ta-ndd-20-21-q11",
@@ -4157,7 +4277,8 @@
           "text": "practises"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chọn A (practising) vì sau động từ chỉ sở thích \"like\" ta dùng động từ đuôi \"-ing\" (like + V-ing: thích làm gì). Dịch: Cô ấy thích luyện tập tiếng Anh với khách du lịch nước ngoài."
     },
     {
       "id": "quiz-ta-ndd-20-21-q12",
@@ -4190,7 +4311,8 @@
           "text": "Cambodia"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (Japanese: tiếng Nhật) vì động từ \"speak\" (nói) cần đi với tên ngôn ngữ, tương tự như \"Chinese\" (tiếng Trung) và \"Korean\" (tiếng Hàn); các từ còn lại là tên quốc gia. Dịch: Bố mình có thể nói tiếng Trung, tiếng Nhật và tiếng Hàn."
     },
     {
       "id": "quiz-ta-ndd-20-21-q13",
@@ -4223,7 +4345,8 @@
           "text": "and"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (but: nhưng) vì hai vế câu mang ý nghĩa tương phản nhau (một bên là \"không phải nước giàu\", một bên là \"rất thành công trong việc chống dịch\"). Dịch: Việt Nam không phải là một đất nước giàu có nhưng lại rất thành công trong cuộc chiến chống COVID-19."
     },
     {
       "id": "quiz-ta-ndd-20-21-q14",
@@ -4256,7 +4379,8 @@
           "text": "at the end"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Chọn C (in front of: ở phía trước) vì cụm giới từ này đi trực tiếp với một danh từ phía sau (\"the museum\"); các cụm \"on the corner\" hay \"at the end\" cần có \"of\", còn \"between\" cần đi với hai đối tượng. Dịch: Bưu điện ở đâu vậy? - Nó ở phía trước bảo tàng."
     },
     {
       "id": "quiz-ta-ndd-20-21-q15",
@@ -4289,7 +4413,8 @@
           "text": "would"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (should: nên) vì câu này mang ý nghĩa đưa ra lời khuyên tốt cho sức khỏe. Các từ khác là may/might (có lẽ), would (sẽ) không phù hợp bằng. Dịch: Chúng ta nên chơi thể thao mỗi ngày để giữ gìn sức khỏe."
     },
     {
       "id": "quiz-ta-ndd-20-21-q16",
@@ -4322,7 +4447,8 @@
           "text": "student"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (people: mọi người/người) vì sau \"How many\" phải là danh từ đếm được số nhiều, và \"people\" là danh từ số nhiều bất quy tắc; các từ boy, girl, student đều đang ở dạng số ít. Dịch: Có bao nhiêu người trong nhóm của bạn?"
     },
     {
       "id": "quiz-ta-ndd-20-21-q17",
@@ -4355,7 +4481,8 @@
           "text": "was"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Chọn D (was) vì câu có từ \"yesterday\" nên chia ở thì quá khứ đơn, và đại từ bất định \"Everybody\" (mọi người) luôn đi với động từ chia ở số ít nên chọn \"was\". Dịch: Hôm qua mọi người trong nhóm mình đều tích cực tham gia hoạt động trên lớp."
     },
     {
       "id": "quiz-ta-ndd-20-21-q18",
@@ -4388,7 +4515,8 @@
           "text": "and"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chọn B (so: vì vậy/nên) vì vế sau chỉ kết quả của vế trước (ngôi trường ở gần nhà nên chúng mình thường đi bộ đến trường). Dịch: Ngôi trường ở gần nhà chúng mình, vì vậy chúng mình thường đi bộ đến trường."
     },
     {
       "id": "quiz-tv-lqd-24-25-q1",
@@ -4421,7 +4549,8 @@
           "text": "4 từ láy"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu văn chỉ có 1 từ láy là \"náo nức\" (láy phụ âm đầu n-). Các từ còn lại trong câu như \"mọi người\", \"đón chào\", \"năm mới\" đều là từ ghép hoặc từ đơn."
     },
     {
       "id": "quiz-tv-lqd-24-25-q2",
@@ -4454,7 +4583,8 @@
           "text": "Một nắng hai sương."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Thành ngữ \"Gần nhà xa ngõ\" chứa cặp từ trái nghĩa là \"gần\" – \"xa\". Các thành ngữ ở phương án A, C, D không có cặp từ nào mang nghĩa trái ngược nhau."
     },
     {
       "id": "quiz-tv-lqd-24-25-q3",
@@ -4487,7 +4617,8 @@
           "text": "Đôi giày Vàng."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "\"Đôi giày Vàng\" viết hoa đúng quy tắc (viết hoa chữ cái đầu câu/tên và tên riêng \"Vàng\"). Các phương án còn lại đều viết sai quy tắc viết hoa tên cơ quan, huân chương: đúng phải là \"Kim Đồng\" (A), \"Huân chương Độc lập hạng Nhất\" (B), \"Nhà hát Tuổi trẻ\" (C)."
     },
     {
       "id": "quiz-tv-lqd-24-25-q4",
@@ -4520,7 +4651,8 @@
           "text": "Cô ấy là người tôi yêu quý."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Câu \"Cô ấy là người tôi yêu quý.\" có chủ ngữ là đại từ \"Cô ấy\" và vị ngữ bắt đầu bằng từ \"là\" nên thuộc kiểu câu \"Ai là gì?\". Câu A, C thuộc kiểu \"Ai làm gì?\", còn câu B có chủ ngữ là danh từ riêng \"Chị Mai\" và \"là\" là động từ (\"là quần áo\")."
     },
     {
       "id": "quiz-tv-lqd-24-25-q5",
@@ -4553,7 +4685,8 @@
           "text": "Tăng tiến"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Cặp quan hệ từ \"Dù ... vẫn ...\" nối hai vế câu có nội dung đối lập nhau (bên ngoài nói ngả nghiêng nhưng lòng vẫn vững vàng), biểu thị mối quan hệ tương phản."
     },
     {
       "id": "quiz-tv-lqd-24-25-q6",
@@ -4586,7 +4719,8 @@
           "text": "Bà ngừng nhai trầu, đôi mắt hiền từ nhìn cháu âu yếm."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Câu D là câu ghép vì có hai vế câu với hai cụm chủ ngữ – vị ngữ riêng: \"Bà / ngừng nhai trầu\" và \"đôi mắt hiền từ / nhìn cháu âu yếm\". Các câu A, B, C chỉ có một cụm chủ ngữ – vị ngữ nòng cốt nên là câu đơn."
     },
     {
       "id": "quiz-tv-lqd-24-25-q7",
@@ -4619,7 +4753,8 @@
           "text": "Ngăn cách các vế câu ghép."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chủ ngữ \"Tia nắng ban mai nghịch ngợm\" nối tiếp bởi ba cụm động từ cùng làm vị ngữ (\"xuyên qua kẽ lá\", \"soi vào chiếc tổ xinh xắn của chú chim non\", \"làm cả khu rừng bừng tỉnh giấc\"). Các dấu phẩy dùng để ngăn cách các bộ phận cùng chức vụ vị ngữ này."
     },
     {
       "id": "quiz-tv-lqd-24-25-q9",
@@ -4652,7 +4787,8 @@
           "text": "lũ trẻ con"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "\"Ngay cuối làng\" và \"trên mảnh đất bằng phẳng và lốm đốm những khóm hoa\" là các trạng ngữ chỉ nơi chốn. Bộ phận trả lời cho câu hỏi \"Ai?\" thực hiện hành động \"đá bóng\" là chủ ngữ \"lũ trẻ con xóm Đoài cùng xóm Đông\"."
     },
     {
       "id": "quiz-tv-lqd-24-25-q10",
@@ -4685,7 +4821,8 @@
           "text": "Dùng từ ngữ nối, lặp từ ngữ."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Hai câu liên kết bằng cách dùng từ ngữ nối (\"Sau đó\") và phép thay thế từ ngữ (dùng cụm từ \"cô bé\" ở câu thứ hai để thay thế cho \"Sara\" ở câu thứ nhất)."
     },
     {
       "id": "quiz-tv-lqd-23-24-q1",
@@ -4718,7 +4855,8 @@
           "text": "mềm mỏng, bập bùng, nồng nàn, lạnh giá."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Dòng C gồm toàn từ ghép có nghĩa hợp thành từ hai tiếng: \"mềm mỏng\", \"đi đứng\", \"bãi bờ\", \"thung lũng\". Các dòng A, B, D đều lẫn các từ láy như \"nồng nàn\", \"chầm chậm\", \"bập bùng\"."
     },
     {
       "id": "quiz-tv-lqd-23-24-q2",
@@ -4751,7 +4889,8 @@
           "text": "Quan hệ từ."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Từ \"hay\" trong \"Học hay, cày giỏi\" chỉ tính chất, năng lực tốt (tương đương với \"giỏi\"), nên thuộc từ loại tính từ."
     },
     {
       "id": "quiz-tv-lqd-23-24-q3",
@@ -4784,7 +4923,8 @@
           "text": "ước lượng"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Các từ \"ước muốn\", \"ước mong\", \"ước nguyện\" đều chỉ sự mong mỏi tha thiết điều tốt đẹp sẽ đến; riêng \"ước lượng\" chỉ việc phỏng đoán, tính toán gần đúng về số lượng hay kích thước nên không đồng nghĩa với các từ còn lại."
     },
     {
       "id": "quiz-tv-lqd-23-24-q4",
@@ -4817,7 +4957,8 @@
           "text": "Nơi đây, suốt ngày, ánh nắng rừng rực đổ lửa xuống mặt đất."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu C là câu ghép gồm hai vế có đủ chủ ngữ – vị ngữ riêng: \"Sóng / nhè nhẹ liếm vào bãi cát\" và \"bọt / tung trắng xóa\". Các câu A, B, D đều chỉ có một cụm chủ – vị nòng cốt nên là câu đơn."
     },
     {
       "id": "quiz-tv-lqd-23-24-q5",
@@ -4850,7 +4991,8 @@
           "text": "ghê"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Trong câu \"Đất lành chim đậu\", từ \"lành\" chỉ nơi hiền hòa, tốt đẹp, yên ổn. Từ trái nghĩa với \"lành\" trong ngữ cảnh này là \"dữ\" (như cặp lành – dữ, hiền lành – hung dữ)."
     },
     {
       "id": "quiz-tv-lqd-23-24-q6",
@@ -4883,7 +5025,8 @@
           "text": "Vì mưa, chúng em hoãn đi dã ngoại."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Trạng ngữ \"Vì danh dự của cả lớp\" trả lời cho câu hỏi \"Để làm gì? / Nhằm mục đích gì?\" nên là trạng ngữ chỉ mục đích. Các trạng ngữ ở câu A, B, D (\"Vì bị cảm\", \"Vì không chú ý nghe giảng\", \"Vì mưa\") đều chỉ nguyên nhân."
     },
     {
       "id": "quiz-tv-lqd-23-24-q7",
@@ -4916,7 +5059,8 @@
           "text": "Từ đồng âm."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Từ \"giá\" trong \"làm giá đỗ\" (mầm hạt đậu nảy mầm) và \"giá xăng dầu\" (mức tiền mua bán) có cách phát âm giống hệt nhau nhưng nghĩa hoàn toàn khác nhau, không có nét nghĩa chung nên là từ đồng âm."
     },
     {
       "id": "quiz-tv-lqd-23-24-q8",
@@ -4949,7 +5093,8 @@
           "text": "Lặp từ ngữ và thay thế từ ngữ."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu văn thứ hai lặp lại các từ ngữ đã dùng ở câu thứ nhất là \"áo dài\" và \"Việt Nam\", do đó hai câu liên kết với nhau bằng phép lặp từ ngữ."
     },
     {
       "id": "quiz-tv-lqd-23-24-q9",
@@ -4982,7 +5127,8 @@
           "text": "Trường cao đẳng Ngô Gia Tự."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Theo quy tắc viết hoa tên cơ quan, tổ chức, cần viết hoa chữ cái đầu của mỗi bộ phận tạo thành tên riêng đó: \"Hội Sinh viên Việt Nam\" viết đúng. Các đáp án A, B, D đều viết thiếu hoa ở các bộ phận (\"báo chí\", \"tuyên truyền\", \"gang thép\", \"cao đẳng\")."
     },
     {
       "id": "quiz-tv-lqd-23-24-q10",
@@ -5015,7 +5161,8 @@
           "text": "Ngăn cách chủ ngữ với vị ngữ."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu có hai vế câu ghép là \"Những đợt sóng khủng khiếp / phá thủng thân tàu\" và \"nước / phun vào khoang như vòi rồng\". Dấu phẩy đặt ở giữa có tác dụng ngăn cách hai vế câu ghép này."
     },
     {
       "id": "quiz-tv-ndd-22-23-q1",
@@ -5043,7 +5190,8 @@
           "text": "bầu trời Cô Tô."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Toàn bộ phần \"Từ khi có vịnh Bắc Bộ... thì sau mỗi lần giông bão, bao giờ\" là trạng ngữ chỉ thời gian. Chủ ngữ chính của câu là \"bầu trời Cô Tô\" (kết hợp với vị ngữ \"cũng trong sáng như vậy\")."
     },
     {
       "id": "quiz-tv-ndd-22-23-q2",
@@ -5071,7 +5219,8 @@
           "text": "dùng từ ngữ nối, lặp từ ngữ."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Hai câu liên kết bằng phép lặp từ ngữ (lặp lại từ \"anh\") và phép thay thế từ ngữ (dùng cụm từ \"con cá lửa ấy\" ở câu 2 để thay thế cho \"thỏi thép hồng / một con cá sống\" ở câu 1)."
     },
     {
       "id": "quiz-tv-ndd-22-23-q3",
@@ -5099,7 +5248,8 @@
           "text": "8 từ."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Các từ \"cây cối\", \"học hành\", \"công cốc\" là từ ghép (vì các tiếng đều có nghĩa rõ ràng); còn lại trong dãy từ có 6 từ láy âm (nhóm các từ láy phụ âm đầu/âm lặp như \"cong queo\", \"ầm ĩ\", \"mong mỏi\", \"cập kênh\", \"ỉ eo\", \"ào ào\" / \"xa xa\" tùy cách tách riêng từ láy toàn bộ)."
     },
     {
       "id": "quiz-tv-ndd-22-23-q4",
@@ -5127,7 +5277,8 @@
           "text": "Những kỉ niệm tuổi học trò luôn in đậm trong tâm trí mỗi người."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Ở câu C, \"kỉ niệm\" đứng sau từ chỉ số lượng \"những\" và chỉ sự việc, dấu ấn đáng nhớ nên là danh từ. Ở câu A \"khó khăn\" là tính từ, còn ở câu B \"suy nghĩ\" là động từ."
     },
     {
       "id": "quiz-tv-ndd-22-23-q5",
@@ -5155,7 +5306,8 @@
           "text": "Suy nghĩ cho chín rồi hãy nói."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Trong câu C, từ \"chín\" mang nghĩa chuyển là suy nghĩ kĩ càng, thấu đáo, đầy đủ. Câu B (\"nấu chín\") dùng theo nghĩa gốc, còn câu A (\"chín bạn\") là số từ đồng âm."
     },
     {
       "id": "quiz-tv-ndd-22-23-q6",
@@ -5183,7 +5335,8 @@
           "text": "chỉ nơi chốn và phương tiện."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Trạng ngữ \"Dưới đáy rừng\" bổ sung ý nghĩa chỉ địa điểm (nơi chốn); trạng ngữ \"tựa như đột ngột\" (cùng hình ảnh so sánh) bổ sung ý nghĩa về sự so sánh."
     },
     {
       "id": "quiz-tv-ndd-22-23-q7",
@@ -5211,7 +5364,8 @@
           "text": "3 từ."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu văn có 5 quan hệ từ gồm: \"Nếu\", \"trong\", \"ở\", \"và\", \"với\" (dùng để nối các bộ phận câu và biểu thị quan hệ điều kiện, vị trí, liệt kê)."
     },
     {
       "id": "quiz-tv-ndd-22-23-q8",
@@ -5239,7 +5393,8 @@
           "text": "3 đại từ."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đoạn văn có 2 đại từ xưng hô dùng để thay thế là \"họ\" (thay cho \"hai vợ chồng và hai đứa con nhỏ\") và \"chúng\" (thay cho \"bọn trẻ\")."
     },
     {
       "id": "quiz-tv-ndd-22-23-q9",
@@ -5267,7 +5422,8 @@
           "text": "Bây giờ sen trên hồ đã gần tàn nhưng vẫn còn lơ thơ mấy đóa hoa nở muộn."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu C là câu ghép gồm hai vế nối nhau bằng quan hệ từ \"nhưng\": vế 1 \"sen trên hồ / đã gần tàn\" và vế 2 \"vẫn còn lơ thơ mấy đóa hoa nở muộn\". Câu A và B đều là câu đơn."
     },
     {
       "id": "quiz-tv-ndd-22-23-q10",
@@ -5295,7 +5451,8 @@
           "text": "3 vế câu."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu ghép có 2 vế câu nối bằng quan hệ từ \"và\": vế 1 có chủ ngữ \"Dân tộc ta, nhân dân ta, non sông đất nước ta\" – vị ngữ \"đã sinh ra Hồ Chủ tịch...\"; vế 2 có chủ ngữ \"chính Người\" – vị ngữ \"đã làm rạng rỡ dân tộc ta, non sông đất nước ta\"."
     },
     {
       "id": "quiz-tv-ndd-22-23-q11",
@@ -5323,7 +5480,8 @@
           "text": "nghĩa vụ công dân."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "\"Nghĩa vụ công dân\" là những điều mà pháp luật hay đạo đức bắt buộc người dân phải thực hiện đối với đất nước và người khác (khác với \"quyền công dân\" là những điều công dân được hưởng)."
     },
     {
       "id": "quiz-tv-ndd-22-23-q12",
@@ -5351,7 +5509,8 @@
           "text": "Đơn vị Anh hùng Lực lượng vũ trang nhân dân."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "\"Đơn vị Anh hùng Lực lượng vũ trang nhân dân\" viết đúng quy tắc viết hoa tên danh hiệu vinh dự. Phương án A viết hoa sai chữ \"Về\", phương án B viết hoa thừa ở \"Bảo vệ Chăm sóc\"."
     },
     {
       "id": "quiz-tv-ndd-22-23-q13",
@@ -5379,7 +5538,8 @@
           "text": "nhân đức, nhân từ, lương thiện."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Các từ \"nhân đức\", \"nhân từ\", \"lương thiện\" đều chỉ lòng tốt, tính hiền lành và thương yêu con người nên đồng nghĩa với \"nhân hậu\". Dòng A có \"nghĩa hiệp\", dòng B có \"lương tâm\" không đồng nghĩa trực tiếp với \"nhân hậu\"."
     },
     {
       "id": "quiz-tv-ndd-22-23-q14",
@@ -5407,7 +5567,8 @@
           "text": "súc tích, chuân truyên, soi xét, chuyện trò."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Cả 4 từ ở dòng A (\"phố xá, truân chuyên, ranh giới, tranh giành\") đều viết đúng chính tả. Dòng B viết sai \"đường xá\" (đúng là \"đường sá\"), dòng C viết sai \"chuân truyên\" (đúng là \"truân chuyên\")."
     },
     {
       "id": "quiz-tv-ndd-22-23-q15",
@@ -5435,7 +5596,8 @@
           "text": "Nhân hóa và so sánh."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Tác giả sử dụng biện pháp nhân hóa qua các từ ngữ chỉ hoạt động của con người gắn cho hoa và cây như \"kéo quân\", \"lấp ló\" (từ \"như\" trong câu chỉ dùng để liệt kê ví dụ các loài hoa, không phải phép so sánh)."
     },
     {
       "id": "quiz-tv-ndd-22-23-q16",
@@ -5463,7 +5625,8 @@
           "text": "chân thật, chân thành, chân lí."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Ở dòng C, \"chân thật\" và \"chân thành\" chỉ tính cách, tấm lòng thật thà, còn \"chân lí\" chỉ lẽ phải đúng đắn nên không cùng nhóm nghĩa. Hai dòng A và B đều gồm các từ đồng nghĩa cùng nhóm."
     },
     {
       "id": "quiz-tv-ndd-22-23-q17",
@@ -5491,7 +5654,8 @@
           "text": "chiều, cảm."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"Đa diện\" (đa nghĩa là nhiều) và \"bánh đa\" (đa là tên một loại bánh) có tiếng \"đa\" phát âm giống nhau nhưng nghĩa hoàn toàn khác nhau, nên là từ đồng âm. Các nhóm B và C đều mang nghĩa \"nhiều\"."
     },
     {
       "id": "quiz-tv-ndd-22-23-q18",
@@ -5519,7 +5683,8 @@
           "text": "4 danh từ, 4 động từ, 2 tính từ."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Dãy từ gồm 4 danh từ (\"ý nghĩa\", \"vật chất\", \"niềm vui\", \"lời khuyên\"), 4 động từ (\"biết ơn\", \"giải lao\", \"trao tặng\", \"hỏi\") và 2 tính từ (\"nhỏ nhoi\", \"ngây ngô\")."
     },
     {
       "id": "quiz-tv-ndd-22-23-q19",
@@ -5547,7 +5712,8 @@
           "text": "Lời ca hùng tráng // vang lên trong các cuộc đấu tranh sục sôi của người lao động có sức mạnh kì lạ, lay động hàng triệu con tim."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu A phân tách đúng: chủ ngữ là toàn bộ cụm danh từ \"Mùi hương ngòn ngọt nhức đầu của những loài hoa rừng không tên tuổi đắm vào ánh nắng ban trưa\", vị ngữ là phần \"khiến con người dễ sinh buồn ngủ...\". Câu B gộp nhầm trạng ngữ \"từ hốc cây nào đó\" vào chủ ngữ, câu C ngắt sai vị trí giữa cụm chủ ngữ."
     },
     {
       "id": "quiz-tv-ndd-22-23-q20",
@@ -5575,7 +5741,8 @@
           "text": "cổ đeo móng hổ, quần áo sặc sỡ đang chơi đùa trước cửa hàng."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Toàn bộ phần \"Những em bé Hmông mắt một mí, những em bé Tu Dí, Phù Lá cổ đeo móng hổ, quần áo sặc sỡ\" là chủ ngữ nêu các đối tượng; vị ngữ nêu hoạt động của các em là \"đang chơi đùa trước cửa hàng\"."
     },
     {
       "id": "quiz-tv-ndd-22-23-q21",
@@ -5603,7 +5770,8 @@
           "text": "Gieo gió gặt bão."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"Góp gió thành bão\" và \"Năng nhặt chặt bị\" đều có chung nội dung khuyên con người biết kiên trì tích góp từng việc nhỏ, từng chút một thì sẽ đạt được thành quả lớn."
     },
     {
       "id": "quiz-tv-ndd-22-23-q22",
@@ -5631,7 +5799,8 @@
           "text": "Ngăn cách các vế câu trong câu ghép."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Dấu phẩy thứ nhất ngăn cách trạng ngữ \"Nhận công việc vinh dự đầu tiên này\" với chủ ngữ và vị ngữ; dấu phẩy thứ hai ngăn cách các bộ phận cùng chức vụ bổ trợ cho trạng thái của chủ ngữ là \"bồn chồn\" và \"thấp thỏm\"."
     },
     {
       "id": "quiz-tv-ndd-22-23-q23",
@@ -5659,7 +5828,8 @@
           "text": "Ca ngợi truyền thống tôn sư trọng đạo của dân tộc ta."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Câu ca dao nhắc nhở mọi người dù đi đâu, làm gì cũng luôn nhớ về ngày Giỗ Tổ Hùng Vương (mùng 10 tháng 3 âm lịch), qua đó ca ngợi truyền thống \"uống nước nhớ nguồn\" của dân tộc Việt Nam."
     },
     {
       "id": "quiz-tv-ndd-22-23-q24",
@@ -5687,7 +5857,8 @@
           "text": "dấu hai chấm (:)"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Bộ phận đứng sau ngoặc đơn (\"những bộ tranh tố nữ...\") có nhiệm vụ giải thích, minh họa cụ thể cho \"sự trang trí tinh tế\" ở phía trước, nên cần điền dấu hai chấm (:)."
     },
     {
       "id": "quiz-tv-ndd-19-20-q1",
@@ -5715,7 +5886,8 @@
           "text": "nhẹ nhõm, nhẹ tênh, nhẹ bỗng"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Dòng C gồm 3 từ \"nhẹ nhõm\", \"nhẹ tênh\", \"nhẹ bỗng\" đều chỉ trạng thái nhẹ và thanh thoát, cùng nghĩa với \"nhẹ nhàng\". Dòng A có \"nhỡ nhàng\" (lỡ dở), dòng B có \"nhịp nhàng\" (đều đặn) không cùng nghĩa."
     },
     {
       "id": "quiz-tv-ndd-19-20-q2",
@@ -5743,7 +5915,8 @@
           "text": "Bao la, tít tắp, cao vút, hun hút, dài loằng ngoằng."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Dòng A gồm toàn các từ miêu tả không gian rộng lớn, cao hoặc sâu thẳm: \"bao la\", \"tít tắp\", \"cao vút\", \"hun hút\". Dòng B có \"cao lênh khênh\" (tả dáng người/vật) và dòng C có \"dài loằng ngoằng\" (tả hình dáng đồ vật)."
     },
     {
       "id": "quiz-tv-ndd-19-20-q3",
@@ -5771,7 +5944,8 @@
           "text": "Tập trung tả những bộ phận quan trọng, nói tới công dụng của đồ vật và tình cảm của con người đối với nó."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Khi làm bài văn miêu tả đồ vật, cần tập trung tả những bộ phận quan trọng, nổi bật, nêu công dụng của đồ vật và thể hiện tình cảm của con người đối với đồ vật đó."
     },
     {
       "id": "quiz-tv-ndd-19-20-q4",
@@ -5799,7 +5973,8 @@
           "text": "Nối bằng một quan hệ từ"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Hai vế câu ghép \"Con lũ sớm qua nhanh\" và \"dòng sông quê tôi lại hiền hòa êm ả\" được nối với nhau bằng một quan hệ từ chỉ nguyên nhân – kết quả là \"nên\"."
     },
     {
       "id": "quiz-tv-ndd-19-20-q5",
@@ -5827,7 +6002,8 @@
           "text": "Đánh dấu những từ ngữ dùng với ý nghĩa đặc biệt."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Cụm từ \"Tấm áo khoác\" vốn dùng để chỉ trang phục, nhưng trong câu lại được dùng với ý nghĩa đặc biệt để ví lớp mây trắng bao phủ bầu trời, nên được đặt trong dấu ngoặc kép."
     },
     {
       "id": "quiz-tv-ndd-19-20-q6",
@@ -5855,7 +6031,8 @@
           "text": "Truyền máu, truyền nhiễm."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Trong các từ \"truyền nghề\", \"truyền ngôi\", \"truyền thống\", tiếng \"truyền\" đều có nghĩa là trao lại, để lại cho người khác hoặc thế hệ sau. Nhóm B mang nghĩa phổ biến rộng rãi, nhóm C mang nghĩa đưa sang cơ thể khác."
     },
     {
       "id": "quiz-tv-ndd-19-20-q7",
@@ -5883,7 +6060,8 @@
           "text": "Bọn bất lương không chỉ ăn cắp tay lái / mà chúng còn lấy luôn cả bàn CN VN đạp phanh."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đây là câu ghép nối bằng cặp quan hệ từ \"không chỉ ... mà ... còn ...\": vế 1 có CN \"Bọn bất lương\" – VN \"không chỉ ăn cắp tay lái\"; vế 2 có CN \"chúng\" – VN \"còn lấy luôn cả bàn đạp phanh\"."
     },
     {
       "id": "quiz-tv-ndd-19-20-q8",
@@ -5911,7 +6089,8 @@
           "text": "Cả hai ý trên đều đúng."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Hình ảnh cây tre được miêu tả như con người biết \"phơi nắng phơi sương\", có \"lưng trần\", \"manh áo cộc\" và biết \"nhường cho con\" là biện pháp nghệ thuật nhân hóa (câu thơ không dùng so sánh)."
     },
     {
       "id": "quiz-tv-ndd-19-20-q9",
@@ -5939,7 +6118,8 @@
           "text": "Cả hai ý kiến trên."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Dấu hai chấm có cả hai tác dụng chính: báo hiệu bộ phận đứng sau là lời nói trực tiếp của nhân vật hoặc là lời giải thích cho bộ phận đứng trước."
     },
     {
       "id": "quiz-tv-ndd-19-20-q10",
@@ -5967,7 +6147,8 @@
           "text": "Con dại cái mang."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu \"Dạy con từ thuở còn thơ\" nói trực tiếp về phương pháp giáo dục con cái (phải uốn nắn từ khi còn nhỏ). Hai câu B, C nói về vai trò của người cha và trách nhiệm của cha mẹ."
     },
     {
       "id": "quiz-tv-ndd-19-20-q11",
@@ -5995,7 +6176,8 @@
           "text": "Con đường ấy thì đi ngon."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Từ \"ngon\" có nghĩa gốc là chỉ vị hấp dẫn, dễ ăn của món ăn (như câu A). Ở câu B (\"ngủ rất ngon\") và câu C (\"đi ngon\"), từ \"ngon\" được dùng theo nghĩa chuyển chỉ sự êm ái, thuận lợi."
     },
     {
       "id": "quiz-tv-ndd-19-20-q12",
@@ -6023,7 +6205,8 @@
           "text": "Để có thể, hồi phục sức khỏe nhanh bệnh nhân phải sống lạc quan."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu C đặt sai dấu phẩy vì ngắt giữa cụm trạng ngữ \"Để có thể / hồi phục sức khỏe nhanh\" và lại thiếu dấu phẩy sau \"nhanh\" để ngăn cách trạng ngữ với chủ ngữ \"bệnh nhân\"."
     },
     {
       "id": "quiz-tv-ndd-19-20-q13",
@@ -6051,7 +6234,8 @@
           "text": "Không nhớ quê hương, con người không thể lớn được."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"Lớn nổi thành người\" mang ý nghĩa trưởng thành về tâm hồn và nhân cách. Hai câu thơ khẳng định tình yêu quê hương đất nước có vai trò to lớn trong việc hình thành nhân cách của mỗi con người."
     },
     {
       "id": "quiz-tv-ndd-19-20-q14",
@@ -6079,7 +6263,8 @@
           "text": "Cùng làm một việc quan trọng"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Cả ba thành ngữ \"Bốn biển một nhà\", \"Kề vai sát cánh\", \"Chung lưng đấu sức\" đều ca ngợi tinh thần gắn bó, đồng lòng, hợp sức với nhau, tức là nói về sự đoàn kết."
     },
     {
       "id": "quiz-tv-ndd-19-20-q15",
@@ -6107,7 +6292,8 @@
           "text": "từng túm áo bà, hau háu chờ bà chia bánh mỗi lần về chợ ngẩn ngơ đến hàng tháng trời khi bà mất."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Cụm từ \"từng túm áo bà, hau háu chờ bà chia bánh mỗi lần về chợ\" là thành phần phụ bổ nghĩa cho danh từ \"Những đứa cháu\" trong bộ phận chủ ngữ. Vị ngữ chính của câu là \"ngẩn ngơ đến hàng tháng trời khi bà mất\"."
     },
     {
       "id": "quiz-tv-ndd-19-20-q16",
@@ -6135,7 +6321,8 @@
           "text": "Những từ trái ngược nhau về nghĩa dựa trên một đặc điểm chung nào đó."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Theo kiến thức Tiếng Việt lớp 5, từ trái nghĩa được hiểu là những từ trái ngược nhau về nghĩa (ví dụ: nóng – lạnh, cao – thấp)."
     },
     {
       "id": "quiz-tv-ndd-19-20-q17",
@@ -6163,7 +6350,8 @@
           "text": "Năm tôi mười ba tuổi, nhân dịp kỉ niệm một trăm năm ngày thành lập"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Hai bộ phận đứng đầu câu là \"Năm tôi mười ba tuổi\" và \"nhân dịp kỉ niệm một trăm năm ngày thành lập\" là trạng ngữ chỉ thời gian và hoàn cảnh. Phần \"trên xe hoa dẫn đầu\" nằm trong vị ngữ."
     },
     {
       "id": "quiz-tv-ndd-19-20-q18",
@@ -6191,7 +6379,8 @@
           "text": "Không có âm đầu, chỉ có vần “ăn”, thanh ngang."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Một tiếng có tối đa ba bộ phận: âm đầu, vần và thanh. Tiếng \"ăn\" không có âm đầu (khuyết âm đầu), chỉ có vần \"ăn\" và thanh ngang (không dấu)."
     },
     {
       "id": "quiz-tv-ndd-19-20-q19",
@@ -6219,7 +6408,8 @@
           "text": "loạng choạng, khu vực, đá dăm, đường đua, cuộc thi, xuất phát."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Nhóm B gồm toàn từ ghép: \"vị trí, vòng cua, vận động viên, đường đua, đường chạy, sợ hãi\". Nhóm A có từ láy \"xôn xao\", nhóm C có từ láy \"loạng choạng\"."
     },
     {
       "id": "quiz-tv-ndd-19-20-q20",
@@ -6247,7 +6437,8 @@
           "text": "Lặp từ ngữ."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đại từ \"Nó\" ở câu thứ hai được dùng để thay thế cho cụm danh từ \"hạt lúa thứ hai\" ở câu thứ nhất, giúp hai câu liên kết bằng phép thay thế từ ngữ."
     },
     {
       "id": "quiz-tv-ndd-19-20-q21",
@@ -6275,7 +6466,8 @@
           "text": "Cả hai ý trên"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Mỗi vế trong câu ghép vừa có cấu tạo giống một câu đơn (gồm đủ chủ ngữ, vị ngữ), vừa thể hiện một ý có mối quan hệ chặt chẽ với các vế câu còn lại."
     },
     {
       "id": "quiz-tv-ndd-19-20-q22",
@@ -6303,7 +6495,8 @@
           "text": "chai"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Nghĩa gốc của từ \"lưng\" là bộ phận phía sau cơ thể người hoặc động vật; ghép với \"còng\" thành \"lưng còng\" mang nghĩa gốc. Còn \"lưng đèo\" và \"lưng chai\" mang nghĩa chuyển."
     },
     {
       "id": "quiz-tv-ndd-19-20-q23",
@@ -6331,7 +6524,8 @@
           "text": "4 động từ"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu văn có 4 động từ chỉ hoạt động, trạng thái là: \"đồng ý\", \"cho\", \"ở\", \"làm\"."
     },
     {
       "id": "quiz-tv-ndd-19-20-q24",
@@ -6359,7 +6553,8 @@
           "text": "Thính giác và thị giác"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Trong đoạn thơ, tác giả cảm nhận mùa xuân bằng thính giác (nghe tiếng chim chiền chiện \"hót chi mà vang trời\") và xúc giác (\"đưa tay tôi hứng\" từng giọt âm thanh như giọt sương rơi)."
     },
     {
       "id": "quiz-tv-ndd-21-22-q1",
@@ -6387,7 +6582,8 @@
           "text": "Lối sống và nếp nghĩ đã hình thành từ lâu đời và được truyền từ thế hệ này sang thế hệ khác"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "\"Truyền thống\" là lối sống và nếp nghĩ tốt đẹp đã hình thành từ lâu đời và được truyền từ thế hệ này sang thế hệ khác (phương án A còn hẹp, phương án B thiếu yếu tố lâu đời và sự kế thừa qua các thế hệ)."
     },
     {
       "id": "quiz-tv-ndd-21-22-q2",
@@ -6415,7 +6611,8 @@
           "text": "So sánh."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Câu văn sử dụng biện pháp nhân hóa (gán ý muốn, hành động như sinh vật có ý thức cho biển cả: \"muốn nuốt tươi\") kết hợp với phép so sánh qua từ \"như\" (\"như con mập đớp con cá chim nhỏ bé\")."
     },
     {
       "id": "quiz-tv-ndd-21-22-q3",
@@ -6443,7 +6640,8 @@
           "text": "Từ nhiều nghĩa"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Các từ \"ca\" trong \"ca nước\" (đồ đựng), \"ca 3\" (kíp làm việc), \"ca mổ\" (trường hợp phẫu thuật), \"ca vọng cổ\" (hát) đọc giống nhau nhưng có nghĩa hoàn toàn khác nhau, nên là từ đồng âm."
     },
     {
       "id": "quiz-tv-ndd-21-22-q4",
@@ -6471,7 +6669,8 @@
           "text": "Nhanh nhẹn"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Trong câu văn, từ \"từ từ\" diễn tả sự di chuyển chậm rãi, nhẹ nhàng; từ đồng nghĩa với nó là \"chầm chậm\" (\"mạnh mẽ\" và \"nhanh nhẹn\" không cùng nghĩa)."
     },
     {
       "id": "quiz-tv-ndd-21-22-q5",
@@ -6499,7 +6698,8 @@
           "text": "Tiếng lanh canh của thuyền chài gỡ những mẻ cá cuối cùng"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "\"Đâu đó\" và \"từ sau khúc quanh vắng lặng của dòng sông\" là trạng ngữ chỉ nơi chốn. Toàn bộ cụm danh từ thực hiện hoạt động \"truyền đi trên mặt nước...\" là chủ ngữ: \"Tiếng lanh canh của thuyền chài gỡ những mẻ cá cuối cùng\"."
     },
     {
       "id": "quiz-tv-ndd-21-22-q6",
@@ -6527,7 +6727,8 @@
           "text": "Ý chí quyết tâm vượt khó"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"Thác\" và \"ghềnh\" là những đoạn sông hiểm trở, nhiều đá và dốc. Câu tục ngữ \"Lên thác, xuống ghềnh\" ví cuộc đời gặp nhiều gian nan, vất vả, trắc trở."
     },
     {
       "id": "quiz-tv-ndd-21-22-q7",
@@ -6555,7 +6756,8 @@
           "text": "Động từ"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Trong câu tục ngữ này, \"thưa thớt\" là từ cổ mang nghĩa là trình bày, thưa gửi, nói ra điều mình biết (đối với \"nghe\" ở vế sau), nên thuộc từ loại động từ."
     },
     {
       "id": "quiz-tv-ndd-21-22-q8",
@@ -6583,7 +6785,8 @@
           "text": "Tươi tắn, mộc mạc, độc đáo, tủm tỉm"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Dòng C gồm các từ láy \"tươi tắn\", \"mộc mạc\", \"độc đáo\", \"tủm tỉm\". Dòng A chứa từ ghép \"bình chọn\", còn dòng B chứa từ ghép \"giận dữ\"."
     },
     {
       "id": "quiz-tv-ndd-21-22-q9",
@@ -6611,7 +6814,8 @@
           "text": "Câu nghi vấn"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu \"Ngoài đường cái, người chạy táo tác.\" dùng để kể lại, miêu tả sự việc và kết thúc bằng dấu chấm nên thuộc kiểu câu kể (câu trần thuật)."
     },
     {
       "id": "quiz-tv-ndd-21-22-q10",
@@ -6639,7 +6843,8 @@
           "text": "2 lỗi"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Hai câu có 3 lỗi chính tả: \"trật ních\" viết đúng là \"chật ních\"; \"chải\" những tấm lông thú viết đúng là \"trải\" (bày ra mặt sàn); \"dữa sàn\" viết đúng là \"giữa sàn\"."
     },
     {
       "id": "quiz-tv-ndd-21-22-q11",
@@ -6667,7 +6872,8 @@
           "text": "Xinh đẹp, xinh tươi, xinh xinh, lộng lẫy, rực rỡ, thướt tha"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Dòng B gồm các từ \"thùy mị, hiền dịu, hiền hậu, dịu dàng, đằm thắm, nết na\" đều miêu tả nét đẹp tâm hồn, tính cách bên trong của con người. Dòng A tả cảnh vật, dòng C tả vẻ đẹp hình thức bên ngoài."
     },
     {
       "id": "quiz-tv-ndd-21-22-q12",
@@ -6695,7 +6901,8 @@
           "text": "Dùng để dẫn lời nói trực tiếp của nhân vật"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Phần đặt trong dấu ngoặc kép đi sau dấu hai chấm là nguyên văn lời nói của người dân lúc đó, nên dấu ngoặc kép dùng để dẫn lời nói trực tiếp của nhân vật."
     },
     {
       "id": "quiz-tv-ndd-21-22-q13",
@@ -6723,7 +6930,8 @@
           "text": "Từ đồng nghĩa"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"Xanh\" trong \"cây lá xanh tươi\" mang nghĩa gốc chỉ màu sắc của lá cây; từ đó chuyển nghĩa thành \"đầu xanh\" để chỉ mái tóc còn trẻ, tuổi thanh xuân. Vì có mối liên hệ về nghĩa nên đây là từ nhiều nghĩa."
     },
     {
       "id": "quiz-tv-ndd-21-22-q14",
@@ -6751,7 +6959,8 @@
           "text": "Thời gian và nơi chốn"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Trạng ngữ \"Sau câu chuyện kì lạ ấy\" bổ sung ý nghĩa chỉ thời gian; trạng ngữ \"ở nhiều thành phố Hi Lạp và La Mã\" bổ sung ý nghĩa chỉ nơi chốn."
     },
     {
       "id": "quiz-tv-ndd-21-22-q15",
@@ -6779,7 +6988,8 @@
           "text": "Ngày, ghi, ngát, ngữ"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Điền lần lượt các tiếng \"ngày, ghi, ngát, ngữ\" vào chỗ chấm sẽ được các cụm từ có nghĩa và đúng chính tả: \"một ngày đáng ghi nhớ\", \"bát ngát cờ, đèn, hoa và biểu ngữ\"."
     },
     {
       "id": "quiz-tv-ndd-21-22-q16",
@@ -6807,7 +7017,8 @@
           "text": "Công chúng"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "\"Công chúng\" là từ chỉ đông đảo những người đọc, xem, nghe trong quan hệ tiếp nhận tác phẩm của tác giả, diễn viên. Còn \"công dân\" chỉ người dân một nước, \"công nhân\" chỉ người lao động sản xuất."
     },
     {
       "id": "quiz-tv-ndd-21-22-q17",
@@ -6835,7 +7046,8 @@
           "text": "biếng - chăm"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Việc nhà thì nhác, việc chú bác thì siêng\", dùng cặp từ trái nghĩa \"nhác\" (lười biếng) – \"siêng\" (chăm chỉ) để phê phán người lười việc nhà nhưng lại sốt sắng việc bên ngoài."
     },
     {
       "id": "quiz-tv-ndd-21-22-q18",
@@ -6863,7 +7075,8 @@
           "text": "Thính giác và khứu giác"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Tác giả đã quan sát cơn mưa bằng thị giác (nhìn thấy \"trong nhà bỗng tối sầm\") và khứu giác (ngửi thấy \"một mùi nồng ngai ngái\")."
     },
     {
       "id": "quiz-tv-ndd-21-22-q19",
@@ -6891,7 +7104,8 @@
           "text": "Thay thế từ ngữ"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu thứ hai dùng đại từ \"hắn\" để thay thế cho cụm danh từ \"tên chúa tàu ấy\" ở câu thứ nhất, giúp hai câu liên kết với nhau bằng phép thay thế từ ngữ."
     },
     {
       "id": "quiz-tv-ndd-21-22-q20",
@@ -6919,7 +7133,8 @@
           "text": "16 từ"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu văn gồm 14 từ: \"Nhờ / bạn / giúp đỡ / lại / có / chí / học hành / nhiều / năm / liền / Hanh / là / học sinh / tiên tiến\"."
     },
     {
       "id": "quiz-tv-ndd-21-22-q21",
@@ -6947,7 +7162,8 @@
           "text": "Mới đầu xuân năm kia, những hạt thảo quả gieo trên đất rừng, qua một năm, đã lớn cao đến bụng người."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Câu B là câu ghép có 3 vế với đầy đủ chủ ngữ – vị ngữ riêng: \"Nắng trưa / đã rọi xuống đỉnh đầu\", \"rừng sâu / vẫn ẩm lạnh\", \"ánh nắng / lọt qua lá trong xanh\". Câu A và C là câu đơn."
     },
     {
       "id": "quiz-tv-ndd-21-22-q22",
@@ -6975,7 +7191,8 @@
           "text": "2 tính từ."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Đoạn thơ có 4 tính từ miêu tả tính chất, phẩm chất gồm: \"lặng thầm\", \"giỏi\", \"nết na\", \"ngoan\"."
     },
     {
       "id": "quiz-tv-ndd-21-22-q23",
@@ -7003,7 +7220,8 @@
           "text": "Hai vị ngữ"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chủ ngữ \"hương vườn thơm thoảng\" có 4 cụm động từ cùng làm vị ngữ nối tiếp nhau: (1) \"bắt đầu rón rén bước ra\", (2) \"tung tăng trong ngọn gió nhẹ\", (3) \"nhảy trên cỏ\", (4) \"trườn trên những thân cành\"."
     },
     {
       "id": "quiz-tv-ndd-21-22-q24",
@@ -7031,7 +7249,8 @@
           "text": "Tương phản."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Hai vế \"Muốn cho trẻ hiểu biết\" (nguyên nhân) và \"Thế là bố sinh ra\" (kết quả) liên kết với nhau biểu thị quan hệ nguyên nhân – kết quả."
     },
     {
       "id": "quiz-tv-ndd-20-21-q1",
@@ -7059,7 +7278,8 @@
           "text": "Từ đồng âm."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "\"Tựa\" trong \"tựa vào nền trời\" là động từ chỉ trạng thái dựa vào, kề sát vào; còn \"tựa\" trong \"tựa cái lồng\" có nghĩa là giống như (so sánh). Hai từ phát âm giống nhau nhưng khác nghĩa và từ loại nên là từ đồng âm."
     },
     {
       "id": "quiz-tv-ndd-20-21-q2",
@@ -7087,7 +7307,8 @@
           "text": "vất vả - lao đao"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "\"Lặng thinh\" (im ắng, không tiếng động) trái nghĩa với \"náo nhiệt\" (ồn ào, đông vui). Hai cặp từ ở dòng A (\"yên tĩnh – tĩnh lặng\") và dòng C (\"vất vả – lao đao\") đều là từ đồng nghĩa hoặc gần nghĩa."
     },
     {
       "id": "quiz-tv-ndd-20-21-q3",
@@ -7115,7 +7336,8 @@
           "text": "một cánh diều"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Mảnh trăng non đầu tháng nhỏ, cong và lơ lửng trên bầu trời nên phù hợp để so sánh với \"một cánh diều\" (không hợp với \"tiếng sáo\" là âm thanh hay \"những hạt ngọc\" số nhiều)."
     },
     {
       "id": "quiz-tv-ndd-20-21-q4",
@@ -7143,7 +7365,8 @@
           "text": "Từ đồng nghĩa"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Các từ \"ước mơ\", \"ước muốn\", \"mong ước\", \"khát vọng\" đều chỉ niềm mong mỏi tha thiết về điều tốt đẹp, nên chúng là các từ đồng nghĩa."
     },
     {
       "id": "quiz-tv-ndd-20-21-q5",
@@ -7171,7 +7394,8 @@
           "text": "Làm cho cái tốt, cái hay lan tỏa, nảy nở thêm ra."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"Phát minh\" là nghĩ ra, tìm ra hoặc chế tạo ra điều mới mẻ trước tiên, mang lại giá trị lớn cho khoa học và đời sống loài người (ý B là \"phát hiện\", ý C là \"phát triển\")."
     },
     {
       "id": "quiz-tv-ndd-20-21-q6",
@@ -7199,7 +7423,8 @@
           "text": "Từ \"hay\" trong câu: Cuốn truyện đó rất hay."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Từ \"như\" ở câu B là quan hệ từ dùng để nối hai đối tượng so sánh (\"nụ cười tươi tắn\" với \"hoa mới nở\"). Trong câu A, \"với\" là động từ (vươn tay lấy); trong câu C, \"hay\" là tính từ."
     },
     {
       "id": "quiz-tv-ndd-20-21-q7",
@@ -7227,7 +7452,8 @@
           "text": "Muốn thử thách sức lực thì phải lao động vất vả."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu tục ngữ ví vàng thật phải thử qua lửa đỏ cũng như con người phải trải qua gian nan, thử thách mới bộc lộ được bản lĩnh và ngày càng trưởng thành hơn."
     },
     {
       "id": "quiz-tv-ndd-20-21-q8",
@@ -7255,7 +7481,8 @@
           "text": "(3) – (2) – (1)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Trật tự hợp lí là (2) – (1) – (3): câu (2) giới thiệu chung về con chim gáy, câu (1) tả chi tiết ngoại hình từ đôi mắt đến vòng cườm ở cổ, rồi câu (3) nói tiếp về tiếng gáy và vòng cườm vừa nhắc ở câu (1)."
     },
     {
       "id": "quiz-tv-ndd-20-21-q9",
@@ -7283,7 +7510,8 @@
           "text": "cu cu, cuốc cuốc, xa xa, đi đứng, máy móc"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Dòng A gồm toàn các từ láy: \"ba ba\", \"chôm chôm\", \"oe oe\", \"xanh xanh\", \"nằng nặng\". Dòng B có từ ghép \"làm lành\", dòng C có các từ ghép \"đi đứng\", \"máy móc\"."
     },
     {
       "id": "quiz-tv-ndd-20-21-q10",
@@ -7311,7 +7539,8 @@
           "text": "Cây lấy gỗ, cây cổ thụ, cây bút"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Nghĩa gốc của \"cây\" là chỉ loài thực vật có rễ, thân, lá như \"cây lá đỏ, cây xanh, cây ăn quả\". Dòng B có \"cây rơm\" và dòng C có \"cây bút\" mang nghĩa chuyển."
     },
     {
       "id": "quiz-tv-ndd-20-21-q11",
@@ -7339,7 +7568,8 @@
           "text": "Không có âm đầu, vần “ưa”, thanh ngang."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Tiếng \"ưa\" không có phụ âm đầu (khuyết âm đầu), chỉ có phần vần \"ưa\" và thanh ngang (không dấu)."
     },
     {
       "id": "quiz-tv-ndd-20-21-q12",
@@ -7367,7 +7597,8 @@
           "text": "bền chí, bền vững"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "\"Bền vững\" và \"bền chặt\" đều chỉ sự vững vàng, chắc chắn, khó phá vỡ nên đồng nghĩa với \"bền chắc\". Còn \"bền bỉ\" (A) và \"bền chí\" (C) chỉ sự kiên trì về ý chí, tinh thần."
     },
     {
       "id": "quiz-tv-ndd-20-21-q13",
@@ -7395,7 +7626,8 @@
           "text": "Đoạn đường"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Toàn bộ cụm danh từ \"Đoạn đường dành riêng cho dân bản tôi đi về\" nêu đối tượng được nói đến nên là chủ ngữ của câu; phần \"phải vượt qua một con suối to\" là vị ngữ."
     },
     {
       "id": "quiz-tv-ndd-20-21-q14",
@@ -7423,7 +7655,8 @@
           "text": "Một động từ, hai tính từ"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Câu văn có 2 động từ là \"trở về\", \"thấy\" và 2 tính từ chỉ trạng thái, cảm giác là \"bình yên\", \"thong thả\"."
     },
     {
       "id": "quiz-tv-ndd-20-21-q15",
@@ -7451,7 +7684,8 @@
           "text": "Ai là gì?"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu có chủ ngữ \"Cái đẹp của Hạ Long\" và vị ngữ nối bằng từ \"là\" (\"là sự kì vĩ của thiên nhiên\") dùng để nhận định, giới thiệu sự vật, thuộc kiểu câu \"Ai là gì?\"."
     },
     {
       "id": "quiz-tv-ndd-20-21-q16",
@@ -7479,7 +7713,8 @@
           "text": "Quan hệ giả thiết -kết quả"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Cặp quan hệ từ \"Nếu ... thì ...\" đặt ra một điều kiện giả định (\"bạn Hùng học tập chăm chỉ\") và kết quả tương ứng (\"bạn ấy đã không bị điểm kém\"), biểu thị quan hệ giả thiết – kết quả."
     },
     {
       "id": "quiz-tv-ndd-20-21-q17",
@@ -7507,7 +7742,8 @@
           "text": "Nhân hóa và so sánh"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu văn vừa nhân hóa \"những giọt mưa thu\" mang tính cách dịu dàng của con người, vừa dùng từ \"như\" để so sánh giọt mưa với \"tiếng bước chân nhón nhẹ nhàng trên thảm lá khô\"."
     },
     {
       "id": "quiz-tv-ndd-20-21-q18",
@@ -7535,7 +7771,8 @@
           "text": "đập"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Trong ngữ cảnh \"đàn chim chao cánh bay đi\", từ \"chao\" có nghĩa là nghiêng cánh liệng sang một bên khi bay, nên đồng nghĩa với từ \"nghiêng\"."
     },
     {
       "id": "quiz-tv-ndd-20-21-q19",
@@ -7563,7 +7800,8 @@
           "text": "Thức khuya dậy sớm"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "\"Một nắng hai sương\", \"chân lấm tay bùn\" và \"thức khuya dậy sớm\" đều chỉ sự vất vả, chịu thương chịu khó; riêng \"cày sâu cuốc bẫm\" nhấn mạnh cách làm đất kĩ lưỡng, cẩn thận khi làm ruộng nên không đồng nghĩa với nhóm trên."
     },
     {
       "id": "quiz-tv-ndd-20-21-q20",
@@ -7591,7 +7829,8 @@
           "text": "Chỉ thời gian và sự so sánh."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Trạng ngữ \"Ít hôm sau\" chỉ thời gian, còn trạng ngữ \"như với một người bạn\" (dùng từ \"như\") biểu thị sự so sánh."
     },
     {
       "id": "quiz-tv-ndd-20-21-q21",
@@ -7619,7 +7858,8 @@
           "text": "Ngăn cách các vị ngữ."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Các từ ngữ \"khe khẽ\", \"đều đều\", \"không ngữ điệu\" đều đứng sau bổ trợ, làm rõ cách thức cho động từ \"nói\", nên dấu phẩy dùng để ngăn cách các bộ phận cùng chức vụ này."
     },
     {
       "id": "quiz-tv-ndd-20-21-q22",
@@ -7647,7 +7887,8 @@
           "text": "Rau khúc vừa dai, vừa dẻo."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Câu B là câu ghép có 2 vế nối bằng quan hệ từ \"nhưng\", mỗi vế đều có chủ ngữ – vị ngữ riêng: \"Mùa rau khúc / kéo dài\" và \"thời gian có rau ngon / lại ngắn\". Câu A và C đều là câu đơn."
     },
     {
       "id": "quiz-tv-ndd-20-21-q23",
@@ -7675,7 +7916,8 @@
           "text": "Dấu hai chấm (:)"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Bộ phận đứng sau ngoặc đơn (\"chăn màn, giường chiếu, xoong nồi, ấm chén pha trà,...\") liệt kê, giải thích cụ thể cho \"những thứ cần thiết\" đứng trước, nên cần điền dấu hai chấm (:)."
     },
     {
       "id": "quiz-tv-ndd-20-21-q24",
@@ -7703,7 +7945,8 @@
           "text": "Bốn quan hệ từ"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Câu văn có 3 quan hệ từ là: \"và\" (nối các động từ), \"của\" (nối \"những bước chân\" với \"tôi\") và \"để\" (chỉ mục đích: \"để tự tin lớn lên...\")."
     },
     {
       "id": "quiz-toan-ndd-24-25-q1",
@@ -7736,7 +7979,8 @@
           "text": "tuổi."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Hiệu số tuổi không đổi theo thời gian, nên hiện nay mẹ vẫn hơn con 30 tuổi.\nTuổi con hiện nay là: (54 - 30) : 2 = 12 (tuổi)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q2",
@@ -7769,7 +8013,8 @@
           "text": ""
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Phân số thập phân 1001/1000 = 1 + 1/1000 = 1,001."
     },
     {
       "id": "quiz-toan-ndd-24-25-q3",
@@ -7802,7 +8047,8 @@
           "text": "đồng."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "2 bóng + 3 bút = 108 000 đồng → 8 bóng + 12 bút = 432 000 đồng.\n3 bóng + 4 bút = 159 000 đồng → 9 bóng + 12 bút = 477 000 đồng.\nGiá 1 quả bóng là: 477 000 - 432 000 = 45 000 (đồng)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q4",
@@ -7835,7 +8081,8 @@
           "text": ""
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Diện tích hình vuông ABCD là: 10 × 10 = 100 (cm²).\nBốn góc trắng ghép lại thành 1 hình tròn đường kính 10 cm (bán kính 5 cm), diện tích là: 5 × 5 × 3,14 = 78,5 (cm²).\nDiện tích phần tô đậm là: 100 - 78,5 = 21,5 (cm²)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q5",
@@ -7868,7 +8115,8 @@
           "text": ""
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Trong số thập phân 62,359, chữ số 5 đứng ở hàng phần trăm nên có giá trị là 5/100."
     },
     {
       "id": "quiz-toan-ndd-24-25-q6",
@@ -7901,7 +8149,8 @@
           "text": ""
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "(y - 1,5) × 1,2 = 6,216\ny - 1,5 = 6,216 : 1,2 = 5,18\ny = 5,18 + 1,5 = 6,68."
     },
     {
       "id": "quiz-toan-ndd-24-25-q7",
@@ -7934,7 +8183,8 @@
           "text": "viên."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Phân số chỉ số bi xanh là: 1 - 1/2 - 1/4 = 1/4 (tổng số bi).\nSố bi xanh của Tùng là: 48 × 1/4 = 12 (viên)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q8",
@@ -7967,7 +8217,8 @@
           "text": ""
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Số thừa số trong tích là: (2023 - 3) : 10 + 1 = 203 (thừa số), đều tận cùng là 3.\nTích các chữ số 3 lặp lại theo chu kì 4 số (3, 9, 7, 1). Vì 203 : 4 = 50 dư 3 nên chữ số tận cùng của tích là số thứ 3 trong chu kì: 7."
     },
     {
       "id": "quiz-toan-ndd-24-25-q9",
@@ -8000,7 +8251,8 @@
           "text": ""
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Dãy số cách đều 7 đơn vị (10 - 3 = 7, 17 - 10 = 7...).\nSố thứ 18 là: 3 + (18 - 1) × 7 = 3 + 119 = 122."
     },
     {
       "id": "quiz-toan-ndd-24-25-q10",
@@ -8033,7 +8285,8 @@
           "text": ""
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Trên cùng quãng đường, tỉ số thời gian là 4/3 nên tỉ số vận tốc là 3/4.\nHiệu số phần vận tốc là 4 - 3 = 1 phần, ứng với 15 km/giờ → vận tốc ban đầu là: 15 × 3 = 45 (km/giờ).\nQuãng đường AB dài: 45 × 4 = 180 (km)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q11",
@@ -8066,7 +8319,8 @@
           "text": ""
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Tổng ba số là: 98 × 3 = 294.\nTổng số thứ hai và số thứ ba là: 54,5 × 2 = 109.\nSố thứ nhất là: 294 - 109 = 185."
     },
     {
       "id": "quiz-toan-ndd-24-25-q12",
@@ -8099,7 +8353,8 @@
           "text": ""
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Số số hạng của tổng là: (2,4 - 0,1) : 0,1 + 1 = 24 (số).\nGiá trị biểu thức là: (0,1 + 2,4) × 24 : 2 = 2,5 × 12 = 30."
     },
     {
       "id": "quiz-toan-ndd-24-25-q13",
@@ -8132,7 +8387,8 @@
           "text": ""
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Khi tăng chiều cao thêm 3 dm thì thể tích tăng 96 dm³, nên diện tích đáy là: 96 : 3 = 32 (dm²).\nThể tích hình hộp chữ nhật ban đầu là: 32 × 7 = 224 (dm³)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q14",
@@ -8165,7 +8421,8 @@
           "text": ""
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Sau ngày thứ nhất còn lại: 1 - 2/5 = 3/5 (số thóc ban đầu).\nSau ngày thứ hai còn lại: 3/5 × (1 - 5/6) = 3/5 × 1/6 = 1/10 (số thóc ban đầu).\nSố thóc lúc đầu là: 126 : 1/10 = 1260 (kg)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q15",
@@ -8198,7 +8455,8 @@
           "text": ""
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Gọi số thứ ba là c → số thứ hai là 3c + 2 → số thứ nhất là 3(3c + 2) + 2 = 9c + 8.\nTổng ba số: 13c + 10 = 2012 → c = (2012 - 10) : 13 = 154.\nSố thứ nhất là: 9 × 154 + 8 = 1394."
     },
     {
       "id": "quiz-toan-ndd-24-25-q16",
@@ -8231,7 +8489,8 @@
           "text": "ngày."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Đây là bài toán tỉ lệ nghịch. Tổng số công để làm xong đoạn đường là: 4 × 6 = 24 (công).\n8 người làm xong trong: 24 : 8 = 3 (ngày)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q17",
@@ -8264,7 +8523,8 @@
           "text": ""
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Tổng 6 thùng là: 316 + 327 + 336 + 338 + 349 + 351 = 2017 (kg).\nKhối lượng bán sáng gấp 4 lần chiều nên tổng 5 thùng đã bán chia hết cho (4 + 1) = 5.\nVì 2017 - 327 = 1690 chia hết cho 5 nên thùng còn lại là 327 kg."
     },
     {
       "id": "quiz-toan-ndd-24-25-q18",
@@ -8297,7 +8557,8 @@
           "text": "tuổi."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "1 năm = 12 tháng, nên tuổi ông gấp 12 lần tuổi cháu.\nTổng số phần bằng nhau: 12 + 1 = 13 (phần).\nTuổi ông hiện nay là: 78 : 13 × 12 = 72 (tuổi)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q19",
@@ -8330,7 +8591,8 @@
           "text": ""
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Vì 1 tấn = 1000 kg nên 12,4 tấn = 12,4 × 1000 = 12 400 kg."
     },
     {
       "id": "quiz-toan-ndd-24-25-q20",
@@ -8363,7 +8625,8 @@
           "text": "km/giờ."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Vận tốc dòng nước = (Vận tốc xuôi dòng - Vận tốc ngược dòng) : 2 = (27 - 21,6) : 2 = 2,7 (km/giờ)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q21",
@@ -8396,7 +8659,8 @@
           "text": "giờ."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Trong 1 giờ, cả ba người làm được: 1/4 + 1/6 + 1/12 = 6/12 = 1/2 (công việc).\nThời gian cả ba làm chung xong công việc là: 1 : 1/2 = 2 (giờ)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q22",
@@ -8429,7 +8693,8 @@
           "text": ""
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Khối lượng cả bao gạo là: 149,5 : 65% = 230 (kg).\n4/5 khối lượng bao gạo là: 230 × 4/5 = 184 (kg)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q23",
@@ -8462,7 +8727,8 @@
           "text": "viên."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Tổng số bi không đổi. Lúc đầu bi Nam bằng 2/(2+5) = 2/7 tổng số bi; sau khi thêm 10 viên bằng 1/(1+2) = 1/3 tổng số bi.\nPhân số chỉ 10 viên là: 1/3 - 2/7 = 1/21 (tổng số bi) → tổng số bi là 210 viên.\nLúc đầu Bình có: 210 × 5/7 = 150 (viên)."
     },
     {
       "id": "quiz-toan-ndd-24-25-q24",
@@ -8495,7 +8761,8 @@
           "text": ""
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Số tiền giảm là: 15 000 - 12 000 = 3 000 (đồng).\nTỉ số phần trăm đã giảm là: 3 000 : 15 000 × 100% = 20%."
     },
     {
       "id": "quiz-toan-ndd-22-23-q1",
@@ -8528,7 +8795,8 @@
           "text": "36 ngày"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Tổng số suất ăn (số ngày 1 người ăn hết số gạo) là: 60 × 24 = 1440 (suất).\nSố ngày để 90 người ăn hết số gạo đó là: 1440 : 90 = 16 (ngày).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-22-23-q2",
@@ -8561,7 +8829,8 @@
           "text": "130 và 311"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Hiệu bằng 1/4 số bé nên số lớn bằng 1 + 1/4 = 5/4 số bé (tỉ số 5 : 4).\nTổng số phần: 5 + 4 = 9 (phần).\nSố bé là: 441 : 9 × 4 = 196; số lớn là: 441 - 196 = 245."
     },
     {
       "id": "quiz-toan-ndd-22-23-q3",
@@ -8594,7 +8863,8 @@
           "text": "180cm2"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Đáy bé hình thang là: 12 : 2 = 6 (cm).\nChiều cao hình thang là: 12 × 60% = 7,2 (cm).\nDiện tích hình thang là: (12 + 6) × 7,2 : 2 = 64,8 (cm²).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-ndd-22-23-q4",
@@ -8627,7 +8897,8 @@
           "text": "10 tuổi"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Hai chị em sinh đôi có cùng số tuổi và mỗi bạn bằng 2/3 tuổi anh trai.\nCoi tuổi anh là 3 phần thì mỗi bạn gái là 2 phần; tổng là 2 + 2 + 3 = 7 (phần).\nTuổi Mai là: 35 : 7 × 2 = 10 (tuổi)."
     },
     {
       "id": "quiz-toan-ndd-22-23-q5",
@@ -8660,7 +8931,8 @@
           "text": "0,0584kg"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Ta biết 1 kg = 1000 g.\nĐổi đơn vị: 5840 g = 5840 : 1000 = 5,84 kg.\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-22-23-q6",
@@ -8693,7 +8965,8 @@
           "text": "9 lần"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Đổi 2 1/4 = 9/4.\nTa lấy 9/4 : 1/8 = 9/4 × 8 = 18 (lần)."
     },
     {
       "id": "quiz-toan-ndd-22-23-q7",
@@ -8726,7 +8999,8 @@
           "text": "20cm"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Áp dụng công thức diện tích hình tam giác: S = (đáy × chiều cao) : 2, suy ra đáy = S × 2 : chiều cao.\nCạnh đáy của tam giác đó là: 384 × 2 : 24 = 32 (cm).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-ndd-22-23-q8",
@@ -8759,7 +9033,8 @@
           "text": "12,44cm2"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Diện tích hình vuông ABCD là: 4 × 4 = 16 (cm²).\nPhần trắng là 1/4 hình tròn bán kính 4 cm, diện tích là: 4 × 4 × 3,14 : 4 = 12,56 (cm²).\nDiện tích phần tô màu là: 16 - 12,56 = 3,44 (cm²)."
     },
     {
       "id": "quiz-toan-ndd-22-23-q9",
@@ -8792,7 +9067,8 @@
           "text": "150km"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Trên cùng quãng đường AB, tỉ số thời gian xuôi dòng và ngược dòng là 5/6 nên tỉ số vận tốc xuôi dòng và ngược dòng là 6/5.\nHiệu số phần bằng nhau là: 6 - 5 = 1 (phần), ứng với 6 km/giờ.\nVận tốc ca nô khi xuôi dòng là: 6 × 6 = 36 (km/giờ).\nKhoảng cách từ bến A đến bến B là: 36 × 5 = 180 (km). Đáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-22-23-q10",
@@ -8825,7 +9101,8 @@
           "text": "84m"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Đổi đơn vị: 1,2 km = 1200 m.\n70% của 1,2 km là: 1200 × 70 : 100 = 840 (m).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-22-23-q11",
@@ -8858,7 +9135,8 @@
           "text": "37,5l"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Thể tích bể là: 25 × 40 × 50 = 50 000 (cm³) = 50 lít.\nPhần cần đổ thêm chiếm: 95% - 25% = 70% thể tích bể (vì 1/4 = 25%).\nSố lít nước cần đổ thêm là: 50 × 70% = 35 (lít)."
     },
     {
       "id": "quiz-toan-ndd-22-23-q12",
@@ -8891,7 +9169,8 @@
           "text": ""
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Trong số thập phân 37,568, chữ số 8 ở hàng phần nghìn nên có giá trị là 8/1000."
     },
     {
       "id": "quiz-toan-ndd-22-23-q13",
@@ -8924,7 +9203,8 @@
           "text": "45"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Khi viết thêm 12 vào bên trái số có hai chữ số, số mới hơn số cũ 1200 đơn vị.\nHiệu số phần bằng nhau là: 26 - 1 = 25 (phần).\nSố tự nhiên cần tìm là: 1200 : 25 = 48 (thử lại: 1248 : 48 = 26).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-ndd-22-23-q14",
@@ -8957,7 +9237,8 @@
           "text": "2,16 và 3,6"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Thương của hai số là 0,6 = 3/5, tức là tỉ số của số bé và số lớn là 3/5.\nHiệu số phần bằng nhau là: 5 - 3 = 2 (phần).\nSố bé là: 1,8 : 2 × 3 = 2,7.\nSố lớn là: 2,7 + 1,8 = 4,5. Đáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-22-23-q15",
@@ -8990,7 +9271,8 @@
           "text": "17"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Rút gọn 27/45 = 3/5 (chia cả tử và mẫu cho 9).\nQuy đồng lên mẫu 35: 3/5 = 21/35 → vậy a = 21."
     },
     {
       "id": "quiz-toan-ndd-22-23-q16",
@@ -9023,7 +9305,8 @@
           "text": "10101"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Vì abcdabcdabcd = abcd × 100010001 nên x = abcdabcdabcd : abcd = 100010001."
     },
     {
       "id": "quiz-toan-ndd-22-23-q17",
@@ -9056,7 +9339,8 @@
           "text": ""
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "0,29% = 0,29 / 100 = 29 / 10000."
     },
     {
       "id": "quiz-toan-ndd-22-23-q18",
@@ -9089,7 +9373,8 @@
           "text": "3dm"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Thể tích khối sắt hình lập phương bằng lượng nước tràn ra là 27 lít = 27 dm³.\nVì 27 = 3 × 3 × 3 nên cạnh của khối sắt hình lập phương đó là 3 dm.\nĐáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-22-23-q19",
@@ -9122,7 +9407,8 @@
           "text": "671,9"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Khi nhân một số thập phân với 0,01, ta chỉ việc chuyển dấu phẩy của số đó sang bên trái hai chữ số.\nTa có: 67,19 × 0,01 = 0,6719.\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-22-23-q20",
@@ -9155,7 +9441,8 @@
           "text": "510m"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Số cây trồng ở mỗi bên đường là: 102 : 2 = 51 (cây).\nVì hai đầu đường đều trồng cây nên số khoảng cách ở mỗi bên là: 51 - 1 = 50 (khoảng).\nĐộ dài đoạn đường đó là: 50 × 5 = 250 (m).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-22-23-q21",
@@ -9188,7 +9475,8 @@
           "text": "20%"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Nửa chu vi (tổng chiều dài và chiều rộng) bằng 50% chu vi.\nChiều dài chiếm số phần trăm chu vi là: 50% - 18,75% = 31,25% (chu vi).\nTỉ số phần trăm của chiều rộng và chiều dài là: 18,75% : 31,25% = 0,6 = 60%.\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-22-23-q22",
@@ -9221,7 +9509,8 @@
           "text": "24"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Số thập phân có 4 chữ số khác nhau và phần nguyên có 1 chữ số (gồm các chữ số 0; 3; 4; 7):\n- Hàng đơn vị có 4 cách chọn (cả chữ số 0 đều đứng ở phần nguyên được), hàng phần mười có 3 cách, hàng phần trăm có 2 cách, hàng phần nghìn có 1 cách.\nSố các số viết được là: 4 × 3 × 2 × 1 = 24 (số).\nĐáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-22-23-q23",
@@ -9254,7 +9543,8 @@
           "text": "5"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "65 × y + 35 × y = (65 + 35) × y = 100 × y = 6000 → y = 6000 : 100 = 60."
     },
     {
       "id": "quiz-toan-ndd-22-23-q24",
@@ -9287,7 +9577,8 @@
           "text": "4500 số"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Từ 1000 đến 9999 có tất cả: 9999 - 1000 + 1 = 9000 (số).\nCác số chia hết cho 3 từ 1002 đến 9999 có: (9999 - 1002) : 3 + 1 = 3000 (số).\nSố các số không chia hết cho 3 là: 9000 - 3000 = 6000 (số).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-19-20-q1",
@@ -9320,7 +9611,8 @@
           "text": "Thứ Năm."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Năm 2020 là năm nhuận (tháng 2 có 29 ngày) nên từ 04/6/2019 đến 04/6/2020 có 366 ngày.\nVậy từ 04/6/2019 đến 05/6/2020 có: 366 + 1 = 367 (ngày).\nTa có: 367 : 7 = 52 (tuần) dư 3 ngày. Từ Thứ Ba cộng thêm 3 ngày là Thứ Sáu.\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-19-20-q2",
@@ -9353,7 +9645,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Hai tam giác ABC và ACD có chung chiều cao hạ từ đỉnh A xuống BD.\nVì S(ABC) = 72 cm² gấp 3 lần S(ACD) = 24 cm², nên đáy BC gấp 3 lần đáy CD.\nSuy ra CD = 24 : 3 = 8 (cm)."
     },
     {
       "id": "quiz-toan-ndd-19-20-q3",
@@ -9386,7 +9679,8 @@
           "text": "phút."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Đổi 12 giây = 12 : 60 = 0,2 phút.\nVậy 9 phút 12 giây = 9 + 0,2 = 9,2 phút."
     },
     {
       "id": "quiz-toan-ndd-19-20-q4",
@@ -9419,7 +9713,8 @@
           "text": "phút."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Vận tốc xuôi dòng là: 800 : 8 = 100 (m/phút).\nVận tốc thực của người bơi là: 100 - 18 = 82 (m/phút) → vận tốc ngược dòng là: 82 - 18 = 64 (m/phút).\nThời gian bơi ngược dòng là: 800 : 64 = 12,5 (phút) = 12 phút 30 giây."
     },
     {
       "id": "quiz-toan-ndd-19-20-q5",
@@ -9452,7 +9747,8 @@
           "text": "lít nước."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đổi 1,8 m = 18 dm; 1,5 m = 15 dm; 1 m = 10 dm.\nThể tích bể là: 18 × 15 × 10 = 2700 (dm³) = 2700 lít.\nCần đổ thêm: 2700 - 800 = 1900 (lít)."
     },
     {
       "id": "quiz-toan-ndd-19-20-q6",
@@ -9485,7 +9781,8 @@
           "text": "."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Ta có 55/100 = 11/20 = 99/180 < 100/180 = 5/9.\n(Còn 25/45 = 5/9; 21/36 = 7/12 > 5/9; 5/8 > 5/9)."
     },
     {
       "id": "quiz-toan-ndd-19-20-q7",
@@ -9518,7 +9815,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chuyển hỗn số: 5 8/9 = (5 × 9 + 8)/9 = 53/9."
     },
     {
       "id": "quiz-toan-ndd-19-20-q8",
@@ -9551,7 +9849,8 @@
           "text": "giờ."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Đổi 2 phút 24 giây = 144 giây.\nThời gian lắp 50 chi tiết máy là: 144 × 50 = 7200 (giây) = 2 giờ."
     },
     {
       "id": "quiz-toan-ndd-19-20-q9",
@@ -9584,7 +9883,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Số lớn bằng 3/2 số bé nên tổng số phần bằng nhau là: 3 + 2 = 5 (phần).\nSố bé là: 300 : 5 × 2 = 120."
     },
     {
       "id": "quiz-toan-ndd-19-20-q10",
@@ -9617,7 +9917,8 @@
           "text": "."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "15% × X + 30% × X = 45% × X = 112,5.\nSuy ra X = 112,5 : 45% = 112,5 : 0,45 = 250."
     },
     {
       "id": "quiz-toan-ndd-19-20-q11",
@@ -9650,7 +9951,8 @@
           "text": "."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Tỉ số phần trăm của 9,25 và 25 là: 9,25 : 25 × 100% = 0,37 × 100% = 37%."
     },
     {
       "id": "quiz-toan-ndd-19-20-q12",
@@ -9683,7 +9985,8 @@
           "text": "giờ phút."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Vận tốc đi xe đạp là: 18 : 1,5 = 12 (km/giờ).\nThời gian đi hết 30 km là: 30 : 12 = 2,5 (giờ) = 2 giờ 30 phút."
     },
     {
       "id": "quiz-toan-ndd-19-20-q13",
@@ -9716,7 +10019,8 @@
           "text": "."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Chia cả tử và mẫu của 14/21 cho 7 ta được phân số tối giản 2/3."
     },
     {
       "id": "quiz-toan-ndd-19-20-q14",
@@ -9749,7 +10053,8 @@
           "text": "."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Nửa chu vi hình chữ nhật ABCD là: 86 : 2 = 43 (m).\nChiều rộng là: 43 - 26 = 17 (m)."
     },
     {
       "id": "quiz-toan-ndd-19-20-q15",
@@ -9782,7 +10087,8 @@
           "text": "."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Số học sinh nữ là: 16 + 8 = 24 (bạn); cả lớp có: 16 + 24 = 40 (bạn).\nTỉ số phần trăm của học sinh nữ so với cả lớp là: 24 : 40 × 100% = 60%."
     },
     {
       "id": "quiz-toan-ndd-19-20-q16",
@@ -9815,7 +10121,8 @@
           "text": "kg."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Đổi 24 tấn = 24 000 kg; 6 tạ = 600 kg.\nVậy 24 tấn 6 tạ = 24 600 kg."
     },
     {
       "id": "quiz-toan-ndd-19-20-q17",
@@ -9848,7 +10155,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Viết A = (10 - 1) + (100 - 1) + ... + (10^2019 - 1) = 111...10 (2019 chữ số 1) - 2019 = 111...109091 (có 2015 chữ số 1 và các chữ số 0, 9, 0, 9, 1).\nTổng các chữ số của A là: 2015 × 1 + 0 + 9 + 0 + 9 + 1 = 2034."
     },
     {
       "id": "quiz-toan-ndd-19-20-q18",
@@ -9881,7 +10189,8 @@
           "text": "."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Cạnh thửa ruộng hình vuông là: 240 : 4 = 60 (m).\nDiện tích là: 60 × 60 = 3600 (m²) = 36 dam².\nSố thóc thu hoạch được là: 36 × 60 = 2160 (kg)."
     },
     {
       "id": "quiz-toan-ndd-19-20-q19",
@@ -9914,7 +10223,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Tổ 1 = 1/3 tổng 3 tổ còn lại → bằng 1/4 tổng cả lớp. Tương tự Tổ 2 = 1/5 cả lớp, Tổ 3 = 1/6 cả lớp.\nPhân số chỉ Tổ 4 là: 1 - (1/4 + 1/5 + 1/6) = 23/60 (cả lớp).\nTổng số điểm 10 cả lớp 5A là: 46 : 23/60 = 120."
     },
     {
       "id": "quiz-toan-ndd-19-20-q20",
@@ -9947,7 +10257,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Chia cả tử và mẫu cho 10101 được 15/75, rồi chia tiếp cho 15 được 1/5."
     },
     {
       "id": "quiz-toan-ndd-19-20-q21",
@@ -9956,7 +10267,7 @@
       "schoolYear": "2019-2020",
       "sourceDocId": "ndd-19-20-t-de86a",
       "number": 21,
-      "questionHtml": "<img src=\"./rendered/ndd-19-20-t-de86a/media/image154.png\" alt=\"\" class=\"quiz-inline-eq\" /><strong>Câu 21.</strong><strong> </strong>Biểu thức <img src=\"./rendered/ndd-19-20-t-de86a/media/image155_wmf.png\" alt=\"\" class=\"quiz-diagram\" /> có giá trị là:",
+      "questionHtml": "<strong>Câu 21.</strong><strong> </strong>Biểu thức <img src=\"./rendered/ndd-19-20-t-de86a/media/image155_wmf.png\" alt=\"\" class=\"quiz-diagram\" /> có giá trị là:",
       "questionText": "Câu 21. Biểu thức có giá trị là:",
       "options": [
         {
@@ -9980,7 +10291,8 @@
           "text": "."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Tử số = 16,2 × (5,7 - 3,7) + 7,8 × (48 - 46) = 16,2 × 2 + 7,8 × 2 = (16,2 + 7,8) × 2 = 48.\nMẫu số = (11,2 - 10,4) + (12,3 - 11,5) + (13 - 12,6) = 0,8 + 0,8 + 0,4 = 2.\nGiá trị biểu thức = 48 : 2 = 24."
     },
     {
       "id": "quiz-toan-ndd-19-20-q22",
@@ -9989,7 +10301,7 @@
       "schoolYear": "2019-2020",
       "sourceDocId": "ndd-19-20-t-de86a",
       "number": 22,
-      "questionHtml": "<strong> </strong>Biết diện tích hình vuông <img src=\"./rendered/ndd-19-20-t-de86a/media/image160_wmf.png\" alt=\"\" class=\"quiz-inline-eq\" style=\"width:42.9pt;height:14.9pt;\" /> là <img src=\"./rendered/ndd-19-20-t-de86a/media/image161_wmf.png\" alt=\"\" class=\"quiz-inline-eq\" style=\"width:40.5pt;height:17.4pt;\" />. Tổng chu vi của bốn hình vuông <img src=\"./rendered/ndd-19-20-t-de86a/media/image162_wmf.png\" alt=\"\" class=\"quiz-inline-eq\" style=\"width:41.2pt;height:17.4pt;\" />bằng:",
+      "questionHtml": "<strong> </strong>Biết diện tích hình vuông <img src=\"./rendered/ndd-19-20-t-de86a/media/image160_wmf.png\" alt=\"\" class=\"quiz-inline-eq\" style=\"width:42.9pt;height:14.9pt;\" /> là <img src=\"./rendered/ndd-19-20-t-de86a/media/image161_wmf.png\" alt=\"\" class=\"quiz-inline-eq\" style=\"width:40.5pt;height:17.4pt;\" />. Tổng chu vi của bốn hình vuông <img src=\"./rendered/ndd-19-20-t-de86a/media/image162_wmf.png\" alt=\"\" class=\"quiz-inline-eq\" style=\"width:41.2pt;height:17.4pt;\" />bằng:<br /><img src=\"./rendered/ndd-19-20-t-de86a/media/image154.png\" alt=\"\" class=\"quiz-diagram\" />",
       "questionText": "Biết diện tích hình vuông là . Tổng chu vi của bốn hình vuông bằng:",
       "options": [
         {
@@ -10013,7 +10325,8 @@
           "text": "."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Diện tích hình vuông ABCD = 36 cm² → cạnh hình vuông lớn là 6 cm.\nTổng cạnh của bốn hình vuông nhỏ 1, 2, 3, 4 đặt nối tiếp đúng bằng cạnh BC = 6 cm.\nVậy tổng chu vi bốn hình vuông nhỏ là: 6 × 4 = 24 (cm)."
     },
     {
       "id": "quiz-toan-ndd-19-20-q23",
@@ -10046,7 +10359,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Tổng diện tích 4 nửa hình tròn (tức 2 hình tròn r = 2 cm) là: 2 × (2 × 2 × 3,14) = 25,12 (cm²).\nHình vuông cạnh 4 cm có diện tích: 4 × 4 = 16 (cm²).\nPhần cánh hoa là phần chồng lên nhau của 4 nửa hình tròn nên S(hoa) = 25,12 - 16 = 9,12 (cm²)."
     },
     {
       "id": "quiz-toan-ndd-19-20-q24",
@@ -10079,7 +10393,8 @@
           "text": "."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "(1 - 1/2) × (1 - 1/3) × (1 - 1/4) × (1 - 1/5) = 1/2 × 2/3 × 3/4 × 4/5 = 1/5."
     },
     {
       "id": "quiz-toan-dtt-18-q1",
@@ -10112,7 +10427,8 @@
           "text": "125%"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Số sản phẩm làm vượt kế hoạch là: 1000 - 800 = 200 (sản phẩm).\nNhà máy đã sản xuất vượt kế hoạch số phần trăm là: 200 : 800 = 0,25 = 25%.\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-dtt-18-q2",
@@ -10145,7 +10461,8 @@
           "text": "105 dm3"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Áp dụng công thức thể tích hình lập phương: V = a × a × a.\nThể tích hình lập phương cạnh 5 dm là: 5 × 5 × 5 = 125 (dm³).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-dtt-18-q3",
@@ -10178,7 +10495,8 @@
           "text": "14 giờ"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Thực hiện phép nhân: 2 giờ 48 phút × 5 = 10 giờ 240 phút.\nĐổi 240 phút = 240 : 60 = 4 giờ.\nKết quả là: 10 giờ + 4 giờ = 14 giờ. Đáp án đúng: D."
     },
     {
       "id": "quiz-toan-dtt-18-q4",
@@ -10211,7 +10529,8 @@
           "text": "12 lần"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Diện tích hình tròn bằng r × r × 3,14.\nKhi bán kính hình tròn lớn gấp 3 lần bán kính hình tròn bé thì diện tích gấp lên: 3 × 3 = 9 (lần).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-dtt-18-q5",
@@ -10244,7 +10563,8 @@
           "text": "25 1 5 km"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Đổi hỗn số sang số thập phân: v = 12 và 3/5 = 12,6 (km/giờ); t = 2 và 1/2 = 2,5 (giờ).\nÁp dụng công thức quãng đường s = v × t = 12,6 × 2,5 = 31,5 (km).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-dtt-18-q6",
@@ -10277,7 +10597,8 @@
           "text": "5 1000"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Trong số thập phân 62,359, chữ số 5 đứng ở hàng thứ hai sau dấu phẩy (hàng phần trăm).\nDo đó chữ số 5 có giá trị là 5/100 (trong đáp án hiển thị là 5 100).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-dtt-18-q7",
@@ -10310,7 +10631,8 @@
           "text": "1006"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Từ 1 đến 2007 có số các số lẻ là: (2007 - 1) : 2 + 1 = 1004 (số).\nMỗi dấu ngoặc gồm 2 số lẻ liên tiếp nên có số nhóm là: 1004 : 2 = 502 (nhóm).\nMỗi nhóm đều có hiệu bằng 2 nên giá trị dãy tính là: 502 × 2 = 1004.\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-dtt-18-q8",
@@ -10343,7 +10665,8 @@
           "text": "35 tuổi"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Vì mỗi năm mỗi người đều tăng thêm 1 tuổi nên hiệu số tuổi giữa mẹ và con không thay đổi theo thời gian.\nSau 10 năm nữa, con vẫn kém mẹ 25 tuổi.\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-dtt-18-q9",
@@ -10376,7 +10699,8 @@
           "text": "27 chữ số 0"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Mỗi cặp thừa số 2 × 5 tạo thành một chữ số 0 tận cùng (số thừa số 2 nhiều hơn 5 nên ta đếm số thừa số 5).\nTừ 1 đến 100 có số các số chia hết cho 5 là: 100 : 5 = 20 (số).\nCác số chia hết cho 25 (25, 50, 75, 100) góp thêm mỗi số 1 thừa số 5 nữa, gồm: 100 : 25 = 4 (số).\nTổng số chữ số 0 tận cùng là: 20 + 4 = 24 (chữ số 0). Đáp án đúng: C."
     },
     {
       "id": "quiz-toan-dtt-18-q10",
@@ -10409,7 +10733,8 @@
           "text": "162"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đi từ tầng 1 lên tầng 3 phải qua số khoảng cầu thang là: 3 - 1 = 2 (khoảng).\nSố bậc thang giữa hai tầng liên tiếp là: 54 : 2 = 27 (bậc).\nĐể lên tầng 6 (qua 6 - 1 = 5 khoảng) phải đi qua: 27 × 5 = 135 (bậc thang).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-dtt-18-q11",
@@ -10442,7 +10767,8 @@
           "text": "8 giờ15 phút"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Thời gian Tâm ngủ từ 21 giờ đến 24 giờ đêm là: 24 - 21 = 3 (giờ).\nTừ 0 giờ đến 5 giờ 15 phút sáng Tâm ngủ thêm 5 giờ 15 phút.\nTổng thời gian Tâm đã ngủ là: 3 giờ + 5 giờ 15 phút = 8 giờ 15 phút.\nĐáp án đúng: D."
     },
     {
       "id": "quiz-toan-dtt-18-q12",
@@ -10475,7 +10801,8 @@
           "text": "vàng"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Số viên bi tương ứng với 1/5 tổng số bi là: 20 × 1/5 = 4 (viên bi).\nĐối chiếu đề bài có 4 viên bi màu xanh.\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-dtt-18-q13",
@@ -10508,7 +10835,8 @@
           "text": "6,015"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Hỗn số 6 và 1/5 gồm phần nguyên là 6 và phần phân số là 1/5.\nĐổi 1/5 = 1 : 5 = 0,2.\nVậy 6 và 1/5 = 6 + 0,2 = 6,2.\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-dtt-18-q14",
@@ -10541,7 +10869,8 @@
           "text": "11,2 dm2"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đáy nhỏ EF = 5 - 1,6 - 1,6 = 1,8 (dm).\nDiện tích hình thang AEFB = (5 + 1,8) × 3,5 : 2 = 11,9 (dm²)."
     },
     {
       "id": "quiz-toan-dtt-18-q15",
@@ -10574,7 +10903,8 @@
           "text": "14232 kg"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Khi kho A nhận thêm số lạc đúng bằng số lạc đã có thì tổng số lạc tăng thêm chính bằng số lạc ban đầu của kho A.\nSố ki-lô-gam lạc ở kho A lúc đầu là: 23 616 - 16 500 = 7116 (kg).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-dtt-18-q16",
@@ -10607,7 +10937,8 @@
           "text": "2 99"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Biểu thức A = 4/(9×11) + 4/(11×13) + ... + 4/(97×99).\nTa tách mỗi số hạng: 4/(n × (n+2)) = 2 × (1/n - 1/(n+2)).\nSuy ra A = 2 × (1/9 - 1/11 + 1/11 - 1/13 + ... + 1/97 - 1/99) = 2 × (1/9 - 1/99).\nTính giá trị: A = 2 × (11/99 - 1/99) = 2 × 10/99 = 20/99. Đáp án đúng: A."
     },
     {
       "id": "quiz-toan-dtt-18-q17",
@@ -10640,7 +10971,8 @@
           "text": "18 viên"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Số bi còn lại của Hà bằng 1 - 1/3 = 2/3 số bi của Hà; số bi còn lại của Nam bằng 1 - 2/5 = 3/5 số bi của Nam.\nQuy đồng tử số: 2/3 = 6/9 và 3/5 = 6/10, suy ra số bi của Hà chiếm 9 phần và của Nam chiếm 10 phần.\nTổng số phần bằng nhau: 9 + 10 = 19 (phần).\nSố bi lúc đầu của Hà là: 57 : 19 × 9 = 27 (viên). Đáp án đúng: A."
     },
     {
       "id": "quiz-toan-dtt-18-q18",
@@ -10673,7 +11005,8 @@
           "text": "24 cm"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Diện tích hình vuông cạnh 8 cm (cũng là diện tích hình chữ nhật) là: 8 × 8 = 64 (cm²).\nChiều dài hình chữ nhật là: 64 : 4 = 16 (cm).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-dtt-18-q19",
@@ -10706,7 +11039,8 @@
           "text": "40"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Tổng số thứ nhất và số thứ hai là: 36 × 2 = 72.\nTổng số thứ hai và số thứ ba là: 44 × 2 = 88; tổng số thứ nhất và số thứ ba là: 40 × 2 = 80.\nTổng của cả ba số là: (72 + 88 + 80) : 2 = 120.\nSố thứ nhất là: 120 - 88 = 32. Đáp án đúng: B."
     },
     {
       "id": "quiz-toan-dtt-18-q20",
@@ -10739,7 +11073,8 @@
           "text": "0,000007 m3"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Ta biết 1 m³ = 1000 dm³.\nĐể đổi từ dm³ sang m³, ta chia cho 1000 (dịch dấu phẩy sang trái 3 chữ số): 0,07 : 1000 = 0,00007 (m³).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-dtt-18-q21",
@@ -10772,7 +11107,8 @@
           "text": "60 km"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Tổng vận tốc của hai xe là: 44,5 + 45,5 = 90 (km/giờ).\nSau 2 giờ rưỡi (2,5 giờ), hai xe đi được quãng đường là: 90 × 2,5 = 225 (km).\nHai xe còn cách nhau là: 250 - 225 = 25 (km).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-dtt-18-q22",
@@ -10805,7 +11141,8 @@
           "text": "20 cm2"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Câu này trong đề gốc có hình vẽ minh họa (phần tô màu là một nửa hình tròn có bán kính 3 cm).\nDiện tích cả hình tròn là: 3 × 3 × 3,14 = 28,26 (cm²).\nDiện tích phần tô màu là: 28,26 : 2 = 14,13 (cm²).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-dtt-18-q23",
@@ -10838,7 +11175,8 @@
           "text": "107,42"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Phần nguyên \"mười bảy\" viết là 17, dấu phẩy đặt sau phần nguyên.\nPhần thập phân \"bốn mươi hai\" viết là 42.\nVậy số đó viết là: 17,42. Đáp án đúng: C."
     },
     {
       "id": "quiz-toan-dtt-18-q24",
@@ -10871,7 +11209,8 @@
           "text": "35 kg"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Tổng 5 rổ ban đầu: 11 + 16 + 17 + 18 + 23 = 85 (kg).\nSau khi bán 1 rổ quýt, quýt còn lại bằng 1/2 cam nên tổng còn lại chia hết cho (1 + 2) = 3.\nVì 85 chia 3 dư 1 nên rổ quýt đã bán là rổ 16 kg (85 - 16 = 69 kg).\nLúc đầu có số kg cam là: 69 : 3 × 2 = 46 (kg)."
     },
     {
       "id": "quiz-toan-ndd-21-22-q1",
@@ -10904,7 +11243,8 @@
           "text": "36, 49, 64"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Quy luật của dãy số: mỗi số bằng số thứ tự nhân với chính nó (1 = 1×1; 4 = 2×2; 9 = 3×3; 16 = 4×4; 25 = 5×5).\nBa số cần viết tiếp vào dãy là: 6×6 = 36; 7×7 = 49; 8×8 = 64.\nĐáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-21-22-q2",
@@ -10937,7 +11277,8 @@
           "text": "3 ngày"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Số người thợ tăng lên số lần là: 9 : 3 = 3 (lần).\nDo khối lượng công việc không đổi nên số ngày làm việc giảm đi 3 lần: 6 : 3 = 2 (ngày).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-ndd-21-22-q3",
@@ -10970,7 +11311,8 @@
           "text": "35%"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Số học sinh nam của lớp học là: 40 - 15 = 25 (học sinh).\nTỉ số phần trăm giữa số học sinh nữ và số học sinh nam là: 15 : 25 = 0,6 = 60%.\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-ndd-21-22-q4",
@@ -11003,7 +11345,8 @@
           "text": "20,006 tấn"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Ta biết 1 tấn = 1000 kg nên 6 kg = 6/1000 tấn = 0,006 tấn.\nVậy 20 tấn 6 kg = 20 + 0,006 = 20,006 tấn.\nĐáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-21-22-q5",
@@ -11036,7 +11379,8 @@
           "text": "16"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Theo đề bài gốc (lỗi mất gạch ngang phân số), 4/5 số sách trên bàn là 20 quyển.\nSố sách trên bàn là: 20 : 4 × 5 = 25 (quyển).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-21-22-q6",
@@ -11069,7 +11413,8 @@
           "text": "1; 3 4 ; 8 7 ; 7 5"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Các phân số trong đề bị mất gạch ngang (mẫu viết trước tử), tức là: 5/7; 4/3; 7/8; 1.\nTa có 4/3 > 1, còn 7/8 < 1 và 5/7 < 1.\nSo sánh phần bù đến 1: 1 - 7/8 = 1/8 < 1 - 5/7 = 2/7 nên 7/8 > 5/7.\nThứ tự giảm dần là: 4/3 ; 1 ; 7/8 ; 5/7. Đáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-21-22-q7",
@@ -11102,7 +11447,8 @@
           "text": "53,2"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "So sánh phần nguyên: hai số 53,02 và 53,2 có phần nguyên lớn nhất là 53.\nSo sánh tiếp đến hàng phần mười: 2 > 0 nên 53,2 > 53,02.\nVậy số lớn nhất là 53,2. Đáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-21-22-q8",
@@ -11135,7 +11481,8 @@
           "text": "10 5"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Trong số thập phân 62,359, chữ số 5 đứng ở hàng phần trăm.\nGiá trị của chữ số 5 là 5/100 (trong đáp án hiển thị bị mất dấu gạch ngang thành 100 5).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-21-22-q10",
@@ -11168,7 +11515,8 @@
           "text": "30km"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Giờ thứ hai người đó đi được số phần trăm quãng đường AB là: 100% - 60% = 40%.\nĐộ dài quãng đường AB là: 12 : 40 × 100 = 30 (km).\nĐáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-21-22-q11",
@@ -11201,7 +11549,8 @@
           "text": "4"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Số thừa số trong tích là: (2022 - 2) : 10 + 1 = 203 (thừa số), đều tận cùng bằng 2.\nMỗi nhóm 4 thừa số tận cùng bằng 2 có tích tận cùng bằng 6 (vì 2×2×2×2 = 16).\nTa có 203 : 4 = 50 (nhóm) dư 3 thừa số. Nhân 50 nhóm (tận cùng 6) với 3 thừa số tận cùng 2 (2×2×2 = 8) được chữ số tận cùng là 8 (6 × 8 = 48).\nĐáp án đúng: C."
     },
     {
       "id": "quiz-toan-ndd-21-22-q13",
@@ -11234,7 +11583,8 @@
           "text": "217,5m2"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Diện tích xung quanh (4 bức tường) là: (9 + 6) × 2 × 4 = 120 (m²).\nDiện tích trần nhà là: 9 × 6 = 54 (m²).\nDiện tích cần sơn là: 120 + 54 - 10,5 = 163,5 (m²).\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-21-22-q14",
@@ -11267,7 +11617,8 @@
           "text": "29 cuốn sách"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Vì Cảnh gấp 9 lần Bắc và An có số sách ít nhất (≥ 1) nên xét số sách của Bắc:\n- Nếu Bắc = 2 thì Cảnh = 18, An = 1, suy ra Dung = 61 - (1 + 2 + 18) = 40 (chẵn, loại).\n- Nếu Bắc = 3 thì Cảnh = 27; khi đó An + Dung = 61 - 30 = 31. Vì An < Bắc = 3 và Dung lẻ nên An = 2, Dung = 29 (thỏa mãn Dung nhiều nhất và lẻ).\n- Nếu Bắc ≥ 4 thì Cảnh ≥ 36, tổng còn lại ≤ 21 nên Dung không thể nhiều nhất. Vậy Dung có 29 cuốn sách. Đáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-21-22-q17",
@@ -11300,7 +11651,8 @@
           "text": "1dm3"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đổi cạnh chậu: 30 cm = 3 dm. Thể tích cả chậu là: 3 × 3 × 3 = 27 (dm³).\nMực nước ban đầu bằng 2/3 chiều cao chậu nên phần trống phía trên chiếm: 1 - 2/3 = 1/3 (thể tích chậu).\nThể tích viên đá bằng thể tích phần trống đó: 27 × 1/3 = 9 (dm³).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-21-22-q18",
@@ -11333,7 +11685,8 @@
           "text": "9,8 km/giờ"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Áp dụng công thức: Vận tốc nước lặng = (Vận tốc xuôi dòng + Vận tốc ngược dòng) : 2.\nVận tốc của tàu thủy khi nước lặng là: (28,4 + 18,6) : 2 = 47 : 2 = 23,5 (km/giờ).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-21-22-q19",
@@ -11366,7 +11719,8 @@
           "text": "96km"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Trên cùng quãng đường AB, tỉ số vận tốc lúc đi và lúc về là: 12 : 48 = 1/4.\nVì thời gian và vận tốc tỉ lệ nghịch nên tỉ số thời gian lúc đi và lúc về là 4/1.\nThời gian đi từ A đến B là: 10 : (4 + 1) × 4 = 8 (giờ).\nĐộ dài quãng đường AB là: 12 × 8 = 96 (km). Đáp án đúng: D."
     },
     {
       "id": "quiz-toan-ndd-21-22-q20",
@@ -11399,7 +11753,8 @@
           "text": "x = 1,4"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Đổi phần trăm sang số thập phân: 60% = 0,6 và 5% = 0,05.\nTa có: (x + 0,6) : 16 = 0,05 => x + 0,6 = 0,05 × 16 = 0,8.\nSuy ra: x = 0,8 - 0,6 = 0,2.\nĐáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-21-22-q21",
@@ -11432,7 +11787,8 @@
           "text": "21 tuổi"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Đổi 250% = 250/100 = 5/2, tức là tuổi bố bằng 5 phần thì tuổi con bằng 2 phần.\nHiệu số phần bằng nhau là: 5 - 2 = 3 (phần), ứng với 27 tuổi.\nTuổi của con là: 27 : 3 × 2 = 18 (tuổi).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-21-22-q22",
@@ -11465,7 +11821,8 @@
           "text": "45,68cm2"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Hình chữ nhật ABCD được chia thành 3 tam giác: AMD, BMC và MDC.\nTam giác MDC có đáy DC và chiều cao AD nên diện tích bằng 1/2 diện tích hình chữ nhật ABCD.\nVậy tổng diện tích hai tam giác AMD và BMC cũng bằng 1/2 diện tích hình chữ nhật: 95,36 : 2 = 47,68 (cm²).\nĐáp án đúng: B."
     },
     {
       "id": "quiz-toan-ndd-21-22-q23",
@@ -11498,7 +11855,8 @@
           "text": "16 viên"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Trường hợp xấu nhất có thể lấy toàn bộ 2 loại bi nhiều nhất (đỏ và xanh) mà vẫn chưa có bi vàng: 9 + 8 = 17 (viên).\nKhi đó, lấy thêm 1 viên nữa chắc chắn sẽ được viên bi màu vàng (đủ cả 3 loại).\nSố viên bi cần lấy ít nhất là: 17 + 1 = 18 (viên). Đáp án đúng: A."
     },
     {
       "id": "quiz-toan-ndd-21-22-q24",
@@ -11531,7 +11889,8 @@
           "text": "91 trang"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Từ trang 1 đến trang 9 có 9 trang có 1 chữ số, cần dùng: 9 × 1 = 9 (chữ số).\nSố chữ số còn lại để đánh các trang có 2 chữ số là: 175 - 9 = 166 (chữ số).\nSố trang có 2 chữ số là: 166 : 2 = 83 (trang).\nQuyển sách có tất cả: 9 + 83 = 92 (trang). Đáp án đúng: A."
     }
   ]
 }

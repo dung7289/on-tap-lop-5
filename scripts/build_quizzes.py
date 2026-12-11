@@ -18,6 +18,7 @@ APP_DIR = Path(__file__).resolve().parent.parent
 WORKSPACE_ROOT = APP_DIR.parent
 PUBLIC_DIR = APP_DIR / "public"
 CATALOG_PATH = PUBLIC_DIR / "data" / "catalog.json"
+EXPLANATIONS_PATH = APP_DIR / "scripts" / "quiz_explanations.json"
 OUT_PATH = PUBLIC_DIR / "data" / "quizzes.json"
 
 
@@ -498,6 +499,9 @@ def parse_pdf_mcq_exam(
 def main() -> None:
     cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     by_id = {it["id"]: it for it in cat["items"]}
+    explanations: dict[str, str] = {}
+    if EXPLANATIONS_PATH.exists():
+        explanations = json.loads(EXPLANATIONS_PATH.read_text(encoding="utf-8"))
 
     configs = [
         # --- TIẾNG ANH ---
@@ -777,9 +781,10 @@ def main() -> None:
             }
         )
         for q in qs:
+            qid = f"{cfg['setId']}-q{q['number']}"
             all_questions.append(
                 {
-                    "id": f"{cfg['setId']}-q{q['number']}",
+                    "id": qid,
                     "setId": cfg["setId"],
                     "subject": cfg["subject"],
                     "schoolYear": cfg["schoolYear"],
@@ -789,8 +794,24 @@ def main() -> None:
                     "questionText": q["questionText"],
                     "options": q["options"],
                     "answer": q["answer"],
+                    "explanation": explanations.get(qid, ""),
                 }
             )
+
+    # Fix floating Word diagram anchors in ndd-19-20-t-de86a (q21 -> q22 -> q23)
+    by_qid = {q["id"]: q for q in all_questions}
+    q21 = by_qid.get("quiz-toan-ndd-19-20-q21")
+    q22 = by_qid.get("quiz-toan-ndd-19-20-q22")
+    q23 = by_qid.get("quiz-toan-ndd-19-20-q23")
+    if q21 and q22 and q23:
+        m154 = re.search(r'<img[^>]*image154\.png[^>]*>', q21["questionHtml"])
+        m165 = re.search(r'<img[^>]*image165_emf\.png[^>]*>', q22["questionHtml"])
+        if m154:
+            q21["questionHtml"] = q21["questionHtml"].replace(m154.group(0), "").strip()
+            q22["questionHtml"] = f"{q22['questionHtml']}<br />{m154.group(0).replace('quiz-inline-eq', 'quiz-diagram')}"
+        if m165:
+            q22["questionHtml"] = q22["questionHtml"].replace(m165.group(0), "").strip()
+            q23["questionHtml"] = f"{q23['questionHtml']}<br />{m165.group(0).replace('quiz-inline-eq', 'quiz-diagram')}"
 
     payload = {
         "totalSets": len(quiz_sets),

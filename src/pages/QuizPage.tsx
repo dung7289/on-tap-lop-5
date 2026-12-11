@@ -4,6 +4,8 @@ import {
   CheckCircle2,
   Clock,
   HelpCircle,
+  Lightbulb,
+  ListChecks,
   Play,
   RotateCcw,
   Sparkles,
@@ -60,6 +62,7 @@ export function QuizPage({
   const [currentIdx, setCurrentIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, 'A' | 'B' | 'C' | 'D'>>({});
   const [submitted, setSubmitted] = useState(false);
+  const [showReviewAll, setShowReviewAll] = useState(false);
   const [elapsedSec, setElapsedSec] = useState(0);
   const [instantFeedback, setInstantFeedback] = useState(true);
 
@@ -78,6 +81,7 @@ export function QuizPage({
     setCurrentIdx(0);
     setAnswers({});
     setSubmitted(false);
+    setShowReviewAll(false);
     setElapsedSec(0);
   };
 
@@ -252,23 +256,102 @@ export function QuizPage({
                   </p>
                 </div>
               </div>
-              <button
-                type="button"
-                onClick={() =>
-                  startSession({
-                    ...session,
-                  })
-                }
-                className="clay-btn clay-btn-secondary inline-flex items-center gap-2 px-4 py-2.5 text-sm"
-              >
-                <RotateCcw className="h-4 w-4" />
-                Làm lại bài này
-              </button>
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShowReviewAll((v) => !v)}
+                  className="clay-btn inline-flex items-center gap-2 border-2 border-blue-200 bg-white px-4 py-2.5 text-sm text-[#2563EB] hover:bg-blue-50"
+                >
+                  <ListChecks className="h-4 w-4" />
+                  {showReviewAll ? 'Quay lại từng câu' : 'Xem lại toàn bộ đáp án & giải thích'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    startSession({
+                      ...session,
+                    })
+                  }
+                  className="clay-btn clay-btn-secondary inline-flex items-center gap-2 px-4 py-2.5 text-sm"
+                >
+                  <RotateCcw className="h-4 w-4" />
+                  Làm lại bài này
+                </button>
+              </div>
             </div>
           </div>
         )}
 
-        {/* Question Palette + Active Question */}
+        {/* Full Review All Mode after submission */}
+        {submitted && showReviewAll ? (
+          <div className="space-y-4">
+            {session.questions.map((q, idx) => {
+              const userAns = answers[q.id];
+              const isOk = userAns === q.answer;
+              return (
+                <div key={q.id} className="clay-card p-5 space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-100 px-3 py-1 text-xs font-bold text-[#2563EB]">
+                      Câu {idx + 1} / {session.questions.length}
+                    </span>
+                    <span
+                      className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold ${
+                        isOk ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'
+                      }`}
+                    >
+                      {isOk ? (
+                        <>
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                          Đúng (chọn {userAns})
+                        </>
+                      ) : (
+                        <>
+                          <XCircle className="h-3.5 w-3.5" />
+                          {userAns ? `Sai (chọn ${userAns}, đúng là ${q.answer})` : `Chưa chọn (đúng là ${q.answer})`}
+                        </>
+                      )}
+                    </span>
+                  </div>
+                  <div
+                    className="text-base font-medium text-slate-900 leading-relaxed"
+                    dangerouslySetInnerHTML={{ __html: q.questionHtml }}
+                  />
+                  <div className="grid gap-2 sm:grid-cols-2">
+                    {q.options.map((opt) => {
+                      const isCorrectOpt = opt.key === q.answer;
+                      const isPicked = userAns === opt.key;
+                      return (
+                        <div
+                          key={opt.key}
+                          className={`flex items-center gap-2.5 rounded-xl border-2 px-3 py-2 text-sm ${
+                            isCorrectOpt
+                              ? 'border-emerald-500 bg-emerald-50 font-semibold text-emerald-950'
+                              : isPicked
+                              ? 'border-rose-400 bg-rose-50 text-rose-950'
+                              : 'border-slate-200 bg-slate-50/50 text-slate-700'
+                          }`}
+                        >
+                          <span className="font-extrabold">{opt.key}.</span>
+                          <span dangerouslySetInnerHTML={{ __html: opt.html }} />
+                        </div>
+                      );
+                    })}
+                  </div>
+                  {q.explanation && (
+                    <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-3.5 text-sm text-slate-800">
+                      <div className="flex items-center gap-1.5 font-bold text-amber-900 mb-1">
+                        <Lightbulb className="h-4 w-4 text-amber-600" />
+                        Hướng dẫn &amp; Giải thích
+                      </div>
+                      <p className="whitespace-pre-line leading-relaxed m-0">{q.explanation}</p>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        ) : (
+        /* Question Palette + Active Question */
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-4">
           {/* Palette */}
           <div className="clay-card p-4 lg:order-2">
@@ -379,16 +462,27 @@ export function QuizPage({
               </div>
 
               {showAnswerNow && (
-                <div
-                  className={`mt-4 rounded-2xl border p-3.5 text-sm font-semibold ${
-                    picked === curQ.answer
-                      ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
-                      : 'border-amber-200 bg-amber-50 text-amber-900'
-                  }`}
-                >
-                  {picked === curQ.answer
-                    ? `Chính xác! Đáp án đúng là ${curQ.answer}.`
-                    : `Đáp án đúng là ${curQ.answer}. Hãy ghi nhớ cho lần sau nhé!`}
+                <div className="mt-4 space-y-3">
+                  <div
+                    className={`rounded-2xl border p-3.5 text-sm font-semibold ${
+                      picked === curQ.answer
+                        ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
+                        : 'border-amber-200 bg-amber-50 text-amber-900'
+                    }`}
+                  >
+                    {picked === curQ.answer
+                      ? `Chính xác! Đáp án đúng là ${curQ.answer}.`
+                      : `Đáp án đúng là ${curQ.answer}. Hãy xem hướng dẫn bên dưới nhé!`}
+                  </div>
+                  {curQ.explanation && (
+                    <div className="rounded-2xl border-2 border-blue-100 bg-[#F8FAFF] p-4 text-sm text-slate-800">
+                      <div className="flex items-center gap-2 font-bold text-[#2563EB] mb-1.5">
+                        <Lightbulb className="h-4 w-4 text-amber-500" />
+                        Hướng dẫn &amp; Giải thích
+                      </div>
+                      <p className="whitespace-pre-line leading-relaxed m-0">{curQ.explanation}</p>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
@@ -424,6 +518,7 @@ export function QuizPage({
             </div>
           </div>
         </div>
+        )}
       </div>
     );
   }

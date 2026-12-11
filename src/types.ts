@@ -90,6 +90,7 @@ export interface QuizQuestion {
   questionText: string;
   options: QuizOption[];
   answer: 'A' | 'B' | 'C' | 'D';
+  explanation?: string;
 }
 
 export interface QuizSet {
