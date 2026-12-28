@@ -6,13 +6,15 @@ import { useProgress } from './hooks/useProgress';
 import { Dashboard } from './pages/Dashboard';
 import { ExamRoomPage } from './pages/ExamRoomPage';
 import { LibraryPage } from './pages/LibraryPage';
-import { QuizPage } from './pages/QuizPage';
+import { QuizPage, type QuizTab } from './pages/QuizPage';
 import { TopicsPage } from './pages/TopicsPage';
 import type { AppTab } from './types';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<AppTab>('dashboard');
   const [autoStartQuick, setAutoStartQuick] = useState(false);
+  const [requestedQuizTab, setRequestedQuizTab] = useState<QuizTab | undefined>(undefined);
+  const [requestedTopicId, setRequestedTopicId] = useState<string | null>(null);
   const { catalog, searchMap, quizzes, loading, error, byId } = useAppData();
   const {
     progress,
@@ -61,6 +63,10 @@ export function App() {
           quizzes={quizzes}
           progress={progress}
           onNavigate={setActiveTab}
+          onOpenAnalysis={() => {
+            setRequestedQuizTab('analysis');
+            setActiveTab('quiz');
+          }}
           onQuickQuiz={() => {
             setAutoStartQuick(true);
             setActiveTab('quiz');
@@ -72,9 +78,16 @@ export function App() {
       {activeTab === 'quiz' && (
         <QuizPage
           quizzes={quizzes}
+          byId={byId}
           progress={progress}
+          initialTab={requestedQuizTab}
+          onConsumedInitialTab={() => setRequestedQuizTab(undefined)}
           autoStartQuick={autoStartQuick}
           onConsumedAutoStart={() => setAutoStartQuick(false)}
+          onOpenTopic={(topicId) => {
+            setRequestedTopicId(topicId);
+            setActiveTab('topics');
+          }}
           onRecordResult={(
             title,
             subject,
@@ -84,7 +97,9 @@ export function App() {
             durationSec,
             wrongIdsToAdd,
             resolvedWrongIds,
-            earnedStars
+            earnedStars,
+            setId,
+            skillDeltas
           ) =>
             recordQuizResult(
               {
@@ -99,7 +114,9 @@ export function App() {
               },
               wrongIdsToAdd,
               resolvedWrongIds,
-              earnedStars
+              earnedStars,
+              setId,
+              skillDeltas
             )
           }
         />
@@ -110,6 +127,8 @@ export function App() {
           catalog={catalog}
           byId={byId}
           progress={progress}
+          initialTopicId={requestedTopicId}
+          onConsumedInitialTopic={() => setRequestedTopicId(null)}
           onToggleCompleted={(docId) => toggleDocCompleted(docId, 10)}
           onSaveNote={saveNote}
         />
@@ -120,7 +139,7 @@ export function App() {
           catalog={catalog}
           byId={byId}
           progress={progress}
-          onRecordSelfScore={(title, subject, score) =>
+          onRecordSelfScore={(title, subject, score, examDocId) =>
             recordSelfGradedExam(
               {
                 title,
@@ -129,7 +148,8 @@ export function App() {
                 maxScore: 10,
                 mode: 'exam',
               },
-              15
+              15,
+              examDocId
             )
           }
           onSavePageBookmark={savePageBookmark}

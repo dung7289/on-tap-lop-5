@@ -26,6 +26,9 @@ const DEFAULT_PROGRESS: UserProgress = {
   lastActiveDate: todayKey(),
   completedDocIds: [],
   wrongQuestionIds: [],
+  completedQuizSets: {},
+  completedExamIds: {},
+  skillStats: {},
   examHistory: [],
   notes: {},
   pageBookmarks: {},
@@ -49,6 +52,16 @@ function loadProgress(): UserProgress {
       lastActiveDate: today,
       completedDocIds: Array.isArray(parsed.completedDocIds) ? parsed.completedDocIds : [],
       wrongQuestionIds: Array.isArray(parsed.wrongQuestionIds) ? parsed.wrongQuestionIds : [],
+      completedQuizSets:
+        parsed.completedQuizSets && typeof parsed.completedQuizSets === 'object'
+          ? parsed.completedQuizSets
+          : {},
+      completedExamIds:
+        parsed.completedExamIds && typeof parsed.completedExamIds === 'object'
+          ? parsed.completedExamIds
+          : {},
+      skillStats:
+        parsed.skillStats && typeof parsed.skillStats === 'object' ? parsed.skillStats : {},
       examHistory: Array.isArray(parsed.examHistory) ? parsed.examHistory : [],
       notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
       pageBookmarks:
@@ -97,22 +110,53 @@ export function useProgress() {
       entry: Omit<ExamHistoryEntry, 'id' | 'timestamp'>,
       wrongIdsToAdd: string[],
       resolvedWrongIds: string[],
-      earnedStars: number
+      earnedStars: number,
+      setId?: string,
+      skillDeltas?: Record<string, { correct: number; total: number }>
     ) => {
       setProgress((prev) => {
+        const nowIso = new Date().toISOString();
         const wrongSet = new Set(prev.wrongQuestionIds);
         for (const id of resolvedWrongIds) wrongSet.delete(id);
         for (const id of wrongIdsToAdd) wrongSet.add(id);
+
+        const nextCompletedQuizSets = { ...prev.completedQuizSets };
+        if (setId) {
+          const existing = nextCompletedQuizSets[setId];
+          nextCompletedQuizSets[setId] = {
+            attempts: (existing?.attempts || 0) + 1,
+            bestScore: Math.max(existing?.bestScore || 0, entry.score),
+            lastScore: entry.score,
+            lastCorrect: entry.correctCount || 0,
+            totalQuestions: entry.totalQuestions || 0,
+            lastCompletedAt: nowIso,
+          };
+        }
+
+        const nextSkillStats = { ...prev.skillStats };
+        if (skillDeltas) {
+          for (const [skillId, delta] of Object.entries(skillDeltas)) {
+            const cur = nextSkillStats[skillId] || { correct: 0, total: 0, lastUpdatedAt: nowIso };
+            nextSkillStats[skillId] = {
+              correct: cur.correct + delta.correct,
+              total: cur.total + delta.total,
+              lastUpdatedAt: nowIso,
+            };
+          }
+        }
+
         const newEntry: ExamHistoryEntry = {
           ...entry,
           id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-          timestamp: new Date().toISOString(),
+          timestamp: nowIso,
         };
         return {
           ...prev,
           lastActiveDate: todayKey(),
           stars: prev.stars + earnedStars,
           wrongQuestionIds: Array.from(wrongSet),
+          completedQuizSets: nextCompletedQuizSets,
+          skillStats: nextSkillStats,
           examHistory: [newEntry, ...prev.examHistory].slice(0, 60),
         };
       });
@@ -121,20 +165,33 @@ export function useProgress() {
   );
 
   const recordSelfGradedExam = useCallback(
-    (entry: Omit<ExamHistoryEntry, 'id' | 'timestamp'>, earnedStars = 15) => {
-      setProgress((prev) => ({
-        ...prev,
-        lastActiveDate: todayKey(),
-        stars: prev.stars + earnedStars,
-        examHistory: [
-          {
-            ...entry,
-            id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-            timestamp: new Date().toISOString(),
-          },
-          ...prev.examHistory,
-        ].slice(0, 60),
-      }));
+    (entry: Omit<ExamHistoryEntry, 'id' | 'timestamp'>, earnedStars = 15, examDocId?: string) => {
+      setProgress((prev) => {
+        const nowIso = new Date().toISOString();
+        const nextCompletedExams = { ...prev.completedExamIds };
+        if (examDocId) {
+          const existing = nextCompletedExams[examDocId];
+          nextCompletedExams[examDocId] = {
+            attempts: (existing?.attempts || 0) + 1,
+            bestScore: Math.max(existing?.bestScore || 0, entry.score),
+            lastCompletedAt: nowIso,
+          };
+        }
+        return {
+          ...prev,
+          lastActiveDate: todayKey(),
+          stars: prev.stars + earnedStars,
+          completedExamIds: nextCompletedExams,
+          examHistory: [
+            {
+              ...entry,
+              id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+              timestamp: nowIso,
+            },
+            ...prev.examHistory,
+          ].slice(0, 60),
+        };
+      });
     },
     []
   );

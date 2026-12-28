@@ -496,6 +496,273 @@ def parse_pdf_mcq_exam(
     return results
 
 
+SKILL_DEFS: dict[str, dict[str, Any]] = {
+    # --- TOÁN ---
+    "toan-so-thap-phan": {
+        "name": "Số thập phân & Đơn vị đo",
+        "subject": "Toán",
+        "relatedTopicIds": ["cd-14-cac-bai-toan-ve-so-thap-phan", "cd-01-cac-bai-toan-ve-so-chu-so"],
+    },
+    "toan-phan-so": {
+        "name": "Phân số & Hỗn số",
+        "subject": "Toán",
+        "relatedTopicIds": ["cd-03-cac-bai-toan-ve-phan-so"],
+    },
+    "toan-ti-so-phan-tram": {
+        "name": "Tỉ số phần trăm",
+        "subject": "Toán",
+        "relatedTopicIds": ["cd-11-cac-bai-toan-ve-ti-so-phan-tram", "toan-ti-so-phan-tram"],
+    },
+    "toan-hinh-hoc": {
+        "name": "Hình học (Chu vi, Diện tích, Thể tích)",
+        "subject": "Toán",
+        "relatedTopicIds": ["cd-15-cac-bai-toan-hinh-hoc"],
+    },
+    "toan-chuyen-dong": {
+        "name": "Toán chuyển động & Thời gian",
+        "subject": "Toán",
+        "relatedTopicIds": ["cd-16-cac-bai-toan-chuyen-dong"],
+    },
+    "toan-tong-hieu-ti": {
+        "name": "Tổng - Hiệu - Tỉ & Toán tuổi",
+        "subject": "Toán",
+        "relatedTopicIds": [
+            "cd-04-cac-bai-toan-hieu-ti",
+            "cd-05-cac-bai-toan-tong-ti",
+            "cd-07-cac-bai-toan-tim-hai-so-khi-biet-tong-va-hieu",
+            "cd-18-cac-bai-toan-tinh-tuoi",
+        ],
+    },
+    "toan-day-so-tinh-nhanh": {
+        "name": "Dãy số, Chia hết & Tính nhanh",
+        "subject": "Toán",
+        "relatedTopicIds": [
+            "cd-13-day-so-theo-quy-luat",
+            "cd-12-cac-phep-tinh",
+            "cd-10-phep-chia-het",
+        ],
+    },
+    "toan-tu-duy-ti-le": {
+        "name": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+        "subject": "Toán",
+        "relatedTopicIds": [
+            "cd-02-cac-bai-toan-ve-trung-binh-cong",
+            "cd-09-cac-bai-toan-ve-ti-le",
+            "cd-19-cac-bai-toan-ve-cong-viec-chung",
+            "cd-21-suy-luan-logic",
+        ],
+    },
+    # --- TIẾNG VIỆT ---
+    "tv-tu-vung-cau-tao": {
+        "name": "Từ ghép, Từ láy & Cấu tạo từ",
+        "subject": "Tiếng Việt",
+        "relatedTopicIds": [],
+    },
+    "tv-nghia-tu": {
+        "name": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+        "subject": "Tiếng Việt",
+        "relatedTopicIds": [],
+    },
+    "tv-tu-loai": {
+        "name": "Từ loại (Danh, Động, Tính, Đại từ, Quan hệ từ)",
+        "subject": "Tiếng Việt",
+        "relatedTopicIds": [],
+    },
+    "tv-cau-dau-cau": {
+        "name": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+        "subject": "Tiếng Việt",
+        "relatedTopicIds": [],
+    },
+    "tv-tu-tu-cam-thu": {
+        "name": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+        "subject": "Tiếng Việt",
+        "relatedTopicIds": [],
+    },
+    # --- TIẾNG ANH ---
+    "ta-phat-am-trong-am": {
+        "name": "Phát âm & Trọng âm",
+        "subject": "Tiếng Anh",
+        "relatedTopicIds": [],
+    },
+    "ta-tu-vung-odd": {
+        "name": "Từ vựng & Tìm từ khác loại",
+        "subject": "Tiếng Anh",
+        "relatedTopicIds": [],
+    },
+    "ta-ngu-phap": {
+        "name": "Ngữ pháp, Thì & Giới từ",
+        "subject": "Tiếng Anh",
+        "relatedTopicIds": [],
+    },
+    "ta-giao-tiep-loi-sai": {
+        "name": "Giao tiếp & Tìm lỗi sai",
+        "subject": "Tiếng Anh",
+        "relatedTopicIds": [],
+    },
+}
+
+
+def classify_skill(subject: str, q_text: str, explanation: str, opts_text: str) -> str:
+    blob = f"{q_text} {explanation}".lower()
+    qt = q_text.lower()
+
+    if subject == "Tiếng Anh":
+        if any(k in qt for k in ("phát âm", "pronounced", "trọng âm", "stressed syllable")):
+            return "ta-phat-am-trong-am"
+        if any(k in qt for k in ("khác loại", "odd one out")):
+            return "ta-tu-vung-odd"
+        if any(k in qt for k in ("lỗi sai", "mistake")):
+            return "ta-giao-tiep-loi-sai"
+        # Dialogue / communicative response
+        if (
+            re.search(r"['\"“”].*\?.*['\"“”]", q_text)
+            or re.search(r"\b(tom|peter|lan|mai|nam|hoa|tim|daisy|mary|linda|ba|minh|ann|ben)\s*:", qt)
+            or (" - " in q_text and any(k in blob for k in ("giao tiếp", "đáp lại", "lời mời", "cảm ơn", "xin lỗi", "would you like", "could you", "what does your", "what is your")))
+        ):
+            return "ta-giao-tiep-loi-sai"
+        # Vocabulary questions
+        if any(
+            k in blob
+            for k in (
+                "nghĩa là",
+                "từ vựng",
+                "cùng nghĩa",
+                "trái nghĩa",
+                "opposite",
+                "same meaning",
+                "uninteresting",
+                "bakery",
+                "architect",
+                "population",
+                "fingers",
+                "seasons",
+                "weather",
+                "favourite subject",
+            )
+        ) and not any(k in blob for k in ("chia thì", "quá khứ", "hiện tại", "giới từ", "so sánh", "v-ing", "to v", "ngữ pháp", "thì ")):
+            return "ta-tu-vung-odd"
+        return "ta-ngu-phap"
+
+    if subject == "Tiếng Việt":
+        if any(k in qt for k in ("từ láy", "từ ghép", "từ đơn", "từ phức", "cấu tạo từ", "bộ phận nào", "tiếng “", "tiếng \"", "âm đầu", "vần")):
+            return "tv-tu-vung-cau-tao"
+        if any(k in qt for k in ("đồng nghĩa", "trái nghĩa", "đồng âm", "nhiều nghĩa", "nghĩa gốc", "nghĩa chuyển", "cùng nghĩa", "nhóm nghĩa", "là nghĩa của", "nghĩa là")):
+            return "tv-nghia-tu"
+        if any(k in qt for k in ("danh từ", "động từ", "tính từ", "đại từ", "quan hệ từ", "từ loại", "chỉ sự vật", "chỉ hoạt động")):
+            return "tv-tu-loai"
+        if any(k in qt for k in ("câu ghép", "câu đơn", "chủ ngữ", "vị ngữ", "trạng ngữ", "vế câu", "liên kết", "dấu phẩy", "dấu hai chấm", "dấu ngoặc", "dấu chấm", "dấu câu", "kiểu câu")):
+            return "tv-cau-dau-cau"
+        if any(k in qt for k in ("biện pháp", "nhân hóa", "so sánh", "ẩn dụ", "điệp ngữ", "chính tả", "viết hoa", "lỗi chính tả", "thành ngữ", "tục ngữ", "ca dao", "giác quan", "cảm nhận", "em hiểu", "nội dung", "miêu tả")):
+            return "tv-tu-tu-cam-thu"
+        # Fallback using explanation keywords
+        if any(k in blob for k in ("từ láy", "từ ghép", "từ đơn")):
+            return "tv-tu-vung-cau-tao"
+        if any(k in blob for k in ("đồng nghĩa", "trái nghĩa", "đồng âm", "nhiều nghĩa", "nghĩa gốc", "nghĩa chuyển")):
+            return "tv-nghia-tu"
+        if any(k in blob for k in ("danh từ", "động từ", "tính từ", "đại từ", "quan hệ từ")):
+            return "tv-tu-loai"
+        if any(k in blob for k in ("câu ghép", "chủ ngữ", "vị ngữ", "trạng ngữ", "dấu phẩy", "liên kết")):
+            return "tv-cau-dau-cau"
+        return "tv-tu-tu-cam-thu"
+
+    # --- TOÁN ---
+    if any(k in blob for k in ("%", "phần trăm", "giảm giá", "tăng giá", "vượt kế hoạch", "vượt mức", "tỉ lệ phần trăm")):
+        return "toan-ti-so-phan-tram"
+    if any(
+        k in blob
+        for k in (
+            "hình vuông",
+            "hình chữ nhật",
+            "hình tam giác",
+            "hình thang",
+            "hình tròn",
+            "hình hộp",
+            "hình lập phương",
+            "diện tích",
+            "chu vi",
+            "thể tích",
+            "bán kính",
+            "đường kính",
+            "tô đậm",
+            "tô màu",
+            "bể cá",
+            "bể nước",
+            "căn phòng",
+            "thửa ruộng",
+            "dm3",
+            "cm3",
+            "m3",
+            "dm²",
+            "cm²",
+            "cánh hoa",
+            "tứ giác",
+        )
+    ):
+        return "toan-hinh-hoc"
+    if any(
+        k in blob
+        for k in (
+            "vận tốc",
+            "quãng đường",
+            "ca nô",
+            "xuôi dòng",
+            "ngược dòng",
+            "xe đạp",
+            "ô tô",
+            "ngược chiều",
+            "cùng chiều",
+            "km/giờ",
+            "m/phút",
+            "phút",
+            "giây",
+            "ngày 04/6",
+            "thứ mấy",
+            "2 giờ 48",
+            "chi tiết máy",
+        )
+    ):
+        return "toan-chuyen-dong"
+    if any(k in blob for k in ("tuổi", "mẹ hơn con", "ông và cháu", "bố và con", "sinh đôi")):
+        return "toan-tong-hieu-ti"
+    if any(
+        k in blob
+        for k in (
+            "dãy số",
+            "chữ số tận cùng",
+            "tổng các chữ số",
+            "quy luật",
+            "giá trị biểu thức",
+            "tích sau",
+            "tích:",
+            "cho tích",
+            "chia hết",
+            "dư ",
+            "viết thêm số",
+            "lập được",
+            "số thứ ",
+            "abcdabcd",
+            "65 × y",
+            "tính giá trị",
+            "tìm y",
+            "tìm x",
+            "chia cho số thứ",
+            "bóng và",
+            "quả bóng",
+            "mua ",
+        )
+    ) and not any(k in qt for k in ("phân số", "số thập phân")):
+        return "toan-day-so-tinh-nhanh"
+    if any(k in blob for k in ("trung bình cộng", "tỉ lệ nghịch", "tỉ lệ thuận", "công việc", "người thợ", "làm xong", "làm chung", "thùng hàng", "rổ cam", "nhiều nhất", "ít nhất", "cuốn sách")):
+        return "toan-tu-duy-ti-le"
+    if any(k in blob for k in ("số thập phân", "tấn", "tạ", "yến", "kg", "g =", "dm =", "km", "m2", "dm2", "hàng phần", "dấu phẩy", "viết dưới dạng số thập phân", "mười bảy phẩy")):
+        return "toan-so-thap-phan"
+    if any(k in blob for k in ("phân số", "hỗn số", "rút gọn", "mẫu số", "tử số", "số bi", "số thóc", "số sách", "viên bi", "gấp bao nhiêu lần")):
+        return "toan-phan-so"
+    if any(k in blob for k in ("hiệu của hai số", "tổng hai số", "tổng của hai số", "tỉ số", "số bé", "số lớn", "cho nam", "kém số", "hơn số")):
+        return "toan-tong-hieu-ti"
+    return "toan-so-thap-phan"
+
+
 def main() -> None:
     cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     by_id = {it["id"]: it for it in cat["items"]}
@@ -782,6 +1049,10 @@ def main() -> None:
         )
         for q in qs:
             qid = f"{cfg['setId']}-q{q['number']}"
+            exp = explanations.get(qid, "")
+            opts_text = " ".join(o["text"] for o in q["options"])
+            skill_id = classify_skill(cfg["subject"], q["questionText"], exp, opts_text)
+            skill_meta = SKILL_DEFS[skill_id]
             all_questions.append(
                 {
                     "id": qid,
@@ -794,7 +1065,10 @@ def main() -> None:
                     "questionText": q["questionText"],
                     "options": q["options"],
                     "answer": q["answer"],
-                    "explanation": explanations.get(qid, ""),
+                    "explanation": exp,
+                    "skillId": skill_id,
+                    "skillName": skill_meta["name"],
+                    "relatedTopicIds": skill_meta["relatedTopicIds"],
                 }
             )
 
@@ -813,14 +1087,46 @@ def main() -> None:
             q22["questionHtml"] = q22["questionHtml"].replace(m165.group(0), "").strip()
             q23["questionHtml"] = f"{q23['questionHtml']}<br />{m165.group(0).replace('quiz-inline-eq', 'quiz-diagram')}"
 
+    # Re-classify q21/q22/q23 explicitly after anchor fix (pure image stems)
+    if q21:
+        q21["skillId"] = "toan-day-so-tinh-nhanh"
+        q21["skillName"] = SKILL_DEFS["toan-day-so-tinh-nhanh"]["name"]
+        q21["relatedTopicIds"] = SKILL_DEFS["toan-day-so-tinh-nhanh"]["relatedTopicIds"]
+    if q22:
+        q22["skillId"] = "toan-hinh-hoc"
+        q22["skillName"] = SKILL_DEFS["toan-hinh-hoc"]["name"]
+        q22["relatedTopicIds"] = SKILL_DEFS["toan-hinh-hoc"]["relatedTopicIds"]
+    if q23:
+        q23["skillId"] = "toan-hinh-hoc"
+        q23["skillName"] = SKILL_DEFS["toan-hinh-hoc"]["name"]
+        q23["relatedTopicIds"] = SKILL_DEFS["toan-hinh-hoc"]["relatedTopicIds"]
+
+    skill_counts: dict[str, int] = {}
+    for q in all_questions:
+        skill_counts[q["skillId"]] = skill_counts.get(q["skillId"], 0) + 1
+
+    skills_list = [
+        {
+            "id": sid,
+            "name": meta["name"],
+            "subject": meta["subject"],
+            "questionCount": skill_counts.get(sid, 0),
+            "relatedTopicIds": meta["relatedTopicIds"],
+        }
+        for sid, meta in SKILL_DEFS.items()
+    ]
+
     payload = {
         "totalSets": len(quiz_sets),
         "totalQuestions": len(all_questions),
         "sets": quiz_sets,
+        "skills": skills_list,
         "questions": all_questions,
     }
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {OUT_PATH} -> {len(quiz_sets)} sets, {len(all_questions)} questions")
+    print(f"Wrote {OUT_PATH} -> {len(quiz_sets)} sets, {len(all_questions)} questions, {len(skills_list)} skills")
+    for s in skills_list:
+        print(f"  [{s['subject']}] {s['id']}: {s['questionCount']} câu — {s['name']}")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
   BookOpen,
@@ -15,6 +15,8 @@ interface TopicsPageProps {
   catalog: CatalogData;
   byId: Map<string, CatalogItem>;
   progress: UserProgress;
+  initialTopicId?: string | null;
+  onConsumedInitialTopic?: () => void;
   onToggleCompleted: (docId: string) => void;
   onSaveNote: (docId: string, text: string) => void;
 }
@@ -63,12 +65,21 @@ export function TopicsPage({
   catalog,
   byId,
   progress,
+  initialTopicId,
+  onConsumedInitialTopic,
   onToggleCompleted,
   onSaveNote,
 }: TopicsPageProps) {
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'todo' | 'done'>('all');
   const [selectedId, setSelectedId] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (initialTopicId) {
+      setSelectedId(initialTopicId);
+      onConsumedInitialTopic?.();
+    }
+  }, [initialTopicId, onConsumedInitialTopic]);
 
   const topics = useMemo(() => {
     return catalog.items

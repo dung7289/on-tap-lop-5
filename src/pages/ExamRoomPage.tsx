@@ -18,7 +18,7 @@ interface ExamRoomPageProps {
   catalog: CatalogData;
   byId: Map<string, CatalogItem>;
   progress: UserProgress;
-  onRecordSelfScore: (title: string, subject: Subject, score: number) => void;
+  onRecordSelfScore: (title: string, subject: Subject, score: number, examDocId: string) => void;
   onSavePageBookmark: (docId: string, page: number) => void;
 }
 
@@ -39,6 +39,7 @@ export function ExamRoomPage({
   const [groupFilter, setGroupFilter] = useState<'all' | GroupId>('all');
   const [subjectFilter, setSubjectFilter] = useState<'all' | Subject>('all');
   const [yearFilter, setYearFilter] = useState<string>('all');
+  const [doneFilter, setDoneFilter] = useState<'all' | 'todo' | 'done'>('all');
   const [hideDuplicates, setHideDuplicates] = useState<boolean>(true);
   const [search, setSearch] = useState('');
   const [activeExamId, setActiveExamId] = useState<string | null>(null);
@@ -77,12 +78,15 @@ export function ExamRoomPage({
       if (groupFilter !== 'all' && it.groupId !== groupFilter) return false;
       if (subjectFilter !== 'all' && it.subject !== subjectFilter) return false;
       if (yearFilter !== 'all' && it.schoolYear !== yearFilter) return false;
+      const isDone = Boolean(progress.completedExamIds[it.id]);
+      if (doneFilter === 'done' && !isDone) return false;
+      if (doneFilter === 'todo' && isDone) return false;
       if (q && !foldVietnamese(it.title).includes(q) && !foldVietnamese(it.excerpt || '').includes(q)) {
         return false;
       }
       return true;
     });
-  }, [examItems, hideDuplicates, groupFilter, subjectFilter, yearFilter, search]);
+  }, [examItems, hideDuplicates, groupFilter, subjectFilter, yearFilter, doneFilter, progress.completedExamIds, search]);
 
   useEffect(() => {
     if (!running || submitted) return;
@@ -279,7 +283,7 @@ export function ExamRoomPage({
                 type="button"
                 onClick={() => {
                   const val = Math.max(0, Math.min(10, Number.parseFloat(selfScoreInput) || 0));
-                  onRecordSelfScore(activeExam.title, activeExam.subject, val);
+                  onRecordSelfScore(activeExam.title, activeExam.subject, val, activeExam.id);
                   setScoreSavedMsg(true);
                 }}
                 className="clay-btn w-full bg-emerald-600 py-2 text-xs font-bold text-white shadow-[0_3px_0_0_#15803d]"
@@ -372,14 +376,32 @@ export function ExamRoomPage({
             </option>
           ))}
         </select>
+
+        <select
+          value={doneFilter}
+          onChange={(e) => setDoneFilter(e.target.value as 'all' | 'todo' | 'done')}
+          aria-label="Lọc trạng thái làm bài"
+          className="rounded-2xl border-2 border-[#DCE7FE] bg-white px-3.5 py-2.5 text-sm font-semibold text-slate-700"
+        >
+          <option value="all">Tất cả trạng thái</option>
+          <option value="todo">Chưa làm</option>
+          <option value="done">Đã làm</option>
+        </select>
       </div>
 
       {/* Exam cards */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {filteredExams.map((exam) => {
           const hasPair = (exam.pairedDocIds || []).length > 0;
+          const comp = progress.completedExamIds[exam.id];
+          const isDone = Boolean(comp);
           return (
-            <div key={exam.id} className="clay-card clay-card-interactive p-5 flex flex-col justify-between gap-4">
+            <div
+              key={exam.id}
+              className={`clay-card clay-card-interactive p-5 flex flex-col justify-between gap-4 ${
+                isDone ? 'border-emerald-300 bg-emerald-50/30' : ''
+              }`}
+            >
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span
@@ -393,10 +415,15 @@ export function ExamRoomPage({
                   >
                     {exam.subject}
                   </span>
-                  <div className="flex items-center gap-1.5">
-                    {hasPair && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-700">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    {isDone && (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-700 border border-emerald-200">
                         <CheckCircle2 className="h-3 w-3" />
+                        Đã làm ({comp.bestScore.toFixed(1)}đ)
+                      </span>
+                    )}
+                    {hasPair && (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-blue-100 px-2 py-0.5 text-[11px] font-bold text-blue-700">
                         Có HDC
                       </span>
                     )}

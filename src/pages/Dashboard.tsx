@@ -8,6 +8,7 @@ import {
   RotateCcw,
   Sparkles,
   Star,
+  Target,
   TrendingUp,
 } from 'lucide-react';
 import type { AppTab, CatalogData, QuizzesData, UserProgress } from '../types';
@@ -17,6 +18,7 @@ interface DashboardProps {
   quizzes: QuizzesData;
   progress: UserProgress;
   onNavigate: (tab: AppTab) => void;
+  onOpenAnalysis: () => void;
   onQuickQuiz: () => void;
   onResetProgress: () => void;
 }
@@ -26,6 +28,7 @@ export function Dashboard({
   quizzes,
   progress,
   onNavigate,
+  onOpenAnalysis,
   onQuickQuiz,
   onResetProgress,
 }: DashboardProps) {
@@ -76,6 +79,17 @@ export function Dashboard({
       unlocked: progress.examHistory.some((e) => (e.score / e.maxScore) * 10 >= 9),
     },
   ];
+
+  const weakTop3 = (quizzes.skills || [])
+    .map((sk) => {
+      const st = progress.skillStats[sk.id];
+      if (!st || st.total === 0) return null;
+      const pct = Math.round((st.correct / st.total) * 100);
+      return pct < 70 ? { ...sk, correct: st.correct, total: st.total, pct } : null;
+    })
+    .filter((x): x is NonNullable<typeof x> => Boolean(x))
+    .sort((a, b) => a.pct - b.pct)
+    .slice(0, 3);
 
   return (
     <div className="space-y-6">
@@ -231,6 +245,36 @@ export function Dashboard({
           </div>
         </button>
       </section>
+
+      {/* Weak Skills / Evaluation Callout */}
+      {weakTop3.length > 0 && (
+        <section className="clay-card border-rose-200 bg-rose-50/60 p-5 flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+          <div className="space-y-1">
+            <div className="flex items-center gap-2 font-heading text-lg font-extrabold text-rose-800">
+              <Target className="h-5 w-5 text-rose-600" />
+              Góc Đánh Giá &amp; Dạng Cần Ôn Thêm
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {weakTop3.map((sk) => (
+                <span
+                  key={sk.id}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-rose-200 bg-white px-3 py-1 text-xs font-bold text-slate-800"
+                >
+                  {sk.subject}: {sk.name}{' '}
+                  <span className="text-rose-600">({sk.pct}%)</span>
+                </span>
+              ))}
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={onOpenAnalysis}
+            className="clay-btn shrink-0 bg-rose-600 px-5 py-2.5 text-sm font-bold text-white shadow-[0_4px_0_0_#be123c]"
+          >
+            Xem đánh giá &amp; Bổ trợ
+          </button>
+        </section>
+      )}
 
       {/* Catalog Groups + Score Chart & Badges */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">

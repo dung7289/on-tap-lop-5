@@ -91,6 +91,17 @@ export interface QuizQuestion {
   options: QuizOption[];
   answer: 'A' | 'B' | 'C' | 'D';
   explanation?: string;
+  skillId?: string;
+  skillName?: string;
+  relatedTopicIds?: string[];
+}
+
+export interface QuizSkillMeta {
+  id: string;
+  name: string;
+  subject: 'Toán' | 'Tiếng Việt' | 'Tiếng Anh';
+  questionCount: number;
+  relatedTopicIds: string[];
 }
 
 export interface QuizSet {
@@ -107,7 +118,29 @@ export interface QuizzesData {
   totalSets: number;
   totalQuestions: number;
   sets: QuizSet[];
+  skills?: QuizSkillMeta[];
   questions: QuizQuestion[];
+}
+
+export interface QuizSetCompletion {
+  attempts: number;
+  bestScore: number;
+  lastScore: number;
+  lastCorrect: number;
+  totalQuestions: number;
+  lastCompletedAt: string;
+}
+
+export interface ExamCompletion {
+  attempts: number;
+  bestScore: number;
+  lastCompletedAt: string;
+}
+
+export interface SkillStat {
+  correct: number;
+  total: number;
+  lastUpdatedAt: string;
 }
 
 export interface ExamHistoryEntry {
@@ -130,6 +163,9 @@ export interface UserProgress {
   lastActiveDate: string;
   completedDocIds: string[];
   wrongQuestionIds: string[];
+  completedQuizSets: Record<string, QuizSetCompletion>;
+  completedExamIds: Record<string, ExamCompletion>;
+  skillStats: Record<string, SkillStat>;
   examHistory: ExamHistoryEntry[];
   notes: Record<string, string>;
   pageBookmarks: Record<string, number>;
