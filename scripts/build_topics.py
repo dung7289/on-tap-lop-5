@@ -557,14 +557,14 @@ def parse_numbered_problems(lines: list[str]) -> list[dict[str, Any]]:
             if 1 <= qnum <= 250:
                 flush()
                 seen_in_section.add(qnum)
-                # Strip leading "Bài N:" (including wrapped <u>/<strong>/<em> tags)
+                # Strip leading "Bài N:" (including wrapped <u>/<strong>/<em> tags and stray leading colons)
                 clean_first = re.sub(
                     r"^(?:<(?:u|strong|b|em|i)>\s*)*(?:Bài(?:\s+tập)?|Câu)\s*\d+\s*(?:</(?:u|strong|b|em|i)>\s*)*[:.)\-]?\s*(?:</(?:u|strong|b|em|i)>\s*)*",
                     "",
                     l,
                     flags=re.I,
                 ).strip()
-                clean_first = re.sub(r"^(?:</(?:u|strong|b|em|i)>\s*)+", "", clean_first, flags=re.I).strip()
+                clean_first = re.sub(r"^(?:</(?:u|strong|b|em|i)>\s*|[:.)\-]\s*)+", "", clean_first, flags=re.I).strip()
                 # Check if line also contains inline "Hướng dẫn:"
                 sm_inline = re.search(r"(?:<strong>\s*)?(?:Hướng\s*dẫn(?:\s*giải)?|Bài\s*giải|Lời\s*giải|Giải)\s*[:.]", clean_first, re.I)
                 if sm_inline and sm_inline.start() > 10:
@@ -698,6 +698,322 @@ def parse_unnumbered_problems(lines: list[str]) -> list[dict[str, Any]]:
     return results
 
 
+def clean_leading_problem_html(html_str: str) -> str:
+    s = html_str.strip()
+    prev = None
+    while s != prev:
+        prev = s
+        s = re.sub(r"^(?:\s|&nbsp;|<br\s*/?>|</(?:u|strong|b|em|i)>|[:.)\-])+", "", s, flags=re.I)
+        s = re.sub(
+            r"^<(?:u|strong|b|em|i)>\s*(?:&nbsp;|\s|[:.)\-])*</(?:u|strong|b|em|i)>",
+            "",
+            s,
+            flags=re.I,
+        )
+        s = re.sub(
+            r"^(<(?:u|strong|b|em|i)>)(?:\s|&nbsp;|[:.)\-])+",
+            r"\1",
+            s,
+            flags=re.I,
+        )
+    return s.strip()
+
+
+def _normalize_numeric_token(tok: str) -> str | None:
+    """Convert Vietnamese numeric/fraction string into canonical decimal/fraction string."""
+    s = tok.strip().replace("\u00a0", "").replace(" ", "")
+    if not s:
+        return None
+    # Fraction a/b
+    mf = re.fullmatch(r"(\d+)\s*/\s*(\d+)", s)
+    if mf and int(mf.group(2)) != 0:
+        return f"{int(mf.group(1))}/{int(mf.group(2))}"
+    # Thousands separator like 12.000 or 12.400.000
+    if re.fullmatch(r"\d{1,3}(?:\.\d{3})+", s):
+        return s.replace(".", "")
+    # Decimal with comma or dot
+    if re.fullmatch(r"\d+(?:[.,]\d+)?", s):
+        val = s.replace(",", ".")
+        if "." in val:
+            val = val.rstrip("0").rstrip(".")
+        return val or "0"
+    return None
+
+
+def _strip_unit_exponents(text: str) -> str:
+    # Remove area/volume exponents attached to metric units (e.g. 336m2, 42 cm2, 5 dm3, 12m², 8cm³)
+    t = re.sub(r"(?:km|hm|dam|dm|cm|mm|m)\s*\^?\s*[23²³](?!\d)", " ", text, flags=re.I)
+    # Remove stray superscript ²/³ after units or parentheses
+    t = re.sub(r"[²³]", "", t)
+    return t
+
+
+def _extract_tokens_from_clause(clause: str) -> list[str]:
+    # Ignore leading "a)", "b)", "c)" markers
+    cleaned = re.sub(r"(?:^|[\s,;])\(?[a-dA-D]\)\s*", " ", clause)
+    # Strip unit exponents like m2, cm2, dm3, m², cm³
+    cleaned = _strip_unit_exponents(cleaned)
+    # Avoid capturing target digit in "301 chữ số 8" as a second number
+    cleaned = re.sub(r"(?<=\d)\s+chữ\s+số\s+\d\b", " chữ số ", cleaned, flags=re.I)
+    # Remove trailing units/punctuation
+    cleaned = re.sub(r"[.!?\u2026]+$", "", cleaned).strip()
+    # Grab fractions, thousands-grouped ints, or decimals
+    raw_tokens = re.findall(
+        r"\d+\s*/\s*\d+|\d{1,3}(?:\.\d{3})+(?![.,]\d)|\d{1,3}(?:\s\d{3})+(?![.,]\d)|\d+(?:[.,]\d+)?",
+        cleaned,
+    )
+    out: list[str] = []
+    for rt in raw_tokens:
+        norm = _normalize_numeric_token(rt)
+        if norm is not None:
+            out.append(norm)
+    return out
+
+
+_LABEL_NUM_PREFIX_RE = re.compile(
+    r"^(Kho|Tổ|Đội|Xe|Vòi|Lần|Ngày|Người|Hình|Bạn|Loại|Phần|Gói|Can|Bao|Thùng|Hộp|Bể|Lớp|Số(?:\s+thứ)?|Phân\s+xưởng|Vườn|Cánh\s+đồng)\s+(\d{1,2})\s+(.+)$",
+    re.I,
+)
+
+
+def _parse_labeled_piece(piece: str, idx: int) -> tuple[str, str, list[str]] | None:
+    p = piece.strip(" ,;.")
+    if not p:
+        return None
+    if "=" in p:
+        rhs = p.split("=")[-1].strip()
+        lhs = p.split("=", 1)[0].strip()
+        toks = _extract_tokens_from_clause(rhs)
+        if len(toks) == 1:
+            lbl = lhs if lhs and len(lhs) <= 24 and not re.search(r"[+\-×*/:]", lhs) else f"Kết quả {idx + 1}"
+            return lbl, rhs, toks
+        return None
+    if ":" in p:
+        lbl, val = p.split(":", 1)
+        lbl = lbl.strip(" -•")
+        val = val.strip()
+        toks = _extract_tokens_from_clause(val)
+        if len(toks) == 1 and lbl and len(lbl) <= 32:
+            return lbl, val, toks
+        return None
+    ml = _LABEL_NUM_PREFIX_RE.match(p)
+    if ml:
+        lbl = f"{ml.group(1).strip()} {ml.group(2)}"
+        val = ml.group(3).strip()
+        toks = _extract_tokens_from_clause(val)
+        if len(toks) == 1:
+            return lbl, val, toks
+    ml2 = re.match(r"^([^\d:=]+?)\s+(\d.*)$", p)
+    if ml2:
+        lbl = ml2.group(1).strip(" -•")
+        val = ml2.group(2).strip()
+        toks = _extract_tokens_from_clause(val)
+        if len(toks) == 1 and 1 <= len(lbl) <= 28:
+            return lbl, val, toks
+    toks = _extract_tokens_from_clause(p)
+    if len(toks) == 1:
+        return f"Kết quả {idx + 1}", p, toks
+    return None
+
+
+def _build_answer_parts(display: str) -> list[dict[str, Any]]:
+    # Pattern A: "a) ... b) ... [c) ... d) ...]"
+    markers = list(re.finditer(r"(?:^|[\s,;])([a-dA-D])\s*[.)]\s*", display))
+    if len(markers) >= 2:
+        letters = [m.group(1).lower() for m in markers]
+        expected_seq = [chr(ord("a") + i) for i in range(len(letters))]
+        if letters == expected_seq:
+            parts: list[dict[str, Any]] = []
+            ok = True
+            for i, m in enumerate(markers):
+                start = m.end()
+                end = markers[i + 1].start() if i + 1 < len(markers) else len(display)
+                seg = display[start:end].strip(" ,;.")
+                grade_seg = seg.split("=")[-1].strip() if "=" in seg else seg
+                toks = _extract_tokens_from_clause(grade_seg)
+                if not (1 <= len(toks) <= 2):
+                    ok = False
+                    break
+                parts.append(
+                    {
+                        "label": f"Câu {letters[i]})",
+                        "answerDisplay": seg,
+                        "expectedNumbers": toks,
+                    }
+                )
+            if ok and parts:
+                return parts
+
+    # Pattern B: Semicolon-separated parts (2..4 parts)
+    if ";" in display:
+        pieces = [x.strip() for x in display.split(";") if x.strip()]
+        if 2 <= len(pieces) <= 4:
+            parsed: list[dict[str, Any]] = []
+            ok = True
+            for i, pc in enumerate(pieces):
+                res = _parse_labeled_piece(pc, i)
+                if not res:
+                    ok = False
+                    break
+                lbl, val, toks = res
+                parsed.append(
+                    {
+                        "label": lbl,
+                        "answerDisplay": val,
+                        "expectedNumbers": toks,
+                    }
+                )
+            if ok and parsed:
+                return parsed
+
+    # Pattern C: Comma-separated labeled parts with ":" (e.g. "Minh: 22 quyển vở, Mai : 33 quyển vở")
+    if "," in display and ":" in display:
+        pieces = [x.strip() for x in re.split(r"\s*,\s*(?=[^,]+?:)", display) if x.strip()]
+        if 2 <= len(pieces) <= 4:
+            parsed = []
+            ok = True
+            for i, pc in enumerate(pieces):
+                res = _parse_labeled_piece(pc, i)
+                if not res:
+                    ok = False
+                    break
+                lbl, val, toks = res
+                parsed.append(
+                    {
+                        "label": lbl,
+                        "answerDisplay": val,
+                        "expectedNumbers": toks,
+                    }
+                )
+            if ok and parsed:
+                return parsed
+
+    # Pattern D: "X và Y" (e.g. "4560 và 456", "30 hs nam và 20 hs nữ")
+    if re.search(r"\s+và\s+", display, re.I):
+        pieces = [x.strip(" ,;.") for x in re.split(r"\s+và\s+", display, flags=re.I) if x.strip()]
+        if 2 <= len(pieces) <= 3:
+            parsed = []
+            ok = True
+            for i, pc in enumerate(pieces):
+                grade_pc = pc.split("=")[-1].strip() if "=" in pc else pc
+                toks = _extract_tokens_from_clause(grade_pc)
+                if len(toks) != 1:
+                    ok = False
+                    break
+                res = _parse_labeled_piece(pc, i)
+                if res:
+                    lbl, val, _ = res
+                    # If no label was found (pure number), label as Số 1 / Số 2
+                    if lbl.startswith("Kết quả "):
+                        lbl = f"Số {i + 1}"
+                    parsed.append(
+                        {
+                            "label": lbl,
+                            "answerDisplay": val,
+                            "expectedNumbers": toks,
+                        }
+                    )
+                else:
+                    parsed.append(
+                        {
+                            "label": f"Số {i + 1}",
+                            "answerDisplay": pc,
+                            "expectedNumbers": toks,
+                        }
+                    )
+            if ok and parsed:
+                return parsed
+
+    # Pattern E: Single part fallback
+    grade_part = display.split("=")[-1].strip() if "=" in display else display
+    tokens = _extract_tokens_from_clause(grade_part)
+    if 1 <= len(tokens) <= 2:
+        return [
+            {
+                "label": "Kết quả",
+                "answerDisplay": display,
+                "expectedNumbers": tokens,
+            }
+        ]
+    return []
+
+
+def extract_checkable_answer(solution_html: str) -> tuple[str | None, list[str], list[dict[str, Any]]]:
+    if not solution_html:
+        return None, [], []
+    plain = to_plain(solution_html)
+    if not plain:
+        return None, [], []
+    # Skip proof / open-ended problems
+    if re.search(r"\bđpcm\b|chứng\s*minh|tự\s*kiểm\s*tra|tùy\s*ý", plain, re.I):
+        return None, [], []
+
+    lines = [l.strip() for l in plain.splitlines() if l.strip()]
+    if not lines:
+        return None, [], []
+
+    candidate: str | None = None
+
+    # 1. Explicit Đáp số / Trả lời / Kết quả / ĐS
+    for l in reversed(lines):
+        m = re.search(r"(?:Đáp\s*số|Trả\s*lời|Kết\s*quả|ĐS)\s*[:.]\s*(.+)", l, re.I)
+        if m:
+            candidate = m.group(1).strip()
+            if candidate:
+                break
+
+    # 2. "Điền 18"
+    if not candidate:
+        for l in reversed(lines):
+            m = re.match(r"^Điền\s+(.+)$", l, re.I)
+            if m:
+                candidate = m.group(1).strip()
+                break
+
+    # 3. "Vậy ... là: <val>" / "Số cần tìm là: <val>"
+    if not candidate:
+        for l in reversed(lines):
+            m = re.search(
+                r"(?:Vậy[^.]{0,60}?|Số\s+cần\s+tìm|Số\s+thứ\s+\w+|Giá\s+trị[^:]{0,20}|Kết\s+quả|Ta\s+được\s+số[^:]{0,20})(?:là|:)\s*[:=]?\s*(.+)",
+                l,
+                re.I,
+            )
+            if m:
+                c = m.group(1).strip()
+                if re.search(r"\d", c) and "hoặc" not in c.lower() and len(c) <= 80:
+                    candidate = c
+                    break
+
+    # 4. Last line "= <num>"
+    if not candidate:
+        last = lines[-1]
+        if "=" in last and len(last) <= 100:
+            rhs = last.split("=")[-1].strip()
+            if re.search(r"\d", rhs) and "(đúng)" not in rhs.lower():
+                candidate = rhs
+
+    if not candidate:
+        return None, [], []
+
+    # Trim trailing periods / explanatory clauses in parentheses like "(đúng)" or footnote "(2)"
+    display = re.sub(r"\s+", " ", candidate).strip(" .;")
+    display = re.sub(r"\s*\((?:đúng|sai|thỏa mãn|loại|nhận|\d+)\)\s*$", "", display, flags=re.I).strip()
+    if not display or len(display) > 120 or display.endswith(":"):
+        return None, [], []
+    if re.search(r"\bhoặc\b|\bnhiều\b|\bkhông\s+có\b|\bvô\s+số\b|\bchữ\s+[a-zA-Z]\s+của\b", display, re.I):
+        return None, [], []
+
+    parts = _build_answer_parts(display)
+    if not parts:
+        return None, [], []
+    flat_tokens: list[str] = []
+    for pt in parts:
+        flat_tokens.extend(pt["expectedNumbers"])
+    if 1 <= len(flat_tokens) <= 6:
+        return display, flat_tokens, parts
+    return None, [], []
+
+
 def main() -> None:
     cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     topics = [it for it in cat["items"] if it["groupId"] in ("chuyen_de_toan", "ti_so_phan_tram")]
@@ -724,16 +1040,22 @@ def main() -> None:
         for p in problems:
             if len(to_plain(p["problemHtml"])) < 8 and "<img" not in p["problemHtml"].lower():
                 continue
-            clean_probs.append(
-                {
-                    "number": len(clean_probs) + 1,
-                    "originalLabel": p["originalLabel"],
-                    "problemHtml": p["problemHtml"],
-                    "solutionHtml": p["solutionHtml"],
-                }
-            )
+            p_html = clean_leading_problem_html(p["problemHtml"])
+            ans_display, expected_nums, ans_parts = extract_checkable_answer(p["solutionHtml"])
+            entry_p: dict[str, Any] = {
+                "number": len(clean_probs) + 1,
+                "originalLabel": p["originalLabel"],
+                "problemHtml": p_html,
+                "solutionHtml": p["solutionHtml"],
+            }
+            if ans_display and expected_nums and ans_parts:
+                entry_p["answerDisplay"] = ans_display
+                entry_p["expectedNumbers"] = expected_nums
+                entry_p["answerParts"] = ans_parts
+            clean_probs.append(entry_p)
 
         with_sol = sum(1 for p in clean_probs if p["solutionHtml"])
+        with_auto = sum(1 for p in clean_probs if p.get("expectedNumbers"))
         guide = TOPIC_GUIDES[order]
         entries[doc_id] = {
             "id": doc_id,
@@ -746,9 +1068,10 @@ def main() -> None:
             "example": guide["example"],
             "problemCount": len(clean_probs),
             "solutionCount": with_sol,
+            "autoCheckCount": with_auto,
             "problems": clean_probs,
         }
-        print(f"CD {order:2d} | {doc_id[:32]:32s} | {len(clean_probs):3d} bài ({with_sol:3d} có lời giải)")
+        print(f"CD {order:2d} | {doc_id[:32]:32s} | {len(clean_probs):3d} bài ({with_sol:3d} giải, {with_auto:3d} chấm tự động)")
 
     payload = {
         "totalTopics": len(entries),

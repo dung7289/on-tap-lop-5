@@ -129,6 +129,23 @@ export function useProgress() {
     });
   }, []);
 
+  const markTopicProblemDone = useCallback((topicId: string, problemNumber: number, bonusStars = 3) => {
+    setProgress((prev) => {
+      const list = prev.completedTopicProblems[topicId] || [];
+      if (list.includes(problemNumber)) return prev;
+      const nextList = [...list, problemNumber].sort((a, b) => a - b);
+      return {
+        ...prev,
+        lastActiveDate: todayKey(),
+        completedTopicProblems: {
+          ...prev.completedTopicProblems,
+          [topicId]: nextList,
+        },
+        stars: prev.stars + bonusStars,
+      };
+    });
+  }, []);
+
   const recordQuizResult = useCallback(
     (
       entry: Omit<ExamHistoryEntry, 'id' | 'timestamp'>,
@@ -253,6 +270,7 @@ export function useProgress() {
     setStudentName,
     toggleDocCompleted,
     toggleTopicProblemDone,
+    markTopicProblemDone,
     recordQuizResult,
     recordSelfGradedExam,
     saveNote,

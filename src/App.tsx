@@ -21,6 +21,7 @@ export function App() {
     setStudentName,
     toggleDocCompleted,
     toggleTopicProblemDone,
+    markTopicProblemDone,
     recordQuizResult,
     recordSelfGradedExam,
     saveNote,
@@ -133,6 +134,7 @@ export function App() {
           onConsumedInitialTopic={() => setRequestedTopicId(null)}
           onToggleCompleted={(docId) => toggleDocCompleted(docId, 10)}
           onToggleProblemDone={(topicId, num) => toggleTopicProblemDone(topicId, num, 2)}
+          onMarkProblemDone={(topicId, num) => markTopicProblemDone(topicId, num, 3)}
           onSaveNote={saveNote}
         />
       )}

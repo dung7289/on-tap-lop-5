@@ -3,6 +3,7 @@ import {
   AlertCircle,
   ArrowLeft,
   BookOpen,
+  Check,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
@@ -10,15 +11,19 @@ import {
   Eye,
   EyeOff,
   FileText,
+  Flame,
   Lightbulb,
   ListOrdered,
   NotebookPen,
   Search,
   Sparkles,
+  Trophy,
+  X,
 } from 'lucide-react';
 import { DocumentViewer } from '../components/DocumentViewer';
 import { foldVietnamese } from '../hooks/useAppData';
 import type { CatalogData, CatalogItem, TopicContentEntry, UserProgress } from '../types';
+import { checkSinglePartAnswer } from '../utils/answerCheck';
 
 interface TopicsPageProps {
   catalog: CatalogData;
@@ -29,8 +34,24 @@ interface TopicsPageProps {
   onConsumedInitialTopic?: () => void;
   onToggleCompleted: (docId: string) => void;
   onToggleProblemDone: (topicId: string, problemNumber: number) => void;
+  onMarkProblemDone: (topicId: string, problemNumber: number) => void;
   onSaveNote: (docId: string, text: string) => void;
 }
+
+interface ProblemCheckResult {
+  partResults: boolean[];
+  allCorrect: boolean;
+  attempts: number;
+  praise: string;
+  awardedNow: boolean;
+}
+
+const PRAISE_MESSAGES = [
+  'Tuyệt vời! Chính xác rồi!',
+  'Xuất sắc quá bé ơi!',
+  'Đỉnh cao! Giữ vững phong độ nhé!',
+  'Quá giỏi! Thêm 1 bài chinh phục thành công!',
+];
 
 type TopicDetailTab = 'formulas' | 'problems' | 'document';
 
@@ -50,6 +71,7 @@ export function TopicsPage({
   onConsumedInitialTopic,
   onToggleCompleted,
   onToggleProblemDone,
+  onMarkProblemDone,
   onSaveNote,
 }: TopicsPageProps) {
   const [search, setSearch] = useState('');
@@ -59,6 +81,10 @@ export function TopicsPage({
   const [problemIdx, setProblemIdx] = useState(0);
   const [showSolution, setShowSolution] = useState(false);
   const [problemDrafts, setProblemDrafts] = useState<Record<string, string>>({});
+  const [answerInputs, setAnswerInputs] = useState<Record<string, string[]>>({});
+  const [checkResults, setCheckResults] = useState<Record<string, ProblemCheckResult>>({});
+  const [emptyHintKey, setEmptyHintKey] = useState<string | null>(null);
+  const [comboStreak, setComboStreak] = useState(0);
 
   useEffect(() => {
     if (initialTopicId) {
@@ -113,6 +139,75 @@ export function TopicsPage({
     const doneProbNums = progress.completedTopicProblems[selectedDoc.id] || [];
     const isCurProbDone = curProblem ? doneProbNums.includes(curProblem.number) : false;
     const draftKey = curProblem ? `${selectedDoc.id}#${curProblem.number}` : '';
+    const answerParts = curProblem?.answerParts || [];
+    const curInputs = curProblem
+      ? answerInputs[draftKey] || answerParts.map(() => '')
+      : [];
+    const curCheck = curProblem ? checkResults[draftKey] : undefined;
+
+    const handlePartInputChange = (idx: number, val: string) => {
+      if (!curProblem) return;
+      setEmptyHintKey(null);
+      setAnswerInputs((prev) => {
+        const base = prev[draftKey] ? [...prev[draftKey]] : answerParts.map(() => '');
+        base[idx] = val;
+        return { ...prev, [draftKey]: base };
+      });
+    };
+
+    const handleCheckAnswer = () => {
+      if (!curProblem || answerParts.length === 0) return;
+      const hasAnyInput = curInputs.some((v) => v.trim().length > 0);
+      if (!hasAnyInput) {
+        setEmptyHintKey(draftKey);
+        return;
+      }
+      setEmptyHintKey(null);
+      const partResults = answerParts.map((part, idx) =>
+        checkSinglePartAnswer(curInputs[idx] || '', part.expectedNumbers)
+      );
+      const allCorrect = partResults.every(Boolean);
+      const prevRes = checkResults[draftKey];
+      const attempts = (prevRes?.attempts || 0) + 1;
+      const wasAlreadyDone = isCurProbDone;
+
+      if (allCorrect) {
+        const praise = PRAISE_MESSAGES[(attempts + safeIdx) % PRAISE_MESSAGES.length];
+        if (!prevRes?.allCorrect) {
+          setComboStreak((s) => s + 1);
+        }
+        onMarkProblemDone(selectedDoc.id, curProblem.number);
+        setCheckResults((prev) => ({
+          ...prev,
+          [draftKey]: {
+            partResults,
+            allCorrect: true,
+            attempts,
+            praise,
+            awardedNow: !wasAlreadyDone,
+          },
+        }));
+      } else {
+        setComboStreak(0);
+        setCheckResults((prev) => ({
+          ...prev,
+          [draftKey]: {
+            partResults,
+            allCorrect: false,
+            attempts,
+            praise: '',
+            awardedNow: false,
+          },
+        }));
+      }
+    };
+
+    const goToProblem = (nextIdx: number) => {
+      const clamped = Math.max(0, Math.min(problems.length - 1, nextIdx));
+      setProblemIdx(clamped);
+      setShowSolution(false);
+      setEmptyHintKey(null);
+    };
 
     return (
       <div className="space-y-4">
@@ -334,6 +429,223 @@ export function TopicsPage({
                     dangerouslySetInnerHTML={{ __html: curProblem.problemHtml }}
                   />
 
+                  {/* Auto-check Fill-in Answer Box */}
+                  {answerParts.length > 0 && (
+                    <div
+                      className={`rounded-2xl border-2 p-4 sm:p-5 space-y-3.5 transition ${
+                        curCheck?.allCorrect
+                          ? 'border-emerald-300 bg-emerald-50/70'
+                          : curCheck && !curCheck.allCorrect
+                            ? 'border-amber-300 bg-amber-50/60'
+                            : 'border-blue-200 bg-[#F3F7FF]'
+                      }`}
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <span className="inline-flex h-7 w-7 items-center justify-center rounded-xl bg-[#2563EB] text-white">
+                            <Sparkles className="h-4 w-4" />
+                          </span>
+                          <div>
+                            <h3 className="font-heading text-sm sm:text-base font-extrabold text-slate-900">
+                              Điền kết quả của bé
+                            </h3>
+                            {answerParts.length >= 2 && (
+                              <p className="text-[11px] font-semibold text-slate-600">
+                                Bài có {answerParts.length} ý cần điền — bé nhập từng ô rồi bấm kiểm tra nhé!
+                              </p>
+                            )}
+                          </div>
+                        </div>
+
+                        {comboStreak > 0 && (
+                          <span className="inline-flex items-center gap-1 rounded-full border border-orange-200 bg-gradient-to-r from-amber-100 to-orange-100 px-3 py-1 text-xs font-extrabold text-orange-700 shadow-sm">
+                            <Flame className="h-3.5 w-3.5 text-orange-500" />
+                            Chuỗi đúng: {comboStreak} bài
+                          </span>
+                        )}
+                      </div>
+
+                      {answerParts.length === 1 ? (
+                        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+                          <div className="relative flex-1">
+                            <input
+                              type="text"
+                              aria-label="Kết quả bài toán"
+                              value={curInputs[0] || ''}
+                              onChange={(e) => handlePartInputChange(0, e.target.value)}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter') {
+                                  e.preventDefault();
+                                  handleCheckAnswer();
+                                }
+                              }}
+                              placeholder="Nhập đáp số (ví dụ: 18, 12,5, 3/5...)"
+                              className={`w-full rounded-xl border-2 bg-white px-4 py-3 pr-10 text-base font-bold text-slate-900 focus:outline-none transition ${
+                                curCheck
+                                  ? curCheck.partResults[0]
+                                    ? 'border-emerald-500 bg-emerald-50/40 focus:border-emerald-600'
+                                    : 'border-rose-400 bg-rose-50/30 focus:border-rose-500'
+                                  : 'border-[#C7DBFF] focus:border-[#2563EB]'
+                              }`}
+                            />
+                            {curCheck && (
+                              <span
+                                className={`pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 inline-flex h-6 w-6 items-center justify-center rounded-full text-white ${
+                                  curCheck.partResults[0] ? 'bg-emerald-500' : 'bg-rose-500'
+                                }`}
+                              >
+                                {curCheck.partResults[0] ? (
+                                  <Check className="h-4 w-4 stroke-[3]" />
+                                ) : (
+                                  <X className="h-4 w-4 stroke-[3]" />
+                                )}
+                              </span>
+                            )}
+                          </div>
+                          <button
+                            type="button"
+                            onClick={handleCheckAnswer}
+                            className="clay-btn clay-btn-primary shrink-0 px-5 py-3 text-sm font-extrabold"
+                          >
+                            Kiểm tra kết quả
+                          </button>
+                        </div>
+                      ) : (
+                        <div className="space-y-2.5">
+                          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                            {answerParts.map((part, pIdx) => {
+                              const partOk = curCheck?.partResults[pIdx];
+                              const checked = Boolean(curCheck);
+                              return (
+                                <label
+                                  key={`${draftKey}-part-${pIdx}`}
+                                  className="flex flex-col gap-1"
+                                >
+                                  <span className="text-xs font-extrabold text-slate-700">
+                                    {part.label}
+                                  </span>
+                                  <div className="relative">
+                                    <input
+                                      type="text"
+                                      value={curInputs[pIdx] || ''}
+                                      onChange={(e) => handlePartInputChange(pIdx, e.target.value)}
+                                      onKeyDown={(e) => {
+                                        if (e.key === 'Enter') {
+                                          e.preventDefault();
+                                          handleCheckAnswer();
+                                        }
+                                      }}
+                                      placeholder={`Nhập kết quả ${part.label.toLowerCase()}...`}
+                                      className={`w-full rounded-xl border-2 bg-white px-3.5 py-2.5 pr-10 text-base font-bold text-slate-900 focus:outline-none transition ${
+                                        checked
+                                          ? partOk
+                                            ? 'border-emerald-500 bg-emerald-50/40 focus:border-emerald-600'
+                                            : 'border-rose-400 bg-rose-50/30 focus:border-rose-500'
+                                          : 'border-[#C7DBFF] focus:border-[#2563EB]'
+                                      }`}
+                                    />
+                                    {checked && (
+                                      <span
+                                        className={`pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-6 w-6 items-center justify-center rounded-full text-white ${
+                                          partOk ? 'bg-emerald-500' : 'bg-rose-500'
+                                        }`}
+                                      >
+                                        {partOk ? (
+                                          <Check className="h-3.5 w-3.5 stroke-[3]" />
+                                        ) : (
+                                          <X className="h-3.5 w-3.5 stroke-[3]" />
+                                        )}
+                                      </span>
+                                    )}
+                                  </div>
+                                </label>
+                              );
+                            })}
+                          </div>
+                          <div>
+                            <button
+                              type="button"
+                              onClick={handleCheckAnswer}
+                              className="clay-btn clay-btn-primary px-5 py-2.5 text-sm font-extrabold"
+                            >
+                              Kiểm tra kết quả
+                            </button>
+                          </div>
+                        </div>
+                      )}
+
+                      {emptyHintKey === draftKey && (
+                        <div className="rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-amber-900">
+                          Bé hãy nhập đáp số vào ô trống trước khi bấm &quot;Kiểm tra kết quả&quot; nhé!
+                        </div>
+                      )}
+
+                      {curCheck?.allCorrect && (
+                        <div className="rounded-2xl border-2 border-emerald-300 bg-emerald-100/80 p-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                          <div className="space-y-1">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <Trophy className="h-5 w-5 text-amber-500" />
+                              <span className="font-heading text-base font-extrabold text-emerald-900">
+                                {curCheck.praise}
+                              </span>
+                              <span className="inline-flex items-center rounded-full bg-amber-400 px-2.5 py-0.5 text-[11px] font-extrabold text-slate-900">
+                                {curCheck.awardedNow ? '+3 sao!' : 'Đã hoàn thành'}
+                              </span>
+                            </div>
+                            {curProblem.answerDisplay && (
+                              <p className="text-xs sm:text-sm font-semibold text-emerald-800">
+                                Đáp án chuẩn: <strong>{curProblem.answerDisplay}</strong>
+                              </p>
+                            )}
+                          </div>
+                          {safeIdx < problems.length - 1 && (
+                            <button
+                              type="button"
+                              onClick={() => goToProblem(safeIdx + 1)}
+                              className="clay-btn shrink-0 bg-emerald-600 text-white px-4 py-2.5 text-sm font-extrabold shadow-[0_3px_0_0_#15803d] inline-flex items-center justify-center gap-1.5"
+                            >
+                              Bài tiếp theo
+                              <ChevronRight className="h-4 w-4" />
+                            </button>
+                          )}
+                        </div>
+                      )}
+
+                      {curCheck && !curCheck.allCorrect && (
+                        <div className="rounded-2xl border border-rose-200 bg-white p-3.5 flex flex-wrap items-center justify-between gap-2">
+                          <div className="text-xs sm:text-sm font-semibold text-rose-800">
+                            {answerParts.length >= 2 &&
+                            curCheck.partResults.some(Boolean) ? (
+                              <>
+                                Đúng{' '}
+                                <strong>
+                                  {curCheck.partResults.filter(Boolean).length}/{answerParts.length}
+                                </strong>{' '}
+                                câu! Bé kiểm tra lại câu còn lại nhé!{' '}
+                                <span className="text-slate-500">(Lần thử {curCheck.attempts})</span>
+                              </>
+                            ) : (
+                              <>
+                                Chưa chính xác rồi, bé thử kiểm tra lại phép tính nhé!{' '}
+                                <span className="text-slate-500">(Lần thử {curCheck.attempts})</span>
+                              </>
+                            )}
+                          </div>
+                          {curProblem.solutionHtml && !showSolution && (
+                            <button
+                              type="button"
+                              onClick={() => setShowSolution(true)}
+                              className="inline-flex items-center gap-1.5 rounded-xl border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-bold text-[#2563EB] hover:bg-blue-100"
+                            >
+                              <Eye className="h-3.5 w-3.5" />
+                              Xem hướng dẫn giải
+                            </button>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  )}
+
                   {/* Scratchpad */}
                   <div className="space-y-1.5">
                     <label
@@ -344,12 +656,12 @@ export function TopicsPage({
                     </label>
                     <textarea
                       id="problem-scratch"
-                      rows={4}
+                      rows={3}
                       value={problemDrafts[draftKey] || ''}
                       onChange={(e) =>
                         setProblemDrafts((prev) => ({ ...prev, [draftKey]: e.target.value }))
                       }
-                      placeholder="Ghi các bước giải hoặc đáp số vào đây trước khi mở hướng dẫn giải..."
+                      placeholder="Ghi các bước giải nháp vào đây trước khi điền kết quả hoặc mở hướng dẫn..."
                       className="w-full rounded-2xl border-2 border-[#DCE7FE] bg-[#F8FAFF] p-3.5 text-sm text-slate-800 focus:border-[#2563EB] focus:bg-white focus:outline-none"
                     />
                   </div>
@@ -403,10 +715,7 @@ export function TopicsPage({
                     <button
                       type="button"
                       disabled={safeIdx === 0}
-                      onClick={() => {
-                        setProblemIdx((i) => Math.max(0, i - 1));
-                        setShowSolution(false);
-                      }}
+                      onClick={() => goToProblem(safeIdx - 1)}
                       className="clay-btn inline-flex items-center gap-1.5 border-2 border-blue-200 bg-white px-4 py-2.5 text-sm text-slate-700 disabled:opacity-40"
                     >
                       <ChevronLeft className="h-4 w-4" />
@@ -415,10 +724,7 @@ export function TopicsPage({
                     <button
                       type="button"
                       disabled={safeIdx >= problems.length - 1}
-                      onClick={() => {
-                        setProblemIdx((i) => Math.min(problems.length - 1, i + 1));
-                        setShowSolution(false);
-                      }}
+                      onClick={() => goToProblem(safeIdx + 1)}
                       className="clay-btn clay-btn-primary inline-flex items-center gap-1.5 px-5 py-2.5 text-sm disabled:opacity-40"
                     >
                       Bài tiếp theo
@@ -456,10 +762,7 @@ export function TopicsPage({
                     <button
                       key={p.number}
                       type="button"
-                      onClick={() => {
-                        setProblemIdx(idx);
-                        setShowSolution(false);
-                      }}
+                      onClick={() => goToProblem(idx)}
                       className={`h-8 rounded-lg border-2 text-xs font-bold transition ${
                         done
                           ? 'bg-emerald-100 text-emerald-800 border-emerald-300'

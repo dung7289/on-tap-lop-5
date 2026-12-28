@@ -162,11 +162,20 @@ export interface TopicFormulaItem {
   note: string;
 }
 
+export interface TopicAnswerPart {
+  label: string;
+  answerDisplay: string;
+  expectedNumbers: string[];
+}
+
 export interface TopicProblemItem {
   number: number;
   originalLabel: string;
   problemHtml: string;
   solutionHtml: string;
+  answerDisplay?: string;
+  expectedNumbers?: string[];
+  answerParts?: TopicAnswerPart[];
 }
 
 export interface TopicContentEntry {
