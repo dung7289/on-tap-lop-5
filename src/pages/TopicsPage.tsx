@@ -1,25 +1,38 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
+  AlertCircle,
   ArrowLeft,
   BookOpen,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   Circle,
+  Eye,
+  EyeOff,
+  FileText,
+  Lightbulb,
+  ListOrdered,
   NotebookPen,
   Search,
+  Sparkles,
 } from 'lucide-react';
 import { DocumentViewer } from '../components/DocumentViewer';
 import { foldVietnamese } from '../hooks/useAppData';
-import type { CatalogData, CatalogItem, UserProgress } from '../types';
+import type { CatalogData, CatalogItem, TopicContentEntry, UserProgress } from '../types';
 
 interface TopicsPageProps {
   catalog: CatalogData;
   byId: Map<string, CatalogItem>;
+  topicsContentMap: Map<string, TopicContentEntry>;
   progress: UserProgress;
   initialTopicId?: string | null;
   onConsumedInitialTopic?: () => void;
   onToggleCompleted: (docId: string) => void;
+  onToggleProblemDone: (topicId: string, problemNumber: number) => void;
   onSaveNote: (docId: string, text: string) => void;
 }
+
+type TopicDetailTab = 'formulas' | 'problems' | 'document';
 
 function extractTopicOrder(title: string): number {
   const m = title.match(/chuyên\s*đề\s*(\d+)/i) || title.match(/chuyen\s*de\s*(\d+)/i);
@@ -28,58 +41,41 @@ function extractTopicOrder(title: string): number {
   return 99;
 }
 
-const TOPIC_SUMMARIES: Record<number, string> = {
-  1: 'Cấu tạo số tự nhiên, lập số từ các chữ số cho trước và các bài toán về chữ số tận cùng.',
-  2: 'Tìm số trung bình cộng, dạng toán nhiều hơn/ít hơn trung bình cộng và ứng dụng.',
-  3: 'So sánh, tính nhanh dãy phân số, tìm phân số và giải toán lời văn về phân số.',
-  4: 'Bài toán tìm hai số khi biết hiệu và tỉ số của hai số đó (vẽ sơ đồ đoạn thẳng).',
-  5: 'Bài toán tìm hai số khi biết tổng và tỉ số của hai số đó, nâng cao ẩn tổng hoặc ẩn tỉ.',
-  6: 'Tìm hai số khi biết hiệu, các bài toán thêm bớt giữ nguyên hiệu hoặc thay đổi hiệu.',
-  7: 'Tìm hai số khi biết tổng và hiệu của hai số đó, bài toán chu vi và diện tích.',
-  8: 'Phương pháp tính ngược từ cuối cho các bài toán mua bán, cho nhận nhiều bước.',
-  9: 'Quan hệ tỉ lệ thuận, tỉ lệ nghịch và phương pháp rút về đơn vị, tìm tỉ số.',
-  10: 'Dấu hiệu chia hết cho 2, 3, 5, 9, phép chia có dư và tìm chữ số thay thế.',
-  11: 'Tính tỉ số phần trăm, tăng giảm phần trăm, giá vốn – giá bán và bài toán thực tế.',
-  12: 'Tính giá trị biểu thức, tính nhanh bằng tính chất giao hoán, kết hợp, phân phối.',
-  13: 'Tìm quy luật dãy số cách đều, dãy Fibonacci, tính tổng và tìm số hạng thứ n.',
-  14: 'Cấu tạo số thập phân, dịch dấu phẩy và bốn phép tính với số thập phân.',
-  15: 'Chu vi, diện tích tam giác, hình thang, hình tròn; thể tích hình hộp chữ nhật, lập phương.',
-  16: 'Chuyển động đều, cùng chiều, ngược chiều, ca nô xuôi/ngược dòng và tàu chạy qua cầu.',
-  17: 'Toán trồng cây trên đường thẳng (hai đầu có cây/không cây) và trên đường khép kín.',
-  18: 'Bài toán tính tuổi dựa vào hiệu số tuổi không đổi theo thời gian.',
-  19: 'Bài toán công việc chung, hai vòi nước cùng chảy vào bể và quy ước công việc là 1 đơn vị.',
-  20: 'Phương pháp giả thiết tạm giải các bài toán hai đối tượng (gà – chó, thuyền – người).',
-  21: 'Suy luận logic, lập bảng loại trừ, nguyên lý Dirichlet và bài toán thực tế.',
-  22: 'Hệ thống 36+ bài tập chọn lọc về Tỉ số phần trăm từ cơ bản đến nâng cao thi CLC.',
-};
-
-function getTopicSummary(order: number, rawExcerpt: string): string {
-  if (TOPIC_SUMMARIES[order]) return TOPIC_SUMMARIES[order];
-  const collapsed = rawExcerpt
-    .replace(/\s+/g, ' ')
-    .trim();
-  return collapsed || 'Tài liệu lý thuyết và hệ thống bài tập nâng cao Toán lớp 5.';
-}
-
 export function TopicsPage({
   catalog,
   byId,
+  topicsContentMap,
   progress,
   initialTopicId,
   onConsumedInitialTopic,
   onToggleCompleted,
+  onToggleProblemDone,
   onSaveNote,
 }: TopicsPageProps) {
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'todo' | 'done'>('all');
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [detailTab, setDetailTab] = useState<TopicDetailTab>('formulas');
+  const [problemIdx, setProblemIdx] = useState(0);
+  const [showSolution, setShowSolution] = useState(false);
+  const [problemDrafts, setProblemDrafts] = useState<Record<string, string>>({});
 
   useEffect(() => {
     if (initialTopicId) {
       setSelectedId(initialTopicId);
+      setDetailTab('formulas');
+      setProblemIdx(0);
+      setShowSolution(false);
       onConsumedInitialTopic?.();
     }
   }, [initialTopicId, onConsumedInitialTopic]);
+
+  const openTopic = (id: string, tab: TopicDetailTab = 'formulas') => {
+    setSelectedId(id);
+    setDetailTab(tab);
+    setProblemIdx(0);
+    setShowSolution(false);
+  };
 
   const topics = useMemo(() => {
     return catalog.items
@@ -96,11 +92,13 @@ export function TopicsPage({
       if (statusFilter === 'done' && !done) return false;
       if (statusFilter === 'todo' && done) return false;
       if (!q) return true;
+      const content = topicsContentMap.get(t.id);
       return (
-        foldVietnamese(t.title).includes(q) || foldVietnamese(t.excerpt || '').includes(q)
+        foldVietnamese(t.title).includes(q) ||
+        foldVietnamese(content?.summary || t.excerpt || '').includes(q)
       );
     });
-  }, [topics, search, statusFilter, progress.completedDocIds]);
+  }, [topics, search, statusFilter, progress.completedDocIds, topicsContentMap]);
 
   const selectedDoc = selectedId ? byId.get(selectedId) || null : null;
 
@@ -108,9 +106,17 @@ export function TopicsPage({
     const isDone = progress.completedDocIds.includes(selectedDoc.id);
     const noteText = progress.notes[selectedDoc.id] || '';
     const order = extractTopicOrder(selectedDoc.title);
+    const content = topicsContentMap.get(selectedDoc.id);
+    const problems = content?.problems || [];
+    const safeIdx = Math.max(0, Math.min(problemIdx, Math.max(0, problems.length - 1)));
+    const curProblem = problems[safeIdx];
+    const doneProbNums = progress.completedTopicProblems[selectedDoc.id] || [];
+    const isCurProbDone = curProblem ? doneProbNums.includes(curProblem.number) : false;
+    const draftKey = curProblem ? `${selectedDoc.id}#${curProblem.number}` : '';
 
     return (
       <div className="space-y-4">
+        {/* Top bar */}
         <div className="clay-card flex flex-wrap items-center justify-between gap-3 p-4">
           <div className="flex items-center gap-3">
             <button
@@ -124,6 +130,7 @@ export function TopicsPage({
             <div>
               <div className="text-xs font-bold text-[#2563EB]">
                 {order <= 21 ? `Chuyên đề ${order}/21` : 'Chuyên đề bổ sung'}
+                {problems.length > 0 ? ` • Đã làm ${doneProbNums.length}/${problems.length} bài` : ''}
               </div>
               <h1 className="font-heading text-lg sm:text-xl font-extrabold text-slate-900">
                 {selectedDoc.title}
@@ -145,34 +152,364 @@ export function TopicsPage({
           </button>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 xl:grid-cols-4">
-          <div className="xl:col-span-3">
-            <DocumentViewer
-              doc={selectedDoc}
-              byId={byId}
-              allItems={catalog.items}
-              onSelectDoc={(d) => setSelectedId(d.id)}
-              heightClass="h-[74vh] min-h-[520px]"
-            />
-          </div>
+        {/* 3 Separate Tabs */}
+        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+          <button
+            type="button"
+            onClick={() => setDetailTab('formulas')}
+            className={`flex items-center justify-center gap-2 rounded-2xl border-2 px-4 py-3 text-sm font-extrabold transition ${
+              detailTab === 'formulas'
+                ? 'bg-[#2563EB] text-white border-[#1D4ED8] shadow-[0_4px_0_0_#1D4ED8]'
+                : 'bg-white text-slate-700 border-[#DCE7FE] hover:border-blue-300'
+            }`}
+          >
+            <Lightbulb className="h-4 w-4" />
+            Công thức cần ghi nhớ
+          </button>
 
-          <aside className="clay-card p-4 flex flex-col gap-3">
-            <div className="flex items-center gap-2 font-heading text-base font-bold text-slate-900">
-              <NotebookPen className="h-5 w-5 text-[#2563EB]" />
-              Ghi chú của bé
-            </div>
-            <p className="text-xs text-slate-500">
-              Ghi lại công thức quan trọng hoặc bài toán cần hỏi bố mẹ / thầy cô.
-            </p>
-            <textarea
-              value={noteText}
-              onChange={(e) => onSaveNote(selectedDoc.id, e.target.value)}
-              rows={12}
-              placeholder="Ví dụ: Công thức tìm hai số khi biết tổng và tỉ..."
-              className="w-full flex-1 rounded-2xl border-2 border-blue-100 bg-blue-50/40 p-3 text-sm text-slate-800 focus:border-[#2563EB] focus:outline-none"
-            />
-          </aside>
+          <button
+            type="button"
+            onClick={() => setDetailTab('problems')}
+            className={`flex items-center justify-center gap-2 rounded-2xl border-2 px-4 py-3 text-sm font-extrabold transition ${
+              detailTab === 'problems'
+                ? 'bg-amber-500 text-slate-900 border-amber-600 shadow-[0_4px_0_0_#d97706]'
+                : 'bg-white text-slate-700 border-[#DCE7FE] hover:border-amber-300'
+            }`}
+          >
+            <ListOrdered className="h-4 w-4" />
+            Luyện từng bài tập ({problems.length} bài)
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setDetailTab('document')}
+            className={`flex items-center justify-center gap-2 rounded-2xl border-2 px-4 py-3 text-sm font-extrabold transition ${
+              detailTab === 'document'
+                ? 'bg-emerald-600 text-white border-emerald-700 shadow-[0_4px_0_0_#15803d]'
+                : 'bg-white text-slate-700 border-[#DCE7FE] hover:border-emerald-300'
+            }`}
+          >
+            <FileText className="h-4 w-4" />
+            Tài liệu Word gốc
+          </button>
         </div>
+
+        {/* --- TAB 1: CÔNG THỨC CẦN GHI NHỚ --- */}
+        {detailTab === 'formulas' && content && (
+          <div className="space-y-5">
+            <div className="clay-hero p-5 sm:p-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="space-y-1.5 max-w-2xl">
+                <div className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-0.5 text-xs font-bold">
+                  <Sparkles className="h-3.5 w-3.5 text-amber-300" />
+                  Tóm tắt trọng tâm
+                </div>
+                <p className="text-sm sm:text-base text-blue-50 font-medium">{content.summary}</p>
+              </div>
+              {problems.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setDetailTab('problems')}
+                  className="clay-btn clay-btn-secondary shrink-0 inline-flex items-center gap-2 px-5 py-3 text-sm"
+                >
+                  <ListOrdered className="h-4 w-4" />
+                  Luyện từng bài ({problems.length} bài)
+                </button>
+              )}
+            </div>
+
+            {/* Formulas Grid */}
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              {content.formulas.map((f, i) => (
+                <div key={i} className="clay-card p-5 space-y-2.5 border-blue-200">
+                  <div className="flex items-center gap-2">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-xs font-extrabold text-[#2563EB]">
+                      {i + 1}
+                    </span>
+                    <h2 className="font-heading text-base font-extrabold text-slate-900">
+                      {f.title}
+                    </h2>
+                  </div>
+                  <div className="rounded-xl border border-blue-100 bg-[#F1F5FD] px-4 py-3 font-semibold text-sm sm:text-base text-[#1E3A8A] whitespace-pre-line">
+                    {f.formula}
+                  </div>
+                  {f.note && <p className="text-xs text-slate-600">{f.note}</p>}
+                </div>
+              ))}
+            </div>
+
+            {/* Steps + Tips + Worked Example */}
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+              <div className="clay-card p-5 space-y-3">
+                <h2 className="font-heading text-lg font-extrabold text-slate-900 flex items-center gap-2">
+                  <ListOrdered className="h-5 w-5 text-[#2563EB]" />
+                  Các bước giải nhanh
+                </h2>
+                <ol className="space-y-2 pl-5 list-decimal text-sm text-slate-700">
+                  {content.steps.map((st, i) => (
+                    <li key={i} className="leading-relaxed">
+                      {st}
+                    </li>
+                  ))}
+                </ol>
+                {content.tips && (
+                  <div className="mt-3 rounded-2xl border border-amber-200 bg-amber-50 p-3.5 text-xs sm:text-sm text-amber-950 flex items-start gap-2">
+                    <AlertCircle className="h-4 w-4 shrink-0 text-amber-600 mt-0.5" />
+                    <div>
+                      <strong>Lưu ý tránh sai: </strong>
+                      {content.tips}
+                    </div>
+                  </div>
+                )}
+              </div>
+
+              <div className="clay-card border-emerald-200 bg-emerald-50/40 p-5 space-y-3">
+                <h2 className="font-heading text-lg font-extrabold text-emerald-900 flex items-center gap-2">
+                  <Lightbulb className="h-5 w-5 text-emerald-600" />
+                  Ví dụ minh họa
+                </h2>
+                <div className="rounded-2xl bg-white border border-emerald-100 p-4 text-sm font-semibold text-slate-900">
+                  {content.example.question}
+                </div>
+                <div className="rounded-2xl bg-emerald-100/60 border border-emerald-200 p-4 text-sm text-emerald-950 whitespace-pre-line leading-relaxed">
+                  <strong>Lời giải:</strong>
+                  {'\n'}
+                  {content.example.solution}
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* --- TAB 2: LUYỆN TỪNG BÀI TẬP --- */}
+        {detailTab === 'problems' && (
+          <div className="grid grid-cols-1 gap-4 xl:grid-cols-4">
+            {/* Single Problem View */}
+            <div className="xl:col-span-3 space-y-4">
+              {curProblem ? (
+                <div className="clay-card p-6 space-y-5">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-blue-100 pb-4">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="inline-flex items-center rounded-xl bg-blue-100 px-3 py-1 text-sm font-extrabold text-[#2563EB]">
+                        Bài {safeIdx + 1} / {problems.length}
+                      </span>
+                      {curProblem.originalLabel && curProblem.originalLabel !== `Bài ${safeIdx + 1}` && (
+                        <span className="text-xs font-semibold text-slate-500">
+                          (Gốc: {curProblem.originalLabel})
+                        </span>
+                      )}
+                      {isCurProbDone && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-700">
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                          Đã làm xong
+                        </span>
+                      )}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => onToggleProblemDone(selectedDoc.id, curProblem.number)}
+                      className={`clay-btn inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold ${
+                        isCurProbDone
+                          ? 'bg-emerald-600 text-white shadow-[0_3px_0_0_#15803d]'
+                          : 'clay-btn-secondary text-slate-900'
+                      }`}
+                    >
+                      {isCurProbDone ? (
+                        <>
+                          <CheckCircle2 className="h-4 w-4" />
+                          Đã làm bài này
+                        </>
+                      ) : (
+                        <>
+                          <Circle className="h-4 w-4" />
+                          Đánh dấu đã làm (+2 sao)
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  {/* Problem statement */}
+                  <div
+                    className="text-base sm:text-lg leading-relaxed text-slate-900 space-y-2"
+                    dangerouslySetInnerHTML={{ __html: curProblem.problemHtml }}
+                  />
+
+                  {/* Scratchpad */}
+                  <div className="space-y-1.5">
+                    <label
+                      htmlFor="problem-scratch"
+                      className="text-xs font-bold uppercase tracking-wide text-slate-500"
+                    >
+                      Nháp / Bài làm của bé
+                    </label>
+                    <textarea
+                      id="problem-scratch"
+                      rows={4}
+                      value={problemDrafts[draftKey] || ''}
+                      onChange={(e) =>
+                        setProblemDrafts((prev) => ({ ...prev, [draftKey]: e.target.value }))
+                      }
+                      placeholder="Ghi các bước giải hoặc đáp số vào đây trước khi mở hướng dẫn giải..."
+                      className="w-full rounded-2xl border-2 border-[#DCE7FE] bg-[#F8FAFF] p-3.5 text-sm text-slate-800 focus:border-[#2563EB] focus:bg-white focus:outline-none"
+                    />
+                  </div>
+
+                  {/* Solution Toggle */}
+                  {curProblem.solutionHtml ? (
+                    <div className="space-y-3">
+                      <button
+                        type="button"
+                        onClick={() => setShowSolution((v) => !v)}
+                        className="clay-btn inline-flex items-center gap-2 border-2 border-blue-200 bg-white px-4 py-2.5 text-sm font-bold text-[#2563EB] hover:bg-blue-50"
+                      >
+                        {showSolution ? (
+                          <>
+                            <EyeOff className="h-4 w-4" />
+                            Ẩn hướng dẫn giải
+                          </>
+                        ) : (
+                          <>
+                            <Eye className="h-4 w-4" />
+                            Xem hướng dẫn giải
+                          </>
+                        )}
+                      </button>
+                      {showSolution && (
+                        <div className="rounded-2xl border-2 border-emerald-200 bg-emerald-50/70 p-4 text-sm sm:text-base text-slate-900 leading-relaxed">
+                          <div className="flex items-center gap-2 font-bold text-emerald-800 mb-2">
+                            <Lightbulb className="h-4 w-4 text-amber-500" />
+                            Hướng dẫn giải từ tài liệu
+                          </div>
+                          <div dangerouslySetInnerHTML={{ __html: curProblem.solutionHtml }} />
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <div className="rounded-2xl border border-amber-200 bg-amber-50/60 p-3.5 text-xs text-amber-900">
+                      Bài này không có lời giải sẵn trong file gốc. Bé có thể xem lại tab{' '}
+                      <button
+                        type="button"
+                        onClick={() => setDetailTab('formulas')}
+                        className="font-bold underline text-[#2563EB]"
+                      >
+                        Công thức cần ghi nhớ
+                      </button>{' '}
+                      để tự giải hoặc kiểm tra cùng bố mẹ!
+                    </div>
+                  )}
+
+                  {/* Prev / Next navigation */}
+                  <div className="flex items-center justify-between pt-4 border-t border-blue-100">
+                    <button
+                      type="button"
+                      disabled={safeIdx === 0}
+                      onClick={() => {
+                        setProblemIdx((i) => Math.max(0, i - 1));
+                        setShowSolution(false);
+                      }}
+                      className="clay-btn inline-flex items-center gap-1.5 border-2 border-blue-200 bg-white px-4 py-2.5 text-sm text-slate-700 disabled:opacity-40"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                      Bài trước
+                    </button>
+                    <button
+                      type="button"
+                      disabled={safeIdx >= problems.length - 1}
+                      onClick={() => {
+                        setProblemIdx((i) => Math.min(problems.length - 1, i + 1));
+                        setShowSolution(false);
+                      }}
+                      className="clay-btn clay-btn-primary inline-flex items-center gap-1.5 px-5 py-2.5 text-sm disabled:opacity-40"
+                    >
+                      Bài tiếp theo
+                      <ChevronRight className="h-4 w-4" />
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <div className="clay-card p-8 text-center text-sm text-slate-600">
+                  Chuyên đề này chưa tách được bài tập tự động. Bé hãy mở tab{' '}
+                  <strong>Tài liệu Word gốc</strong> để xem toàn bộ nội dung nhé.
+                </div>
+              )}
+            </div>
+
+            {/* Problem Number Palette */}
+            <aside className="clay-card p-4 flex flex-col gap-3">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold uppercase tracking-wide text-slate-500">
+                  Danh sách bài ({doneProbNums.length}/{problems.length})
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setDetailTab('formulas')}
+                  className="text-xs font-bold text-[#2563EB] hover:underline"
+                >
+                  Xem công thức
+                </button>
+              </div>
+              <div className="grid grid-cols-6 sm:grid-cols-8 xl:grid-cols-5 gap-1.5 max-h-[52vh] overflow-y-auto pr-1">
+                {problems.map((p, idx) => {
+                  const done = doneProbNums.includes(p.number);
+                  const active = idx === safeIdx;
+                  return (
+                    <button
+                      key={p.number}
+                      type="button"
+                      onClick={() => {
+                        setProblemIdx(idx);
+                        setShowSolution(false);
+                      }}
+                      className={`h-8 rounded-lg border-2 text-xs font-bold transition ${
+                        done
+                          ? 'bg-emerald-100 text-emerald-800 border-emerald-300'
+                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-blue-50'
+                      } ${active ? 'ring-2 ring-[#2563EB] ring-offset-1' : ''}`}
+                    >
+                      {idx + 1}
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="pt-2 border-t border-blue-100 text-[11px] text-slate-500">
+                <span className="inline-block h-2.5 w-2.5 rounded-sm bg-emerald-200 border border-emerald-400 mr-1 align-middle" />
+                Màu xanh lá là các bài bé đã đánh dấu làm xong.
+              </div>
+            </aside>
+          </div>
+        )}
+
+        {/* --- TAB 3: TÀI LIỆU WORD GỐC --- */}
+        {detailTab === 'document' && (
+          <div className="grid grid-cols-1 gap-4 xl:grid-cols-4">
+            <div className="xl:col-span-3">
+              <DocumentViewer
+                doc={selectedDoc}
+                byId={byId}
+                allItems={catalog.items}
+                onSelectDoc={(d) => openTopic(d.id, 'document')}
+                heightClass="h-[74vh] min-h-[520px]"
+              />
+            </div>
+
+            <aside className="clay-card p-4 flex flex-col gap-3">
+              <div className="flex items-center gap-2 font-heading text-base font-bold text-slate-900">
+                <NotebookPen className="h-5 w-5 text-[#2563EB]" />
+                Ghi chú của bé
+              </div>
+              <p className="text-xs text-slate-500">
+                Ghi lại công thức quan trọng hoặc bài toán cần hỏi bố mẹ / thầy cô.
+              </p>
+              <textarea
+                value={noteText}
+                onChange={(e) => onSaveNote(selectedDoc.id, e.target.value)}
+                rows={12}
+                placeholder="Ví dụ: Công thức tìm hai số khi biết tổng và tỉ..."
+                className="w-full flex-1 rounded-2xl border-2 border-blue-100 bg-blue-50/40 p-3 text-sm text-slate-800 focus:border-[#2563EB] focus:outline-none"
+              />
+            </aside>
+          </div>
+        )}
       </div>
     );
   }
@@ -185,7 +522,8 @@ export function TopicsPage({
             21 Chuyên Đề Nâng Cao Toán 5 &amp; Tỉ Số Phần Trăm
           </h1>
           <p className="text-sm text-slate-600">
-            Giữ nguyên đầy đủ công thức, phân số, sơ đồ đoạn thẳng và hình vẽ từ tài liệu gốc.
+            Mỗi chuyên đề gồm 3 phần riêng: Công thức cần ghi nhớ, Luyện từng bài tập và Tài liệu Word
+            gốc.
           </p>
         </div>
         <div className="clay-card px-4 py-2.5 flex items-center gap-3">
@@ -235,6 +573,9 @@ export function TopicsPage({
         {filteredTopics.map((topic) => {
           const order = extractTopicOrder(topic.title);
           const done = progress.completedDocIds.includes(topic.id);
+          const content = topicsContentMap.get(topic.id);
+          const probCount = content?.problemCount || 0;
+          const doneProb = (progress.completedTopicProblems[topic.id] || []).length;
           return (
             <div
               key={topic.id}
@@ -265,17 +606,31 @@ export function TopicsPage({
                   {topic.title}
                 </h2>
                 <p className="mt-1.5 text-xs text-slate-600 line-clamp-3">
-                  {getTopicSummary(order, topic.excerpt)}
+                  {content?.summary || 'Tài liệu lý thuyết và hệ thống bài tập nâng cao Toán lớp 5.'}
                 </p>
+                {probCount > 0 && (
+                  <div className="mt-2.5 text-[11px] font-bold text-blue-700">
+                    {content?.formulas.length || 0} công thức • {probCount} bài tập (đã làm {doneProb})
+                  </div>
+                )}
               </div>
-              <button
-                type="button"
-                onClick={() => setSelectedId(topic.id)}
-                className="clay-btn clay-btn-primary w-full py-2.5 text-sm inline-flex items-center justify-center gap-2"
-              >
-                <BookOpen className="h-4 w-4" />
-                Mở học chuyên đề
-              </button>
+              <div className="flex gap-2">
+                <button
+                  type="button"
+                  onClick={() => openTopic(topic.id, 'formulas')}
+                  className="clay-btn clay-btn-primary flex-1 py-2.5 text-xs sm:text-sm inline-flex items-center justify-center gap-1.5"
+                >
+                  <BookOpen className="h-4 w-4" />
+                  Học chuyên đề
+                </button>
+                <button
+                  type="button"
+                  onClick={() => openTopic(topic.id, 'problems')}
+                  className="clay-btn border-2 border-amber-300 bg-amber-50 px-3 py-2.5 text-xs font-bold text-amber-900 hover:bg-amber-100"
+                >
+                  Bài tập
+                </button>
+              </div>
             </div>
           );
         })}

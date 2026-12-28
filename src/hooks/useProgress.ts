@@ -25,6 +25,7 @@ const DEFAULT_PROGRESS: UserProgress = {
   streak: 1,
   lastActiveDate: todayKey(),
   completedDocIds: [],
+  completedTopicProblems: {},
   wrongQuestionIds: [],
   completedQuizSets: {},
   completedExamIds: {},
@@ -51,6 +52,10 @@ function loadProgress(): UserProgress {
       streak,
       lastActiveDate: today,
       completedDocIds: Array.isArray(parsed.completedDocIds) ? parsed.completedDocIds : [],
+      completedTopicProblems:
+        parsed.completedTopicProblems && typeof parsed.completedTopicProblems === 'object'
+          ? parsed.completedTopicProblems
+          : {},
       wrongQuestionIds: Array.isArray(parsed.wrongQuestionIds) ? parsed.wrongQuestionIds : [],
       completedQuizSets:
         parsed.completedQuizSets && typeof parsed.completedQuizSets === 'object'
@@ -100,6 +105,25 @@ export function useProgress() {
         completedDocIds: exists
           ? prev.completedDocIds.filter((id) => id !== docId)
           : [...prev.completedDocIds, docId],
+        stars: exists ? Math.max(0, prev.stars - bonusStars) : prev.stars + bonusStars,
+      };
+    });
+  }, []);
+
+  const toggleTopicProblemDone = useCallback((topicId: string, problemNumber: number, bonusStars = 2) => {
+    setProgress((prev) => {
+      const list = prev.completedTopicProblems[topicId] || [];
+      const exists = list.includes(problemNumber);
+      const nextList = exists
+        ? list.filter((n) => n !== problemNumber)
+        : [...list, problemNumber].sort((a, b) => a - b);
+      return {
+        ...prev,
+        lastActiveDate: todayKey(),
+        completedTopicProblems: {
+          ...prev.completedTopicProblems,
+          [topicId]: nextList,
+        },
         stars: exists ? Math.max(0, prev.stars - bonusStars) : prev.stars + bonusStars,
       };
     });
@@ -228,6 +252,7 @@ export function useProgress() {
     progress,
     setStudentName,
     toggleDocCompleted,
+    toggleTopicProblemDone,
     recordQuizResult,
     recordSelfGradedExam,
     saveNote,

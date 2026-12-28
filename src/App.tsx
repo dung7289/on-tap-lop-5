@@ -15,11 +15,12 @@ export function App() {
   const [autoStartQuick, setAutoStartQuick] = useState(false);
   const [requestedQuizTab, setRequestedQuizTab] = useState<QuizTab | undefined>(undefined);
   const [requestedTopicId, setRequestedTopicId] = useState<string | null>(null);
-  const { catalog, searchMap, quizzes, loading, error, byId } = useAppData();
+  const { catalog, searchMap, quizzes, topicsContentMap, loading, error, byId } = useAppData();
   const {
     progress,
     setStudentName,
     toggleDocCompleted,
+    toggleTopicProblemDone,
     recordQuizResult,
     recordSelfGradedExam,
     saveNote,
@@ -126,10 +127,12 @@ export function App() {
         <TopicsPage
           catalog={catalog}
           byId={byId}
+          topicsContentMap={topicsContentMap}
           progress={progress}
           initialTopicId={requestedTopicId}
           onConsumedInitialTopic={() => setRequestedTopicId(null)}
           onToggleCompleted={(docId) => toggleDocCompleted(docId, 10)}
+          onToggleProblemDone={(topicId, num) => toggleTopicProblemDone(topicId, num, 2)}
           onSaveNote={saveNote}
         />
       )}

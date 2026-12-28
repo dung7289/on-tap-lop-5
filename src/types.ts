@@ -156,12 +156,49 @@ export interface ExamHistoryEntry {
   timestamp: string;
 }
 
+export interface TopicFormulaItem {
+  title: string;
+  formula: string;
+  note: string;
+}
+
+export interface TopicProblemItem {
+  number: number;
+  originalLabel: string;
+  problemHtml: string;
+  solutionHtml: string;
+}
+
+export interface TopicContentEntry {
+  id: string;
+  order: number;
+  title: string;
+  summary: string;
+  formulas: TopicFormulaItem[];
+  steps: string[];
+  tips: string;
+  example: {
+    question: string;
+    solution: string;
+  };
+  problemCount: number;
+  solutionCount: number;
+  problems: TopicProblemItem[];
+}
+
+export interface TopicsContentData {
+  totalTopics: number;
+  totalProblems: number;
+  topics: Record<string, TopicContentEntry>;
+}
+
 export interface UserProgress {
   studentName: string;
   stars: number;
   streak: number;
   lastActiveDate: string;
   completedDocIds: string[];
+  completedTopicProblems: Record<string, number[]>;
   wrongQuestionIds: string[];
   completedQuizSets: Record<string, QuizSetCompletion>;
   completedExamIds: Record<string, ExamCompletion>;
