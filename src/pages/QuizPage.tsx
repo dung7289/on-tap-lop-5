@@ -10,6 +10,7 @@ import {
   HelpCircle,
   Lightbulb,
   ListChecks,
+  MapPin,
   Play,
   RotateCcw,
   Sparkles,
@@ -52,6 +53,7 @@ interface QuizPageProps {
 
 export type QuizTab = 'Toán' | 'Tiếng Việt' | 'Tiếng Anh' | 'analysis';
 type StatusFilter = 'all' | 'todo' | 'done';
+type SourceFilter = 'all' | 'local' | 'provincial';
 
 interface ActiveSession {
   setId?: string;
@@ -123,6 +125,7 @@ export function QuizPage({
 }: QuizPageProps) {
   const [activeTab, setActiveTab] = useState<QuizTab>('Toán');
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
+  const [sourceFilter, setSourceFilter] = useState<SourceFilter>('all');
   const [session, setSession] = useState<ActiveSession | null>(null);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, 'A' | 'B' | 'C' | 'D'>>({});
@@ -792,6 +795,8 @@ export function QuizPage({
 
   const activeSubjectSets = activeTab === 'analysis' ? [] : quizzes.sets.filter((s) => s.subject === activeTab);
   const filteredSets = activeSubjectSets.filter((s) => {
+    if (sourceFilter === 'local' && s.province) return false;
+    if (sourceFilter === 'provincial' && !s.province) return false;
     const isDone = Boolean(progress.completedQuizSets[s.id]);
     if (statusFilter === 'done') return isDone;
     if (statusFilter === 'todo') return !isDone;
@@ -1136,32 +1141,56 @@ export function QuizPage({
             </div>
           </div>
 
-          {/* Filter by completion status */}
-          <div className="flex flex-wrap items-center justify-between gap-3">
+          {/* Filter by source & completion status */}
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div className="font-heading text-lg font-extrabold text-slate-900">
               Bộ đề {activeTab} ({filteredSets.length}/{activeSubjectSets.length} đề)
             </div>
-            <div className="flex gap-2">
-              {(
-                [
-                  { id: 'all', label: 'Tất cả' },
-                  { id: 'todo', label: 'Chưa làm' },
-                  { id: 'done', label: 'Đã làm' },
-                ] as { id: StatusFilter; label: string }[]
-              ).map((f) => (
-                <button
-                  key={f.id}
-                  type="button"
-                  onClick={() => setStatusFilter(f.id)}
-                  className={`rounded-xl px-3.5 py-1.5 text-xs font-bold transition ${
-                    statusFilter === f.id
-                      ? 'bg-[#2563EB] text-white'
-                      : 'bg-white text-slate-700 border border-blue-200 hover:bg-blue-50'
-                  }`}
-                >
-                  {f.label}
-                </button>
-              ))}
+            <div className="flex flex-wrap gap-2">
+              <div className="flex gap-1.5 rounded-2xl border border-violet-200 bg-violet-50/70 p-1">
+                {(
+                  [
+                    { id: 'all', label: 'Tất cả nguồn' },
+                    { id: 'local', label: 'Bắc Ninh & Bắc Giang' },
+                    { id: 'provincial', label: 'Các tỉnh khác' },
+                  ] as { id: SourceFilter; label: string }[]
+                ).map((f) => (
+                  <button
+                    key={f.id}
+                    type="button"
+                    onClick={() => setSourceFilter(f.id)}
+                    className={`rounded-xl px-3 py-1 text-xs font-bold transition ${
+                      sourceFilter === f.id
+                        ? 'bg-violet-600 text-white'
+                        : 'text-violet-800 hover:bg-violet-100'
+                    }`}
+                  >
+                    {f.label}
+                  </button>
+                ))}
+              </div>
+              <div className="flex gap-1.5">
+                {(
+                  [
+                    { id: 'all', label: 'Tất cả' },
+                    { id: 'todo', label: 'Chưa làm' },
+                    { id: 'done', label: 'Đã làm' },
+                  ] as { id: StatusFilter; label: string }[]
+                ).map((f) => (
+                  <button
+                    key={f.id}
+                    type="button"
+                    onClick={() => setStatusFilter(f.id)}
+                    className={`rounded-xl px-3.5 py-1.5 text-xs font-bold transition ${
+                      statusFilter === f.id
+                        ? 'bg-[#2563EB] text-white'
+                        : 'bg-white text-slate-700 border border-blue-200 hover:bg-blue-50'
+                    }`}
+                  >
+                    {f.label}
+                  </button>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -1190,9 +1219,17 @@ export function QuizPage({
                   >
                     <div>
                       <div className="flex flex-wrap items-center justify-between gap-2">
-                        <span className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${badgeColor}`}>
-                          {s.subject}
-                        </span>
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${badgeColor}`}>
+                            {s.subject}
+                          </span>
+                          {s.province && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-violet-100 border border-violet-200 px-2.5 py-0.5 text-xs font-bold text-violet-700">
+                              <MapPin className="h-3 w-3" />
+                              {s.province}
+                            </span>
+                          )}
+                        </div>
                         {isDone ? (
                           <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-700 border border-emerald-200">
                             <CheckCircle2 className="h-3.5 w-3.5" />

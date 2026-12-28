@@ -27,6 +27,7 @@ const EXAM_GROUPS: { id: 'all' | GroupId; label: string }[] = [
   { id: 'nguyen_dang_dao', label: 'Nguyễn Đăng Đạo (2019–2025)' },
   { id: 'le_quy_don_clc', label: 'Lê Quý Đôn CLC (2023–2025)' },
   { id: 'de_thi_thu_toan', label: '20 Đề thi thử Toán' },
+  { id: 'de_tham_khao_cac_tinh', label: 'Đề các tỉnh khác (7 tỉnh)' },
 ];
 
 export function ExamRoomPage({
@@ -58,7 +59,8 @@ export function ExamRoomPage({
       (it) =>
         (it.groupId === 'nguyen_dang_dao' ||
           it.groupId === 'le_quy_don_clc' ||
-          it.groupId === 'de_thi_thu_toan') &&
+          it.groupId === 'de_thi_thu_toan' ||
+          it.groupId === 'de_tham_khao_cac_tinh') &&
         (it.role === 'de_thi' || it.role === 'de_va_dap_an')
     );
   }, [catalog.items]);

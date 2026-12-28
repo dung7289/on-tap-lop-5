@@ -1,6 +1,6 @@
 {
-  "totalSets": 18,
-  "totalQuestions": 359,
+  "totalSets": 30,
+  "totalQuestions": 487,
   "sets": [
     {
       "id": "quiz-ta-lqd-24-25",
@@ -163,6 +163,138 @@
       "sourceDocId": "ndd-21-22-101",
       "answerDocId": "ndd-21-22-hd-cham-toan-6-2021-2022",
       "questionCount": 20
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan",
+      "title": "Toán — THCS Cầu Giấy, Hà Nội (2024–2025)",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "province": "Hà Nội",
+      "school": "THCS Cầu Giấy",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "answerDocId": "tinh-hn-cau-giay-toan-hdc",
+      "questionCount": 12
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh",
+      "title": "Tiếng Anh — THCS Cầu Giấy, Hà Nội (2024–2025)",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "province": "Hà Nội",
+      "school": "THCS Cầu Giấy",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "answerDocId": "tinh-hn-cau-giay-anh-hdc",
+      "questionCount": 12
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv",
+      "title": "Tiếng Việt — THCS Nguyễn Tất Thành, Hà Nội (2024–2025)",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "province": "Hà Nội",
+      "school": "THCS Nguyễn Tất Thành",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "answerDocId": "tinh-hn-nguyentatthanh-tv-hdc",
+      "questionCount": 12
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh",
+      "title": "Tiếng Anh — THCS Nguyễn Tất Thành, Hà Nội (2024–2025)",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "province": "Hà Nội",
+      "school": "THCS Nguyễn Tất Thành",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "answerDocId": "tinh-hn-nguyentatthanh-anh-hdc",
+      "questionCount": 12
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan",
+      "title": "Toán tư duy — Trần Đại Nghĩa, TP.HCM (2024–2025)",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "province": "TP.HCM",
+      "school": "THCS-THPT Trần Đại Nghĩa",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "answerDocId": "tinh-hcm-trandainhia-toan-hdc",
+      "questionCount": 10
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh",
+      "title": "Tiếng Anh & Khoa học — Trần Đại Nghĩa, TP.HCM (2024–2025)",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "province": "TP.HCM",
+      "school": "THCS-THPT Trần Đại Nghĩa",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "answerDocId": "tinh-hcm-trandainhia-anh-hdc",
+      "questionCount": 10
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan",
+      "title": "Toán — THCS Trần Mai Ninh, Thanh Hóa (2024–2025)",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "province": "Thanh Hóa",
+      "school": "THCS Trần Mai Ninh",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "answerDocId": "tinh-th-tranmaininh-toan-hdc",
+      "questionCount": 10
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan",
+      "title": "Toán — THCS Đặng Thai Mai, Nghệ An (2024–2025)",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "province": "Nghệ An",
+      "school": "THCS Đặng Thai Mai",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "answerDocId": "tinh-na-dangthaimai-toan-hdc",
+      "questionCount": 10
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv",
+      "title": "Tiếng Việt — THCS Đặng Thai Mai, Nghệ An (2024–2025)",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "province": "Nghệ An",
+      "school": "THCS Đặng Thai Mai",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "answerDocId": "tinh-na-dangthaimai-tv-hdc",
+      "questionCount": 10
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan",
+      "title": "Toán — THCS Trần Đăng Ninh, Nam Định (2024–2025)",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "province": "Nam Định",
+      "school": "THCS Trần Đăng Ninh",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "answerDocId": "tinh-nd-trandangninh-toan-hdc",
+      "questionCount": 10
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan",
+      "title": "Toán — THCS Vĩnh Yên, Vĩnh Phúc (2024–2025)",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "province": "Vĩnh Phúc",
+      "school": "THCS Vĩnh Yên",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "answerDocId": "tinh-vp-vinhyen-toan-hdc",
+      "questionCount": 10
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv",
+      "title": "Tiếng Việt — THCS Hồng Bàng, Hải Phòng (2024–2025)",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "province": "Hải Phòng",
+      "school": "THCS Hồng Bàng",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "answerDocId": "tinh-hp-hongbang-tv-hdc",
+      "questionCount": 10
     }
   ],
   "skills": [
@@ -170,7 +302,7 @@
       "id": "toan-so-thap-phan",
       "name": "Số thập phân & Đơn vị đo",
       "subject": "Toán",
-      "questionCount": 19,
+      "questionCount": 26,
       "relatedTopicIds": [
         "cd-14-cac-bai-toan-ve-so-thap-phan",
         "cd-01-cac-bai-toan-ve-so-chu-so"
@@ -180,7 +312,7 @@
       "id": "toan-phan-so",
       "name": "Phân số & Hỗn số",
       "subject": "Toán",
-      "questionCount": 14,
+      "questionCount": 22,
       "relatedTopicIds": [
         "cd-03-cac-bai-toan-ve-phan-so"
       ]
@@ -189,7 +321,7 @@
       "id": "toan-ti-so-phan-tram",
       "name": "Tỉ số phần trăm",
       "subject": "Toán",
-      "questionCount": 19,
+      "questionCount": 28,
       "relatedTopicIds": [
         "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
         "toan-ti-so-phan-tram"
@@ -199,7 +331,7 @@
       "id": "toan-hinh-hoc",
       "name": "Hình học (Chu vi, Diện tích, Thể tích)",
       "subject": "Toán",
-      "questionCount": 20,
+      "questionCount": 30,
       "relatedTopicIds": [
         "cd-15-cac-bai-toan-hinh-hoc"
       ]
@@ -208,7 +340,7 @@
       "id": "toan-chuyen-dong",
       "name": "Toán chuyển động & Thời gian",
       "subject": "Toán",
-      "questionCount": 14,
+      "questionCount": 21,
       "relatedTopicIds": [
         "cd-16-cac-bai-toan-chuyen-dong"
       ]
@@ -217,7 +349,7 @@
       "id": "toan-tong-hieu-ti",
       "name": "Tổng - Hiệu - Tỉ & Toán tuổi",
       "subject": "Toán",
-      "questionCount": 6,
+      "questionCount": 11,
       "relatedTopicIds": [
         "cd-04-cac-bai-toan-hieu-ti",
         "cd-05-cac-bai-toan-tong-ti",
@@ -229,7 +361,7 @@
       "id": "toan-day-so-tinh-nhanh",
       "name": "Dãy số, Chia hết & Tính nhanh",
       "subject": "Toán",
-      "questionCount": 19,
+      "questionCount": 25,
       "relatedTopicIds": [
         "cd-13-day-so-theo-quy-luat",
         "cd-12-cac-phep-tinh",
@@ -240,7 +372,7 @@
       "id": "toan-tu-duy-ti-le",
       "name": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
       "subject": "Toán",
-      "questionCount": 5,
+      "questionCount": 15,
       "relatedTopicIds": [
         "cd-02-cac-bai-toan-ve-trung-binh-cong",
         "cd-09-cac-bai-toan-ve-ti-le",
@@ -252,63 +384,63 @@
       "id": "tv-tu-vung-cau-tao",
       "name": "Từ ghép, Từ láy & Cấu tạo từ",
       "subject": "Tiếng Việt",
-      "questionCount": 8,
+      "questionCount": 12,
       "relatedTopicIds": []
     },
     {
       "id": "tv-nghia-tu",
       "name": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
       "subject": "Tiếng Việt",
-      "questionCount": 25,
+      "questionCount": 32,
       "relatedTopicIds": []
     },
     {
       "id": "tv-tu-loai",
       "name": "Từ loại (Danh, Động, Tính, Đại từ, Quan hệ từ)",
       "subject": "Tiếng Việt",
-      "questionCount": 15,
+      "questionCount": 20,
       "relatedTopicIds": []
     },
     {
       "id": "tv-cau-dau-cau",
       "name": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
       "subject": "Tiếng Việt",
-      "questionCount": 39,
+      "questionCount": 48,
       "relatedTopicIds": []
     },
     {
       "id": "tv-tu-tu-cam-thu",
       "name": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
       "subject": "Tiếng Việt",
-      "questionCount": 28,
+      "questionCount": 35,
       "relatedTopicIds": []
     },
     {
       "id": "ta-phat-am-trong-am",
       "name": "Phát âm & Trọng âm",
       "subject": "Tiếng Anh",
-      "questionCount": 22,
+      "questionCount": 27,
       "relatedTopicIds": []
     },
     {
       "id": "ta-tu-vung-odd",
       "name": "Từ vựng & Tìm từ khác loại",
       "subject": "Tiếng Anh",
-      "questionCount": 21,
+      "questionCount": 33,
       "relatedTopicIds": []
     },
     {
       "id": "ta-ngu-phap",
       "name": "Ngữ pháp, Thì & Giới từ",
       "subject": "Tiếng Anh",
-      "questionCount": 78,
+      "questionCount": 91,
       "relatedTopicIds": []
     },
     {
       "id": "ta-giao-tiep-loi-sai",
       "name": "Giao tiếp & Tìm lỗi sai",
       "subject": "Tiếng Anh",
-      "questionCount": 7,
+      "questionCount": 11,
       "relatedTopicIds": []
     }
   ],
@@ -13456,6 +13588,4939 @@
         "cd-14-cac-bai-toan-ve-so-thap-phan",
         "cd-01-cac-bai-toan-ve-so-chu-so"
       ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q1",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 1,
+      "questionHtml": "Viết hỗn số 2 3/4 dưới dạng số thập phân:",
+      "questionText": "Viết hỗn số 2 3/4 dưới dạng số thập phân:",
+      "options": [
+        {
+          "key": "A",
+          "html": "2,34",
+          "text": "2,34"
+        },
+        {
+          "key": "B",
+          "html": "2,43",
+          "text": "2,43"
+        },
+        {
+          "key": "C",
+          "html": "2,75",
+          "text": "2,75"
+        },
+        {
+          "key": "D",
+          "html": "2,25",
+          "text": "2,25"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ta có 3/4 = 3 : 4 = 0,75. Vậy hỗn số 2 3/4 = 2 + 0,75 = 2,75.",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q2",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 2,
+      "questionHtml": "Số thích hợp để điền vào chỗ trống: 2 ha 15 m² = …… ha là:",
+      "questionText": "Số thích hợp để điền vào chỗ trống: 2 ha 15 m² = …… ha là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "2,0015",
+          "text": "2,0015"
+        },
+        {
+          "key": "B",
+          "html": "2,015",
+          "text": "2,015"
+        },
+        {
+          "key": "C",
+          "html": "2,15",
+          "text": "2,15"
+        },
+        {
+          "key": "D",
+          "html": "2,00015",
+          "text": "2,00015"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Vì 1 ha = 10 000 m² nên 15 m² = 15/10 000 ha = 0,0015 ha. Do đó 2 ha 15 m² = 2,0015 ha.",
+      "skillId": "toan-so-thap-phan",
+      "skillName": "Số thập phân & Đơn vị đo",
+      "relatedTopicIds": [
+        "cd-14-cac-bai-toan-ve-so-thap-phan",
+        "cd-01-cac-bai-toan-ve-so-chu-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q3",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 3,
+      "questionHtml": "Một người đi xe máy qua một cây cầu dài 1 875 m hết 3 phút. Hỏi trong 1 giờ người đó đi được quãng đường dài bao nhiêu ki-lô-mét (vận tốc không đổi)?",
+      "questionText": "Một người đi xe máy qua một cây cầu dài 1 875 m hết 3 phút. Hỏi trong 1 giờ người đó đi được quãng đường dài bao nhiêu ki-lô-mét (vận tốc không đổi)?",
+      "options": [
+        {
+          "key": "A",
+          "html": "35,5 km",
+          "text": "35,5 km"
+        },
+        {
+          "key": "B",
+          "html": "37,5 km",
+          "text": "37,5 km"
+        },
+        {
+          "key": "C",
+          "html": "36,5 km",
+          "text": "36,5 km"
+        },
+        {
+          "key": "D",
+          "html": "38,5 km",
+          "text": "38,5 km"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đổi 1 giờ = 60 phút. 60 phút gấp 3 phút số lần là: 60 : 3 = 20 (lần). Quãng đường đi được trong 1 giờ là: 1 875 × 20 = 37 500 m = 37,5 km.",
+      "skillId": "toan-chuyen-dong",
+      "skillName": "Toán chuyển động & Thời gian",
+      "relatedTopicIds": [
+        "cd-16-cac-bai-toan-chuyen-dong"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q4",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 4,
+      "questionHtml": "Một hình hộp chữ nhật có chu vi đáy là 36 cm, chiều rộng bằng 8 cm, chiều cao bằng 3/4 chiều rộng. Thể tích của hình hộp chữ nhật đó là:",
+      "questionText": "Một hình hộp chữ nhật có chu vi đáy là 36 cm, chiều rộng bằng 8 cm, chiều cao bằng 3/4 chiều rộng. Thể tích của hình hộp chữ nhật đó là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "384 cm³",
+          "text": "384 cm³"
+        },
+        {
+          "key": "B",
+          "html": "420 cm³",
+          "text": "420 cm³"
+        },
+        {
+          "key": "C",
+          "html": "460 cm³",
+          "text": "460 cm³"
+        },
+        {
+          "key": "D",
+          "html": "480 cm³",
+          "text": "480 cm³"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Nửa chu vi đáy là: 36 : 2 = 18 (cm). Chiều dài đáy là: 18 − 8 = 10 (cm). Chiều cao là: 8 × 3/4 = 6 (cm). Thể tích hình hộp chữ nhật là: 10 × 8 × 6 = 480 (cm³).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q5",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 5,
+      "questionHtml": "Khảo sát món ăn yêu thích của 1 500 du khách nước ngoài cho thấy: 25% thích bánh chả, 18% thích bánh mì, 43% thích phở, số còn lại thích bánh cuốn. Hỏi có bao nhiêu du khách thích ăn bánh cuốn?",
+      "questionText": "Khảo sát món ăn yêu thích của 1 500 du khách nước ngoài cho thấy: 25% thích bánh chả, 18% thích bánh mì, 43% thích phở, số còn lại thích bánh cuốn. Hỏi có bao nhiêu du khách thích ăn bánh cuốn?",
+      "options": [
+        {
+          "key": "A",
+          "html": "180 người",
+          "text": "180 người"
+        },
+        {
+          "key": "B",
+          "html": "195 người",
+          "text": "195 người"
+        },
+        {
+          "key": "C",
+          "html": "210 người",
+          "text": "210 người"
+        },
+        {
+          "key": "D",
+          "html": "240 người",
+          "text": "240 người"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Phần trăm du khách thích bánh cuốn là: 100% − (25% + 18% + 43%) = 14%. Số du khách thích ăn bánh cuốn là: 1 500 × 14% = 210 (người).",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q6",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 6,
+      "questionHtml": "Quãng đường AB dài 95 km. Lúc 6 giờ, một ô tô đi từ A với vận tốc 50 km/giờ. Đi được 30 phút, ô tô giảm vận tốc còn 40 km/giờ để đi hết quãng đường còn lại. Hỏi ô tô đến B lúc mấy giờ?",
+      "questionText": "Quãng đường AB dài 95 km. Lúc 6 giờ, một ô tô đi từ A với vận tốc 50 km/giờ. Đi được 30 phút, ô tô giảm vận tốc còn 40 km/giờ để đi hết quãng đường còn lại. Hỏi ô tô đến B lúc mấy giờ?",
+      "options": [
+        {
+          "key": "A",
+          "html": "8 giờ",
+          "text": "8 giờ"
+        },
+        {
+          "key": "B",
+          "html": "8 giờ 15 phút",
+          "text": "8 giờ 15 phút"
+        },
+        {
+          "key": "C",
+          "html": "8 giờ 30 phút",
+          "text": "8 giờ 30 phút"
+        },
+        {
+          "key": "D",
+          "html": "8 giờ 45 phút",
+          "text": "8 giờ 45 phút"
+        }
+      ],
+      "answer": "B",
+      "explanation": "30 phút = 0,5 giờ. Quãng đường đi lúc đầu: 50 × 0,5 = 25 (km). Quãng đường còn lại: 95 − 25 = 70 (km). Thời gian đi phần sau: 70 : 40 = 1,75 giờ = 1 giờ 45 phút. Tổng thời gian: 30 phút + 1 giờ 45 phút = 2 giờ 15 phút. Đến B lúc: 6 giờ + 2 giờ 15 phút = 8 giờ 15 phút.",
+      "skillId": "toan-chuyen-dong",
+      "skillName": "Toán chuyển động & Thời gian",
+      "relatedTopicIds": [
+        "cd-16-cac-bai-toan-chuyen-dong"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q7",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 7,
+      "questionHtml": "Hiện nay tổng số tuổi của bố và con là 50 tuổi. Ba năm trước, tuổi con bằng 2/9 tuổi bố. Tuổi của bố hiện nay là:",
+      "questionText": "Hiện nay tổng số tuổi của bố và con là 50 tuổi. Ba năm trước, tuổi con bằng 2/9 tuổi bố. Tuổi của bố hiện nay là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "36 tuổi",
+          "text": "36 tuổi"
+        },
+        {
+          "key": "B",
+          "html": "38 tuổi",
+          "text": "38 tuổi"
+        },
+        {
+          "key": "C",
+          "html": "39 tuổi",
+          "text": "39 tuổi"
+        },
+        {
+          "key": "D",
+          "html": "40 tuổi",
+          "text": "40 tuổi"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ba năm trước, tổng tuổi bố và con là: 50 − 3 × 2 = 44 (tuổi). Tổng số phần bằng nhau: 2 + 9 = 11 (phần). Tuổi bố 3 năm trước là: 44 : 11 × 9 = 36 (tuổi). Tuổi bố hiện nay là: 36 + 3 = 39 (tuổi).",
+      "skillId": "toan-tong-hieu-ti",
+      "skillName": "Tổng - Hiệu - Tỉ & Toán tuổi",
+      "relatedTopicIds": [
+        "cd-04-cac-bai-toan-hieu-ti",
+        "cd-05-cac-bai-toan-tong-ti",
+        "cd-07-cac-bai-toan-tim-hai-so-khi-biet-tong-va-hieu",
+        "cd-18-cac-bai-toan-tinh-tuoi"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q8",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 8,
+      "questionHtml": "Một hình vuông có cạnh 20 cm. Bên trong người ta vẽ một hình tròn nội tiếp tiếp xúc với cả 4 cạnh hình vuông (lấy π = 3,14). Diện tích phần hình vuông nằm ngoài hình tròn là:",
+      "questionText": "Một hình vuông có cạnh 20 cm. Bên trong người ta vẽ một hình tròn nội tiếp tiếp xúc với cả 4 cạnh hình vuông (lấy π = 3,14). Diện tích phần hình vuông nằm ngoài hình tròn là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "86 cm²",
+          "text": "86 cm²"
+        },
+        {
+          "key": "B",
+          "html": "94 cm²",
+          "text": "94 cm²"
+        },
+        {
+          "key": "C",
+          "html": "78,5 cm²",
+          "text": "78,5 cm²"
+        },
+        {
+          "key": "D",
+          "html": "114 cm²",
+          "text": "114 cm²"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Diện tích hình vuông: 20 × 20 = 400 (cm²). Hình tròn có đường kính 20 cm nên bán kính là 10 cm. Diện tích hình tròn: 10 × 10 × 3,14 = 314 (cm²). Phần còn lại: 400 − 314 = 86 (cm²).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q9",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 9,
+      "questionHtml": "Tìm giá trị của x biết: 1/2 + 1/4 + 1/8 + 1/16 = x / 16.",
+      "questionText": "Tìm giá trị của x biết: 1/2 + 1/4 + 1/8 + 1/16 = x / 16.",
+      "options": [
+        {
+          "key": "A",
+          "html": "12",
+          "text": "12"
+        },
+        {
+          "key": "B",
+          "html": "14",
+          "text": "14"
+        },
+        {
+          "key": "C",
+          "html": "15",
+          "text": "15"
+        },
+        {
+          "key": "D",
+          "html": "16",
+          "text": "16"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Quy đồng mẫu số 16: 8/16 + 4/16 + 2/16 + 1/16 = 15/16. Vậy x = 15.",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q10",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 10,
+      "questionHtml": "Chữ số thích hợp thay vào x để số 4x25 chia hết cho 9 là:",
+      "questionText": "Chữ số thích hợp thay vào x để số 4x25 chia hết cho 9 là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "6",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "html": "7",
+          "text": "7"
+        },
+        {
+          "key": "C",
+          "html": "8",
+          "text": "8"
+        },
+        {
+          "key": "D",
+          "html": "9",
+          "text": "9"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tổng các chữ số là 4 + x + 2 + 5 = 11 + x. Để chia hết cho 9 thì 11 + x = 18, suy ra x = 7.",
+      "skillId": "toan-day-so-tinh-nhanh",
+      "skillName": "Dãy số, Chia hết & Tính nhanh",
+      "relatedTopicIds": [
+        "cd-13-day-so-theo-quy-luat",
+        "cd-12-cac-phep-tinh",
+        "cd-10-phep-chia-het"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q11",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 11,
+      "questionHtml": "Trung bình cộng của 3 số là 32. Biết số thứ nhất là 28 và số thứ hai là 35. Số thứ ba là:",
+      "questionText": "Trung bình cộng của 3 số là 32. Biết số thứ nhất là 28 và số thứ hai là 35. Số thứ ba là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "31",
+          "text": "31"
+        },
+        {
+          "key": "B",
+          "html": "32",
+          "text": "32"
+        },
+        {
+          "key": "C",
+          "html": "33",
+          "text": "33"
+        },
+        {
+          "key": "D",
+          "html": "34",
+          "text": "34"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tổng ba số là: 32 × 3 = 96. Số thứ ba là: 96 − (28 + 35) = 96 − 63 = 33.",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-toan-q12",
+      "setId": "quiz-tinh-hn-cau-giay-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-toan-de",
+      "number": 12,
+      "questionHtml": "Tính nhanh giá trị biểu thức: 12,5 × 6,4 + 12,5 × 1,6.",
+      "questionText": "Tính nhanh giá trị biểu thức: 12,5 × 6,4 + 12,5 × 1,6.",
+      "options": [
+        {
+          "key": "A",
+          "html": "80",
+          "text": "80"
+        },
+        {
+          "key": "B",
+          "html": "90",
+          "text": "90"
+        },
+        {
+          "key": "C",
+          "html": "100",
+          "text": "100"
+        },
+        {
+          "key": "D",
+          "html": "125",
+          "text": "125"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Áp dụng tính chất phân phối: 12,5 × (6,4 + 1,6) = 12,5 × 8 = 100.",
+      "skillId": "toan-day-so-tinh-nhanh",
+      "skillName": "Dãy số, Chia hết & Tính nhanh",
+      "relatedTopicIds": [
+        "cd-13-day-so-theo-quy-luat",
+        "cd-12-cac-phep-tinh",
+        "cd-10-phep-chia-het"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q1",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 1,
+      "questionHtml": "Choose the word whose underlined part differs from the other three in pronunciation:",
+      "questionText": "Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        {
+          "key": "A",
+          "html": "an<u>s</u>wer",
+          "text": "answer"
+        },
+        {
+          "key": "B",
+          "html": "noi<u>s</u>y",
+          "text": "noisy"
+        },
+        {
+          "key": "C",
+          "html": "<u>s</u>tay",
+          "text": "stay"
+        },
+        {
+          "key": "D",
+          "html": "<u>s</u>tormy",
+          "text": "stormy"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Trong từ \"noisy\", chữ \"s\" được phát âm là /z/. Trong các từ \"answer\", \"stay\", \"stormy\", chữ \"s\" được phát âm là /s/.",
+      "skillId": "ta-phat-am-trong-am",
+      "skillName": "Phát âm & Trọng âm",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q2",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 2,
+      "questionHtml": "Choose the word whose underlined part differs from the other three in pronunciation:",
+      "questionText": "Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        {
+          "key": "A",
+          "html": "h<u>ea</u>vy",
+          "text": "heavy"
+        },
+        {
+          "key": "B",
+          "html": "h<u>ea</u>d",
+          "text": "head"
+        },
+        {
+          "key": "C",
+          "html": "br<u>ea</u>d",
+          "text": "bread"
+        },
+        {
+          "key": "D",
+          "html": "t<u>ea</u>",
+          "text": "tea"
+        }
+      ],
+      "answer": "D",
+      "explanation": "\"tea\" có phần gạch chân \"ea\" phát âm là /iː/. Ba từ \"heavy\", \"head\", \"bread\" đều phát âm là /e/.",
+      "skillId": "ta-phat-am-trong-am",
+      "skillName": "Phát âm & Trọng âm",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q3",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 3,
+      "questionHtml": "Choose the word that differs from the other three in the position of primary stress:",
+      "questionText": "Choose the word that differs from the other three in the position of primary stress:",
+      "options": [
+        {
+          "key": "A",
+          "html": "pagoda",
+          "text": "pagoda"
+        },
+        {
+          "key": "B",
+          "html": "wonderful",
+          "text": "wonderful"
+        },
+        {
+          "key": "C",
+          "html": "Saturday",
+          "text": "Saturday"
+        },
+        {
+          "key": "D",
+          "html": "dangerous",
+          "text": "dangerous"
+        }
+      ],
+      "answer": "A",
+      "explanation": "\"pagoda\" nhấn âm tiết thứ 2 (pa-GO-da). Các từ \"WON-der-ful\", \"SAT-ur-day\", \"DAN-ger-ous\" đều nhấn âm tiết thứ 1.",
+      "skillId": "ta-phat-am-trong-am",
+      "skillName": "Phát âm & Trọng âm",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q4",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 4,
+      "questionHtml": "Choose the odd one out:",
+      "questionText": "Choose the odd one out:",
+      "options": [
+        {
+          "key": "A",
+          "html": "engineer",
+          "text": "engineer"
+        },
+        {
+          "key": "B",
+          "html": "architect",
+          "text": "architect"
+        },
+        {
+          "key": "C",
+          "html": "hospital",
+          "text": "hospital"
+        },
+        {
+          "key": "D",
+          "html": "dentist",
+          "text": "dentist"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"hospital\" (bệnh viện) là địa điểm. Ba từ còn lại đều chỉ nghề nghiệp (kỹ sư, kiến trúc sư, nha sĩ).",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q5",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 5,
+      "questionHtml": "My sister usually ______ her homework after dinner.",
+      "questionText": "My sister usually ______ her homework after dinner.",
+      "options": [
+        {
+          "key": "A",
+          "html": "do",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "html": "does",
+          "text": "does"
+        },
+        {
+          "key": "C",
+          "html": "is doing",
+          "text": "is doing"
+        },
+        {
+          "key": "D",
+          "html": "did",
+          "text": "did"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Trạng từ tần suất \"usually\" dùng thì hiện tại đơn. Chủ ngữ \"My sister\" (ngôi thứ 3 số ít) nên động từ chia thành \"does\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q6",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 6,
+      "questionHtml": "Look! The children ______ football in the schoolyard.",
+      "questionText": "Look! The children ______ football in the schoolyard.",
+      "options": [
+        {
+          "key": "A",
+          "html": "play",
+          "text": "play"
+        },
+        {
+          "key": "B",
+          "html": "played",
+          "text": "played"
+        },
+        {
+          "key": "C",
+          "html": "are playing",
+          "text": "are playing"
+        },
+        {
+          "key": "D",
+          "html": "will play",
+          "text": "will play"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dấu hiệu \"Look!\" chỉ hành động đang diễn ra ngay lúc nói → dùng thì hiện tại tiếp diễn \"are playing\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q7",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 7,
+      "questionHtml": "There isn't ______ milk left in the fridge. Let's buy some.",
+      "questionText": "There isn't ______ milk left in the fridge. Let's buy some.",
+      "options": [
+        {
+          "key": "A",
+          "html": "some",
+          "text": "some"
+        },
+        {
+          "key": "B",
+          "html": "any",
+          "text": "any"
+        },
+        {
+          "key": "C",
+          "html": "many",
+          "text": "many"
+        },
+        {
+          "key": "D",
+          "html": "a",
+          "text": "a"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Trong câu phủ định với danh từ không đếm được (\"milk\"), ta dùng \"any\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q8",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 8,
+      "questionHtml": "Mount Fansipan is the ______ mountain in Viet Nam.",
+      "questionText": "Mount Fansipan is the ______ mountain in Viet Nam.",
+      "options": [
+        {
+          "key": "A",
+          "html": "high",
+          "text": "high"
+        },
+        {
+          "key": "B",
+          "html": "higher",
+          "text": "higher"
+        },
+        {
+          "key": "C",
+          "html": "highest",
+          "text": "highest"
+        },
+        {
+          "key": "D",
+          "html": "most high",
+          "text": "most high"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Có \"the\" và phạm vi \"in Viet Nam\" → dùng so sánh nhất với tính từ ngắn: \"highest\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q9",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 9,
+      "questionHtml": "We shouldn't ______ too much candy because it's bad for our teeth.",
+      "questionText": "We shouldn't ______ too much candy because it's bad for our teeth.",
+      "options": [
+        {
+          "key": "A",
+          "html": "eat",
+          "text": "eat"
+        },
+        {
+          "key": "B",
+          "html": "to eat",
+          "text": "to eat"
+        },
+        {
+          "key": "C",
+          "html": "eating",
+          "text": "eating"
+        },
+        {
+          "key": "D",
+          "html": "ate",
+          "text": "ate"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Sau động từ khuyết thiếu \"should / shouldn't\" luôn là động từ nguyên mẫu không \"to\" (eat).",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q10",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 10,
+      "questionHtml": "If you have a bad toothache, you should go to see a ______.",
+      "questionText": "If you have a bad toothache, you should go to see a ______.",
+      "options": [
+        {
+          "key": "A",
+          "html": "baker",
+          "text": "baker"
+        },
+        {
+          "key": "B",
+          "html": "pilot",
+          "text": "pilot"
+        },
+        {
+          "key": "C",
+          "html": "dentist",
+          "text": "dentist"
+        },
+        {
+          "key": "D",
+          "html": "farmer",
+          "text": "farmer"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đau răng (toothache) thì cần đi khám nha sĩ (dentist).",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q11",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 11,
+      "questionHtml": "Minh: \"How far is it from your house to school?\" — Lan: \"______\"",
+      "questionText": "Minh: \"How far is it from your house to school?\" — Lan: \"______\"",
+      "options": [
+        {
+          "key": "A",
+          "html": "I go by bike.",
+          "text": "I go by bike."
+        },
+        {
+          "key": "B",
+          "html": "About two kilometres.",
+          "text": "About two kilometres."
+        },
+        {
+          "key": "C",
+          "html": "At seven o'clock.",
+          "text": "At seven o'clock."
+        },
+        {
+          "key": "D",
+          "html": "Twice a week.",
+          "text": "Twice a week."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Câu hỏi \"How far...?\" hỏi về khoảng cách → trả lời \"About two kilometres.\" (Khoảng 2 km).",
+      "skillId": "ta-giao-tiep-loi-sai",
+      "skillName": "Giao tiếp & Tìm lỗi sai",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-cau-giay-anh-q12",
+      "setId": "quiz-tinh-hn-cau-giay-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-cau-giay-anh-de",
+      "number": 12,
+      "questionHtml": "Find the mistake in the sentence: \"She (A) go (B) to the library (C) every (D) Sunday.\"",
+      "questionText": "Find the mistake in the sentence: \"She (A) go (B) to the library (C) every (D) Sunday.\"",
+      "options": [
+        {
+          "key": "A",
+          "html": "A (go)",
+          "text": "A (go)"
+        },
+        {
+          "key": "B",
+          "html": "B (to)",
+          "text": "B (to)"
+        },
+        {
+          "key": "C",
+          "html": "C (every)",
+          "text": "C (every)"
+        },
+        {
+          "key": "D",
+          "html": "D (Sunday)",
+          "text": "D (Sunday)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Chủ ngữ \"She\" là ngôi thứ 3 số ít ở thì hiện tại đơn nên \"go\" phải sửa thành \"goes\".",
+      "skillId": "ta-giao-tiep-loi-sai",
+      "skillName": "Giao tiếp & Tìm lỗi sai",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q1",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 1,
+      "questionHtml": "Trong câu \"Mùa thu về, những chiếc lá vàng khe khẽ rơi trên mặt hồ phẳng lặng.\", từ \"khe khẽ\" là:",
+      "questionText": "Trong câu \"Mùa thu về, những chiếc lá vàng khe khẽ rơi trên mặt hồ phẳng lặng.\", từ \"khe khẽ\" là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "Từ ghép tổng hợp",
+          "text": "Từ ghép tổng hợp"
+        },
+        {
+          "key": "B",
+          "html": "Từ ghép phân loại",
+          "text": "Từ ghép phân loại"
+        },
+        {
+          "key": "C",
+          "html": "Từ láy",
+          "text": "Từ láy"
+        },
+        {
+          "key": "D",
+          "html": "Từ đơn",
+          "text": "Từ đơn"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"khe khẽ\" được tạo thành bằng cách láy lại cả phụ âm đầu và vần (kh-e), nên là từ láy.",
+      "skillId": "tv-tu-vung-cau-tao",
+      "skillName": "Từ ghép, Từ láy & Cấu tạo từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q2",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 2,
+      "questionHtml": "Cặp từ nào dưới đây là cặp từ đồng nghĩa?",
+      "questionText": "Cặp từ nào dưới đây là cặp từ đồng nghĩa?",
+      "options": [
+        {
+          "key": "A",
+          "html": "dũng cảm – hèn nhát",
+          "text": "dũng cảm – hèn nhát"
+        },
+        {
+          "key": "B",
+          "html": "chăm chỉ – siêng năng",
+          "text": "chăm chỉ – siêng năng"
+        },
+        {
+          "key": "C",
+          "html": "đường (ăn) – đường (đi)",
+          "text": "đường (ăn) – đường (đi)"
+        },
+        {
+          "key": "D",
+          "html": "cao – thấp",
+          "text": "cao – thấp"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"chăm chỉ\" và \"siêng năng\" có nghĩa giống nhau (chỉ tính chịu khó làm việc, học tập). A và D là trái nghĩa; C là đồng âm.",
+      "skillId": "tv-nghia-tu",
+      "skillName": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q3",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 3,
+      "questionHtml": "Từ \"chân\" trong câu nào được dùng với nghĩa gốc?",
+      "questionText": "Từ \"chân\" trong câu nào được dùng với nghĩa gốc?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Đoàn thám hiểm đã tới chân núi.",
+          "text": "Đoàn thám hiểm đã tới chân núi."
+        },
+        {
+          "key": "B",
+          "html": "Cái bàn gỗ này bị gãy một chân.",
+          "text": "Cái bàn gỗ này bị gãy một chân."
+        },
+        {
+          "key": "C",
+          "html": "Em bé tập đi những bước chân đầu tiên.",
+          "text": "Em bé tập đi những bước chân đầu tiên."
+        },
+        {
+          "key": "D",
+          "html": "Cả lớp nhìn lên chân trời rực hồng.",
+          "text": "Cả lớp nhìn lên chân trời rực hồng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"bước chân\" chỉ bộ phận cơ thể người dùng để đi lại — đây là nghĩa gốc của từ \"chân\". Các câu còn lại dùng nghĩa chuyển.",
+      "skillId": "tv-nghia-tu",
+      "skillName": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q4",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 4,
+      "questionHtml": "Từ \"tuyệt vời\" trong câu \"Phong cảnh Hạ Long thật tuyệt vời!\" thuộc từ loại nào?",
+      "questionText": "Từ \"tuyệt vời\" trong câu \"Phong cảnh Hạ Long thật tuyệt vời!\" thuộc từ loại nào?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Danh từ",
+          "text": "Danh từ"
+        },
+        {
+          "key": "B",
+          "html": "Động từ",
+          "text": "Động từ"
+        },
+        {
+          "key": "C",
+          "html": "Tính từ",
+          "text": "Tính từ"
+        },
+        {
+          "key": "D",
+          "html": "Đại từ",
+          "text": "Đại từ"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"tuyệt vời\" nêu đặc điểm, tính chất, mức độ đẹp đẽ của phong cảnh → là tính từ.",
+      "skillId": "tv-tu-loai",
+      "skillName": "Từ loại (Danh, Động, Tính, Đại từ, Quan hệ từ)",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q5",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 5,
+      "questionHtml": "Cặp quan hệ từ trong câu \"Vì trời mưa to nên buổi dã ngoại phải tạm hoãn.\" biểu thị quan hệ gì?",
+      "questionText": "Cặp quan hệ từ trong câu \"Vì trời mưa to nên buổi dã ngoại phải tạm hoãn.\" biểu thị quan hệ gì?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Tương phản",
+          "text": "Tương phản"
+        },
+        {
+          "key": "B",
+          "html": "Nguyên nhân – kết quả",
+          "text": "Nguyên nhân – kết quả"
+        },
+        {
+          "key": "C",
+          "html": "Giả thiết – kết quả",
+          "text": "Giả thiết – kết quả"
+        },
+        {
+          "key": "D",
+          "html": "Tăng tiến",
+          "text": "Tăng tiến"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cặp quan hệ từ \"Vì… nên…\" luôn biểu thị quan hệ nguyên nhân – kết quả.",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q6",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 6,
+      "questionHtml": "Xác định chủ ngữ trong câu: \"Bên bờ sông, những khóm tre xanh rì đung đưa theo gió.\"",
+      "questionText": "Xác định chủ ngữ trong câu: \"Bên bờ sông, những khóm tre xanh rì đung đưa theo gió.\"",
+      "options": [
+        {
+          "key": "A",
+          "html": "Bên bờ sông",
+          "text": "Bên bờ sông"
+        },
+        {
+          "key": "B",
+          "html": "những khóm tre",
+          "text": "những khóm tre"
+        },
+        {
+          "key": "C",
+          "html": "những khóm tre xanh rì",
+          "text": "những khóm tre xanh rì"
+        },
+        {
+          "key": "D",
+          "html": "đung đưa theo gió",
+          "text": "đung đưa theo gió"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"Bên bờ sông\" là trạng ngữ chỉ nơi chốn. Bộ phận trả lời câu hỏi \"Cái gì đung đưa theo gió?\" là \"những khóm tre xanh rì\".",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q7",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 7,
+      "questionHtml": "Câu thơ \"Bác ơi, tim Bác mênh mông thế / Ôm cả non sông mọi kiếp người.\" sử dụng biện pháp tu từ nào nổi bật?",
+      "questionText": "Câu thơ \"Bác ơi, tim Bác mênh mông thế / Ôm cả non sông mọi kiếp người.\" sử dụng biện pháp tu từ nào nổi bật?",
+      "options": [
+        {
+          "key": "A",
+          "html": "So sánh",
+          "text": "So sánh"
+        },
+        {
+          "key": "B",
+          "html": "Nhân hóa",
+          "text": "Nhân hóa"
+        },
+        {
+          "key": "C",
+          "html": "Nói quá (phóng đại) kết hợp ẩn dụ",
+          "text": "Nói quá (phóng đại) kết hợp ẩn dụ"
+        },
+        {
+          "key": "D",
+          "html": "Liệt kê",
+          "text": "Liệt kê"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"Tim Bác\" ẩn dụ cho tấm lòng yêu thương bao la, kết hợp nói quá \"ôm cả non sông mọi kiếp người\" để ca ngợi tình thương vĩ đại của Bác Hồ.",
+      "skillId": "tv-tu-tu-cam-thu",
+      "skillName": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q8",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 8,
+      "questionHtml": "Dòng nào viết đúng chính tả tất cả các từ?",
+      "questionText": "Dòng nào viết đúng chính tả tất cả các từ?",
+      "options": [
+        {
+          "key": "A",
+          "html": "xinh xắn, sán lạn, chăm sóc",
+          "text": "xinh xắn, sán lạn, chăm sóc"
+        },
+        {
+          "key": "B",
+          "html": "sinh xắn, sáng lạng, chăm sóc",
+          "text": "sinh xắn, sáng lạng, chăm sóc"
+        },
+        {
+          "key": "C",
+          "html": "xinh xắn, xán lạn, chăm xóc",
+          "text": "xinh xắn, xán lạn, chăm xóc"
+        },
+        {
+          "key": "D",
+          "html": "xinh xắn, xán lạn, chăm sóc",
+          "text": "xinh xắn, xán lạn, chăm sóc"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Viết đúng là: \"xinh xắn\", \"xán lạn\" (tươi sáng, rực rỡ), \"chăm sóc\".",
+      "skillId": "tv-tu-tu-cam-thu",
+      "skillName": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q9",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 9,
+      "questionHtml": "Thành ngữ nào nói về tinh thần đoàn kết, yêu thương lẫn nhau?",
+      "questionText": "Thành ngữ nào nói về tinh thần đoàn kết, yêu thương lẫn nhau?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Đèn nhà ai nấy rạng",
+          "text": "Đèn nhà ai nấy rạng"
+        },
+        {
+          "key": "B",
+          "html": "Lá lành đùm lá rách",
+          "text": "Lá lành đùm lá rách"
+        },
+        {
+          "key": "C",
+          "html": "Nước chảy đá mòn",
+          "text": "Nước chảy đá mòn"
+        },
+        {
+          "key": "D",
+          "html": "Đi một ngày đàng, học một sàng khôn",
+          "text": "Đi một ngày đàng, học một sàng khôn"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"Lá lành đùm lá rách\" khuyên con người biết yêu thương, đùm bọc, giúp đỡ những người gặp khó khăn.",
+      "skillId": "tv-tu-tu-cam-thu",
+      "skillName": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q10",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 10,
+      "questionHtml": "Từ \"chúng em\" thuộc loại từ nào?",
+      "questionText": "Từ \"chúng em\" thuộc loại từ nào?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Danh từ chung",
+          "text": "Danh từ chung"
+        },
+        {
+          "key": "B",
+          "html": "Danh từ riêng",
+          "text": "Danh từ riêng"
+        },
+        {
+          "key": "C",
+          "html": "Đại từ xưng hô",
+          "text": "Đại từ xưng hô"
+        },
+        {
+          "key": "D",
+          "html": "Quan hệ từ",
+          "text": "Quan hệ từ"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"chúng em\" dùng để người nói tự xưng khi giao tiếp với người lớn tuổi hơn → là đại từ xưng hô.",
+      "skillId": "tv-tu-loai",
+      "skillName": "Từ loại (Danh, Động, Tính, Đại từ, Quan hệ từ)",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q11",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 11,
+      "questionHtml": "Dấu hai chấm trong câu \"Cô giáo dặn dò: Các em nhớ ôn bài thật kỹ nhé!\" có tác dụng gì?",
+      "questionText": "Dấu hai chấm trong câu \"Cô giáo dặn dò: Các em nhớ ôn bài thật kỹ nhé!\" có tác dụng gì?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Báo hiệu phần giải thích",
+          "text": "Báo hiệu phần giải thích"
+        },
+        {
+          "key": "B",
+          "html": "Báo hiệu bộ phận đứng sau là lời nói của nhân vật",
+          "text": "Báo hiệu bộ phận đứng sau là lời nói của nhân vật"
+        },
+        {
+          "key": "C",
+          "html": "Ngăn cách các vế câu ghép",
+          "text": "Ngăn cách các vế câu ghép"
+        },
+        {
+          "key": "D",
+          "html": "Kết thúc câu hỏi",
+          "text": "Kết thúc câu hỏi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sau dấu hai chấm là lời dặn trực tiếp của cô giáo nên nó báo hiệu lời nói của nhân vật.",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-tv-q12",
+      "setId": "quiz-tinh-hn-nguyentatthanh-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-tv-de",
+      "number": 12,
+      "questionHtml": "Câu \"Tuy nhà Lan ở xa nhưng bạn ấy luôn đi học đúng giờ.\" thuộc loại câu nào?",
+      "questionText": "Câu \"Tuy nhà Lan ở xa nhưng bạn ấy luôn đi học đúng giờ.\" thuộc loại câu nào?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Câu đơn",
+          "text": "Câu đơn"
+        },
+        {
+          "key": "B",
+          "html": "Câu ghép",
+          "text": "Câu ghép"
+        },
+        {
+          "key": "C",
+          "html": "Câu khiến",
+          "text": "Câu khiến"
+        },
+        {
+          "key": "D",
+          "html": "Câu cảm",
+          "text": "Câu cảm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Câu có hai vế câu (nhà Lan / ở xa và bạn ấy / luôn đi học đúng giờ) nối với nhau bằng cặp quan hệ từ \"Tuy… nhưng…\" → là câu ghép.",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q1",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 1,
+      "questionHtml": "My new lunchbox is ______ than the old one.",
+      "questionText": "My new lunchbox is ______ than the old one.",
+      "options": [
+        {
+          "key": "A",
+          "html": "convenient",
+          "text": "convenient"
+        },
+        {
+          "key": "B",
+          "html": "most convenient",
+          "text": "most convenient"
+        },
+        {
+          "key": "C",
+          "html": "more convenient",
+          "text": "more convenient"
+        },
+        {
+          "key": "D",
+          "html": "as convenient",
+          "text": "as convenient"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Có từ \"than\" báo hiệu so sánh hơn. \"convenient\" là tính từ dài (3 âm tiết) nên dùng \"more convenient\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q2",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 2,
+      "questionHtml": "Mark lives ______ the third floor of an apartment building near his school.",
+      "questionText": "Mark lives ______ the third floor of an apartment building near his school.",
+      "options": [
+        {
+          "key": "A",
+          "html": "in",
+          "text": "in"
+        },
+        {
+          "key": "B",
+          "html": "on",
+          "text": "on"
+        },
+        {
+          "key": "C",
+          "html": "at",
+          "text": "at"
+        },
+        {
+          "key": "D",
+          "html": "above",
+          "text": "above"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Khi nói sống ở tầng thứ mấy của tòa nhà, ta luôn dùng giới từ \"on\" (on the third floor).",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q3",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 3,
+      "questionHtml": "The film was so ______ that I fell asleep in the middle.",
+      "questionText": "The film was so ______ that I fell asleep in the middle.",
+      "options": [
+        {
+          "key": "A",
+          "html": "bored",
+          "text": "bored"
+        },
+        {
+          "key": "B",
+          "html": "boring",
+          "text": "boring"
+        },
+        {
+          "key": "C",
+          "html": "bore",
+          "text": "bore"
+        },
+        {
+          "key": "D",
+          "html": "boredom",
+          "text": "boredom"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tính từ đuôi \"-ing\" (boring) dùng để miêu tả tính chất của sự vật/sự việc (bộ phim gây nhàm chán).",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q4",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 4,
+      "questionHtml": "Yesterday, my family ______ to Ha Long Bay for the weekend.",
+      "questionText": "Yesterday, my family ______ to Ha Long Bay for the weekend.",
+      "options": [
+        {
+          "key": "A",
+          "html": "go",
+          "text": "go"
+        },
+        {
+          "key": "B",
+          "html": "goes",
+          "text": "goes"
+        },
+        {
+          "key": "C",
+          "html": "went",
+          "text": "went"
+        },
+        {
+          "key": "D",
+          "html": "is going",
+          "text": "is going"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Trạng từ \"Yesterday\" chỉ quá khứ → dùng động từ quá khứ đơn của \"go\" là \"went\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q5",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 5,
+      "questionHtml": "Choose the word whose underlined part is pronounced differently:",
+      "questionText": "Choose the word whose underlined part is pronounced differently:",
+      "options": [
+        {
+          "key": "A",
+          "html": "<u>ch</u>ildren",
+          "text": "children"
+        },
+        {
+          "key": "B",
+          "html": "<u>ch</u>icken",
+          "text": "chicken"
+        },
+        {
+          "key": "C",
+          "html": "s<u>ch</u>ool",
+          "text": "school"
+        },
+        {
+          "key": "D",
+          "html": "<u>ch</u>air",
+          "text": "chair"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Trong \"school\", \"ch\" phát âm là /k/. Ba từ \"children\", \"chicken\", \"chair\" phát âm là /tʃ/.",
+      "skillId": "ta-phat-am-trong-am",
+      "skillName": "Phát âm & Trọng âm",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q6",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 6,
+      "questionHtml": "Would you like ______ cup of orange juice?",
+      "questionText": "Would you like ______ cup of orange juice?",
+      "options": [
+        {
+          "key": "A",
+          "html": "a",
+          "text": "a"
+        },
+        {
+          "key": "B",
+          "html": "an",
+          "text": "an"
+        },
+        {
+          "key": "C",
+          "html": "some",
+          "text": "some"
+        },
+        {
+          "key": "D",
+          "html": "many",
+          "text": "many"
+        }
+      ],
+      "answer": "A",
+      "explanation": "\"cup\" là danh từ đếm được số ít bắt đầu bằng phụ âm /k/ nên dùng mạo từ \"a\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q7",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 7,
+      "questionHtml": "Nam enjoys ______ comic books in his free time.",
+      "questionText": "Nam enjoys ______ comic books in his free time.",
+      "options": [
+        {
+          "key": "A",
+          "html": "read",
+          "text": "read"
+        },
+        {
+          "key": "B",
+          "html": "to read",
+          "text": "to read"
+        },
+        {
+          "key": "C",
+          "html": "reading",
+          "text": "reading"
+        },
+        {
+          "key": "D",
+          "html": "reads",
+          "text": "reads"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cấu trúc \"enjoy + V-ing\" diễn tả sở thích làm việc gì → \"reading\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q8",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 8,
+      "questionHtml": "Choose the odd one out:",
+      "questionText": "Choose the odd one out:",
+      "options": [
+        {
+          "key": "A",
+          "html": "autumn",
+          "text": "autumn"
+        },
+        {
+          "key": "B",
+          "html": "winter",
+          "text": "winter"
+        },
+        {
+          "key": "C",
+          "html": "summer",
+          "text": "summer"
+        },
+        {
+          "key": "D",
+          "html": "sunny",
+          "text": "sunny"
+        }
+      ],
+      "answer": "D",
+      "explanation": "\"sunny\" là tính từ chỉ thời tiết (có nắng). Ba từ còn lại đều là danh từ chỉ mùa trong năm.",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q9",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 9,
+      "questionHtml": "I don't know the meaning of this word. I need a ______.",
+      "questionText": "I don't know the meaning of this word. I need a ______.",
+      "options": [
+        {
+          "key": "A",
+          "html": "compass",
+          "text": "compass"
+        },
+        {
+          "key": "B",
+          "html": "dictionary",
+          "text": "dictionary"
+        },
+        {
+          "key": "C",
+          "html": "ruler",
+          "text": "ruler"
+        },
+        {
+          "key": "D",
+          "html": "calculator",
+          "text": "calculator"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Khi không biết nghĩa của một từ, chúng ta cần dùng từ điển (dictionary).",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q10",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 10,
+      "questionHtml": "You must ______ quiet in the library.",
+      "questionText": "You must ______ quiet in the library.",
+      "options": [
+        {
+          "key": "A",
+          "html": "keep",
+          "text": "keep"
+        },
+        {
+          "key": "B",
+          "html": "keeping",
+          "text": "keeping"
+        },
+        {
+          "key": "C",
+          "html": "to keep",
+          "text": "to keep"
+        },
+        {
+          "key": "D",
+          "html": "keeps",
+          "text": "keeps"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Sau động từ khuyết thiếu \"must\" luôn là động từ nguyên mẫu không \"to\" → \"keep\".",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q11",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 11,
+      "questionHtml": "Hoa: \"Thank you very much for your help!\" — Peter: \"______\"",
+      "questionText": "Hoa: \"Thank you very much for your help!\" — Peter: \"______\"",
+      "options": [
+        {
+          "key": "A",
+          "html": "You're welcome!",
+          "text": "You're welcome!"
+        },
+        {
+          "key": "B",
+          "html": "Yes, please.",
+          "text": "Yes, please."
+        },
+        {
+          "key": "C",
+          "html": "I'm fine, thanks.",
+          "text": "I'm fine, thanks."
+        },
+        {
+          "key": "D",
+          "html": "See you tomorrow.",
+          "text": "See you tomorrow."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Để đáp lại lời cảm ơn một cách lịch sự, ta nói \"You're welcome!\" (Không có gì đâu!).",
+      "skillId": "ta-giao-tiep-loi-sai",
+      "skillName": "Giao tiếp & Tìm lỗi sai",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hn-nguyentatthanh-anh-q12",
+      "setId": "quiz-tinh-hn-nguyentatthanh-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hn-nguyentatthanh-anh-de",
+      "number": 12,
+      "questionHtml": "Read the sentence and choose the TRUE answer: \"Tom takes the bus to school because it is too far to walk, but Linda walks because she lives next to the school gate.\"",
+      "questionText": "Read the sentence and choose the TRUE answer: \"Tom takes the bus to school because it is too far to walk, but Linda walks because she lives next to the school gate.\"",
+      "options": [
+        {
+          "key": "A",
+          "html": "Tom walks to school.",
+          "text": "Tom walks to school."
+        },
+        {
+          "key": "B",
+          "html": "Linda lives far from school.",
+          "text": "Linda lives far from school."
+        },
+        {
+          "key": "C",
+          "html": "Linda lives very close to school.",
+          "text": "Linda lives very close to school."
+        },
+        {
+          "key": "D",
+          "html": "Both Tom and Linda take the bus.",
+          "text": "Both Tom and Linda take the bus."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Câu gốc nói Linda sống ngay cạnh cổng trường (\"next to the school gate\") nên đi bộ → cô ấy sống rất gần trường.",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q1",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 1,
+      "questionHtml": "Hôm nay là thứ Năm ngày 5 tháng 6. Hỏi ngày 26 tháng 6 cùng năm đó là thứ mấy?",
+      "questionText": "Hôm nay là thứ Năm ngày 5 tháng 6. Hỏi ngày 26 tháng 6 cùng năm đó là thứ mấy?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Thứ Ba",
+          "text": "Thứ Ba"
+        },
+        {
+          "key": "B",
+          "html": "Thứ Tư",
+          "text": "Thứ Tư"
+        },
+        {
+          "key": "C",
+          "html": "Thứ Năm",
+          "text": "Thứ Năm"
+        },
+        {
+          "key": "D",
+          "html": "Thứ Sáu",
+          "text": "Thứ Sáu"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Khoảng cách giữa ngày 5 và ngày 26 là: 26 − 5 = 21 ngày. Vì 21 chia hết cho 7 (3 tuần chẵn) nên ngày 26 vẫn là thứ Năm.",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q2",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 2,
+      "questionHtml": "Một cửa hàng giảm giá 20% một chiếc ba lô có giá niêm yết 250 000 đồng. Số tiền khách hàng phải trả là:",
+      "questionText": "Một cửa hàng giảm giá 20% một chiếc ba lô có giá niêm yết 250 000 đồng. Số tiền khách hàng phải trả là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "180 000 đồng",
+          "text": "180 000 đồng"
+        },
+        {
+          "key": "B",
+          "html": "190 000 đồng",
+          "text": "190 000 đồng"
+        },
+        {
+          "key": "C",
+          "html": "200 000 đồng",
+          "text": "200 000 đồng"
+        },
+        {
+          "key": "D",
+          "html": "220 000 đồng",
+          "text": "220 000 đồng"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Giá sau khi giảm bằng 100% − 20% = 80% giá ban đầu. Số tiền phải trả là: 250 000 × 80% = 200 000 (đồng).",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q3",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 3,
+      "questionHtml": "Trong một hộp có 5 viên bi đỏ, 4 viên bi xanh và 3 viên bi vàng. Không nhìn vào hộp, cần lấy ra ít nhất bao nhiêu viên bi để chắc chắn có 2 viên bi cùng màu?",
+      "questionText": "Trong một hộp có 5 viên bi đỏ, 4 viên bi xanh và 3 viên bi vàng. Không nhìn vào hộp, cần lấy ra ít nhất bao nhiêu viên bi để chắc chắn có 2 viên bi cùng màu?",
+      "options": [
+        {
+          "key": "A",
+          "html": "2 viên",
+          "text": "2 viên"
+        },
+        {
+          "key": "B",
+          "html": "3 viên",
+          "text": "3 viên"
+        },
+        {
+          "key": "C",
+          "html": "4 viên",
+          "text": "4 viên"
+        },
+        {
+          "key": "D",
+          "html": "5 viên",
+          "text": "5 viên"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Theo nguyên lý Dirichlet, trường hợp xấu nhất lấy 3 viên có đủ 3 màu khác nhau. Lấy thêm 1 viên nữa chắc chắn trùng 1 trong 3 màu → ít nhất 3 + 1 = 4 viên.",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q4",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 4,
+      "questionHtml": "Quy luật của dãy số: 2; 6; 12; 20; 30; …. Số hạng tiếp theo của dãy là:",
+      "questionText": "Quy luật của dãy số: 2; 6; 12; 20; 30; …. Số hạng tiếp theo của dãy là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "36",
+          "text": "36"
+        },
+        {
+          "key": "B",
+          "html": "40",
+          "text": "40"
+        },
+        {
+          "key": "C",
+          "html": "42",
+          "text": "42"
+        },
+        {
+          "key": "D",
+          "html": "44",
+          "text": "44"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mỗi số hạng có dạng n × (n + 1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30 → số tiếp theo là 6×7 = 42.",
+      "skillId": "toan-day-so-tinh-nhanh",
+      "skillName": "Dãy số, Chia hết & Tính nhanh",
+      "relatedTopicIds": [
+        "cd-13-day-so-theo-quy-luat",
+        "cd-12-cac-phep-tinh",
+        "cd-10-phep-chia-het"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q5",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 5,
+      "questionHtml": "Một bể cá hình lập phương cạnh 5 dm chứa đầy nước. Hỏi bể cá đó chứa được bao nhiêu lít nước?",
+      "questionText": "Một bể cá hình lập phương cạnh 5 dm chứa đầy nước. Hỏi bể cá đó chứa được bao nhiêu lít nước?",
+      "options": [
+        {
+          "key": "A",
+          "html": "25 lít",
+          "text": "25 lít"
+        },
+        {
+          "key": "B",
+          "html": "100 lít",
+          "text": "100 lít"
+        },
+        {
+          "key": "C",
+          "html": "125 lít",
+          "text": "125 lít"
+        },
+        {
+          "key": "D",
+          "html": "150 lít",
+          "text": "150 lít"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Thể tích hình lập phương là: 5 × 5 × 5 = 125 (dm³). Vì 1 dm³ = 1 lít nên bể chứa được 125 lít nước.",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q6",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 6,
+      "questionHtml": "Một người thợ cưa một khúc gỗ dài 6 m thành các đoạn bằng nhau, mỗi đoạn dài 1 m. Biết mỗi lần cưa hết 4 phút. Hỏi người đó cưa xong khúc gỗ mất bao nhiêu phút?",
+      "questionText": "Một người thợ cưa một khúc gỗ dài 6 m thành các đoạn bằng nhau, mỗi đoạn dài 1 m. Biết mỗi lần cưa hết 4 phút. Hỏi người đó cưa xong khúc gỗ mất bao nhiêu phút?",
+      "options": [
+        {
+          "key": "A",
+          "html": "16 phút",
+          "text": "16 phút"
+        },
+        {
+          "key": "B",
+          "html": "20 phút",
+          "text": "20 phút"
+        },
+        {
+          "key": "C",
+          "html": "24 phút",
+          "text": "24 phút"
+        },
+        {
+          "key": "D",
+          "html": "28 phút",
+          "text": "28 phút"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cắt thành 6 đoạn bằng nhau thì chỉ cần 6 − 1 = 5 lần cưa. Thời gian hoàn thành là: 5 × 4 = 20 (phút).",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q7",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 7,
+      "questionHtml": "Tỉ số của 3/5 và 0,9 là:",
+      "questionText": "Tỉ số của 3/5 và 0,9 là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "2/3",
+          "text": "2/3"
+        },
+        {
+          "key": "B",
+          "html": "3/2",
+          "text": "3/2"
+        },
+        {
+          "key": "C",
+          "html": "3/5",
+          "text": "3/5"
+        },
+        {
+          "key": "D",
+          "html": "9/10",
+          "text": "9/10"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đổi 3/5 = 0,6. Tỉ số của 0,6 và 0,9 là 0,6 : 0,9 = 6/9 = 2/3.",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q8",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 8,
+      "questionHtml": "Lúc 7 giờ 15 phút, Nam đi bộ từ nhà đến công viên mất 25 phút rồi chơi ở đó 1 giờ 10 phút. Hỏi Nam rời khỏi công viên lúc mấy giờ?",
+      "questionText": "Lúc 7 giờ 15 phút, Nam đi bộ từ nhà đến công viên mất 25 phút rồi chơi ở đó 1 giờ 10 phút. Hỏi Nam rời khỏi công viên lúc mấy giờ?",
+      "options": [
+        {
+          "key": "A",
+          "html": "8 giờ 40 phút",
+          "text": "8 giờ 40 phút"
+        },
+        {
+          "key": "B",
+          "html": "8 giờ 50 phút",
+          "text": "8 giờ 50 phút"
+        },
+        {
+          "key": "C",
+          "html": "9 giờ",
+          "text": "9 giờ"
+        },
+        {
+          "key": "D",
+          "html": "9 giờ 10 phút",
+          "text": "9 giờ 10 phút"
+        }
+      ],
+      "answer": "B",
+      "explanation": "7 giờ 15 phút + 25 phút = 7 giờ 40 phút. Sau đó cộng thêm 1 giờ 10 phút được 8 giờ 50 phút.",
+      "skillId": "toan-chuyen-dong",
+      "skillName": "Toán chuyển động & Thời gian",
+      "relatedTopicIds": [
+        "cd-16-cac-bai-toan-chuyen-dong"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q9",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 9,
+      "questionHtml": "Diện tích toàn phần của một hình lập phương là 54 cm². Diện tích một mặt của hình lập phương đó là:",
+      "questionText": "Diện tích toàn phần của một hình lập phương là 54 cm². Diện tích một mặt của hình lập phương đó là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "6 cm²",
+          "text": "6 cm²"
+        },
+        {
+          "key": "B",
+          "html": "9 cm²",
+          "text": "9 cm²"
+        },
+        {
+          "key": "C",
+          "html": "12 cm²",
+          "text": "12 cm²"
+        },
+        {
+          "key": "D",
+          "html": "27 cm²",
+          "text": "27 cm²"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hình lập phương có 6 mặt bằng nhau. Diện tích một mặt là: 54 : 6 = 9 (cm²).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-toan-q10",
+      "setId": "quiz-tinh-hcm-trandainhia-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-toan-de",
+      "number": 10,
+      "questionHtml": "Tổng của hai số là 84, biết số lớn gấp 3 lần số bé. Số bé là:",
+      "questionText": "Tổng của hai số là 84, biết số lớn gấp 3 lần số bé. Số bé là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "18",
+          "text": "18"
+        },
+        {
+          "key": "B",
+          "html": "21",
+          "text": "21"
+        },
+        {
+          "key": "C",
+          "html": "24",
+          "text": "24"
+        },
+        {
+          "key": "D",
+          "html": "28",
+          "text": "28"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tổng số phần bằng nhau: 3 + 1 = 4 (phần). Số bé là: 84 : 4 = 21.",
+      "skillId": "toan-tong-hieu-ti",
+      "skillName": "Tổng - Hiệu - Tỉ & Toán tuổi",
+      "relatedTopicIds": [
+        "cd-04-cac-bai-toan-hieu-ti",
+        "cd-05-cac-bai-toan-tong-ti",
+        "cd-07-cac-bai-toan-tim-hai-so-khi-biet-tong-va-hieu",
+        "cd-18-cac-bai-toan-tinh-tuoi"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q1",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 1,
+      "questionHtml": "Which planet in our Solar System is known as the \"Red Planet\"?",
+      "questionText": "Which planet in our Solar System is known as the \"Red Planet\"?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Venus",
+          "text": "Venus"
+        },
+        {
+          "key": "B",
+          "html": "Mars",
+          "text": "Mars"
+        },
+        {
+          "key": "C",
+          "html": "Jupiter",
+          "text": "Jupiter"
+        },
+        {
+          "key": "D",
+          "html": "Earth",
+          "text": "Earth"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mars (Sao Hỏa) được gọi là \"Hành tinh Đỏ\" (Red Planet) vì bề mặt có nhiều oxit sắt tạo nên màu đỏ đặc trưng.",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q2",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 2,
+      "questionHtml": "Which of the following is the longest river flowing through Viet Nam?",
+      "questionText": "Which of the following is the longest river flowing through Viet Nam?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Red River (Sông Hồng)",
+          "text": "Red River (Sông Hồng)"
+        },
+        {
+          "key": "B",
+          "html": "Mekong River (Sông Mê Kông)",
+          "text": "Mekong River (Sông Mê Kông)"
+        },
+        {
+          "key": "C",
+          "html": "Perfume River (Sông Hương)",
+          "text": "Perfume River (Sông Hương)"
+        },
+        {
+          "key": "D",
+          "html": "Saigon River (Sông Sài Gòn)",
+          "text": "Saigon River (Sông Sài Gòn)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sông Mê Kông (đoạn chảy qua Việt Nam gọi là sông Cửu Long) là con sông dài nhất chảy qua lãnh thổ Việt Nam.",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q3",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 3,
+      "questionHtml": "Plants make their own food using sunlight, water, and carbon dioxide. This process is called ______.",
+      "questionText": "Plants make their own food using sunlight, water, and carbon dioxide. This process is called ______.",
+      "options": [
+        {
+          "key": "A",
+          "html": "evaporation",
+          "text": "evaporation"
+        },
+        {
+          "key": "B",
+          "html": "photosynthesis",
+          "text": "photosynthesis"
+        },
+        {
+          "key": "C",
+          "html": "freezing",
+          "text": "freezing"
+        },
+        {
+          "key": "D",
+          "html": "digestion",
+          "text": "digestion"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Quá trình cây xanh tự tổng hợp thức ăn nhờ ánh sáng mặt trời, nước và khí CO₂ gọi là quang hợp (photosynthesis).",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q4",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 4,
+      "questionHtml": "When water is heated to 100°C at sea level, it begins to ______.",
+      "questionText": "When water is heated to 100°C at sea level, it begins to ______.",
+      "options": [
+        {
+          "key": "A",
+          "html": "freeze",
+          "text": "freeze"
+        },
+        {
+          "key": "B",
+          "html": "melt",
+          "text": "melt"
+        },
+        {
+          "key": "C",
+          "html": "boil",
+          "text": "boil"
+        },
+        {
+          "key": "D",
+          "html": "shrink",
+          "text": "shrink"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nước sôi (boil) ở 100°C và đóng băng (freeze) ở 0°C.",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q5",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 5,
+      "questionHtml": "If you save 15,000 VND every day, how much money will you have after 4 days?",
+      "questionText": "If you save 15,000 VND every day, how much money will you have after 4 days?",
+      "options": [
+        {
+          "key": "A",
+          "html": "45,000 VND",
+          "text": "45,000 VND"
+        },
+        {
+          "key": "B",
+          "html": "50,000 VND",
+          "text": "50,000 VND"
+        },
+        {
+          "key": "C",
+          "html": "60,000 VND",
+          "text": "60,000 VND"
+        },
+        {
+          "key": "D",
+          "html": "75,000 VND",
+          "text": "75,000 VND"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sau 4 ngày tiết kiệm được: 15 000 × 4 = 60 000 đồng.",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q6",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 6,
+      "questionHtml": "To protect the environment, we should follow the 3Rs: Reduce, Reuse, and ______.",
+      "questionText": "To protect the environment, we should follow the 3Rs: Reduce, Reuse, and ______.",
+      "options": [
+        {
+          "key": "A",
+          "html": "Remember",
+          "text": "Remember"
+        },
+        {
+          "key": "B",
+          "html": "Recycle",
+          "text": "Recycle"
+        },
+        {
+          "key": "C",
+          "html": "Repeat",
+          "text": "Repeat"
+        },
+        {
+          "key": "D",
+          "html": "Remove",
+          "text": "Remove"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nguyên tắc 3R bảo vệ môi trường gồm: Reduce (Giảm thiểu), Reuse (Tái sử dụng), và Recycle (Tái chế).",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q7",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 7,
+      "questionHtml": "Which animal is a mammal that can fly?",
+      "questionText": "Which animal is a mammal that can fly?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Eagle",
+          "text": "Eagle"
+        },
+        {
+          "key": "B",
+          "html": "Bat",
+          "text": "Bat"
+        },
+        {
+          "key": "C",
+          "html": "Penguin",
+          "text": "Penguin"
+        },
+        {
+          "key": "D",
+          "html": "Butterfly",
+          "text": "Butterfly"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dơi (bat) là loài động vật có vú (mammal) duy nhất có khả năng bay thực sự. Đại bàng và chim cánh cụt là chim; bướm là côn trùng.",
+      "skillId": "ta-tu-vung-odd",
+      "skillName": "Từ vựng & Tìm từ khác loại",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q8",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 8,
+      "questionHtml": "Choose the word whose underlined part is pronounced differently:",
+      "questionText": "Choose the word whose underlined part is pronounced differently:",
+      "options": [
+        {
+          "key": "A",
+          "html": "pl<u>a</u>net",
+          "text": "planet"
+        },
+        {
+          "key": "B",
+          "html": "c<u>a</u>t",
+          "text": "cat"
+        },
+        {
+          "key": "C",
+          "html": "f<u>a</u>ther",
+          "text": "father"
+        },
+        {
+          "key": "D",
+          "html": "m<u>a</u>p",
+          "text": "map"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"father\" phát âm âm \"a\" là /ɑː/. Ba từ \"planet\", \"cat\", \"map\" phát âm là /æ/.",
+      "skillId": "ta-phat-am-trong-am",
+      "skillName": "Phát âm & Trọng âm",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q9",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 9,
+      "questionHtml": "Ho Chi Minh City ______ in the south of Viet Nam.",
+      "questionText": "Ho Chi Minh City ______ in the south of Viet Nam.",
+      "options": [
+        {
+          "key": "A",
+          "html": "locate",
+          "text": "locate"
+        },
+        {
+          "key": "B",
+          "html": "locates",
+          "text": "locates"
+        },
+        {
+          "key": "C",
+          "html": "is located",
+          "text": "is located"
+        },
+        {
+          "key": "D",
+          "html": "located",
+          "text": "located"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cấu trúc bị động chỉ vị trí địa lý: \"be located in…\" (nằm ở…).",
+      "skillId": "ta-ngu-phap",
+      "skillName": "Ngữ pháp, Thì & Giới từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hcm-trandainhia-anh-q10",
+      "setId": "quiz-tinh-hcm-trandainhia-anh",
+      "subject": "Tiếng Anh",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hcm-trandainhia-anh-de",
+      "number": 10,
+      "questionHtml": "Tourist: \"Excuse me, could you tell me the way to Ben Thanh Market?\" — Student: \"______\"",
+      "questionText": "Tourist: \"Excuse me, could you tell me the way to Ben Thanh Market?\" — Student: \"______\"",
+      "options": [
+        {
+          "key": "A",
+          "html": "Go straight ahead and turn left.",
+          "text": "Go straight ahead and turn left."
+        },
+        {
+          "key": "B",
+          "html": "It opens at 7 a.m.",
+          "text": "It opens at 7 a.m."
+        },
+        {
+          "key": "C",
+          "html": "Yes, I like shopping there.",
+          "text": "Yes, I like shopping there."
+        },
+        {
+          "key": "D",
+          "html": "It's very delicious.",
+          "text": "It's very delicious."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Khi khách du lịch hỏi đường đến chợ Bến Thành, câu trả lời đúng là chỉ đường: \"Go straight ahead and turn left.\" (Đi thẳng rồi rẽ trái).",
+      "skillId": "ta-giao-tiep-loi-sai",
+      "skillName": "Giao tiếp & Tìm lỗi sai",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q1",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 1,
+      "questionHtml": "Số thập phân 0,68 viết thành tỉ số phần trăm là:",
+      "questionText": "Số thập phân 0,68 viết thành tỉ số phần trăm là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "6,8%",
+          "text": "6,8%"
+        },
+        {
+          "key": "B",
+          "html": "68%",
+          "text": "68%"
+        },
+        {
+          "key": "C",
+          "html": "680%",
+          "text": "680%"
+        },
+        {
+          "key": "D",
+          "html": "0,68%",
+          "text": "0,68%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nhân với 100 rồi viết thêm kí hiệu %: 0,68 = (0,68 × 100)% = 68%.",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q2",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 2,
+      "questionHtml": "Một vòi nước chảy đầy một cái bể trong 3 giờ 20 phút. Hỏi 5 vòi nước như thế cùng chảy một lúc vào bể thì sau bao lâu bể sẽ đầy?",
+      "questionText": "Một vòi nước chảy đầy một cái bể trong 3 giờ 20 phút. Hỏi 5 vòi nước như thế cùng chảy một lúc vào bể thì sau bao lâu bể sẽ đầy?",
+      "options": [
+        {
+          "key": "A",
+          "html": "64 phút",
+          "text": "64 phút"
+        },
+        {
+          "key": "B",
+          "html": "40 phút",
+          "text": "40 phút"
+        },
+        {
+          "key": "C",
+          "html": "16 giờ 40 phút",
+          "text": "16 giờ 40 phút"
+        },
+        {
+          "key": "D",
+          "html": "16 giờ",
+          "text": "16 giờ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đổi 3 giờ 20 phút = 200 phút. Số vòi tăng 5 lần thì thời gian chảy đầy bể giảm 5 lần: 200 : 5 = 40 (phút).",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q3",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 3,
+      "questionHtml": "Phân số nào dưới đây bằng phân số 3/5?",
+      "questionText": "Phân số nào dưới đây bằng phân số 3/5?",
+      "options": [
+        {
+          "key": "A",
+          "html": "6/15",
+          "text": "6/15"
+        },
+        {
+          "key": "B",
+          "html": "9/15",
+          "text": "9/15"
+        },
+        {
+          "key": "C",
+          "html": "12/25",
+          "text": "12/25"
+        },
+        {
+          "key": "D",
+          "html": "15/20",
+          "text": "15/20"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nhân cả tử và mẫu của 3/5 với 3 ta được (3×3)/(5×3) = 9/15.",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q4",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 4,
+      "questionHtml": "Giá trị của chữ số 7 trong số thập phân 45,372 là:",
+      "questionText": "Giá trị của chữ số 7 trong số thập phân 45,372 là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "7",
+          "text": "7"
+        },
+        {
+          "key": "B",
+          "html": "7/10",
+          "text": "7/10"
+        },
+        {
+          "key": "C",
+          "html": "7/100",
+          "text": "7/100"
+        },
+        {
+          "key": "D",
+          "html": "7/1000",
+          "text": "7/1000"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chữ số 7 đứng ở hàng phần trăm nên có giá trị là 7/100 (hay 0,07).",
+      "skillId": "toan-so-thap-phan",
+      "skillName": "Số thập phân & Đơn vị đo",
+      "relatedTopicIds": [
+        "cd-14-cac-bai-toan-ve-so-thap-phan",
+        "cd-01-cac-bai-toan-ve-so-chu-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q5",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 5,
+      "questionHtml": "Gieo một con xúc xắc cân đối (6 mặt từ 1 đến 6) một lần. Có bao nhiêu kết quả thuận lợi cho biến cố \"xuất hiện mặt có số chấm là số chẵn\"?",
+      "questionText": "Gieo một con xúc xắc cân đối (6 mặt từ 1 đến 6) một lần. Có bao nhiêu kết quả thuận lợi cho biến cố \"xuất hiện mặt có số chấm là số chẵn\"?",
+      "options": [
+        {
+          "key": "A",
+          "html": "2",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "html": "3",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "html": "4",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "html": "6",
+          "text": "6"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Các mặt có số chấm chẵn là: 2, 4, 6 → có tất cả 3 kết quả thuận lợi.",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q6",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 6,
+      "questionHtml": "Một hình tam giác có độ dài đáy là 12 cm và chiều cao là 7,5 cm. Diện tích hình tam giác đó là:",
+      "questionText": "Một hình tam giác có độ dài đáy là 12 cm và chiều cao là 7,5 cm. Diện tích hình tam giác đó là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "90 cm²",
+          "text": "90 cm²"
+        },
+        {
+          "key": "B",
+          "html": "45 cm²",
+          "text": "45 cm²"
+        },
+        {
+          "key": "C",
+          "html": "38,5 cm²",
+          "text": "38,5 cm²"
+        },
+        {
+          "key": "D",
+          "html": "19,5 cm²",
+          "text": "19,5 cm²"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Diện tích tam giác = (đáy × chiều cao) : 2 = (12 × 7,5) : 2 = 45 (cm²).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q7",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 7,
+      "questionHtml": "Một người đi xe đạp với vận tốc 12 km/giờ trong 1 giờ 30 phút. Quãng đường người đó đi được là:",
+      "questionText": "Một người đi xe đạp với vận tốc 12 km/giờ trong 1 giờ 30 phút. Quãng đường người đó đi được là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "15 km",
+          "text": "15 km"
+        },
+        {
+          "key": "B",
+          "html": "16 km",
+          "text": "16 km"
+        },
+        {
+          "key": "C",
+          "html": "18 km",
+          "text": "18 km"
+        },
+        {
+          "key": "D",
+          "html": "20 km",
+          "text": "20 km"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đổi 1 giờ 30 phút = 1,5 giờ. Quãng đường: s = v × t = 12 × 1,5 = 18 (km).",
+      "skillId": "toan-chuyen-dong",
+      "skillName": "Toán chuyển động & Thời gian",
+      "relatedTopicIds": [
+        "cd-16-cac-bai-toan-chuyen-dong"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q8",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 8,
+      "questionHtml": "Tìm số tự nhiên x lớn nhất sao cho x < 12,45:",
+      "questionText": "Tìm số tự nhiên x lớn nhất sao cho x < 12,45:",
+      "options": [
+        {
+          "key": "A",
+          "html": "11",
+          "text": "11"
+        },
+        {
+          "key": "B",
+          "html": "12",
+          "text": "12"
+        },
+        {
+          "key": "C",
+          "html": "13",
+          "text": "13"
+        },
+        {
+          "key": "D",
+          "html": "12,4",
+          "text": "12,4"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Các số tự nhiên nhỏ hơn 12,45 là 0, 1, 2, …, 12. Số lớn nhất là 12.",
+      "skillId": "toan-so-thap-phan",
+      "skillName": "Số thập phân & Đơn vị đo",
+      "relatedTopicIds": [
+        "cd-14-cac-bai-toan-ve-so-thap-phan",
+        "cd-01-cac-bai-toan-ve-so-chu-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q9",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 9,
+      "questionHtml": "Hiệu của hai số là 36, biết số bé bằng 2/5 số lớn. Số lớn là:",
+      "questionText": "Hiệu của hai số là 36, biết số bé bằng 2/5 số lớn. Số lớn là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "24",
+          "text": "24"
+        },
+        {
+          "key": "B",
+          "html": "48",
+          "text": "48"
+        },
+        {
+          "key": "C",
+          "html": "60",
+          "text": "60"
+        },
+        {
+          "key": "D",
+          "html": "72",
+          "text": "72"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hiệu số phần bằng nhau: 5 − 2 = 3 (phần). Giá trị 1 phần: 36 : 3 = 12. Số lớn là: 12 × 5 = 60.",
+      "skillId": "toan-tong-hieu-ti",
+      "skillName": "Tổng - Hiệu - Tỉ & Toán tuổi",
+      "relatedTopicIds": [
+        "cd-04-cac-bai-toan-hieu-ti",
+        "cd-05-cac-bai-toan-tong-ti",
+        "cd-07-cac-bai-toan-tim-hai-so-khi-biet-tong-va-hieu",
+        "cd-18-cac-bai-toan-tinh-tuoi"
+      ]
+    },
+    {
+      "id": "quiz-tinh-th-tranmaininh-toan-q10",
+      "setId": "quiz-tinh-th-tranmaininh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-th-tranmaininh-toan-de",
+      "number": 10,
+      "questionHtml": "Lớp 5A có 40 học sinh, trong đó có 18 học sinh nữ. Tỉ số phần trăm học sinh nữ so với cả lớp là:",
+      "questionText": "Lớp 5A có 40 học sinh, trong đó có 18 học sinh nữ. Tỉ số phần trăm học sinh nữ so với cả lớp là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "40%",
+          "text": "40%"
+        },
+        {
+          "key": "B",
+          "html": "42%",
+          "text": "42%"
+        },
+        {
+          "key": "C",
+          "html": "45%",
+          "text": "45%"
+        },
+        {
+          "key": "D",
+          "html": "55%",
+          "text": "55%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tỉ số % học sinh nữ là: 18 : 40 × 100% = 45%.",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q1",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 1,
+      "questionHtml": "Tìm số hạng thứ 10 của dãy số cách đều: 3; 7; 11; 15; …",
+      "questionText": "Tìm số hạng thứ 10 của dãy số cách đều: 3; 7; 11; 15; …",
+      "options": [
+        {
+          "key": "A",
+          "html": "35",
+          "text": "35"
+        },
+        {
+          "key": "B",
+          "html": "37",
+          "text": "37"
+        },
+        {
+          "key": "C",
+          "html": "39",
+          "text": "39"
+        },
+        {
+          "key": "D",
+          "html": "43",
+          "text": "43"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Khoảng cách giữa 2 số liên tiếp là 4. Số hạng thứ 10 = 3 + (10 − 1) × 4 = 3 + 36 = 39.",
+      "skillId": "toan-day-so-tinh-nhanh",
+      "skillName": "Dãy số, Chia hết & Tính nhanh",
+      "relatedTopicIds": [
+        "cd-13-day-so-theo-quy-luat",
+        "cd-12-cac-phep-tinh",
+        "cd-10-phep-chia-het"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q2",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 2,
+      "questionHtml": "Một đoàn tàu dài 120 m chạy với vận tốc 15 m/giây. Thời gian đoàn tàu chạy vượt qua hoàn toàn một cột điện bên đường là:",
+      "questionText": "Một đoàn tàu dài 120 m chạy với vận tốc 15 m/giây. Thời gian đoàn tàu chạy vượt qua hoàn toàn một cột điện bên đường là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "6 giây",
+          "text": "6 giây"
+        },
+        {
+          "key": "B",
+          "html": "8 giây",
+          "text": "8 giây"
+        },
+        {
+          "key": "C",
+          "html": "10 giây",
+          "text": "10 giây"
+        },
+        {
+          "key": "D",
+          "html": "12 giây",
+          "text": "12 giây"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Chạy vượt qua cột điện nghĩa là đi hết chiều dài đoàn tàu: 120 : 15 = 8 (giây).",
+      "skillId": "toan-chuyen-dong",
+      "skillName": "Toán chuyển động & Thời gian",
+      "relatedTopicIds": [
+        "cd-16-cac-bai-toan-chuyen-dong"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q3",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 3,
+      "questionHtml": "Một ô tô đi từ A đến B với vận tốc 40 km/giờ và quay về A với vận tốc 60 km/giờ. Vận tốc trung bình của ô tô trên cả quãng đường đi và về là:",
+      "questionText": "Một ô tô đi từ A đến B với vận tốc 40 km/giờ và quay về A với vận tốc 60 km/giờ. Vận tốc trung bình của ô tô trên cả quãng đường đi và về là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "45 km/giờ",
+          "text": "45 km/giờ"
+        },
+        {
+          "key": "B",
+          "html": "48 km/giờ",
+          "text": "48 km/giờ"
+        },
+        {
+          "key": "C",
+          "html": "50 km/giờ",
+          "text": "50 km/giờ"
+        },
+        {
+          "key": "D",
+          "html": "52 km/giờ",
+          "text": "52 km/giờ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Giả sử quãng đường AB dài 120 km. Thời gian đi: 120:40 = 3 giờ. Thời gian về: 120:60 = 2 giờ. Vận tốc trung bình: (120×2) : (3+2) = 240 : 5 = 48 (km/giờ).",
+      "skillId": "toan-chuyen-dong",
+      "skillName": "Toán chuyển động & Thời gian",
+      "relatedTopicIds": [
+        "cd-16-cac-bai-toan-chuyen-dong"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q4",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 4,
+      "questionHtml": "Một hình thang có đáy lớn 14 cm, đáy bé 10 cm và chiều cao 8 cm. Diện tích hình thang đó là:",
+      "questionText": "Một hình thang có đáy lớn 14 cm, đáy bé 10 cm và chiều cao 8 cm. Diện tích hình thang đó là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "86 cm²",
+          "text": "86 cm²"
+        },
+        {
+          "key": "B",
+          "html": "92 cm²",
+          "text": "92 cm²"
+        },
+        {
+          "key": "C",
+          "html": "96 cm²",
+          "text": "96 cm²"
+        },
+        {
+          "key": "D",
+          "html": "192 cm²",
+          "text": "192 cm²"
+        }
+      ],
+      "answer": "C",
+      "explanation": "S = (14 + 10) × 8 : 2 = 24 × 8 : 2 = 96 (cm²).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q5",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 5,
+      "questionHtml": "Số thập phân 3,5 gấp số 0,07 bao nhiêu lần?",
+      "questionText": "Số thập phân 3,5 gấp số 0,07 bao nhiêu lần?",
+      "options": [
+        {
+          "key": "A",
+          "html": "5 lần",
+          "text": "5 lần"
+        },
+        {
+          "key": "B",
+          "html": "50 lần",
+          "text": "50 lần"
+        },
+        {
+          "key": "C",
+          "html": "500 lần",
+          "text": "500 lần"
+        },
+        {
+          "key": "D",
+          "html": "0,5 lần",
+          "text": "0,5 lần"
+        }
+      ],
+      "answer": "B",
+      "explanation": "3,5 : 0,07 = 350 : 7 = 50 (lần).",
+      "skillId": "toan-so-thap-phan",
+      "skillName": "Số thập phân & Đơn vị đo",
+      "relatedTopicIds": [
+        "cd-14-cac-bai-toan-ve-so-thap-phan",
+        "cd-01-cac-bai-toan-ve-so-chu-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q6",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 6,
+      "questionHtml": "Tìm 25% của 160:",
+      "questionText": "Tìm 25% của 160:",
+      "options": [
+        {
+          "key": "A",
+          "html": "30",
+          "text": "30"
+        },
+        {
+          "key": "B",
+          "html": "35",
+          "text": "35"
+        },
+        {
+          "key": "C",
+          "html": "40",
+          "text": "40"
+        },
+        {
+          "key": "D",
+          "html": "45",
+          "text": "45"
+        }
+      ],
+      "answer": "C",
+      "explanation": "25% của 160 = 160 × 25 : 100 = 160 : 4 = 40.",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q7",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 7,
+      "questionHtml": "Có 5 đội bóng thi đấu vòng tròn một lượt (mỗi đội gặp nhau đúng 1 lần). Hỏi có tất cả bao nhiêu trận đấu?",
+      "questionText": "Có 5 đội bóng thi đấu vòng tròn một lượt (mỗi đội gặp nhau đúng 1 lần). Hỏi có tất cả bao nhiêu trận đấu?",
+      "options": [
+        {
+          "key": "A",
+          "html": "8 trận",
+          "text": "8 trận"
+        },
+        {
+          "key": "B",
+          "html": "10 trận",
+          "text": "10 trận"
+        },
+        {
+          "key": "C",
+          "html": "12 trận",
+          "text": "12 trận"
+        },
+        {
+          "key": "D",
+          "html": "20 trận",
+          "text": "20 trận"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Số trận đấu là: 5 × (5 − 1) : 2 = 10 (trận).",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q8",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 8,
+      "questionHtml": "Nếu giảm chiều rộng hình chữ nhật đi 20% và giữ nguyên chiều dài thì diện tích hình chữ nhật giảm đi:",
+      "questionText": "Nếu giảm chiều rộng hình chữ nhật đi 20% và giữ nguyên chiều dài thì diện tích hình chữ nhật giảm đi:",
+      "options": [
+        {
+          "key": "A",
+          "html": "10%",
+          "text": "10%"
+        },
+        {
+          "key": "B",
+          "html": "15%",
+          "text": "15%"
+        },
+        {
+          "key": "C",
+          "html": "20%",
+          "text": "20%"
+        },
+        {
+          "key": "D",
+          "html": "25%",
+          "text": "25%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chiều dài giữ nguyên (100%), chiều rộng còn 80% → diện tích mới = 100% × 80% = 80% (giảm 20%).",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q9",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 9,
+      "questionHtml": "Số tự nhiên nhỏ nhất có 3 chữ số khác nhau và chia hết cho 5 là:",
+      "questionText": "Số tự nhiên nhỏ nhất có 3 chữ số khác nhau và chia hết cho 5 là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "100",
+          "text": "100"
+        },
+        {
+          "key": "B",
+          "html": "102",
+          "text": "102"
+        },
+        {
+          "key": "C",
+          "html": "105",
+          "text": "105"
+        },
+        {
+          "key": "D",
+          "html": "120",
+          "text": "120"
+        }
+      ],
+      "answer": "C",
+      "explanation": "100 có hai chữ số 0 giống nhau nên loại. Số nhỏ nhất có 3 chữ số khác nhau chia hết cho 5 là 105.",
+      "skillId": "toan-day-so-tinh-nhanh",
+      "skillName": "Dãy số, Chia hết & Tính nhanh",
+      "relatedTopicIds": [
+        "cd-13-day-so-theo-quy-luat",
+        "cd-12-cac-phep-tinh",
+        "cd-10-phep-chia-het"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-toan-q10",
+      "setId": "quiz-tinh-na-dangthaimai-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-toan-de",
+      "number": 10,
+      "questionHtml": "An có 36 viên bi, bằng 3/4 số bi của Bình. Hỏi Bình có bao nhiêu viên bi?",
+      "questionText": "An có 36 viên bi, bằng 3/4 số bi của Bình. Hỏi Bình có bao nhiêu viên bi?",
+      "options": [
+        {
+          "key": "A",
+          "html": "27 viên",
+          "text": "27 viên"
+        },
+        {
+          "key": "B",
+          "html": "42 viên",
+          "text": "42 viên"
+        },
+        {
+          "key": "C",
+          "html": "45 viên",
+          "text": "45 viên"
+        },
+        {
+          "key": "D",
+          "html": "48 viên",
+          "text": "48 viên"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Số bi của Bình là: 36 : 3/4 = 36 × 4 : 3 = 48 (viên).",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q1",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 1,
+      "questionHtml": "Trong các từ sau, từ nào là từ ghép phân loại?",
+      "questionText": "Trong các từ sau, từ nào là từ ghép phân loại?",
+      "options": [
+        {
+          "key": "A",
+          "html": "quần áo",
+          "text": "quần áo"
+        },
+        {
+          "key": "B",
+          "html": "sách vở",
+          "text": "sách vở"
+        },
+        {
+          "key": "C",
+          "html": "hoa hồng",
+          "text": "hoa hồng"
+        },
+        {
+          "key": "D",
+          "html": "mềm mại",
+          "text": "mềm mại"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"hoa hồng\" chỉ một loại hoa cụ thể (tiếng \"hồng\" phân loại cho tiếng \"hoa\") → là từ ghép phân loại.",
+      "skillId": "tv-tu-vung-cau-tao",
+      "skillName": "Từ ghép, Từ láy & Cấu tạo từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q2",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 2,
+      "questionHtml": "Từ nào dưới đây KHÔNG phải là từ láy?",
+      "questionText": "Từ nào dưới đây KHÔNG phải là từ láy?",
+      "options": [
+        {
+          "key": "A",
+          "html": "lung linh",
+          "text": "lung linh"
+        },
+        {
+          "key": "B",
+          "html": "tươi tốt",
+          "text": "tươi tốt"
+        },
+        {
+          "key": "C",
+          "html": "rì rào",
+          "text": "rì rào"
+        },
+        {
+          "key": "D",
+          "html": "nhẹ nhàng",
+          "text": "nhẹ nhàng"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"tươi tốt\" gồm hai tiếng đều có nghĩa (tươi, tốt) → là từ ghép tổng hợp, không phải từ láy.",
+      "skillId": "tv-tu-vung-cau-tao",
+      "skillName": "Từ ghép, Từ láy & Cấu tạo từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q3",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 3,
+      "questionHtml": "Cặp từ \"mộc\" (trong \"thợ mộc\") và \"mộc\" (trong \"mộc mạc\") có quan hệ gì?",
+      "questionText": "Cặp từ \"mộc\" (trong \"thợ mộc\") và \"mộc\" (trong \"mộc mạc\") có quan hệ gì?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Đồng nghĩa",
+          "text": "Đồng nghĩa"
+        },
+        {
+          "key": "B",
+          "html": "Trái nghĩa",
+          "text": "Trái nghĩa"
+        },
+        {
+          "key": "C",
+          "html": "Đồng âm",
+          "text": "Đồng âm"
+        },
+        {
+          "key": "D",
+          "html": "Nhiều nghĩa",
+          "text": "Nhiều nghĩa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"mộc\" (gỗ) và \"mộc\" (giản dị) đọc giống nhau nhưng nghĩa hoàn toàn khác nhau → từ đồng âm.",
+      "skillId": "tv-nghia-tu",
+      "skillName": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q4",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 4,
+      "questionHtml": "Từ \"giữ gìn\" trong câu \"Chúng ta cần giữ gìn vệ sinh chung.\" thuộc từ loại nào?",
+      "questionText": "Từ \"giữ gìn\" trong câu \"Chúng ta cần giữ gìn vệ sinh chung.\" thuộc từ loại nào?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Danh từ",
+          "text": "Danh từ"
+        },
+        {
+          "key": "B",
+          "html": "Động từ",
+          "text": "Động từ"
+        },
+        {
+          "key": "C",
+          "html": "Tính từ",
+          "text": "Tính từ"
+        },
+        {
+          "key": "D",
+          "html": "Đại từ",
+          "text": "Đại từ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"giữ gìn\" chỉ hoạt động bảo vệ, duy trì → là động từ.",
+      "skillId": "tv-tu-loai",
+      "skillName": "Từ loại (Danh, Động, Tính, Đại từ, Quan hệ từ)",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q5",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 5,
+      "questionHtml": "Câu \"Hễ trời nổi gió lớn thì những cánh diều lại bay vút lên cao.\" thuộc loại câu ghép biểu thị quan hệ gì?",
+      "questionText": "Câu \"Hễ trời nổi gió lớn thì những cánh diều lại bay vút lên cao.\" thuộc loại câu ghép biểu thị quan hệ gì?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Nguyên nhân – kết quả",
+          "text": "Nguyên nhân – kết quả"
+        },
+        {
+          "key": "B",
+          "html": "Điều kiện (giả thiết) – kết quả",
+          "text": "Điều kiện (giả thiết) – kết quả"
+        },
+        {
+          "key": "C",
+          "html": "Tương phản",
+          "text": "Tương phản"
+        },
+        {
+          "key": "D",
+          "html": "Tăng tiến",
+          "text": "Tăng tiến"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cặp quan hệ từ \"Hễ… thì…\" biểu thị quan hệ điều kiện (giả thiết) – kết quả.",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q6",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 6,
+      "questionHtml": "Thành ngữ nào ca ngợi ý chí kiên trì, vượt khó vươn lên?",
+      "questionText": "Thành ngữ nào ca ngợi ý chí kiên trì, vượt khó vươn lên?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Có công mài sắt, có ngày nên kim",
+          "text": "Có công mài sắt, có ngày nên kim"
+        },
+        {
+          "key": "B",
+          "html": "Môi hở răng lạnh",
+          "text": "Môi hở răng lạnh"
+        },
+        {
+          "key": "C",
+          "html": "Ăn quả nhớ kẻ trồng cây",
+          "text": "Ăn quả nhớ kẻ trồng cây"
+        },
+        {
+          "key": "D",
+          "html": "Uống nước nhớ nguồn",
+          "text": "Uống nước nhớ nguồn"
+        }
+      ],
+      "answer": "A",
+      "explanation": "\"Có công mài sắt, có ngày nên kim\" khuyên chúng ta kiên trì rèn luyện sẽ thành công.",
+      "skillId": "tv-tu-tu-cam-thu",
+      "skillName": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q7",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 7,
+      "questionHtml": "Từ \"ngọt\" trong \"lời nói ngọt ngào\" được dùng theo nghĩa nào?",
+      "questionText": "Từ \"ngọt\" trong \"lời nói ngọt ngào\" được dùng theo nghĩa nào?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Nghĩa gốc",
+          "text": "Nghĩa gốc"
+        },
+        {
+          "key": "B",
+          "html": "Nghĩa chuyển",
+          "text": "Nghĩa chuyển"
+        },
+        {
+          "key": "C",
+          "html": "Từ đồng âm",
+          "text": "Từ đồng âm"
+        },
+        {
+          "key": "D",
+          "html": "Từ láy",
+          "text": "Từ láy"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nghĩa gốc của \"ngọt\" chỉ vị giác (đường ngọt). Trong \"lời nói ngọt ngào\", \"ngọt\" chỉ lời nói êm ái, dễ nghe → nghĩa chuyển.",
+      "skillId": "tv-nghia-tu",
+      "skillName": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q8",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 8,
+      "questionHtml": "Tìm biện pháp tu từ trong câu: \"Dòng sông quê em hiền hòa như một dải lụa xanh uốn lượn.\"",
+      "questionText": "Tìm biện pháp tu từ trong câu: \"Dòng sông quê em hiền hòa như một dải lụa xanh uốn lượn.\"",
+      "options": [
+        {
+          "key": "A",
+          "html": "Nhân hóa",
+          "text": "Nhân hóa"
+        },
+        {
+          "key": "B",
+          "html": "So sánh",
+          "text": "So sánh"
+        },
+        {
+          "key": "C",
+          "html": "Điệp ngữ",
+          "text": "Điệp ngữ"
+        },
+        {
+          "key": "D",
+          "html": "Chơi chữ",
+          "text": "Chơi chữ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Từ so sánh \"như\" nối dòng sông quê em với một dải lụa xanh → biện pháp so sánh.",
+      "skillId": "tv-tu-tu-cam-thu",
+      "skillName": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q9",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 9,
+      "questionHtml": "Trong câu \"Ôi, cánh đồng lúa chín hôm nay đẹp quá!\", dấu chấm than dùng để làm gì?",
+      "questionText": "Trong câu \"Ôi, cánh đồng lúa chín hôm nay đẹp quá!\", dấu chấm than dùng để làm gì?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Kết thúc câu kể",
+          "text": "Kết thúc câu kể"
+        },
+        {
+          "key": "B",
+          "html": "Kết thúc câu hỏi",
+          "text": "Kết thúc câu hỏi"
+        },
+        {
+          "key": "C",
+          "html": "Kết thúc câu cảm bộc lộ cảm xúc",
+          "text": "Kết thúc câu cảm bộc lộ cảm xúc"
+        },
+        {
+          "key": "D",
+          "html": "Báo hiệu lời trích dẫn",
+          "text": "Báo hiệu lời trích dẫn"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Câu có từ cảm thán \"Ôi\", \"quá\" bộc lộ cảm xúc ngạc nhiên, thích thú → câu cảm.",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-na-dangthaimai-tv-q10",
+      "setId": "quiz-tinh-na-dangthaimai-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-na-dangthaimai-tv-de",
+      "number": 10,
+      "questionHtml": "Từ nào trái nghĩa với từ \"cẩn thận\"?",
+      "questionText": "Từ nào trái nghĩa với từ \"cẩn thận\"?",
+      "options": [
+        {
+          "key": "A",
+          "html": "chăm chú",
+          "text": "chăm chú"
+        },
+        {
+          "key": "B",
+          "html": "cẩu thả",
+          "text": "cẩu thả"
+        },
+        {
+          "key": "C",
+          "html": "tỉ mỉ",
+          "text": "tỉ mỉ"
+        },
+        {
+          "key": "D",
+          "html": "gọn gàng",
+          "text": "gọn gàng"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"cẩu thả\" (làm qua loa, thiếu chu đáo) trái nghĩa với \"cẩn thận\".",
+      "skillId": "tv-nghia-tu",
+      "skillName": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q1",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 1,
+      "questionHtml": "Phân số 16/1000 được viết dưới dạng số thập phân là:",
+      "questionText": "Phân số 16/1000 được viết dưới dạng số thập phân là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "0,16",
+          "text": "0,16"
+        },
+        {
+          "key": "B",
+          "html": "0,016",
+          "text": "0,016"
+        },
+        {
+          "key": "C",
+          "html": "1,006",
+          "text": "1,006"
+        },
+        {
+          "key": "D",
+          "html": "0,0016",
+          "text": "0,0016"
+        }
+      ],
+      "answer": "B",
+      "explanation": "16 chia cho 1 000 ta dịch dấu phẩy sang trái 3 chữ số được 0,016.",
+      "skillId": "toan-so-thap-phan",
+      "skillName": "Số thập phân & Đơn vị đo",
+      "relatedTopicIds": [
+        "cd-14-cac-bai-toan-ve-so-thap-phan",
+        "cd-01-cac-bai-toan-ve-so-chu-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q2",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 2,
+      "questionHtml": "Số thích hợp điền vào chỗ trống: 2 m² 5 dm² = …… m² là:",
+      "questionText": "Số thích hợp điền vào chỗ trống: 2 m² 5 dm² = …… m² là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "25",
+          "text": "25"
+        },
+        {
+          "key": "B",
+          "html": "205",
+          "text": "205"
+        },
+        {
+          "key": "C",
+          "html": "2,05",
+          "text": "2,05"
+        },
+        {
+          "key": "D",
+          "html": "2,5",
+          "text": "2,5"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Vì 1 m² = 100 dm² nên 5 dm² = 0,05 m². Vậy 2 m² 5 dm² = 2,05 m².",
+      "skillId": "toan-so-thap-phan",
+      "skillName": "Số thập phân & Đơn vị đo",
+      "relatedTopicIds": [
+        "cd-14-cac-bai-toan-ve-so-thap-phan",
+        "cd-01-cac-bai-toan-ve-so-chu-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q3",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 3,
+      "questionHtml": "Một người đi xe máy xuất phát từ A lúc 6 giờ 30 phút để đi đến B với vận tốc 30 km/giờ. Quãng đường AB dài 45 km. Người đó đi đến B lúc:",
+      "questionText": "Một người đi xe máy xuất phát từ A lúc 6 giờ 30 phút để đi đến B với vận tốc 30 km/giờ. Quãng đường AB dài 45 km. Người đó đi đến B lúc:",
+      "options": [
+        {
+          "key": "A",
+          "html": "7 giờ",
+          "text": "7 giờ"
+        },
+        {
+          "key": "B",
+          "html": "7 giờ 30 phút",
+          "text": "7 giờ 30 phút"
+        },
+        {
+          "key": "C",
+          "html": "8 giờ",
+          "text": "8 giờ"
+        },
+        {
+          "key": "D",
+          "html": "8 giờ 30 phút",
+          "text": "8 giờ 30 phút"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Thời gian đi: t = 45 : 30 = 1,5 giờ = 1 giờ 30 phút. Thời điểm đến B: 6 giờ 30 phút + 1 giờ 30 phút = 8 giờ đúng.",
+      "skillId": "toan-chuyen-dong",
+      "skillName": "Toán chuyển động & Thời gian",
+      "relatedTopicIds": [
+        "cd-16-cac-bai-toan-chuyen-dong"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q4",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 4,
+      "questionHtml": "Tổng của hai số là 120, hiệu của hai số là 24. Số lớn là:",
+      "questionText": "Tổng của hai số là 120, hiệu của hai số là 24. Số lớn là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "48",
+          "text": "48"
+        },
+        {
+          "key": "B",
+          "html": "60",
+          "text": "60"
+        },
+        {
+          "key": "C",
+          "html": "72",
+          "text": "72"
+        },
+        {
+          "key": "D",
+          "html": "96",
+          "text": "96"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Số lớn = (Tổng + Hiệu) : 2 = (120 + 24) : 2 = 72.",
+      "skillId": "toan-tong-hieu-ti",
+      "skillName": "Tổng - Hiệu - Tỉ & Toán tuổi",
+      "relatedTopicIds": [
+        "cd-04-cac-bai-toan-hieu-ti",
+        "cd-05-cac-bai-toan-tong-ti",
+        "cd-07-cac-bai-toan-tim-hai-so-khi-biet-tong-va-hieu",
+        "cd-18-cac-bai-toan-tinh-tuoi"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q5",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 5,
+      "questionHtml": "Chu vi của một hình tròn có bán kính r = 5 cm là (với π = 3,14):",
+      "questionText": "Chu vi của một hình tròn có bán kính r = 5 cm là (với π = 3,14):",
+      "options": [
+        {
+          "key": "A",
+          "html": "15,7 cm",
+          "text": "15,7 cm"
+        },
+        {
+          "key": "B",
+          "html": "31,4 cm",
+          "text": "31,4 cm"
+        },
+        {
+          "key": "C",
+          "html": "78,5 cm",
+          "text": "78,5 cm"
+        },
+        {
+          "key": "D",
+          "html": "62,8 cm",
+          "text": "62,8 cm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Chu vi hình tròn = r × 2 × 3,14 = 5 × 2 × 3,14 = 31,4 (cm).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q6",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 6,
+      "questionHtml": "Một lớp học có 16 học sinh nam và 24 học sinh nữ. Tỉ số phần trăm của số học sinh nam so với số học sinh nữ là:",
+      "questionText": "Một lớp học có 16 học sinh nam và 24 học sinh nữ. Tỉ số phần trăm của số học sinh nam so với số học sinh nữ là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "40%",
+          "text": "40%"
+        },
+        {
+          "key": "B",
+          "html": "60%",
+          "text": "60%"
+        },
+        {
+          "key": "C",
+          "html": "66,67%",
+          "text": "66,67%"
+        },
+        {
+          "key": "D",
+          "html": "75%",
+          "text": "75%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tỉ số là 16 : 24 = 2/3 ≈ 0,6667 = 66,67%.",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q7",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 7,
+      "questionHtml": "Biết 20% của một số là 15. Số đó là:",
+      "questionText": "Biết 20% của một số là 15. Số đó là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "3",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "html": "60",
+          "text": "60"
+        },
+        {
+          "key": "C",
+          "html": "75",
+          "text": "75"
+        },
+        {
+          "key": "D",
+          "html": "90",
+          "text": "90"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Số đó là: 15 : 20% = 15 × 100 : 20 = 75.",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q8",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 8,
+      "questionHtml": "Kết quả của phép tính 3/4 + 2/5 là:",
+      "questionText": "Kết quả của phép tính 3/4 + 2/5 là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "5/9",
+          "text": "5/9"
+        },
+        {
+          "key": "B",
+          "html": "6/20",
+          "text": "6/20"
+        },
+        {
+          "key": "C",
+          "html": "23/20",
+          "text": "23/20"
+        },
+        {
+          "key": "D",
+          "html": "17/20",
+          "text": "17/20"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Quy đồng mẫu số 20: 15/20 + 8/20 = 23/20.",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q9",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 9,
+      "questionHtml": "Trung bình cộng của bốn số 12; 15; 18; 23 là:",
+      "questionText": "Trung bình cộng của bốn số 12; 15; 18; 23 là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "16",
+          "text": "16"
+        },
+        {
+          "key": "B",
+          "html": "17",
+          "text": "17"
+        },
+        {
+          "key": "C",
+          "html": "18",
+          "text": "18"
+        },
+        {
+          "key": "D",
+          "html": "19",
+          "text": "19"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tổng bốn số: 12 + 15 + 18 + 23 = 68. Trung bình cộng: 68 : 4 = 17.",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-nd-trandangninh-toan-q10",
+      "setId": "quiz-tinh-nd-trandangninh-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-nd-trandangninh-toan-de",
+      "number": 10,
+      "questionHtml": "Thể tích của hình hộp chữ nhật có các kích thước 6 cm, 5 cm, 4 cm là:",
+      "questionText": "Thể tích của hình hộp chữ nhật có các kích thước 6 cm, 5 cm, 4 cm là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "60 cm³",
+          "text": "60 cm³"
+        },
+        {
+          "key": "B",
+          "html": "100 cm³",
+          "text": "100 cm³"
+        },
+        {
+          "key": "C",
+          "html": "120 cm³",
+          "text": "120 cm³"
+        },
+        {
+          "key": "D",
+          "html": "148 cm³",
+          "text": "148 cm³"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Thể tích = dài × rộng × cao = 6 × 5 × 4 = 120 (cm³).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q1",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 1,
+      "questionHtml": "Tính nhanh: 1/(1×2) + 1/(2×3) + 1/(3×4) + 1/(4×5).",
+      "questionText": "Tính nhanh: 1/(1×2) + 1/(2×3) + 1/(3×4) + 1/(4×5).",
+      "options": [
+        {
+          "key": "A",
+          "html": "3/5",
+          "text": "3/5"
+        },
+        {
+          "key": "B",
+          "html": "4/5",
+          "text": "4/5"
+        },
+        {
+          "key": "C",
+          "html": "5/6",
+          "text": "5/6"
+        },
+        {
+          "key": "D",
+          "html": "9/10",
+          "text": "9/10"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tách hiệu: (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) + (1/4 − 1/5) = 1 − 1/5 = 4/5.",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q2",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 2,
+      "questionHtml": "Số nào dưới đây chia hết cho cả 2, 3 và 5?",
+      "questionText": "Số nào dưới đây chia hết cho cả 2, 3 và 5?",
+      "options": [
+        {
+          "key": "A",
+          "html": "135",
+          "text": "135"
+        },
+        {
+          "key": "B",
+          "html": "140",
+          "text": "140"
+        },
+        {
+          "key": "C",
+          "html": "150",
+          "text": "150"
+        },
+        {
+          "key": "D",
+          "html": "165",
+          "text": "165"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chia hết cho 2 và 5 thì tận cùng là 0 (loại 135, 165). Tổng chữ số của 150 là 1+5+0 = 6 chia hết cho 3 → chọn 150.",
+      "skillId": "toan-day-so-tinh-nhanh",
+      "skillName": "Dãy số, Chia hết & Tính nhanh",
+      "relatedTopicIds": [
+        "cd-13-day-so-theo-quy-luat",
+        "cd-12-cac-phep-tinh",
+        "cd-10-phep-chia-het"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q3",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 3,
+      "questionHtml": "Vừa gà vừa chó bó lại cho tròn, có tất cả 10 con và 28 chân. Số con chó là:",
+      "questionText": "Vừa gà vừa chó bó lại cho tròn, có tất cả 10 con và 28 chân. Số con chó là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "4 con",
+          "text": "4 con"
+        },
+        {
+          "key": "B",
+          "html": "5 con",
+          "text": "5 con"
+        },
+        {
+          "key": "C",
+          "html": "6 con",
+          "text": "6 con"
+        },
+        {
+          "key": "D",
+          "html": "7 con",
+          "text": "7 con"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Giả sử cả 10 con là gà → 20 chân. Thiếu 28 − 20 = 8 chân. Số chó = 8 : (4 − 2) = 4 (con).",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q4",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 4,
+      "questionHtml": "Một cửa hàng mua một chiếc áo giá 200 000 đồng rồi bán ra lãi 15% so với giá vốn. Giá bán chiếc áo là:",
+      "questionText": "Một cửa hàng mua một chiếc áo giá 200 000 đồng rồi bán ra lãi 15% so với giá vốn. Giá bán chiếc áo là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "215 000 đồng",
+          "text": "215 000 đồng"
+        },
+        {
+          "key": "B",
+          "html": "225 000 đồng",
+          "text": "225 000 đồng"
+        },
+        {
+          "key": "C",
+          "html": "230 000 đồng",
+          "text": "230 000 đồng"
+        },
+        {
+          "key": "D",
+          "html": "240 000 đồng",
+          "text": "240 000 đồng"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tiền lãi là: 200 000 × 15% = 30 000 (đồng). Giá bán là: 200 000 + 30 000 = 230 000 (đồng).",
+      "skillId": "toan-ti-so-phan-tram",
+      "skillName": "Tỉ số phần trăm",
+      "relatedTopicIds": [
+        "cd-11-cac-bai-toan-ve-ti-so-phan-tram",
+        "toan-ti-so-phan-tram"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q5",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 5,
+      "questionHtml": "Nếu dịch dấu phẩy của một số thập phân sang bên phải 1 chữ số thì số đó tăng gấp:",
+      "questionText": "Nếu dịch dấu phẩy của một số thập phân sang bên phải 1 chữ số thì số đó tăng gấp:",
+      "options": [
+        {
+          "key": "A",
+          "html": "2 lần",
+          "text": "2 lần"
+        },
+        {
+          "key": "B",
+          "html": "5 lần",
+          "text": "5 lần"
+        },
+        {
+          "key": "C",
+          "html": "10 lần",
+          "text": "10 lần"
+        },
+        {
+          "key": "D",
+          "html": "100 lần",
+          "text": "100 lần"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dịch dấu phẩy sang phải 1 chữ số tương đương nhân số đó với 10.",
+      "skillId": "toan-so-thap-phan",
+      "skillName": "Số thập phân & Đơn vị đo",
+      "relatedTopicIds": [
+        "cd-14-cac-bai-toan-ve-so-thap-phan",
+        "cd-01-cac-bai-toan-ve-so-chu-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q6",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 6,
+      "questionHtml": "Diện tích hình tròn có bán kính r = 3 cm là (π = 3,14):",
+      "questionText": "Diện tích hình tròn có bán kính r = 3 cm là (π = 3,14):",
+      "options": [
+        {
+          "key": "A",
+          "html": "18,84 cm²",
+          "text": "18,84 cm²"
+        },
+        {
+          "key": "B",
+          "html": "28,26 cm²",
+          "text": "28,26 cm²"
+        },
+        {
+          "key": "C",
+          "html": "9,42 cm²",
+          "text": "9,42 cm²"
+        },
+        {
+          "key": "D",
+          "html": "31,4 cm²",
+          "text": "31,4 cm²"
+        }
+      ],
+      "answer": "B",
+      "explanation": "S = r × r × 3,14 = 3 × 3 × 3,14 = 28,26 (cm²).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q7",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 7,
+      "questionHtml": "Hai vòi nước cùng chảy vào một bể. Vòi 1 chảy riêng hết 6 giờ đầy bể, vòi 2 chảy riêng hết 3 giờ đầy bể. Cả hai vòi cùng chảy thì sau bao lâu đầy bể?",
+      "questionText": "Hai vòi nước cùng chảy vào một bể. Vòi 1 chảy riêng hết 6 giờ đầy bể, vòi 2 chảy riêng hết 3 giờ đầy bể. Cả hai vòi cùng chảy thì sau bao lâu đầy bể?",
+      "options": [
+        {
+          "key": "A",
+          "html": "1,5 giờ",
+          "text": "1,5 giờ"
+        },
+        {
+          "key": "B",
+          "html": "2 giờ",
+          "text": "2 giờ"
+        },
+        {
+          "key": "C",
+          "html": "4,5 giờ",
+          "text": "4,5 giờ"
+        },
+        {
+          "key": "D",
+          "html": "9 giờ",
+          "text": "9 giờ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Trong 1 giờ cả hai vòi chảy được: 1/6 + 1/3 = 3/6 = 1/2 (bể). Thời gian đầy bể: 1 : 1/2 = 2 (giờ).",
+      "skillId": "toan-tu-duy-ti-le",
+      "skillName": "Trung bình cộng, Tỉ lệ, Công việc chung & Logic",
+      "relatedTopicIds": [
+        "cd-02-cac-bai-toan-ve-trung-binh-cong",
+        "cd-09-cac-bai-toan-ve-ti-le",
+        "cd-19-cac-bai-toan-ve-cong-viec-chung",
+        "cd-21-suy-luan-logic"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q8",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 8,
+      "questionHtml": "So sánh hai phân số: 19/20 và 20/21.",
+      "questionText": "So sánh hai phân số: 19/20 và 20/21.",
+      "options": [
+        {
+          "key": "A",
+          "html": "19/20 > 20/21",
+          "text": "19/20 > 20/21"
+        },
+        {
+          "key": "B",
+          "html": "19/20 < 20/21",
+          "text": "19/20 < 20/21"
+        },
+        {
+          "key": "C",
+          "html": "19/20 = 20/21",
+          "text": "19/20 = 20/21"
+        },
+        {
+          "key": "D",
+          "html": "Không so sánh được",
+          "text": "Không so sánh được"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dùng phần bù với 1: 1 − 19/20 = 1/20; 1 − 20/21 = 1/21. Vì 1/20 > 1/21 nên 19/20 < 20/21.",
+      "skillId": "toan-phan-so",
+      "skillName": "Phân số & Hỗn số",
+      "relatedTopicIds": [
+        "cd-03-cac-bai-toan-ve-phan-so"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q9",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 9,
+      "questionHtml": "Một hình vuông có chu vi 36 cm. Diện tích hình vuông đó là:",
+      "questionText": "Một hình vuông có chu vi 36 cm. Diện tích hình vuông đó là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "64 cm²",
+          "text": "64 cm²"
+        },
+        {
+          "key": "B",
+          "html": "72 cm²",
+          "text": "72 cm²"
+        },
+        {
+          "key": "C",
+          "html": "81 cm²",
+          "text": "81 cm²"
+        },
+        {
+          "key": "D",
+          "html": "144 cm²",
+          "text": "144 cm²"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cạnh hình vuông là: 36 : 4 = 9 (cm). Diện tích là: 9 × 9 = 81 (cm²).",
+      "skillId": "toan-hinh-hoc",
+      "skillName": "Hình học (Chu vi, Diện tích, Thể tích)",
+      "relatedTopicIds": [
+        "cd-15-cac-bai-toan-hinh-hoc"
+      ]
+    },
+    {
+      "id": "quiz-tinh-vp-vinhyen-toan-q10",
+      "setId": "quiz-tinh-vp-vinhyen-toan",
+      "subject": "Toán",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-vp-vinhyen-toan-de",
+      "number": 10,
+      "questionHtml": "Hiện nay mẹ 36 tuổi, con 8 tuổi. Hỏi sau bao nhiêu năm nữa tuổi mẹ gấp 3 lần tuổi con?",
+      "questionText": "Hiện nay mẹ 36 tuổi, con 8 tuổi. Hỏi sau bao nhiêu năm nữa tuổi mẹ gấp 3 lần tuổi con?",
+      "options": [
+        {
+          "key": "A",
+          "html": "4 năm",
+          "text": "4 năm"
+        },
+        {
+          "key": "B",
+          "html": "5 năm",
+          "text": "5 năm"
+        },
+        {
+          "key": "C",
+          "html": "6 năm",
+          "text": "6 năm"
+        },
+        {
+          "key": "D",
+          "html": "8 năm",
+          "text": "8 năm"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hiệu số tuổi không đổi: 36 − 8 = 28 (tuổi). Khi tuổi mẹ gấp 3 lần tuổi con thì hiệu số phần là 2 phần → tuổi con khi đó: 28 : 2 = 14 (tuổi). Vậy sau 14 − 8 = 6 năm.",
+      "skillId": "toan-tong-hieu-ti",
+      "skillName": "Tổng - Hiệu - Tỉ & Toán tuổi",
+      "relatedTopicIds": [
+        "cd-04-cac-bai-toan-hieu-ti",
+        "cd-05-cac-bai-toan-tong-ti",
+        "cd-07-cac-bai-toan-tim-hai-so-khi-biet-tong-va-hieu",
+        "cd-18-cac-bai-toan-tinh-tuoi"
+      ]
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q1",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 1,
+      "questionHtml": "Dòng nào chỉ gồm các từ láy?",
+      "questionText": "Dòng nào chỉ gồm các từ láy?",
+      "options": [
+        {
+          "key": "A",
+          "html": "xinh đẹp, long lanh, rực rỡ",
+          "text": "xinh đẹp, long lanh, rực rỡ"
+        },
+        {
+          "key": "B",
+          "html": "long lanh, rì rào, chầm chậm",
+          "text": "long lanh, rì rào, chầm chậm"
+        },
+        {
+          "key": "C",
+          "html": "học hành, cây cối, bàn ghế",
+          "text": "học hành, cây cối, bàn ghế"
+        },
+        {
+          "key": "D",
+          "html": "núi non, sông ngòi, đất nước",
+          "text": "núi non, sông ngòi, đất nước"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"long lanh\", \"rì rào\", \"chầm chậm\" đều là từ láy. Các nhóm khác chứa từ ghép.",
+      "skillId": "tv-tu-vung-cau-tao",
+      "skillName": "Từ ghép, Từ láy & Cấu tạo từ",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q2",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 2,
+      "questionHtml": "Từ \"đánh\" trong \"đánh đàn\" và \"đánh giày\" thể hiện hiện tượng nào của từ?",
+      "questionText": "Từ \"đánh\" trong \"đánh đàn\" và \"đánh giày\" thể hiện hiện tượng nào của từ?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Từ đồng nghĩa",
+          "text": "Từ đồng nghĩa"
+        },
+        {
+          "key": "B",
+          "html": "Từ trái nghĩa",
+          "text": "Từ trái nghĩa"
+        },
+        {
+          "key": "C",
+          "html": "Từ nhiều nghĩa",
+          "text": "Từ nhiều nghĩa"
+        },
+        {
+          "key": "D",
+          "html": "Từ láy",
+          "text": "Từ láy"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Động từ \"đánh\" đều chỉ hoạt động dùng tay tác động vào vật thể theo các mục đích khác nhau (chơi nhạc, làm sạch giày) → từ nhiều nghĩa.",
+      "skillId": "tv-nghia-tu",
+      "skillName": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q3",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 3,
+      "questionHtml": "Trong câu \"Chú chim sẻ nhảy nhót trên cành phượng vĩ đỏ rực.\", có những tính từ nào?",
+      "questionText": "Trong câu \"Chú chim sẻ nhảy nhót trên cành phượng vĩ đỏ rực.\", có những tính từ nào?",
+      "options": [
+        {
+          "key": "A",
+          "html": "chú, cành",
+          "text": "chú, cành"
+        },
+        {
+          "key": "B",
+          "html": "nhảy nhót",
+          "text": "nhảy nhót"
+        },
+        {
+          "key": "C",
+          "html": "đỏ rực",
+          "text": "đỏ rực"
+        },
+        {
+          "key": "D",
+          "html": "trên",
+          "text": "trên"
+        }
+      ],
+      "answer": "C",
+      "explanation": "\"đỏ rực\" miêu tả màu sắc rực rỡ của hoa phượng → là tính từ.",
+      "skillId": "tv-tu-loai",
+      "skillName": "Từ loại (Danh, Động, Tính, Đại từ, Quan hệ từ)",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q4",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 4,
+      "questionHtml": "Cặp quan hệ từ thích hợp điền vào chỗ trống: \"…… Lan học rất giỏi …… bạn ấy luôn khiêm tốn và giúp đỡ mọi người.\" là:",
+      "questionText": "Cặp quan hệ từ thích hợp điền vào chỗ trống: \"…… Lan học rất giỏi …… bạn ấy luôn khiêm tốn và giúp đỡ mọi người.\" là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "Vì … nên …",
+          "text": "Vì … nên …"
+        },
+        {
+          "key": "B",
+          "html": "Nếu … thì …",
+          "text": "Nếu … thì …"
+        },
+        {
+          "key": "C",
+          "html": "Không những … mà …",
+          "text": "Không những … mà …"
+        },
+        {
+          "key": "D",
+          "html": "Mặc dù … nhưng …",
+          "text": "Mặc dù … nhưng …"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hai vế bổ sung, tăng thêm ý khen ngợi cho Lan → dùng cặp quan hệ từ tăng tiến \"Không những … mà …\".",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q5",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 5,
+      "questionHtml": "Dấu phẩy trong câu \"Sáng nay, gió biển Hải Phòng thổi mát rượi.\" có tác dụng gì?",
+      "questionText": "Dấu phẩy trong câu \"Sáng nay, gió biển Hải Phòng thổi mát rượi.\" có tác dụng gì?",
+      "options": [
+        {
+          "key": "A",
+          "html": "Ngăn cách các bộ phận cùng chức vụ",
+          "text": "Ngăn cách các bộ phận cùng chức vụ"
+        },
+        {
+          "key": "B",
+          "html": "Ngăn cách trạng ngữ với chủ ngữ và vị ngữ",
+          "text": "Ngăn cách trạng ngữ với chủ ngữ và vị ngữ"
+        },
+        {
+          "key": "C",
+          "html": "Ngăn cách các vế của câu ghép",
+          "text": "Ngăn cách các vế của câu ghép"
+        },
+        {
+          "key": "D",
+          "html": "Báo hiệu lời nói trực tiếp",
+          "text": "Báo hiệu lời nói trực tiếp"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"Sáng nay\" là trạng ngữ chỉ thời gian, dấu phẩy tách trạng ngữ với phần nòng cốt câu.",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q6",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 6,
+      "questionHtml": "Câu thơ \"Tre xanh / Xanh tự bao giờ? / Chuyện ngày xưa… đã có bờ tre xanh.\" có biện pháp tu từ nào ở hai dòng đầu?",
+      "questionText": "Câu thơ \"Tre xanh / Xanh tự bao giờ? / Chuyện ngày xưa… đã có bờ tre xanh.\" có biện pháp tu từ nào ở hai dòng đầu?",
+      "options": [
+        {
+          "key": "A",
+          "html": "So sánh",
+          "text": "So sánh"
+        },
+        {
+          "key": "B",
+          "html": "Câu hỏi tu từ & điệp từ \"xanh\"",
+          "text": "Câu hỏi tu từ & điệp từ \"xanh\""
+        },
+        {
+          "key": "C",
+          "html": "Nói quá",
+          "text": "Nói quá"
+        },
+        {
+          "key": "D",
+          "html": "Liệt kê",
+          "text": "Liệt kê"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Từ \"xanh\" được lặp lại liên tiếp kết hợp câu hỏi tu từ \"Xanh tự bao giờ?\" nhấn mạnh sức sống lâu bền của tre Việt Nam.",
+      "skillId": "tv-tu-tu-cam-thu",
+      "skillName": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q7",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 7,
+      "questionHtml": "Từ \"chăm chỉ\" đồng nghĩa với từ nào?",
+      "questionText": "Từ \"chăm chỉ\" đồng nghĩa với từ nào?",
+      "options": [
+        {
+          "key": "A",
+          "html": "lười biếng",
+          "text": "lười biếng"
+        },
+        {
+          "key": "B",
+          "html": "cần cù",
+          "text": "cần cù"
+        },
+        {
+          "key": "C",
+          "html": "nhút nhát",
+          "text": "nhút nhát"
+        },
+        {
+          "key": "D",
+          "html": "kiêu ngạo",
+          "text": "kiêu ngạo"
+        }
+      ],
+      "answer": "B",
+      "explanation": "\"cần cù\" đồng nghĩa với \"chăm chỉ\" (chịu khó làm việc/học tập).",
+      "skillId": "tv-nghia-tu",
+      "skillName": "Đồng nghĩa, Trái nghĩa, Đồng âm & Nhiều nghĩa",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q8",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 8,
+      "questionHtml": "Từ \"bằng\" trong câu \"Cây cầu này được xây bằng thép.\" là:",
+      "questionText": "Từ \"bằng\" trong câu \"Cây cầu này được xây bằng thép.\" là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "Danh từ",
+          "text": "Danh từ"
+        },
+        {
+          "key": "B",
+          "html": "Động từ",
+          "text": "Động từ"
+        },
+        {
+          "key": "C",
+          "html": "Tính từ",
+          "text": "Tính từ"
+        },
+        {
+          "key": "D",
+          "html": "Quan hệ từ",
+          "text": "Quan hệ từ"
+        }
+      ],
+      "answer": "D",
+      "explanation": "\"bằng\" nối \"được xây\" với chất liệu \"thép\" → là quan hệ từ.",
+      "skillId": "tv-tu-loai",
+      "skillName": "Từ loại (Danh, Động, Tính, Đại từ, Quan hệ từ)",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q9",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 9,
+      "questionHtml": "Dòng nào viết đúng chính tả?",
+      "questionText": "Dòng nào viết đúng chính tả?",
+      "options": [
+        {
+          "key": "A",
+          "html": "giữ rìn, xôn xao, lấp lánh",
+          "text": "giữ rìn, xôn xao, lấp lánh"
+        },
+        {
+          "key": "B",
+          "html": "giữ gìn, xôn xao, lấp lánh",
+          "text": "giữ gìn, xôn xao, lấp lánh"
+        },
+        {
+          "key": "C",
+          "html": "giữ gìn, sôn sao, lấp lánh",
+          "text": "giữ gìn, sôn sao, lấp lánh"
+        },
+        {
+          "key": "D",
+          "html": "dữ gìn, xôn xao, nấp lánh",
+          "text": "dữ gìn, xôn xao, nấp lánh"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Viết đúng chính tả là: \"giữ gìn\", \"xôn xao\", \"lấp lánh\".",
+      "skillId": "tv-tu-tu-cam-thu",
+      "skillName": "Biện pháp tu từ, Chính tả, Thành ngữ & Đọc hiểu",
+      "relatedTopicIds": []
+    },
+    {
+      "id": "quiz-tinh-hp-hongbang-tv-q10",
+      "setId": "quiz-tinh-hp-hongbang-tv",
+      "subject": "Tiếng Việt",
+      "schoolYear": "2024-2025",
+      "sourceDocId": "tinh-hp-hongbang-tv-de",
+      "number": 10,
+      "questionHtml": "Câu \"Tiếng sóng vỗ rì rào ngoài xa làm lòng em thêm nhớ biển.\" có bộ phận chủ ngữ là:",
+      "questionText": "Câu \"Tiếng sóng vỗ rì rào ngoài xa làm lòng em thêm nhớ biển.\" có bộ phận chủ ngữ là:",
+      "options": [
+        {
+          "key": "A",
+          "html": "Tiếng sóng vỗ",
+          "text": "Tiếng sóng vỗ"
+        },
+        {
+          "key": "B",
+          "html": "Tiếng sóng vỗ rì rào",
+          "text": "Tiếng sóng vỗ rì rào"
+        },
+        {
+          "key": "C",
+          "html": "Tiếng sóng vỗ rì rào ngoài xa",
+          "text": "Tiếng sóng vỗ rì rào ngoài xa"
+        },
+        {
+          "key": "D",
+          "html": "làm lòng em thêm nhớ biển",
+          "text": "làm lòng em thêm nhớ biển"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Trả lời câu hỏi \"Cái gì làm lòng em thêm nhớ biển?\" → \"Tiếng sóng vỗ rì rào ngoài xa\".",
+      "skillId": "tv-cau-dau-cau",
+      "skillName": "Câu đơn, Câu ghép, Liên kết câu & Dấu câu",
+      "relatedTopicIds": []
     }
   ]
 }

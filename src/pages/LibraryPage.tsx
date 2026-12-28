@@ -97,7 +97,7 @@ export function LibraryPage({
     <div className="space-y-6">
       <div>
         <h1 className="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900">
-          Góc Tập Làm Văn &amp; Thư Viện Toàn Bộ 124 Tài Liệu
+          Góc Tập Làm Văn &amp; Thư Viện Toàn Bộ {catalog.items.length} Tài Liệu
         </h1>
         <p className="text-sm text-slate-600">
           Đọc sách Tập Làm Văn Kỳ 1 (71 trang, tự lưu trang đang đọc) và tìm kiếm toàn văn trong toàn bộ

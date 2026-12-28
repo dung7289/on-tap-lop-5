@@ -99,14 +99,14 @@ export function Dashboard({
           <div className="space-y-3 max-w-2xl">
             <div className="inline-flex items-center gap-2 rounded-full bg-white/20 px-3.5 py-1 text-xs font-bold backdrop-blur">
               <Sparkles className="h-4 w-4 text-amber-300" />
-              Kho ôn luyện vào lớp 6 chất lượng cao • {catalog.totalFilesOnDisk} tài liệu
+              Kho ôn luyện vào lớp 6 chất lượng cao • {catalog.items.length} tài liệu
             </div>
             <h1 className="font-heading text-2xl sm:text-4xl font-extrabold leading-tight">
               Chào {progress.studentName}, hôm nay mình cùng ôn tập nhé!
             </h1>
             <p className="text-blue-100 text-sm sm:text-base">
               Tổng hợp đầy đủ 21 chuyên đề Toán nâng cao, đề tuyển sinh Nguyễn Đăng Đạo &amp; Lê Quý Đôn
-              (2019–2025), 20 đề thi thử và sách Tập Làm Văn Kỳ 1.
+              (2019–2025), 20 đề thi thử, đề tham khảo từ 7 tỉnh/thành phố khác và sách Tập Làm Văn Kỳ 1.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <button

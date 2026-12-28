@@ -6,6 +6,7 @@ export type GroupId =
   | 'nguyen_dang_dao'
   | 'le_quy_don_clc'
   | 'de_thi_thu_toan'
+  | 'de_tham_khao_cac_tinh'
   | 'tap_lam_van';
 
 export type RenderMode =
@@ -109,6 +110,8 @@ export interface QuizSet {
   title: string;
   subject: 'Toán' | 'Tiếng Việt' | 'Tiếng Anh';
   schoolYear: string | null;
+  province?: string;
+  school?: string;
   sourceDocId: string;
   answerDocId: string;
   questionCount: number;
