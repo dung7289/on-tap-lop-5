@@ -860,10 +860,10 @@ export function TopicsPage({
             <strong>Mức Nâng Cao</strong> (21 chuyên đề &amp; Tỉ số phần trăm).
           </p>
         </div>
-        <div className="clay-card px-4 py-2.5 flex items-center gap-3">
-          <span className="text-xs font-bold text-slate-500">Tiến độ:</span>
+        <div className="clay-card shrink-0 px-4 py-2.5 flex items-center gap-2.5 whitespace-nowrap">
+          <span className="text-xs font-bold text-slate-500 whitespace-nowrap">Tiến độ:</span>
           <span
-            className={`font-heading text-lg font-extrabold ${
+            className={`font-heading text-lg font-extrabold whitespace-nowrap ${
               levelTab === 'basic' ? 'text-emerald-700' : 'text-[#2563EB]'
             }`}
           >
@@ -881,18 +881,22 @@ export function TopicsPage({
             setSearch('');
             setStatusFilter('all');
           }}
-          className={`rounded-2xl border-2 p-4 text-left transition ${
+          className={`rounded-2xl border-2 p-4 text-left ${
             levelTab === 'basic'
               ? 'bg-emerald-600 text-white border-emerald-700 shadow-[0_4px_0_0_#15803d]'
-              : 'bg-white text-slate-800 border-[#DCE7FE] hover:border-emerald-300'
+              : 'bg-white text-slate-900 border-[#DCE7FE] hover:border-emerald-300'
           }`}
         >
           <div className="flex items-center justify-between gap-2">
-            <span className="font-heading text-base sm:text-lg font-extrabold">
+            <span
+              className={`font-heading text-base sm:text-lg font-extrabold ${
+                levelTab === 'basic' ? 'text-white' : 'text-slate-900'
+              }`}
+            >
               Mức Cơ Bản — Luyện Tập Theo Dạng
             </span>
             <span
-              className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold ${
+              className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold whitespace-nowrap ${
                 levelTab === 'basic'
                   ? 'bg-white text-emerald-700'
                   : 'bg-emerald-100 text-emerald-700'
@@ -903,7 +907,7 @@ export function TopicsPage({
           </div>
           <p
             className={`mt-1 text-xs font-medium ${
-              levelTab === 'basic' ? 'text-emerald-50' : 'text-slate-500'
+              levelTab === 'basic' ? 'text-emerald-50' : 'text-slate-600'
             }`}
           >
             12 chủ đề nền tảng từ thư mục Luyện tập (có công thức, chấm đúng/sai &amp; PDF gốc)
@@ -917,18 +921,22 @@ export function TopicsPage({
             setSearch('');
             setStatusFilter('all');
           }}
-          className={`rounded-2xl border-2 p-4 text-left transition ${
+          className={`rounded-2xl border-2 p-4 text-left ${
             levelTab === 'advanced'
               ? 'bg-[#2563EB] text-white border-[#1D4ED8] shadow-[0_4px_0_0_#1D4ED8]'
-              : 'bg-white text-slate-800 border-[#DCE7FE] hover:border-blue-300'
+              : 'bg-white text-slate-900 border-[#DCE7FE] hover:border-blue-300'
           }`}
         >
           <div className="flex items-center justify-between gap-2">
-            <span className="font-heading text-base sm:text-lg font-extrabold">
+            <span
+              className={`font-heading text-base sm:text-lg font-extrabold ${
+                levelTab === 'advanced' ? 'text-white' : 'text-slate-900'
+              }`}
+            >
               Mức Nâng Cao — 21 Chuyên Đề &amp; Tỉ Số %
             </span>
             <span
-              className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold ${
+              className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold whitespace-nowrap ${
                 levelTab === 'advanced'
                   ? 'bg-white text-[#2563EB]'
                   : 'bg-blue-100 text-[#2563EB]'
@@ -939,7 +947,7 @@ export function TopicsPage({
           </div>
           <p
             className={`mt-1 text-xs font-medium ${
-              levelTab === 'advanced' ? 'text-blue-100' : 'text-slate-500'
+              levelTab === 'advanced' ? 'text-blue-100' : 'text-slate-600'
             }`}
           >
             22 chuyên đề bồi dưỡng &amp; ôn thi vào lớp 6 CLC (bộ tài liệu nâng cao trước đây)
