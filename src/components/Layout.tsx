@@ -24,7 +24,7 @@ interface LayoutProps {
 const NAV_ITEMS: { id: AppTab; label: string; shortLabel: string; icon: React.ComponentType<{ className?: string }> }[] = [
   { id: 'dashboard', label: 'Trang chủ', shortLabel: 'Trang chủ', icon: Home },
   { id: 'quiz', label: 'Luyện Trắc Nghiệm', shortLabel: 'Trắc nghiệm', icon: Sparkles },
-  { id: 'topics', label: '21 Chuyên Đề Toán', shortLabel: 'Chuyên đề', icon: BookOpen },
+  { id: 'topics', label: 'Toán Cơ Bản & Nâng Cao', shortLabel: 'Toán CB/NC', icon: BookOpen },
   { id: 'exam', label: 'Phòng Thi Thử', shortLabel: 'Thi thử', icon: ClipboardCheck },
   { id: 'library', label: 'Thư Viện & Tập Làm Văn', shortLabel: 'Thư viện', icon: Library },
 ];

@@ -18,6 +18,7 @@ interface DashboardProps {
   quizzes: QuizzesData;
   progress: UserProgress;
   onNavigate: (tab: AppTab) => void;
+  onOpenTopicsLevel: (level: 'basic' | 'advanced') => void;
   onOpenAnalysis: () => void;
   onQuickQuiz: () => void;
   onResetProgress: () => void;
@@ -28,18 +29,25 @@ export function Dashboard({
   quizzes,
   progress,
   onNavigate,
+  onOpenTopicsLevel,
   onOpenAnalysis,
   onQuickQuiz,
   onResetProgress,
 }: DashboardProps) {
-  const mathTopicsCount = catalog.items.filter(
+  const basicTopicsCount = catalog.items.filter((it) => it.groupId === 'luyen_tap_co_ban').length;
+  const completedBasicTopics = catalog.items.filter(
+    (it) => it.groupId === 'luyen_tap_co_ban' && progress.completedDocIds.includes(it.id)
+  ).length;
+  const advancedTopicsCount = catalog.items.filter(
     (it) => it.groupId === 'chuyen_de_toan' || it.groupId === 'ti_so_phan_tram'
   ).length;
-  const completedTopics = catalog.items.filter(
+  const completedAdvancedTopics = catalog.items.filter(
     (it) =>
       (it.groupId === 'chuyen_de_toan' || it.groupId === 'ti_so_phan_tram') &&
       progress.completedDocIds.includes(it.id)
   ).length;
+  const mathTopicsCount = basicTopicsCount + advancedTopicsCount;
+  const completedTopics = completedBasicTopics + completedAdvancedTopics;
   const examDocsCount = catalog.items.filter(
     (it) => (it.role === 'de_thi' || it.role === 'de_va_dap_an') && !it.duplicateOfId
   ).length;
@@ -105,33 +113,34 @@ export function Dashboard({
               Chào {progress.studentName}, hôm nay mình cùng ôn tập nhé!
             </h1>
             <p className="text-blue-100 text-sm sm:text-base">
-              Tổng hợp đầy đủ 21 chuyên đề Toán nâng cao, đề tuyển sinh Nguyễn Đăng Đạo &amp; Lê Quý Đôn
-              (2019–2025), 20 đề thi thử, đề tham khảo từ 7 tỉnh/thành phố khác và sách Tập Làm Văn Kỳ 1.
+              Lộ trình rõ ràng từ <strong>Cơ bản</strong> (12 chủ đề Luyện tập) đến{' '}
+              <strong>Nâng cao</strong> (22 chuyên đề Toán, đề Nguyễn Đăng Đạo &amp; Lê Quý Đôn, 20 đề
+              thi thử, đề 7 tỉnh khác) và sách Tập Làm Văn Kỳ 1.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <button
                 type="button"
-                onClick={onQuickQuiz}
+                onClick={() => onOpenTopicsLevel('basic')}
                 className="clay-btn clay-btn-secondary inline-flex items-center gap-2 px-5 py-3 text-sm font-bold text-slate-900"
               >
-                <Play className="h-4 w-4 fill-slate-900" />
+                <BookOpen className="h-4 w-4" />
+                Học Toán Cơ Bản (12 chủ đề)
+              </button>
+              <button
+                type="button"
+                onClick={onQuickQuiz}
+                className="clay-btn inline-flex items-center gap-2 bg-white px-5 py-3 text-sm font-bold text-[#2563EB] hover:bg-blue-50"
+              >
+                <Play className="h-4 w-4 fill-[#2563EB]" />
                 Luyện nhanh 10 câu
               </button>
               <button
                 type="button"
-                onClick={() => onNavigate('exam')}
-                className="clay-btn inline-flex items-center gap-2 bg-white px-5 py-3 text-sm font-bold text-[#2563EB] hover:bg-blue-50"
-              >
-                <ClipboardCheck className="h-4 w-4" />
-                Vào Phòng Thi Thử
-              </button>
-              <button
-                type="button"
-                onClick={() => onNavigate('topics')}
+                onClick={() => onOpenTopicsLevel('advanced')}
                 className="clay-btn inline-flex items-center gap-2 border-2 border-white/40 bg-white/15 px-5 py-3 text-sm font-bold text-white hover:bg-white/25"
               >
-                <BookOpen className="h-4 w-4" />
-                Học 21 Chuyên Đề
+                <ClipboardCheck className="h-4 w-4" />
+                Phần Nâng Cao
               </button>
             </div>
           </div>
@@ -162,6 +171,101 @@ export function Dashboard({
                 {progress.wrongQuestionIds.length} câu sai
               </button>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2-Tier Learning Path: Cơ bản -> Nâng cao */}
+      <section className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        <div className="clay-card border-2 border-emerald-200 bg-gradient-to-br from-emerald-50 to-teal-50/60 p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-3 py-1 text-xs font-extrabold text-white">
+                <BookOpen className="h-3.5 w-3.5" />
+                MỨC CƠ BẢN • MỚI THÊM
+              </span>
+              <span className="text-xs font-bold text-emerald-800">
+                Đã học: {completedBasicTopics}/{basicTopicsCount} chủ đề
+              </span>
+            </div>
+            <h2 className="font-heading text-xl sm:text-2xl font-extrabold text-emerald-950">
+              Luyện Tập Toán Cơ Bản (12 chủ đề)
+            </h2>
+            <p className="text-sm text-emerald-900/80">
+              Tổng hợp toàn bộ tài liệu trong thư mục <strong>Luyện tập</strong> — giúp bé nắm chắc nền
+              tảng từng dạng toán (Cấu tạo số, Dãy số, Phân số, Tỉ số %, Tỉ lệ, Tính ngược, Giả thiết tạm,
+              Công việc chung, Hình học, Chuyển động) với ô chấm đúng/sai tự động.
+            </p>
+            <div className="h-2 w-full overflow-hidden rounded-full bg-emerald-200/70">
+              <div
+                className="h-full rounded-full bg-emerald-600 transition-all"
+                style={{
+                  width: `${basicTopicsCount ? (completedBasicTopics / basicTopicsCount) * 100 : 0}%`,
+                }}
+              />
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={() => onOpenTopicsLevel('basic')}
+            className="clay-btn w-full sm:w-auto self-start bg-emerald-600 text-white px-5 py-2.5 text-sm font-extrabold shadow-[0_4px_0_0_#15803d]"
+          >
+            Học Toán Cơ Bản ngay →
+          </button>
+        </div>
+
+        <div className="clay-card border-2 border-blue-200 bg-gradient-to-br from-blue-50 to-indigo-50/70 p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2563EB] px-3 py-1 text-xs font-extrabold text-white">
+                <Sparkles className="h-3.5 w-3.5 text-amber-300" />
+                MỨC NÂNG CAO • ÔN THI CLC
+              </span>
+              <span className="text-xs font-bold text-blue-900">
+                Đã học: {completedAdvancedTopics}/{advancedTopicsCount} chuyên đề
+              </span>
+            </div>
+            <h2 className="font-heading text-xl sm:text-2xl font-extrabold text-slate-900">
+              Chuyên Đề Nâng Cao &amp; Luyện Đề Thi CLC
+            </h2>
+            <p className="text-sm text-slate-700">
+              Toàn bộ các phần trước đây: <strong>22 chuyên đề Toán nâng cao</strong>,{' '}
+              <strong>{quizzes.totalSets} bộ trắc nghiệm ({quizzes.totalQuestions} câu)</strong>, đề
+              Nguyễn Đăng Đạo, Lê Quý Đôn, 20 đề thi thử và 12 đề tham khảo từ 7 tỉnh/thành phố khác.
+            </p>
+            <div className="h-2 w-full overflow-hidden rounded-full bg-blue-200/70">
+              <div
+                className="h-full rounded-full bg-[#2563EB] transition-all"
+                style={{
+                  width: `${
+                    advancedTopicsCount ? (completedAdvancedTopics / advancedTopicsCount) * 100 : 0
+                  }%`,
+                }}
+              />
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => onOpenTopicsLevel('advanced')}
+              className="clay-btn clay-btn-primary px-4 py-2.5 text-xs sm:text-sm font-extrabold"
+            >
+              22 Chuyên đề nâng cao
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('quiz')}
+              className="clay-btn border-2 border-blue-200 bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-[#2563EB] hover:bg-blue-50"
+            >
+              Luyện Trắc Nghiệm
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('exam')}
+              className="clay-btn border-2 border-amber-300 bg-amber-50 px-4 py-2.5 text-xs sm:text-sm font-bold text-amber-900 hover:bg-amber-100"
+            >
+              Phòng Thi Thử
+            </button>
           </div>
         </div>
       </section>
@@ -283,7 +387,7 @@ export function Dashboard({
           <div className="flex items-center justify-between gap-2 mb-4">
             <h2 className="font-heading text-xl font-bold text-slate-900 flex items-center gap-2">
               <FolderOpen className="h-5 w-5 text-[#2563EB]" />
-              6 Kho Học Liệu Đã Tổng Hợp ({catalog.totalFilesOnDisk} tệp)
+              {catalog.groups.length} Kho Học Liệu Đã Tổng Hợp ({catalog.items.length} tệp)
             </h2>
             <button
               type="button"
@@ -295,22 +399,38 @@ export function Dashboard({
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
             {catalog.groups.map((grp) => {
-              const targetTab: AppTab =
-                grp.id === 'chuyen_de_toan' || grp.id === 'ti_so_phan_tram'
-                  ? 'topics'
-                  : grp.id === 'tap_lam_van'
-                  ? 'library'
-                  : 'exam';
+              const handleGroupClick = () => {
+                if (grp.id === 'luyen_tap_co_ban') {
+                  onOpenTopicsLevel('basic');
+                } else if (grp.id === 'chuyen_de_toan' || grp.id === 'ti_so_phan_tram') {
+                  onOpenTopicsLevel('advanced');
+                } else if (grp.id === 'tap_lam_van') {
+                  onNavigate('library');
+                } else {
+                  onNavigate('exam');
+                }
+              };
+              const isBasic = grp.id === 'luyen_tap_co_ban';
               return (
                 <button
                   key={grp.id}
                   type="button"
-                  onClick={() => onNavigate(targetTab)}
-                  className="rounded-2xl border-2 border-[#DCE7FE] bg-[#F8FAFF] p-4 text-left transition hover:border-blue-300 hover:bg-blue-50/70"
+                  onClick={handleGroupClick}
+                  className={`rounded-2xl border-2 p-4 text-left transition ${
+                    isBasic
+                      ? 'border-emerald-300 bg-emerald-50/50 hover:bg-emerald-50'
+                      : 'border-[#DCE7FE] bg-[#F8FAFF] hover:border-blue-300 hover:bg-blue-50/70'
+                  }`}
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span className="font-bold text-slate-900">{grp.name}</span>
-                    <span className="shrink-0 rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-[#2563EB]">
+                    <span
+                      className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-bold ${
+                        isBasic
+                          ? 'bg-emerald-100 text-emerald-700'
+                          : 'bg-blue-100 text-[#2563EB]'
+                      }`}
+                    >
                       {grp.count} tệp
                     </span>
                   </div>

@@ -15,6 +15,9 @@ export function App() {
   const [autoStartQuick, setAutoStartQuick] = useState(false);
   const [requestedQuizTab, setRequestedQuizTab] = useState<QuizTab | undefined>(undefined);
   const [requestedTopicId, setRequestedTopicId] = useState<string | null>(null);
+  const [requestedTopicLevel, setRequestedTopicLevel] = useState<'basic' | 'advanced' | undefined>(
+    undefined
+  );
   const { catalog, searchMap, quizzes, topicsContentMap, loading, error, byId } = useAppData();
   const {
     progress,
@@ -65,6 +68,11 @@ export function App() {
           quizzes={quizzes}
           progress={progress}
           onNavigate={setActiveTab}
+          onOpenTopicsLevel={(lvl) => {
+            setRequestedTopicId(null);
+            setRequestedTopicLevel(lvl);
+            setActiveTab('topics');
+          }}
           onOpenAnalysis={() => {
             setRequestedQuizTab('analysis');
             setActiveTab('quiz');
@@ -131,7 +139,9 @@ export function App() {
           topicsContentMap={topicsContentMap}
           progress={progress}
           initialTopicId={requestedTopicId}
+          initialLevel={requestedTopicLevel}
           onConsumedInitialTopic={() => setRequestedTopicId(null)}
+          onConsumedInitialLevel={() => setRequestedTopicLevel(undefined)}
           onToggleCompleted={(docId) => toggleDocCompleted(docId, 10)}
           onToggleProblemDone={(topicId, num) => toggleTopicProblemDone(topicId, num, 2)}
           onMarkProblemDone={(topicId, num) => markTopicProblemDone(topicId, num, 3)}

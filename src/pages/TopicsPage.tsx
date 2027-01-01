@@ -31,7 +31,9 @@ interface TopicsPageProps {
   topicsContentMap: Map<string, TopicContentEntry>;
   progress: UserProgress;
   initialTopicId?: string | null;
+  initialLevel?: 'basic' | 'advanced';
   onConsumedInitialTopic?: () => void;
+  onConsumedInitialLevel?: () => void;
   onToggleCompleted: (docId: string) => void;
   onToggleProblemDone: (topicId: string, problemNumber: number) => void;
   onMarkProblemDone: (topicId: string, problemNumber: number) => void;
@@ -68,12 +70,15 @@ export function TopicsPage({
   topicsContentMap,
   progress,
   initialTopicId,
+  initialLevel,
   onConsumedInitialTopic,
+  onConsumedInitialLevel,
   onToggleCompleted,
   onToggleProblemDone,
   onMarkProblemDone,
   onSaveNote,
 }: TopicsPageProps) {
+  const [levelTab, setLevelTab] = useState<'basic' | 'advanced'>('basic');
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'todo' | 'done'>('all');
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -88,13 +93,25 @@ export function TopicsPage({
 
   useEffect(() => {
     if (initialTopicId) {
+      const targetDoc = byId.get(initialTopicId);
+      setLevelTab(targetDoc?.groupId === 'luyen_tap_co_ban' ? 'basic' : 'advanced');
       setSelectedId(initialTopicId);
       setDetailTab('formulas');
       setProblemIdx(0);
       setShowSolution(false);
       onConsumedInitialTopic?.();
     }
-  }, [initialTopicId, onConsumedInitialTopic]);
+  }, [initialTopicId, byId, onConsumedInitialTopic]);
+
+  useEffect(() => {
+    if (initialLevel) {
+      setLevelTab(initialLevel);
+      setSelectedId(null);
+      setSearch('');
+      setStatusFilter('all');
+      onConsumedInitialLevel?.();
+    }
+  }, [initialLevel, onConsumedInitialLevel]);
 
   const openTopic = (id: string, tab: TopicDetailTab = 'formulas') => {
     setSelectedId(id);
@@ -103,13 +120,22 @@ export function TopicsPage({
     setShowSolution(false);
   };
 
-  const topics = useMemo(() => {
+  const basicTopics = useMemo(() => {
+    return catalog.items
+      .filter((it) => it.groupId === 'luyen_tap_co_ban')
+      .sort((a, b) => (topicsContentMap.get(a.id)?.order || 99) - (topicsContentMap.get(b.id)?.order || 99));
+  }, [catalog.items, topicsContentMap]);
+
+  const advancedTopics = useMemo(() => {
     return catalog.items
       .filter((it) => it.groupId === 'chuyen_de_toan' || it.groupId === 'ti_so_phan_tram')
       .sort((a, b) => extractTopicOrder(a.title) - extractTopicOrder(b.title));
   }, [catalog.items]);
 
-  const completedCount = topics.filter((t) => progress.completedDocIds.includes(t.id)).length;
+  const topics = levelTab === 'basic' ? basicTopics : advancedTopics;
+  const basicCompletedCount = basicTopics.filter((t) => progress.completedDocIds.includes(t.id)).length;
+  const advancedCompletedCount = advancedTopics.filter((t) => progress.completedDocIds.includes(t.id)).length;
+  const completedCount = levelTab === 'basic' ? basicCompletedCount : advancedCompletedCount;
 
   const filteredTopics = useMemo(() => {
     const q = foldVietnamese(search);
@@ -131,8 +157,9 @@ export function TopicsPage({
   if (selectedDoc) {
     const isDone = progress.completedDocIds.includes(selectedDoc.id);
     const noteText = progress.notes[selectedDoc.id] || '';
-    const order = extractTopicOrder(selectedDoc.title);
     const content = topicsContentMap.get(selectedDoc.id);
+    const isBasicDoc = selectedDoc.groupId === 'luyen_tap_co_ban';
+    const order = isBasicDoc ? (content?.order || 1) : extractTopicOrder(selectedDoc.title);
     const problems = content?.problems || [];
     const safeIdx = Math.max(0, Math.min(problemIdx, Math.max(0, problems.length - 1)));
     const curProblem = problems[safeIdx];
@@ -220,11 +247,15 @@ export function TopicsPage({
               className="inline-flex items-center gap-1.5 rounded-xl border border-blue-200 bg-blue-50 px-3 py-2 text-sm font-semibold text-[#2563EB] hover:bg-blue-100"
             >
               <ArrowLeft className="h-4 w-4" />
-              Danh sách chuyên đề
+              {isBasicDoc ? 'Danh sách Cơ bản' : 'Danh sách Nâng cao'}
             </button>
             <div>
-              <div className="text-xs font-bold text-[#2563EB]">
-                {order <= 21 ? `Chuyên đề ${order}/21` : 'Chuyên đề bổ sung'}
+              <div className={`text-xs font-bold ${isBasicDoc ? 'text-emerald-700' : 'text-[#2563EB]'}`}>
+                {isBasicDoc
+                  ? `Toán Cơ Bản • Chủ đề ${order}/${basicTopics.length}`
+                  : order <= 21
+                  ? `Toán Nâng Cao • Chuyên đề ${order}/21`
+                  : 'Toán Nâng Cao • Bổ sung'}
                 {problems.length > 0 ? ` • Đã làm ${doneProbNums.length}/${problems.length} bài` : ''}
               </div>
               <h1 className="font-heading text-lg sm:text-xl font-extrabold text-slate-900">
@@ -285,7 +316,7 @@ export function TopicsPage({
             }`}
           >
             <FileText className="h-4 w-4" />
-            Tài liệu Word gốc
+            {selectedDoc.format.toLowerCase() === 'pdf' ? 'Tài liệu PDF gốc' : 'Tài liệu Word gốc'}
           </button>
         </div>
 
@@ -822,19 +853,98 @@ export function TopicsPage({
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900">
-            21 Chuyên Đề Nâng Cao Toán 5 &amp; Tỉ Số Phần Trăm
+            Toán Cơ Bản &amp; Nâng Cao Lớp 5
           </h1>
           <p className="text-sm text-slate-600">
-            Mỗi chuyên đề gồm 3 phần riêng: Công thức cần ghi nhớ, Luyện từng bài tập và Tài liệu Word
-            gốc.
+            Bắt đầu từ <strong>Mức Cơ Bản</strong> (12 chủ đề Luyện tập), sau đó chinh phục{' '}
+            <strong>Mức Nâng Cao</strong> (21 chuyên đề &amp; Tỉ số phần trăm).
           </p>
         </div>
         <div className="clay-card px-4 py-2.5 flex items-center gap-3">
           <span className="text-xs font-bold text-slate-500">Tiến độ:</span>
-          <span className="font-heading text-lg font-extrabold text-[#2563EB]">
-            {completedCount}/{topics.length} chuyên đề
+          <span
+            className={`font-heading text-lg font-extrabold ${
+              levelTab === 'basic' ? 'text-emerald-700' : 'text-[#2563EB]'
+            }`}
+          >
+            {completedCount}/{topics.length} {levelTab === 'basic' ? 'chủ đề' : 'chuyên đề'}
           </span>
         </div>
+      </div>
+
+      {/* 2 Prominent Level Tabs */}
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <button
+          type="button"
+          onClick={() => {
+            setLevelTab('basic');
+            setSearch('');
+            setStatusFilter('all');
+          }}
+          className={`rounded-2xl border-2 p-4 text-left transition ${
+            levelTab === 'basic'
+              ? 'bg-emerald-600 text-white border-emerald-700 shadow-[0_4px_0_0_#15803d]'
+              : 'bg-white text-slate-800 border-[#DCE7FE] hover:border-emerald-300'
+          }`}
+        >
+          <div className="flex items-center justify-between gap-2">
+            <span className="font-heading text-base sm:text-lg font-extrabold">
+              Mức Cơ Bản — Luyện Tập Theo Dạng
+            </span>
+            <span
+              className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold ${
+                levelTab === 'basic'
+                  ? 'bg-white text-emerald-700'
+                  : 'bg-emerald-100 text-emerald-700'
+              }`}
+            >
+              {basicCompletedCount}/{basicTopics.length}
+            </span>
+          </div>
+          <p
+            className={`mt-1 text-xs font-medium ${
+              levelTab === 'basic' ? 'text-emerald-50' : 'text-slate-500'
+            }`}
+          >
+            12 chủ đề nền tảng từ thư mục Luyện tập (có công thức, chấm đúng/sai &amp; PDF gốc)
+          </p>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => {
+            setLevelTab('advanced');
+            setSearch('');
+            setStatusFilter('all');
+          }}
+          className={`rounded-2xl border-2 p-4 text-left transition ${
+            levelTab === 'advanced'
+              ? 'bg-[#2563EB] text-white border-[#1D4ED8] shadow-[0_4px_0_0_#1D4ED8]'
+              : 'bg-white text-slate-800 border-[#DCE7FE] hover:border-blue-300'
+          }`}
+        >
+          <div className="flex items-center justify-between gap-2">
+            <span className="font-heading text-base sm:text-lg font-extrabold">
+              Mức Nâng Cao — 21 Chuyên Đề &amp; Tỉ Số %
+            </span>
+            <span
+              className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold ${
+                levelTab === 'advanced'
+                  ? 'bg-white text-[#2563EB]'
+                  : 'bg-blue-100 text-[#2563EB]'
+              }`}
+            >
+              {advancedCompletedCount}/{advancedTopics.length}
+            </span>
+          </div>
+          <p
+            className={`mt-1 text-xs font-medium ${
+              levelTab === 'advanced' ? 'text-blue-100' : 'text-slate-500'
+            }`}
+          >
+            22 chuyên đề bồi dưỡng &amp; ôn thi vào lớp 6 CLC (bộ tài liệu nâng cao trước đây)
+          </p>
+        </button>
       </div>
 
       {/* Filters */}
@@ -874,9 +984,10 @@ export function TopicsPage({
       {/* Grid */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {filteredTopics.map((topic) => {
-          const order = extractTopicOrder(topic.title);
-          const done = progress.completedDocIds.includes(topic.id);
+          const isBasicCard = topic.groupId === 'luyen_tap_co_ban';
           const content = topicsContentMap.get(topic.id);
+          const order = isBasicCard ? (content?.order || 1) : extractTopicOrder(topic.title);
+          const done = progress.completedDocIds.includes(topic.id);
           const probCount = content?.problemCount || 0;
           const doneProb = (progress.completedTopicProblems[topic.id] || []).length;
           return (
@@ -888,8 +999,18 @@ export function TopicsPage({
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex h-8 items-center rounded-xl bg-blue-100 px-3 text-xs font-extrabold text-[#2563EB]">
-                    {order <= 21 ? `Chuyên đề ${order}` : 'Tỉ số phần trăm'}
+                  <span
+                    className={`inline-flex h-8 items-center rounded-xl px-3 text-xs font-extrabold ${
+                      isBasicCard
+                        ? 'bg-emerald-100 text-emerald-800'
+                        : 'bg-blue-100 text-[#2563EB]'
+                    }`}
+                  >
+                    {isBasicCard
+                      ? `Cơ bản ${order}`
+                      : order <= 21
+                      ? `Nâng cao • CĐ ${order}`
+                      : 'Nâng cao • Tỉ số %'}
                   </span>
                   <button
                     type="button"

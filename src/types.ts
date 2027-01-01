@@ -1,6 +1,7 @@
 export type Subject = 'Toán' | 'Tiếng Việt' | 'Tiếng Anh' | 'Tập làm văn' | 'Tổng hợp';
 
 export type GroupId =
+  | 'luyen_tap_co_ban'
   | 'chuyen_de_toan'
   | 'ti_so_phan_tram'
   | 'nguyen_dang_dao'
@@ -184,6 +185,7 @@ export interface TopicProblemItem {
 export interface TopicContentEntry {
   id: string;
   order: number;
+  level?: 'basic' | 'advanced';
   title: string;
   summary: string;
   formulas: TopicFormulaItem[];
