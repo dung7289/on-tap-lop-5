@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 9: CAC BAI TOAN VE TI LE</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 9: CAC BAI TOAN VE TI LE</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><span style="color:#ff0000"><strong>CHUYÊN ĐỀ 9 - CÁC BÀI TOÁN VỀ QUAN HỆ</strong></span></p>
+<p class="align-center"><span style="color:#ff0000"><strong> TỈ LỆ NGHỊCH, TỈ LỆ THUẬN</strong></span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 1: </strong></span><span style="color:#1f497d">Có 10 người làm 80 sản phẩm hết 4 giờ. Hỏi nếu có 7 người làm 70 sản phẩm như thế thì hết mấy giờ? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 7 người làm 70 sản phẩm hết ……..giờ</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 2:</strong></span><span style="color:#1f497d"> Có 12 người nhận dệt 735m vải trong 7 giờ. Hỏi muốn dệt 840m vải trong 6 giờ thì cần có bao nhiêu người? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Dệt 840m vải trong 6 giờ cần …………người.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 3:</strong></span><span style="color:#1f497d"> Một tổ 15 người dự định làm xong một công việc trong 20 ngày, mỗi ngày làm 8 giờ. Hỏi nếu có thêm 5 người nữa cùng làm mỗi ngày 10 giờ thì làm xong công việc đó trong bao nhiêu ngày? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 4: </strong></span><span style="color:#1f497d">Có 8 người làm 2 ngày được 32 sản phẩm. Hỏi nếu có 9 người làm 5 ngày thì được bao nhiêu sản phẩm như thế? (Năng suất của mọi người như nhau). </span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 9 người làm 5 ngày thì được ……….. sản phẩm. </span>&emsp;</p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 5:</strong></span><span style="color:#1f497d"> Một tổ 12 người làm 3 ngày được 72 sản phẩm. Hỏi nếu muốn làm được 80 sản phẩm trong 5 ngày thì cần phải có bao nhiêu người làm? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Làm 80 sản phẩm trong 5 ngày cần ……người</span>&emsp;</p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 6:</strong></span><span style="color:#1f497d"> Nhà bếp chuẩn bị đủ thực phẩm cho 75 người ăn trong 8 ngày. Vì có thêm 1 số người mới đến thêm nên số thực phẩm đó chỉ đủ ăn trong 6 ngày. Hỏi có bao nhiêu người đến thêm? (Mức ăn của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số người đến thêm là: …….người</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 7:</strong></span><span style="color:#1f497d"> Đội công nhân dự định làm xong một công việc trong 60 ngày. Nhưng vì có 8 người chuyển đi nên số người còn lại phải làm thêm 12 ngày nữa mới xong công việc. Hỏi đội còn lại bao nhiêu người? (Mức làm của mọi người như nhau)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Đội còn lại …………….người.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 8:</strong></span><span style="color:#1f497d"> Nhà bếp chuẩn bị đủ gạo cho 60 người ăn trong 28 ngày. Sau 8 ngày có 10 người chuyển đi. Hỏi số gạo còn lại đủ ăn trong bao nhiêu ngày? (Các suất ăn như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số gạo còn lại đủ ăn trong…………….ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 9:</strong></span><span style="color:#1f497d"> Nhà bếp chuẩn bị đủ thực phẩm cho 120 người ăn trong 50 ngày. Sau 3 ngày nhà bếp có thêm một số người nữa mới đến nên số gạo đó đã hết sớm hơn dự định là 7 ngày. Hỏi có bao nhiêu người mới đến thêm? (Các suất ăn như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: có ………người đến thêm.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 10:</strong></span><span style="color:#1f497d"> Một đơn vị chuẩn bị đủ gạo cho 40 người ăn trong 12 ngày. Sau 3 ngày có thêm 5 người nữa đến đơn vị. Hỏi số gạo còn lại đủ cho đơn vị ăn trong bao nhiêu ngày nữa? (Các suất ăn như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số gạo còn lại đủ ăn trong…………..ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 11: </strong></span><span style="color:#1f497d">8 người đóng xong 500 viên gạch mất 4 giờ. Hỏi 16 người đóng xong 1000 viên gạch mất bao lâu? (năng suất mỗi người là như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 16 người đóng xong 1000 viên gạch mất ……giờ</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 12: </strong></span><span style="color:#1f497d">Một đơn vị bộ đội chuẩn bị đủ gạo cho 750 người ăn trong 40 ngày, nhưng có một số người đến thêm nên anh quản lý tính ra số gạo đó chỉ đủ ăn trong 25 ngày. Hỏi số người đến thêm là bao nhiêu?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số người đến thêm là: ……..người.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 13:</strong></span><span style="color:#1f497d"> Một đơn vị bộ đội chuẩn bị một số gạo đủ cho 50 người ăn trong 10 ngày. 3 ngày sau đơn vị được tăng thêm 20 người. Hỏi đơn vị cần chuẩn bị thêm bao nhiêu suất gạo nữa để cả đơn vị đủ ăn trong những ngày sau đó (số gạo mỗi người ăn trong 1 ngày là một suất gạo).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Cần chuẩn bị ……………suất gạo.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 14: </strong></span><span style="color:#1f497d">Một tổ thợ mộc có 3 người trong 5 ngày đóng được 75 cái ghế. Hỏi nếu tổ có 5 người làm trong 7 ngày thì được bao nhiêu ghế. Biết năng suất của mỗi người đều như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 5 người làm trong 7 ngày đóng được…………..cái ghế.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 15: </strong></span><span style="color:#1f497d">Một doanh trại có 300 chiến sĩ có đủ lương thực ăn trong 30 ngày. Được 15 ngày lại có 200 tân binh đến. Hỏi anh quản lý phải chia lương thực như thế nào để cho mọi người ăn được 10 ngày nữa trong khi chờ đợi bổ sung thêm lương thực? </span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: ……………………</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 16:</strong></span><span style="color:#1f497d"> Một đơn vị vận tải đã huy động 8 xe để chớ 480 tấn hàng trong thời gian quy định. Sau khi chở được 160 tấn thì đơn vị được giao nhiệm vụ chở thêm 640 tấn hàng nữa. Hỏi đơn vị đó phải huy động thêm bao nhiêu xe để chở xong lô hàng trong thời gian quy định? Biết rằng sức chở của mỗi xe là như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số xe phải huy động thêm là: ………………..xe.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 17:</strong></span><span style="color:#1f497d">  Một công ti thuê 24 xe vận chuyển than trên quãng đường 100km phải trả 64 000 000 đồng tiền cước phí vận chuyển. Hỏi cũng với giá cước vận chuyển như trên, một đơn vị thuê 36 xe vận chuyển trên quãng đường dài 180km thì phải trả bao nhiêu tiền cước phí vận chuyển?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số tiền cước vận chuyển phải trả là: ……………………đồng.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 18:</strong></span><span style="color:#1f497d"> Một đơn vị bộ đội gồm 20 người được giao đắp một đoạn đường dài 800m trong 10 ngày. Trước khi khởi công, đơn vị được bổ sung thêm 30 người và được giao đắp thêm một đoạn đường dài 400m nữa. Hỏi đơn vị đó sẽ hoàn thành kế hoạch trong bao nhiêu ngày? Biết rằng năng suất làm việc của mọi người trong một ngày là như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Đơn vị hoàn thành kế hoạch trong……………ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 19: </strong></span><span style="color:#1f497d">Một trường học huy động học sinh cuốc đất tăng gia. Hôm đầu 30 em cuốc đất trong 2 giờ được 32m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d">. Hôm sau 50 em cuốc đất trong 3 giờ được bao nhiêu mét vuông? (năng suất mỗi em là như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 50 em cuốc đất trong 3 giờ được ………….m</span><span style="color:#1f497d"><sup>2</sup></span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 20:</strong></span> <span style="color:#1f497d">Một cửa hàng có 28 thùng đựng đầy dầu, gồm 2 loại, loại thùng 60l và thùng 20l. Hỏi có bao nhiêu thùng mỗi loại, biết số dầu đựng ở mỗi loại thùng đều bằng nhau</span><span style="color:#1f497d"><strong>.</strong></span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Có …………..thùng 60 lít; ………..thùng 20 lít.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 21:</strong></span><span style="color:#1f497d"> Một cửa hàng có một số lít nước mắm đựng đầy trong các thùng, mỗi thùng chứa được 20l. Nếu đổ số lít nước mắm đó vào các can, mỗi can 5l, thì số can 5l phải nhiều hơn số thùng 20l là 30 cái. Hỏi cửa hàng có tất cả bao nhiêu lít nước mắm?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Cửa hàng có tất cả ………..lít nước mắm.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 22:</strong></span><span style="color:#1f497d"> Một đội công nhân gồm 8 người được giao đắp một đoạn mương trong 20 ngày. Sau khi đắp được 5 ngày, đội đó được bổ sung thêm 16 người về cùng làm. Hỏi đơn vị đó đắp xong đoạn mương được giao trong bao nhiêu ngày? Biết rằng năng suất làm việc của mọi người trong một ngày là như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Đơn vị đó đắp xong đoạn mương trong……………..ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 23:</strong></span><span style="color:#1f497d"> Một phân xưởng được giao kế hoạch sản xuất một lô hàng. Ban quản đốc phân xưởng tính rằng nếu huy động 12 công nhân, mỗi công nhân một ngày được 50 sản phẩm thì sẽ hoàn thành kế hoạch trong 16 ngày. Hỏi nếu huy động 15 công nhân, mỗi công nhân sản xuất một ngày được 80 sản phẩm thì phân xưởng đó sẽ hoàn thành kế hoạch được giao trong bao nhiêu ngày?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Phân xưởng đó hoàn thành kế hoạch trong……………ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 24:</strong></span><span style="color:#1f497d"> Tổ 1 lớp 5A có 11 em trồng được 44 cây. Hỏi cả lớp 48 em trồng được bao nhiêu cây, biết số cây mỗi em trồng được đều bằng nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Cả lớp trồng được: …………………cây.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 25:</strong></span><span style="color:#1f497d"> 9 người cuốc 540m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d"> trong 5 giờ. Hỏi 18 người cuốc 270m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d"> đất trong bao lâu? (năng suất mỗi người là như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 18 người cuốc 270m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d"> đất trong ……….giờ.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 26:</strong></span><span style="color:#1f497d"> Ba tổ công nhân sửa xong một quãng đường được trả tiền công tất cả là 4700000 đồng. Số ngày công tổ 1, 2, 3 làm được tỉ lệ nghịch với 5, 4, 3. Tính tiền công trả cho mỗi tổ.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Tiền công tổ 1 là: ……………………..đồng</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tiền công tổ 2 là: …………………………..đồng</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tiền công tổ 3 là: ………………………….đồng.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 27:</strong></span><span style="color:#1f497d"> An và Bình cùng đọc hai quyển truyện giống nhau. Trung bình 1 ngày An đọc được 10 trang, Bình đọc được 15 trang. Hỏi quyển truyện dày bao nhiêu trang, nếu biết An bắt đầu đọc sau Bình 2 ngày và Bình đọc xong trước An 7 ngày?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Quyển truyện dày……………..trang.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 28:</strong></span><span style="color:#1f497d"> Để đặt ống nước, 5 công nhân đào trong 2 ngày được 20 m đường. Hỏi 10 công nhân đào trong 4 ngày được bao nhiêu mét? (năng suất của mỗi người đều như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 10 công nhân đào 4 ngày được ……………..m.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 29:</strong></span><span style="color:#1f497d"> Một người đi từ tỉnh A đến tỉnh B bằng xe đạp, mỗi giờ đi được 12 km. Từ B về A người đó đi bằng ô tô, mỗi giờ đi được 48 km. Cả đi lẫn về mất 10 giờ. Hỏi quãng đường từ tỉnh A đến tỉnh B dài bao nhiêu ki - lô - mét?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Quãng đường từ tỉnh A đến tỉnh B dài…………….km.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 30:</strong></span><span style="color:#1f497d"> May ba bộ quần áo như nhau hết 15 mét vải. Hỏi may 9 bộ quần áo như thế hết bao nhiêu mét vải?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: May 9 bộ hết ………………m vải.</span></p>
+<p>Bài 31: Một bếp ăn chuẩn bị một số gạo đủ cho 120 người ăn trong 40 ngày. Sau khi ăn hết một nửa số gạo đó bếp ăn nhận thêm một số người nên số gạo còn lại chỉ đủ cho bếp ăn trong 12 ngày nữa ( mức ăn của mỗi người không thay đổi). Hỏi bếp ăn đã nhận thêm bao nhiêu người nữa?</p>
+<p>Bài 32: Một tổ lao động tham gia trồng cây gây rừng, người ta dự định chia mỗi nhóm 12 người thì phải trồng 180 cây nhưng thực tế tổ làm tích cực hơn nên mỗi người trồng hơn dự định 2 cây và cả tổ trồng được 765 cây. Hỏi lúc đầu tổ lao động đó dự định trồng bao nhiêu cây?</p>
+<p>Bài 33: Một bếp ăn chuẩn bị một số gạo đủ cho 120 người ăn trong 40 ngày. Sau khi ăn hết một nửa số gạo đó bếp ăn nhận thêm một số người nên số gạo còn lại chỉ đủ cho bếp ăn trong 12 ngày nữa <em>( mức ăn của mỗi người không thay đổi)</em>. Hỏi bếp ăn đã nhận thêm bao nhiêu người nữa?</p>
+<p>Bài 34: Hai tổ công nhân tham gia làm một công việc. Nếu riêng tổ một làm thì 15 ngày sẽ hoàn thành công việc. Nếu riêng tổ hai làm thì 12 ngày sẽ hoàn thành công việc. Hỏi nếu 1/2 số công nhân tổ một và 1/5 số công nhân tổ hai cùng làm thì sẽ hoàn thành công việc sao bao nhiêu ngày?</p>
+<p>Bài 35: Một đội công nhân có 300 người dự định làm xong quảng đường trong 20 ngày. Sau khi làm được 10 ngày thì nhờ máy móc nên năng suất tăng gấp đôi. Hỏi đội công nhân đó hoàn thành sớm hơn dự định bao nhiêu ngày?</p>
+<p>Bài 36:  Một tốp thợ có 120 người dự định làm trong 50 ngày. Khi bắt đầu làm có thêm một số người đến thêm nên làm xong công việc đó trong 30 ngày. Hỏi có bao nhiêu người đến thêm?<br />Bài 37: 12 công nhân trong một ngày dệt được 120 tá áo. Hỏi với mức làm như vậy, muốn dệt 180 tá áo như thế trong một ngày cần bao nhiêu công nhân?<br />Bài 38: Một bếp ăn dự trữ một số gạo cho 120 người ăn trong 20 ngày. Sau khi ăn được 5 ngày, bếp ăn nhận thêm 30 người nữa ( Mức ăn của mỗi người như nhau). Hỏi số gạo còn lại đủ ăn trong bao nhiêu ngày nữa ?</p>
+<p>Bài 39: Có 45 công nhân cùng làm 1 công việc.Họ sẽ hoàn thành công việc đó trong 10 ngày.Sau khi cùng làm được 4 ngày,người ta chuyển bớt đi 15 công nhân để đi làm công việc khác.Hỏi các công nhân còn lại phải làm tiếp trong bao nhiêu ngày nữa thì mới hoàn thành công việc đó????</p>
+<p>Bài 40: Có 15 công nhân làm 1 công việc dự tính sẽ hoàn thành trong 20 ngày. Cùng làm được 6 ngày, người ta chuyển bớt đi 5 công nhân làm việc ở nơi khác. Hỏi họ còn phải làm trong bao nhiêu ngày mới xong công việc đó?</p>
+<hr class="page-break" />
+<p class="align-center"><span style="color:#ff0000"><strong>HƯỚNG DẪN GIẢI</strong></span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 1: </strong></span><span style="color:#1f497d">Có 10 người làm 80 sản phẩm hết 4 giờ. Hỏi nếu có 7 người làm 70 sản phẩm như thế thì hết mấy giờ? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 7 người làm 70 sản phẩm hết ……..giờ</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người 1 giờ làm được số sản phẩm là: 80 : 10 : 4 = 2 (sản phẩm)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">7 người 1 giờ làm được số sản phẩm là: 2 x 7 = 14 (sản phẩm)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">7 người làm 70 sản phẩm hết số giờ là: 70 : 14 = 5 (giờ)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 5</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 2:</strong></span><span style="color:#1f497d"> Có 12 người nhận dệt 735m vải trong 7 giờ. Hỏi muốn dệt 840m vải trong 6 giờ thì cần có bao nhiêu người? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Dệt 840m vải trong 6 giờ cần …………người.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người 1 giờ dệt được số mét vải là: 735 : 7 : 12 = 8,75 (m)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người cần để dệt 840m vải trong 6 giờ là: 840 : 8,75 : 6 = 16 (người)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 16</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 3:</strong></span><span style="color:#1f497d"> Một tổ 15 người dự định làm xong một công việc trong 20 ngày, mỗi ngày làm 8 giờ. Hỏi nếu có thêm 5 người nữa cùng làm mỗi ngày 10 giờ thì làm xong công việc đó trong bao nhiêu ngày? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người làm xong công việc trong số giờ là: 15 x 20 x 8 = 2400 (giờ)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Nếu có thêm 5 người nữa thì tổng số người là: 15 + 5 = 20 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Nếu có thêm 5 người thì xong công việc trong số ngày là: </span></p>
+<p class="align-center"><span style="color:#1f497d">2400 : 20 : 10 = 12 (ngày)</span></p>
+<p><span style="color:#1f497d">Đáp số: 12 ngày</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 4: </strong></span><span style="color:#1f497d">Có 8 người làm 2 ngày được 32 sản phẩm. Hỏi nếu có 9 người làm 5 ngày thì được bao nhiêu sản phẩm như thế? (Năng suất của mọi người như nhau). </span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 9 người làm 5 ngày thì được ……….. sản phẩm. </span>&emsp;</p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người 1 ngày làm được số sản phẩm là: 32 : 2 : 8 = 2 (sản phẩm)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">9 người làm 5 ngày được số sản phẩm là: 9 x 2 x 5 = 90 (sản phẩm)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 90</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 5:</strong></span><span style="color:#1f497d"> Một tổ 12 người làm 3 ngày được 72 sản phẩm. Hỏi nếu muốn làm được 80 sản phẩm trong 5 ngày thì cần phải có bao nhiêu người làm? (Năng suất của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Làm 80 sản phẩm trong 5 ngày cần ……người</span>&emsp;</p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người làm 1 ngày được số sản phẩm là: 72 : 3 : 12 = 2 (sản phẩm)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Làm 80 sản phẩm trong 5 ngày cần số người là: 80 : 2 : 5 = 8 (người)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền: 8</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 6:</strong></span><span style="color:#1f497d"> Nhà bếp chuẩn bị đủ thực phẩm cho 75 người ăn trong 8 ngày. Vì có thêm 1 số người mới đến thêm nên số thực phẩm đó chỉ đủ ăn trong 6 ngày. Hỏi có bao nhiêu người đến thêm? (Mức ăn của mọi người như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số người đến thêm là: …….người</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng suất ăn nhà bếp chuẩn bị là: 75 x 8 = 600 (suất ăn)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người ăn trong 6 ngày là: 600 : 6 = 100 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người đến thêm là: 100 – 75 = 25 (người)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 25</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 7:</strong></span><span style="color:#1f497d"> Đội công nhân dự định làm xong một công việc trong 60 ngày. Nhưng vì có 8 người chuyển đi nên số người còn lại phải làm thêm 12 ngày nữa mới xong công việc. Hỏi đội còn lại bao nhiêu người? (Mức làm của mọi người như nhau)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Đội còn lại …………….người.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Đây là dạng toán tỉ lệ nghịch (số người tăng hoặc giảm bao nhiêu lần thì số ngày sẽ giảm hoặc tăng bấy nhiêu lần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Nếu chuyển đi 8 người thì số ngày làm xong công việc là: </span></p>
+<p class="align-center"><span style="color:#1f497d">60 + 12 = 72 (ngày)</span></p>
+<p class="align-center"><span style="color:#1f497d">Số ngày lúc sau gấp số ngày ban đầu số lần là: 72 : 60 = </span><img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><span style="color:#1f497d"> (lần)</span></p>
+<p class="align-center"><span style="color:#1f497d">Suy ra số người ban đầu gấp số người còn lại </span><img src="./media/img-0002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><span style="color:#1f497d"> (lần).</span></p>
+<p class="align-center"><span style="color:#1f497d">Hiệu số phần bằng nhau là: 6 – 5 = 1 (phần(</span></p>
+<p class="align-center"><span style="color:#1f497d">Số người còn lại là: 8 : 1 x 5 = 40 (người)</span></p>
+<p><span style="color:#1f497d">Điền 40</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 8:</strong></span><span style="color:#1f497d"> Nhà bếp chuẩn bị đủ gạo cho 60 người ăn trong 28 ngày. Sau 8 ngày có 10 người chuyển đi. Hỏi số gạo còn lại đủ ăn trong bao nhiêu ngày? (Các suất ăn như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số gạo còn lại đủ ăn trong…………….ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số suất gạo có là: 60 x 28 = 1680 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">8 ngày 60 người ăn hết số suất gạo là: 60 x 8 = 480 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số suất gạo còn lại là: 1680 – 480 = 1200 (suất)</span>&emsp;</p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người còn lại là: 60 – 10 = 50 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số gạo còn lại đủ ăn trong số ngày là: 1200 : 50 = 24 (ngày)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Đáp số: 24 ngày</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 9:</strong></span><span style="color:#1f497d"> Nhà bếp chuẩn bị đủ thực phẩm cho 120 người ăn trong 50 ngày. Sau 3 ngày nhà bếp có thêm một số người nữa mới đến nên số gạo đó đã hết sớm hơn dự định là 7 ngày. Hỏi có bao nhiêu người mới đến thêm? (Các suất ăn như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: có ………người đến thêm.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số suất ăn nhà bếp chuẩn bị là: 120 x 50 = 6000 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số suất ăn trong 3 ngày là: 120 x 3 = 360 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số suất ăn còn lại là: 6000 – 360 = 5640 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người lúc sau là: 5640 : (50 – 3 – 7) = 141 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người mới đến thêm là: 141 – 120 = 21 (người)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 21</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 10:</strong></span><span style="color:#1f497d"> Một đơn vị chuẩn bị đủ gạo cho 40 người ăn trong 12 ngày. Sau 3 ngày có thêm 5 người nữa đến đơn vị. Hỏi số gạo còn lại đủ cho đơn vị ăn trong bao nhiêu ngày nữa? (Các suất ăn như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số gạo còn lại đủ ăn trong…………..ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số suất gạo là: 40 x 12 = 480 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">3 ngày ăn hết số suất gạo là: 40 x 3 = 120 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số suất gạo còn lại là: 480 – 120 = 360 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người lúc sau là: 40 + 5 = 45 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số gạo còn lại đủ ăn trong số ngày là: 360 : 45 = 8 (ngày)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 8</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 11: </strong></span><span style="color:#1f497d">8 người đóng xong 500 viên gạch mất 4 giờ. Hỏi 16 người đóng xong 1000 viên gạch mất bao lâu? (năng suất mỗi người là như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 16 người đóng xong 1000 viên gạch mất ……giờ</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">8 người đóng 1000 viên gạch mất: (1000 : 500) x 4 = 8 (giờ)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">16 người đóng 1000 viên gạch mất: (8 : 16) x 8 = 4 (giờ)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 4 </span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 12: </strong></span><span style="color:#1f497d">Một đơn vị bộ đội chuẩn bị đủ gạo cho 750 người ăn trong 40 ngày, nhưng có một số người đến thêm nên anh quản lý tính ra số gạo đó chỉ đủ ăn trong 25 ngày. Hỏi số người đến thêm là bao nhiêu?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số người đến thêm là: ……..người.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số suất gạo là: 750 x 40 = 30000 (suất)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số người là: 30000 : 25 = 1200 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người đến thêm là: 1200 – 750 = 450 (người)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 450</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 13:</strong></span><span style="color:#1f497d"> Một đơn vị bộ đội chuẩn bị một số gạo đủ cho 50 người ăn trong 10 ngày. 3 ngày sau đơn vị được tăng thêm 20 người. Hỏi đơn vị cần chuẩn bị thêm bao nhiêu suất gạo nữa để cả đơn vị đủ ăn trong những ngày sau đó (số gạo mỗi người ăn trong 1 ngày là một suất gạo).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Cần chuẩn bị ……………suất gạo.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">7 ngày cần số suất gạo là: 20 x 7 = 140 (suất)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 140</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 14: </strong></span><span style="color:#1f497d">Một tổ thợ mộc có 3 người trong 5 ngày đóng được 75 cái ghế. Hỏi nếu tổ có 5 người làm trong 7 ngày thì được bao nhiêu ghế. Biết năng suất của mỗi người đều như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 5 người làm trong 7 ngày đóng được…………..cái ghế.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người 1 ngày đóng được số ghế là: 75 : 5 : 3 = 5 (cái)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">5 người 7 ngày đóng được số ghế là: 5 x 5 x 7 = 175 (cái)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 175 </span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 15: </strong></span><span style="color:#1f497d">Một doanh trại có 300 chiến sĩ có đủ lương thực ăn trong 30 ngày. Được 15 ngày lại có 200 tân binh đến. Hỏi anh quản lý phải chia lương thực như thế nào để cho mọi người ăn được 10 ngày nữa trong khi chờ đợi bổ sung thêm lương thực? </span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: ……………………</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Sau 15 ngày, số lương thực còn lại đủ cho 300 người ăn trong: </span></p>
+<p class="align-center"><span style="color:#1f497d">30 – 15 = 15 (ngày)</span></p>
+<p class="align-center"><span style="color:#1f497d">Tổng số người cũ và mới là: 300 + 200 = 500 (người)</span></p>
+<p class="align-center"><span style="color:#1f497d">Tổng số suất ăn còn lại là: 300 x (30 – 15) = 4500 (suất)</span></p>
+<p class="align-center"><span style="color:#1f497d">Số lương thực đủ dùng trong: 4500 : 500 = 9 (ngày)</span></p>
+<p class="align-center"><span style="color:#1f497d">Vậy anh quản lý phải chia số lương thực mỗi ngày mỗi người dùng 9/10 suất bình thương để chờ đợt lương thực bổ sung,.</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 16:</strong></span><span style="color:#1f497d"> Một đơn vị vận tải đã huy động 8 xe để chở 480 tấn hàng trong thời gian quy định. Sau khi chở được 160 tấn thì đơn vị được giao nhiệm vụ chở thêm 640 tấn hàng nữa. Hỏi đơn vị đó phải huy động thêm bao nhiêu xe để chở xong lô hàng trong thời gian quy định? Biết rằng sức chở của mỗi xe là như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số xe phải huy động thêm là: ………………..xe.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số hàng còn lại là: 480 – 160 = 320 (tấ)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số hàng 1 xe phải chở là: 320 : 8 = 40 (tấn)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số xe phải huy động thêm là: 640 : 40 = 16 (xe)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 16</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 17:</strong></span><span style="color:#1f497d">  Một công ti thuê 24 xe vận chuyển than trên quãng đường 100km phải trả 64 000 000 đồng tiền cước phí vận chuyển. Hỏi cũng với giá cước vận chuyển như trên, một đơn vị thuê 36 xe vận chuyển trên quãng đường dài 180km thì phải trả bao nhiêu tiền cước phí vận chuyển?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Số tiền cước vận chuyển phải trả là: ……………………đồng.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Thuê 24 xe 1km hết số tiền là: 64 000 000 : 100 = 640 000 (đồng)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Thuê 36 xe 1km hết số tiền là: 640 000 : 24 x 36 = 960 000 (đồng)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Thuê 36 xe trên quãng đường dài 180km phải trả số tiền là: </span></p>
+<p class="align-justify"><span style="color:#1f497d">960 000 x 180 = 172 800 000 (đồng)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 172800000 </span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 18:</strong></span><span style="color:#1f497d"> Một đơn vị bộ đội gồm 20 người được giao đắp một đoạn đường dài 800m trong 10 ngày. Trước khi khởi công, đơn vị được bổ sung thêm 30 người và được giao đắp thêm một đoạn đường dài 400m nữa. Hỏi đơn vị đó sẽ hoàn thành kế hoạch trong bao nhiêu ngày? Biết rằng năng suất làm việc của mọi người trong một ngày là như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Đơn vị hoàn thành kế hoạch trong……………ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người 1 ngày đắp được số mét đường là: 800 : 10 : 20 = 4 (m)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số người lúc sau là: 20 + 30 = 50 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số quãng đường phải làm là: 800 + 400 = 1200 (m)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Đơn vị hoàn thành kế hoạch trong số ngày là: 1200 : 4 : 50 = 6 (ngày)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 6</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 19: </strong></span><span style="color:#1f497d">Một trường học huy động học sinh cuốc đất tăng gia. Hôm đầu 30 em cuốc đất trong 2 giờ được 32m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d">. Hôm sau 50 em cuốc đất trong 3 giờ được bao nhiêu mét vuông? (năng suất mỗi em là như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 50 em cuốc đất trong 3 giờ được ………….m</span><span style="color:#1f497d"><sup>2</sup></span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Hướng dẫn</strong></span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">30 em 1 giờ cuốc được số đất là: 32 : 2 = 16 (m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d">)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">50 em 3 giờ cuốc được số đất là: 16 : 30 x 50 x 3 = 80 (m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d">)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 80</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 20:</strong></span> <span style="color:#1f497d">Một cửa hàng có 28 thùng đựng đầy dầu, gồm 2 loại, loại thùng 60l và thùng 20l. Hỏi có bao nhiêu thùng mỗi loại, biết số dầu đựng ở mỗi loại thùng đều bằng nhau</span><span style="color:#1f497d"><strong>.</strong></span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Có …………..thùng 60 lít; ………..thùng 20 lít.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">60 lít gấp 20 lít số lần là: 60 : 20 = 3 (lần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Suy ra số thùng đựng 60 lít bằng </span><img src="./media/img-0003.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><span style="color:#1f497d"> số thùng đựng 20 lít.</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Coi số thùng đựng 60 lít là 1 phần thì số thùng đựng 20 lít là 3 phần</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số phần bằng nhau là: 1 + 3 = 4 (phần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số thùng đựng 60 lít là: 28 : 4 x 1 = 7 (thùng)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số thùng đựng 20 lít là: 7 x 3 = 21 (thùng)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền: 7;21</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 21:</strong></span><span style="color:#1f497d"> Một cửa hàng có một số lít nước mắm đựng đầy trong các thùng, mỗi thùng chứa được 20l. Nếu đổ số lít nước mắm đó vào các can, mỗi can 5l, thì số can 5l phải nhiều hơn số thùng 20l là 30 cái. Hỏi cửa hàng có tất cả bao nhiêu lít nước mắm?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Cửa hàng có tất cả ………..lít nước mắm.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn </span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Một thùng 20l đổ được đầy số can là: 20 : 5 = 4 (can)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Vậy số can sẽ gấp 4 lần số thùng</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Hiệu số phần bằng nhau là: 4 – 1 = 3 (phần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số thùng nước mắm là: 30 : 3 x 1 = 10 (thùng)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Cửa hàng có số lít nước mắm là: 20 x 10 = 200 (lít)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 200</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 22:</strong></span><span style="color:#1f497d"> Một đội công nhân gồm 8 người được giao đắp một đoạn mương trong 20 ngày. Sau khi đắp được 5 ngày, đội đó được bổ sung thêm 16 người về cùng làm. Hỏi đơn vị đó đắp xong đoạn mương được giao trong bao nhiêu ngày? Biết rằng năng suất làm việc của mọi người trong một ngày là như nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Đơn vị đó đắp xong đoạn mương trong……………..ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify"><span style="color:#1f497d">Cách 1: Làm theo pp tỉ lệ nghịch</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Nếu không thêm 16 người thì 8 người đắp xong đoạn mương trong số ngày là:  </span>&emsp;&emsp;<span style="color:#1f497d">20 – 5 = 15 (ngày)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Nếu thêm 16 người thì tổng số người là: 16 + 8 = 24 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Vì năng suất  của mỗi người là như nhau nên số người gấp lên bao nhiêu lần thì số ngày sẽ giảm đi bấy nhiêu lầm.</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Ta thấy: 24 : 8 = 3 (lần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Vậy số ngày làm tiếp hết đoạn mương đó là: 15 : 3 = 5 (ngày)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Vậy đơn vị đó đắp xong đoạn mương trong: 5 + 5 = 10 (ngày)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Cách 2: </span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số công việc còn phải làm là: 8 x (20 – 5) = 120 (công)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số người lúc sau là: 8 + 16 = 24 (người)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số ngày để 24 người làm hết 120 công việc là: 120 : 24 = 5 (ngày)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Đội đó đắp xong đoạn mương trong số ngày là: 5 + 5 = 10 (ngày)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 10</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 23:</strong></span><span style="color:#1f497d"> Một phân xưởng được giao kế hoạch sản xuất một lô hàng. Ban quản đốc phân xưởng tính rằng nếu huy động 12 công nhân, mỗi công nhân một ngày được 50 sản phẩm thì sẽ hoàn thành kế hoạch trong 16 ngày. Hỏi nếu huy động 15 công nhân, mỗi công nhân sản xuất một ngày được 80 sản phẩm thì phân xưởng đó sẽ hoàn thành kế hoạch được giao trong bao nhiêu ngày?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Phân xưởng đó hoàn thành kế hoạch trong……………ngày.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số sản phẩm phải sản xuất là: 50 x 12 x 16 = 9600 (sản phẩm)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">15 công nhân sản xuất 1 ngày được số sản phẩm là: </span></p>
+<p class="align-center"><span style="color:#1f497d">80 x 15 = 1200 (sản phẩm)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Phân xưởng đó hoàn thành kế hoạch trong số ngày là: </span></p>
+<p class="align-center"><span style="color:#1f497d">9600 : 1200 = 8 (ngày)</span></p>
+<p><span style="color:#1f497d">Điền 8</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 24:</strong></span><span style="color:#1f497d"> Tổ 1 lớp 5A có 11 em trồng được 44 cây. Hỏi cả lớp 48 em trồng được bao nhiêu cây, biết số cây mỗi em trồng được đều bằng nhau.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Cả lớp trồng được: …………………cây.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Mỗi em trồng được số cây là: 44 : 11 = 4 (cây)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">48 em trồng được số cây là: 4 x 48 = 192 (cây)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 192</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 25:</strong></span><span style="color:#1f497d"> 9 người cuốc 540m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d"> trong 5 giờ. Hỏi 18 người cuốc 270m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d"> đất trong bao lâu? (năng suất mỗi người là như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 18 người cuốc 270m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d"> đất trong ……….giờ.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 người 1 giờ cuốc được số mét vuông đất là: 540 : 9 : 5 = 12 (m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d">)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 giờ 18 người cuốc được số mét vuông đất là: 12 x 18 = 216 (m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d">)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">18 người cuốc hết 270m</span><span style="color:#1f497d"><sup>2</sup></span><span style="color:#1f497d"> trong số giờ là: 270 : 216 = 1,25 (giờ)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền: 1,25</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 26:</strong></span><span style="color:#1f497d"> Ba tổ công nhân sửa xong một quãng đường được trả tiền công tất cả là 4700000 đồng. Số ngày công tổ 1, 2, 3 làm được tỉ lệ nghịch với 5, 4, 3. Tính tiền công trả cho mỗi tổ.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Tiền công tổ 1 là: ……………………..đồng</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tiền công tổ 2 là: …………………………..đồng</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tiền công tổ 3 là: ………………………….đồng.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tỉ lệ nghịch với 5, 4, 3 tức là tỉ lệ thuận với </span><img src="./media/img-0004.png" alt="" class="inline-eq" style="width:32.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số tiền công phải trả cho tổ 1 là: </span></p>
+<p class="align-center"><span style="color:#1f497d">4700000 : </span><img src="./media/img-0005.png" alt="" class="inline-eq" style="width:64.5pt;height:27.8pt;" /><span style="color:#1f497d"> x </span><img src="./media/img-0006.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><span style="color:#1f497d"> = 1200000 (đồng)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Số tiền công phải trả cho tổ 2 là: </span></p>
+<p class="align-center"><span style="color:#1f497d">4700000 : </span><img src="./media/img-0007.png" alt="" class="inline-eq" style="width:64.5pt;height:27.8pt;" /><span style="color:#1f497d"> x </span><img src="./media/img-0008.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><span style="color:#1f497d"> = 1500000 (đồng)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Số tiền công phải trả cho tổ 3 là: </span></p>
+<p class="align-center"><span style="color:#1f497d">4700000 – 1200000 – 1500000 = 2000000 (đồng)</span></p>
+<p><span style="color:#1f497d">Điền: 1200000;1500000;2000000</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 27:</strong></span><span style="color:#1f497d"> An và Bình cùng đọc hai quyển truyện giống nhau. Trung bình 1 ngày An đọc được 10 trang, Bình đọc được 15 trang. Hỏi quyển truyện dày bao nhiêu trang, nếu biết An bắt đầu đọc sau Bình 2 ngày và Bình đọc xong trước An 7 ngày?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Quyển truyện dày……………..trang.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Bình đọc nhanh hơn An số lần là: 15 : 10 = </span><img src="./media/img-0009.png" alt="" class="inline-eq" style="width:18.8pt;height:18.8pt;" /><span style="color:#1f497d"> (lần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">An đọc nhiều hơn Bình số ngày là: 7 – 2 = 5 (ngày)</span></p>
+<p class="align-justify ascii-diagram">&emsp;<span style="color:#1f497d">Ta có sơ đồ số ngày hai bạn đọc như sau:</span></p>
+<p class="align-justify ascii-diagram">&emsp;<span style="color:#1f497d">An:      |--------------|--------------|--------------|</span></p>
+<p class="align-justify ascii-diagram">&emsp;<span style="color:#1f497d">Bình:   |--------------|--------------|   5 ngày</span></p>
+<p class="align-justify ascii-diagram">&emsp;<span style="color:#1f497d">Hiệu số phần bằng nhau là:  3 – 2 = 1 (phần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">An đọc trong số ngày là: 5 : 1 x 3 = 15 (ngày)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Quyển truyện dày số trang là: 10 x 15 = 150 (trang)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 150</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 28:</strong></span><span style="color:#1f497d"> Để đặt ống nước, 5 công nhân đào trong 2 ngày được 20 m đường. Hỏi 10 công nhân đào trong 4 ngày được bao nhiêu mét? (năng suất của mỗi người đều như nhau).</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: 10 công nhân đào 4 ngày được ……………..m.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">1 ngày 1 người đào được số mét đường là: 20 : 2 : 5 = 2 (m)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">10 công nhân đào trong 4 ngày được: 10 x 2 x 4 = 80 (m)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền: 80</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 29:</strong></span><span style="color:#1f497d"> Một người đi từ tỉnh A đến tỉnh B bằng xe đạp, mỗi giờ đi được 12 km. Từ B về A người đó đi bằng ô tô, mỗi giờ đi được 48 km. Cả đi lẫn về mất 10 giờ. Hỏi quãng đường từ tỉnh A đến tỉnh B dài bao nhiêu ki - lô - mét?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: Quãng đường từ tỉnh A đến tỉnh B dài…………….km.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn </span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Vận tốc ô tô so với vận tốc xe đạp gấp số lần là: 48 : 12 = 4 (lần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Vì vậy thời gian ô tô đi chỉ bằng </span><img src="./media/img-0010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><span style="color:#1f497d"> thời gian đi xe đạp.</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Coi thời gian đi ô tô là 1 phần thì thời gian đi xe đạp là 4 phần</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Tổng số phần bằng nhau là: 1 + 4 = 5 (phần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Thời gian đi ô tô là: 10 : 5 x 1 = 2 (giờ)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Quãng đường từ tỉnh A đến tỉnh B dài là: 48 x 2 = 96 (km)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền 96</span></p>
+<p class="align-justify"><span style="color:#1f497d"><strong>Câu 30:</strong></span><span style="color:#1f497d"> May ba bộ quần áo như nhau hết 15 mét vải. Hỏi may 9 bộ quần áo như thế hết bao nhiêu mét vải?</span></p>
+<p class="align-justify"><span style="color:#1f497d">Trả lời: May 9 bộ hết ………………m vải.</span></p>
+<p class="align-justify"><span style="color:#1f497d">Hướng dẫn</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">9 bộ quần áo gấp 3 bộ quần áo số lần là: 9 : 3  = 3 (lần)</span></p>
+<p class="align-justify">&emsp;<span style="color:#1f497d">Số mét vải may 9 bộ quần áo đó là: 15 x 3 = 45 (m)</span></p>
+<p class="align-justify"><span style="color:#1f497d">Điền: 45</span></p>
+<p>Bài 31: Một bếp ăn chuẩn bị một số gạo đủ cho 120 người ăn trong 40 ngày. Sau khi ăn hết một nửa số gạo đó bếp ăn nhận thêm một số người nên số gạo còn lại chỉ đủ cho bếp ăn trong 12 ngày nữa ( mức ăn của mỗi người không thay đổi). Hỏi bếp ăn đã nhận thêm bao nhiêu người nữa?<br />Hướng dẫn </p>
+<p>Sau khi hết nửa số gạo thì 120 người sẽ ăn trong thời gian còn lại:</p>
+<p>40 : 2 = 20 (ngày)</p>
+<p>Nếu 1 người ăn nửa số gạo phải mất thời gian: 20 x 120 = 2400 (ngày)</p>
+<p>Số người ăn nửa số gạo trong 12 ngày: 2400 : 12 = 200 (người)</p>
+<p>Số người mà bếp ăn đã nhận thêm: 200 – 120 = 80 (người) </p>
+<p>Đáp số:  <strong>80 người</strong><br />Bài 32: Một tổ lao động tham gia trồng cây gây rừng, người ta dự định chia mỗi nhóm 12 người thì phải trồng 180 cây nhưng thực tế tổ làm tích cực hơn nên mỗi người trồng hơn dự định 2 cây và cả tổ trồng được 765 cây. Hỏi lúc đầu tổ lao động đó dự định trồng bao nhiêu cây?<br />Hướng dẫn </p>
+<p>12 người sẽ trồng nhiều hơn:   2 x 12 = 24 (cây)</p>
+<p>Nhóm 12 người sẽ trồng được:  180 + 24 = 204 (cây)</p>
+<p>Mỗi người trồng được:   204 : 12 = 17 (cây)</p>
+<p>Số người trong tổ lao động:   765 : 17 = 45 (người)</p>
+<p>Số cây dự định trồng:   45 : 12 x 180 = 675 (cây) </p>
+<p>Đáp số:  <strong>675 cây</strong></p>
+<p>Bài 33: Một bếp ăn chuẩn bị một số gạo đủ cho 120 người ăn trong 40 ngày. Sau khi ăn hết một nửa số gạo đó bếp ăn nhận thêm một số người nên số gạo còn lại chỉ đủ cho bếp ăn trong 12 ngày nữa <em>( mức ăn của mỗi người không thay đổi)</em>. Hỏi bếp ăn đã nhận thêm bao nhiêu người nữa?<br />Hướng dẫn </p>
+<p>Sau khi hết nửa số gạo thì 120 người sẽ ăn trong thời gian còn lại:</p>
+<p>40 : 2 = 20 (ngày)</p>
+<p>Nếu 1 người ăn nửa số gạo phải mất thời gian: 20 x 120 = 2400 (ngày)</p>
+<p>Số người ăn nửa số gạo trong 12 ngày: 2400 : 12 = 200 (người)</p>
+<p>Số người mà bếp ăn đã nhận thêm: 200 – 120 = 80 (người)<br />Đáp số:  <strong>80 người</strong></p>
+<p>Bài 34: Hai tổ công nhân tham gia làm một công việc. Nếu riêng tổ một làm thì 15 ngày sẽ hoàn thành công việc. Nếu riêng tổ hai làm thì 12 ngày sẽ hoàn thành công việc. Hỏi nếu 1/2 số công nhân tổ một và 1/5 số công nhân tổ hai cùng làm thì sẽ hoàn thành công việc sao bao nhiêu ngày?<br />Hướng dẫn </p>
+<p><img src="./media/img-0011.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> công nhân tổ 1 làm 1 ngày thì được <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (công việc).</p>
+<p><img src="./media/img-0015.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số công nhân tổ 2 làm 1 ngày thì được  <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> x <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (công việc)</p>
+<p><img src="./media/img-0019.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> công nhân tổ 1 và <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> công nhân tổ 2 làm 1 ngày thì được</p>
+<p><img src="./media/img-0021.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (công việc)</p>
+<p><img src="./media/img-0024.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> công nhân tổ 1 và <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> công nhân tổ 2 làm xong công việc thì mất</p>
+<p>1 : <img src="./media/img-0026.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 20 (ngày)</p>
+<p>Đáp số:  <strong>20 ngày</strong></p>
+<p>Bài 35: Một đội công nhân có 300 người dự định làm xong quảng đường trong 20 ngày. Sau khi làm được 10 ngày thì nhờ máy móc nên năng suất tăng gấp đôi. Hỏi đội công nhân đó hoàn thành sớm hơn dự định bao nhiêu ngày?</p>
+<p>Hướng dẫn </p>
+<p>Số ngày công để làm xong quãng đường:   20 x 300 = 6000 (ngày)</p>
+<p>Sau 10 ngày thì số ngày công đạt được:  10 x 300 = 3000 (ngày)</p>
+<p>Số ngày công còn lại:  6000 – 3000 = 3000 (ngày)</p>
+<p>Do năng suất tăng gấp đôi nên 3000 ngày công còn lại sẽ hoàn thành:</p>
+<p>3000 : (300 x 2) = 5 (ngày)</p>
+<p>Sớm hơn dự định:  20 – (10 + 5) = 5 (ngày)</p>
+<p>Đáp số:  <strong>5 ngày</strong></p>
+<p>Bài 36:  Một tốp thợ có 120 người dự định làm trong 50 ngày. Khi bắt đầu làm có thêm một số người đến thêm nên làm xong công việc đó trong 30 ngày. Hỏi có bao nhiêu người đến thêm?</p>
+<p>Hướng dẫn </p>
+<p>Số ngày công hoàn thành công việc: 50 x 120 = 6000 (ngày)</p>
+<p>Số người thợ để hoàn thành công việc trong 30 ngày:</p>
+<p>6000 : 30 = 200 (người)</p>
+<p>Số người đến thêm: 200 – 120 = 80 (người)</p>
+<p>Đáp số:  <strong>80 người</strong><br />Bài 37: 12 công nhân trong một ngày dệt được 120 tá áo. Hỏi với mức làm như vậy, muốn dệt 180 tá áo như thế trong một ngày cần bao nhiêu công nhân?<br /><br /> Tóm tắt:           12 CN ……1 ngày……   120 tá áo<br />                          ? CN ……1 ngày……   180 tá áo</p>
+<p>Hướng dẫn </p>
+<p>1 công nhân trong 1 ngày thì làm được:  120 : 12 = 10(tá)</p>
+<p>Số công nhân trong 1 ngày làm được 180 tá áo: 180 : 10 = 18 (công nhân)<br />Đáp số:  18 công nhân. <br />Bài 38: Một bếp ăn dự trữ một số gạo cho 120 người ăn trong 20 ngày. Sau khi ăn được 5 ngày, bếp ăn nhận thêm 30 người nữa ( Mức ăn của mỗi người như nhau). Hỏi số gạo còn lại đủ ăn trong bao nhiêu ngày nữa ?<br />Hướng dẫn </p>
+<p>Số ngày còn lại:    20 – 5 = 15 (ngày) </p>
+<p>Số người sau khi thêm:  120 + 30 = 150 (người)</p>
+<p><em>Tóm tắt:</em></p>
+<p>120 người            15 ngày</p>
+<p>150 người             ? ngày</p>
+<p>Hướng dẫn</p>
+<p>Thời gian để 1 người ăn hết số gạo còn lại: 15 x 120 = 1800 (ngày)</p>
+<p>Thời gian để 150 người ăn hết số gạo còn lại: 1800 : 150 = 12 (ngày)</p>
+<p>Đáp số:   <strong>12 ngày</strong><br />Bài 39: Có 45 công nhân cùng làm 1 công việc.Họ sẽ hoàn thành công việc đó trong 10 ngày.Sau khi cùng làm được 4 ngày,người ta chuyển bớt đi 15 công nhân để đi làm công việc khác.Hỏi các công nhân còn lại phải làm tiếp trong bao nhiêu ngày nữa thì mới hoàn thành công việc đó????<br />Hướng dẫn </p>
+<p>Thời gian còn lại để 45 công nhân hoàn thành công việc:10 – 4 = 6 (ngày)</p>
+<p>Số công nhân còn lại: 45 – 15 = 30 (công nhân)<br /><br /><em>Tóm tắt:</em><br />45 công nhân     :        6 ngày<br />30 công nhân     :        ?  ngày</p>
+<p>Nếu chỉ 1 công nhân thì hoàn thành công việc còn lại sau thời gian:</p>
+<p>6 x 45 = 270 (ngày)</p>
+<p>Thời gian để 30 công nhân hoàn thành công việc còn lại là:</p>
+<p>270 : 30 = 9 (ngày )</p>
+<p>Đáp số: <strong> 9 ngày</strong> </p>
+<p>Bài 40: Có 15 công nhân làm 1 công việc dự tính sẽ hoàn thành trong 20 ngày. Cùng làm được 6 ngày, người ta chuyển bớt đi 5 công nhân làm việc ở nơi khác. Hỏi họ còn phải làm trong bao nhiêu ngày mới xong công việc đó?</p>
+<p>Hướng dẫn </p>
+<p>Thời gian còn lại để 15 công nhân cùng làm xong công việc: </p>
+<p>20 – 6 = 14 (ngày)</p>
+<p>Số công nhân còn lại:  15 – 5 = 10 (người)</p>
+<p>Tám tắt:</p>
+<p>15 người    ___       14 ngày</p>
+<p>10 người    ___        ? ngày</p>
+<p>Thời gian để 1 người thợ hoàn thành công việc còn lại: 14 x 15 = 210 (ngày)</p>
+<p>Thời gian để 10 người còn lại hoàn thành công việc: 210 : 10 = 21 (ngày)</p>
+<p>Đáp số:  <strong>21 ngày</strong></p>
+    </main>
+  </article>
+</body>
+</html>

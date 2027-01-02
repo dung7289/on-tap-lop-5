@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 10: PHEP CHIA HET</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 10: PHEP CHIA HET</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ 10. CHIA HẾT (CHIA CÓ DƯ)</strong></p>
+<p><strong>Bài 1:</strong> Cho A= 1 + 11+ 111 + 1111 + ....+ 111111111 +1111111111 ( có 10 số hạng). Hỏi A chia cho 9 dư bao nhiêu? </p>
+<p><strong>Bài 2: </strong>Một số chia 48 dư 39, nếu chia 24 thương 81 có dư. Tìm số đó</p>
+<p><strong>Bài 3: </strong>Cho tích: 12 x 13 x 14 x 15 x 16 = <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:45.8pt;height:19.5pt;" />.Tìm chữ số a.  </p>
+<p><strong>Bài 4:</strong> Biết tích 18 x 19 x 20 x 21 x a có kết quả đúng là số có dạng <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" />. Hãy tìm giá trị của chữ số *.</p>
+<p><strong>Bài 5: </strong>Trong một phép chia 2 số tự nhiên, biết số bị chia bằng 324, thương bằng 12 và biết số dư của phép chia là số dư lớn nhất có thể. Tìm số chia và số dư của phép chia đó?</p>
+<p><strong>Bài 6:</strong> Khi thực hiện phép chia hai số tự nhiên thì được thương là 6 và dư 51. Tổng của số bị chia, số chia, thương và số dư bằng 969. Hãy tìm số bị chia và số chia trong phép chia này.</p>
+<p><strong>Bài 7:</strong> Trong một phép chia có dư, số bị chia là 767; thương bằng 15 và số dư là số dư lớn nhất có thể có của phép chia đó. Tìm số chia.</p>
+<p><strong>Bài 8: </strong>Hãy cho biết có tất cả bao nhiêu số có 2 chữ số mà khi đem số đó trừ đi số viết theo thứ tự ngược lại thì được số chia hết cho 9.</p>
+<p><strong>Bài 9:</strong>  Khi chia 31513 và 34369 cho cùng một số có 3 chữ số người ta nhận được những số dư như nhau. Hỏi số dư đó bằng bao nhiêu?</p>
+<p><strong>Bài 10: </strong>Tìm số tự nhiên, biết rằng nếu xoá 2 chữ số tận cùng của số đó ta được số mới nhỏ hơn số phải tìm 1957 đơn vị.</p>
+<p><strong>Bài 11: </strong>Tìm số nhỏ nhất chia cho 2, 3 ,4, 5, 6 mà có dư lần lượt là 1,2,3,4,5.</p>
+<p><strong>Bài 12:</strong> Cho số <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" />, số này chia hết cho 5; chia cho 2 và 9 thì cùng số dư. Tìm a và b?</p>
+<p><strong>Bài 13:</strong> Tìm số lớn nhất có 4 chữ số <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:33.0pt;height:19.5pt;" />biết, số đó chia hết cho 2 và 3 còn chia cho 5 dư 1.</p>
+<p><strong>Bài 14: </strong>Hiệu của hai số bằng <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn. Tìm thương của phép chia số bé cho số lớn.</p>
+<p><strong>Bài 15:</strong> Một số nguyên khi chia cho 1976 và 1977 đều dư 76. Hỏi số đó khi chia cho 39 dư bao nhiêu?    </p>
+<p><strong>Bài 16: </strong>Tìm số tự nhiên nhỏ nhất khi chia cho 2, 3, 4, 5, 6, 7, 8, 9, 10 cho phần dư tương ứng là 1, 2, 3, 4, 5, 6, 7, 8, 9.</p>
+<p><strong>Bài 17:</strong> Tìm một số có 2 chữ số sao cho khi viết thêm chữ số 1 vào bên trái và chữ số 3 vào bên phải số đó ta được số mới, chia số mới cho số cần tìm được thương là 31 dư 37.</p>
+<p><strong>Bài 18: </strong>Trung bình cộng của 7 số là 49. Nếu cộng thêm 1 vào số đầu tiên, 2 vào số thứ hai, 3 vào số thứ 3, cứ như thế thêm 7 vào số thứ 7 thì trung bình cộng của các số mới là bao nhiêu?</p>
+<p><strong>Bài 19: </strong>Hãy cho biết số dư của phép chia 111,816 : 8,9 là bao nhiêu, nếu lấy thương là số thập phân có 2 chữ số ở phần thập phân?</p>
+<p><strong>Bài 20: </strong>Tìm số <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:33.0pt;height:19.5pt;" /> biết số đó đồng thời chia hết cho 2; 3; 5 và 9.</p>
+<p><strong>Bài 21:</strong> HSG toàn quốc 1993-1994</p>
+<p>        Giáp đố Tuất: Khi thực hiện phép chia hai số tự nhiên thì được thương là 4 và dư 34. Nếu đem cộng số bị chia, số chia, thương và số dư thì được kết quả là 2522. Bạn có thể tìm được số bị chia và số chia trong phép chia này không?  Em hãy giúp bạn Tuất giải bài toàn này.</p>
+<p><strong>Bài 22: </strong>A là số tự nhiên có 2004 chữ số. A là số chia hết cho 9; B là tổng các chữ số của A; C là tổng các chữ số của B; D là tổng các chữ số của C. Tìm D.</p>
+<p><strong>Bài 23: </strong>Cho phép chia có trung bình cộng của số bị chia; số chia và thương là 134. Nếu thêm vào số bị chia 60 đơn vị thì thương được tăng thêm 2 đơn vị. Tìm số bị chia, số chia và số thương của phép chia đó?</p>
+<p><strong>Bài 24: HSG toàn quốc 1993-1994</strong></p>
+<p>        Loan nói: Từ số có 3 chữ số <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> nếu ta lập tất cả các số có 2 chữ số khác nhau. Cộng tất cả các số lập được như vậy, rồi chia cho 22 thì được thương bằng tổng các chữ số của số ban đầu.</p>
+<p>            Hãy cho biết câu nói của Loan đúng hay sai? Tại sao?</p>
+<p><strong>Bài 25:</strong> Có 5 rổ cam và quýt, mỗi rổ đựng một loại quả và khối lượng các rổ theo thứ tự như sau: 11kg, 16kg, 17kg, 18kg, 23kg. Sau khi bán đi 1 rổ quýt thì số quýt còn lại bằng <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số cam. Hỏi trước khi bán thì còn bao nhiêu ki-lô-gam cam, bao nhiêu ki-lô-gam quýt và mỗi loại đựng trong rổ nào?</p>
+<p><strong>Bài 26:</strong> Tìm số có 4 chữ số chia hết cho 2; 3 và 5, biết rằng khi đổi chỗ các chữ số hàng đơn vị với hàng trăm hoặc hàng chục với hàng nghìn thì số đó không thay đổi.</p>
+<p><strong>Bài 27: </strong>Tìm số tự nhiên nhỏ nhất, biết rằng khi chia số này cho 29 thì dư 5 và khi chia cho 31 thì dư 28.</p>
+<p><strong>Bài 28: </strong>Cho: M là số chia 5 dư 2; N là số chia 5 dư 3.</p>
+<p class="align-center">P = 2003 x M + 2004 x N</p>
+<p>Tính xem P chia 5 dư mấy?</p>
+<p><strong>Bài 29: </strong>Tìm tất cả các  số chẵn có ba chữ số mà khi chia mỗi số đó cho 9 ta được thương là số có 3 chữ số.</p>
+<p><strong>Bài 30: </strong>Tìm số tự nhiên a nhỏ nhất sao cho a chia cho 2 dư 1, chia cho 5 dư 1, chia cho 7 dư 3 và chia hết cho 9.</p>
+<p><strong>Bài 31: </strong>Tìm số tự nhiên, biết rằng số đó chia cho 72 dư 28 và chia cho 75 dư 7; hai thương bằng nhau.</p>
+<p><strong>Bài 32:</strong> Tìm số tự nhiên, biết rằng số đó chia cho 4 dư 1 và chia cho 9 dư 5; hiệu hai thương bằng 271.</p>
+<p><strong>Bài 33: </strong>Tính số học sinh của lớp 5A, biết rằng nếu chia 4 tổ thì thừa 3 bạn; nếu chia 5 tổ thì vừa hết. Số học sinh trong 1 tổ ở lần chia thứ nhất nhiều hơn lần chia thứ hai là 1 em.</p>
+<p><strong>Bài 34:</strong> Tìm A (A là số tự nhiên) biết nếu A : 54 dư 38, A chia 18 có thương bằng 14 và có số dư.</p>
+<p><strong>Bài 35: </strong>Cho:  12 x 13 x 14 x 15 x 16 x 17 = <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" />. Tìm *</p>
+<p><strong>Bài 36: </strong>Tìm một số tự nhiên nhỏ nhất có các tính chất sau: khi chia số tự nhiên đó cho 3 dư 1, chia cho 4 dư 2, chia cho 5 dư 3, chia cho 6 dư 4, chia hết cho 11</p>
+<p><strong>Bài 37: </strong>Tìm số tự nhiên nhỏ nhất khác 1 sao cho khi chia cho 2; 3; 4; 5 và 7 đều dư 1.</p>
+<p><strong>Bài 38:</strong> Đem chia 449 và 826 cho cùng một số tự nhiên a thì được số dư lần lượt là 8 và 7. Số a lớn nhất thỏa mãn là:….</p>
+<p><strong>Bài 39: </strong>Có bao nhiêu số gồm 4 chữ số chia hết cho 11 và tổng các chữ số của số đó cũng chia hết cho 11</p>
+<p><strong>Bài 40:</strong> Trong một phép chia 2 số tự nhiên. Biết thương bằng 3, số dư bằng 7, và biết số bị chia hơn số chia 199 đơn vị. Tìm 2 số đó.</p>
+<p><strong>Bài 41: </strong>Tìm thương của một phép chia hết, biết số bị chia là 1339 và số chia là số tự nhiên có hai chữ số</p>
+<p><strong>Bài 42: </strong>Cho số tự nhiên a. Khi chia 350 cho a thì dư 14, còn khi chia 320 cho a thì dư 26. Vậy a =....</p>
+<p><strong>Bài 43: </strong>Khi chia 1 số tự nhiên cho 41, một  học sinh đã chép nhầm chữ số hàng trăm của số bị chia là 3 thành 8 và chữ số hàng đơn vị là 8 thành 3 nên được thương là 155, dư 3. Tìm thương đúng và số dư trong phép chia đó.</p>
+<p><strong>Bài 44: </strong>Tìm số <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" />. Biết  <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> + <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:22.5pt;height:19.5pt;" /> + <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + a = 5135</p>
+<p>            (Cách giải bằng cách sử dụng tính chất PHÉP CHIA CÓ DƯ.)</p>
+<p><strong>Bài 45: </strong>Cho một số có 6 chữ số. Nếu đem số này cộng với các số chỉ lớp đơn vị và lớp nghìn của số đó (mỗi số đều gồm ba chữ số được giữ nguyên thứ tự trong số đã cho) thì được kết quả là 124035. Tìm số đã cho.</p>
+<p><strong>Bài 46: </strong>Một phép chia có thương bằng 82, số dư bằng 47, số bị chia nhỏ hơn 4000.Tìm số chia.</p>
+<p><strong>Bài 47:</strong> Thương của hai số là 30, số dư là 64. Nếu thêm 179 vào số bị chia giữ nguyên số chia thì phép chia vừa chia hết và thương là 33. Tìm số bị chia</p>
+<p><strong>Bài 48:</strong> Số tự nhiên A được viết bởi 2015 chữ số 6. Hỏi nếu lấy số A chia cho 15 thì số dư là bao nhiêu, nếu lấy thương là số tự nhiên?</p>
+<p><strong>Bài 49: </strong>Khi chia một số tự nhiên A cho 23 ta được thương là 21 và còn dư. Chia số A này cho 92 ta được số dư là 30. Tìm số A.</p>
+<p><strong>Bài 50: </strong>Chia hai số có 5 chữ số cho nhau, có số dư là 49993. Hãy tìm số bị chia  biết rằng nó chia hết cho 8?</p>
+<p><strong>Bài 51: </strong>Một số được viết bằng 2006 chữ số 7. Hỏi phải cộng thêm vào số đó ít nhất bao nhiêu đơn vị để được một số chia hết cho 63</p>
+<p><strong>Bài 52:</strong> Một số được viết bằng 2003 chữ số 7. Hỏi phải cộng thêm vào số đó ít nhất bao nhiêu đơn vị để được một số chia hết cho 35</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p><strong>Bài 1:</strong> Cho A= 1 + 11+ 111 + 1111 + ....+ 111111111 +1111111111 ( có 10 số hạng). Hỏi A chia cho 9 dư bao nhiêu? </p>
+<p>Hướng dẫn </p>
+<p>         Tổng các chữ số của tổng trên là: </p>
+<p class="align-center">1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55</p>
+<p>         Mà 55 chia cho 9 dư 1 nên tổng trên chia cho 9 cũng dư 1.</p>
+<p><strong>Đáp số: 1</strong></p>
+<p><strong>Bài 2: </strong>Một số chia 48 dư 39, nếu chia 24 thương 81 có dư. Tìm số đó</p>
+<p>Hướng dẫn </p>
+<p>        48 gấp 2 lần 24 nên số đó chia cho 24 dư:  39 - 24 = 15;</p>
+<p>        Số cần tìm là:  24 x 81 + 15 = 1959</p>
+<p><strong>Đáp số: 1959</strong></p>
+<p><strong>Bài 3: </strong>Cho tích: 12 x 13 x 14 x 15 x 16 = <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:45.8pt;height:19.5pt;" />.Tìm chữ số a.  </p>
+<p>Hướng dẫn </p>
+<p>&emsp;12 x 13 x 14 x 15 x 16 = 3 x 4 x 13 x 17 x 3 x 5 x 16 = 9 x 13 x 16 x 20</p>
+<p>Nên <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:45.8pt;height:19.5pt;" /> chia hết cho 9 suy ra (5 + 2 + a + 1 + 6 + 0) chia hết cho 9 </p>
+<p>hay 14 + a chia hết cho 9 suy ra a = 4.</p>
+<p><strong>Đáp số: 4</strong></p>
+<p><strong>Bài 4:</strong> Biết tích 18 x 19 x 20 x 21 x a có kết quả đúng là số có dạng <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" />. Hãy tìm giá trị của chữ số *.</p>
+<p>Hướng dẫn </p>
+<p>Do  <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" /> là tích của 18 x 19 x 20 x 21 x a nên <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" /> chia hết cho 18.</p>
+<p>Suy ra: <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" />  chia hết cho 9 (vì 9 x 2 = 18)</p>
+<p>Vậy (3 + * + 9 + 1 + 0 + 0 + 0) chia hết cho 9 suy ra * = 5</p>
+<p><strong>Đáp số: 5</strong></p>
+<p><strong>Bài 5: </strong>Trong một phép chia 2 số tự nhiên, biết số bị chia bằng 324, thương bằng 12 và biết số dư của phép chia là số dư lớn nhất có thể. Tìm số chia và số dư của phép chia đó?</p>
+<p>Hướng dẫn </p>
+<p>Vì số dư là số dư lớn nhất có thể nên số dư chỉ kém số chia 1 đơn vị.</p>
+<p>Vậy nếu ta thêm vào số bị chia 1 đơn vị thì phép chia đó là phép chia hết và lúc này thương cũng tăng 1 đơn vị.      </p>
+<p>Vậy số chia là: (324 + 1) : (12 + 1) = 25</p>
+<p>Vậy số dư là: 25 - 1 = 24</p>
+<p>Ta có phép chia: 324 : 25 = 12 dư 24</p>
+<p><strong>Đáp số: số chia: 25; số dư: 24</strong></p>
+<p><strong>Bài 6:</strong> Khi thực hiện phép chia hai số tự nhiên thì được thương là 6 và dư 51. Tổng của số bị chia, số chia, thương và số dư bằng 969. Hãy tìm số bị chia và số chia trong phép chia này.</p>
+<p>Hướng dẫn </p>
+<p>Thương của phép chia là 6 dư 51. Vậy số bị chia gấp 6 lần số chia và còn hơn 51.</p>
+<p class="ascii-diagram">Theo bài ra ta có sơ đồ :</p>
+<p class="ascii-diagram">Số bị chia: |---------|---------|---------|---------|---------|---------|--51-|</p>
+<p class="ascii-diagram">Số chia:     |---------|                                                                                 969   </p>
+<p class="ascii-diagram">Thương :   |-6-|         </p>
+<p>Số dư :      |--51-|</p>
+<p>Tổng số phần bằng nhau là : 6 + 1 = 7 (phần)</p>
+<p>7 phần ứng với số đơn vị là: 969 - 51 - 6 - 51 = 861.</p>
+<p>Số chia là: 861 : 7 x 1 = 123.</p>
+<p>Số bị chia là: 123 x 6 + 51 = 789</p>
+<p><strong>Đáp số: Sbc: 789; sc: 123</strong></p>
+<p><strong>Bài 7:</strong> Trong một phép chia có dư, số bị chia là 767; thương bằng 15 và số dư là số dư lớn nhất có thể có của phép chia đó. Tìm số chia.</p>
+<p>Hướng dẫn </p>
+<p>Cách 1:</p>
+<p>Gọi n là số chia thì số dư là (n - 1)</p>
+<p>Ta có   767 = 15 x n + (n + 1)</p>
+<p>Hay     16 x n = 768</p>
+<p>                    &emsp;&emsp;n = 768 : 16 = 48</p>
+<p>Cách 2:</p>
+<p>Vì số dư là số dư lớn nhất có thể nên số dư chỉ kém số chia 1 đơn vị.</p>
+<p>Nếu ta tăng số bị chia thêm 1 đơn vị thì phép chia này thành phép chia hết và thương sẽ tăng thêm 1 đơn vị.</p>
+<p>Vậy số chia là: (767 + 1) : (15 + 1) = 48 </p>
+<p><strong>Đáp số: 48</strong></p>
+<p><strong>Bài 8: </strong>Hãy cho biết có tất cả bao nhiêu số có 2 chữ số mà khi đem số đó trừ đi số viết theo thứ tự ngược lại thì được số chia hết cho 9.</p>
+<p>Hướng dẫn </p>
+<p>Cách 1: </p>
+<p>Nhận xét:</p>
+<p>- Chữ số 1 ở hàng chục có 2 số thoả mãn: 10 và 11</p>
+<p>- Chữ số 2 ở hàng chục có 3 số thoả mãn: 20; 21 và 22</p>
+<p>- Chữ số 3 ở hàng chục có 4 số thoả mãn: 30; 31; 32 và 33.</p>
+<p>- .............................................................................</p>
+<p>- Chữ số 9 ở hàng chục có 10 số thoả mãn: 90; 91; 92 ...........; 99.</p>
+<p>Vậy có tất cả: 2 + 3 + 4 + .... + 9 + 10 = 54 số.</p>
+<p>Cách 2: Gọi số có 2 chữ số đó là: <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> thì số viết ngược lại là: <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /></p>
+<p>&emsp;Theo đề bài ta có: </p>
+<p><img src="./media/img-0022.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> – <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> = 10 x a + b – 10 x b – a= 9 x a – 9 x b = 9 x (a – b)</p>
+<p>Vậy chỉ cần b ≤ a thì <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> - <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> chia hết cho 9</p>
+<p>Nếu a = 1 thì b có 2 cách chọn là 0; 1</p>
+<p>Nếu a = 2 thì b có 3 cách chọn: 0; 1; 2</p>
+<p>….</p>
+<p>Nếu a = 9 thì b có 9 cách chọn</p>
+<p>Vậy số số thỏa mãn điều kiện trên là: 2 + 3 + 4 + … + 9 = 54 (số)</p>
+<p>Đáp số: 54</p>
+<p><strong>Bài 9:</strong>  Khi chia 31513 và 34369 cho cùng một số có 3 chữ số người ta nhận được những số dư như nhau. Hỏi số dư đó bằng bao nhiêu?</p>
+<p>Hướng dẫn </p>
+<p>Hai số chia cho cùng một số có số dư như nhau thì hiệu của chúng chia hết cho số chia.</p>
+<p>Hiệu là  34369 – 31513 = 2856</p>
+<p>Mà  2856 chia hết cho 2; 3; 4; …..</p>
+<p>Số chia có thể là: 2586 : 2 = 1428 (có 4 chữ số, loại)</p>
+<p>2856 : 3 = 952  (chọn)</p>
+<p>2856 : 4 = 714  ( chọn)</p>
+<p>…………….</p>
+<p>Số dư là: 31513 : 952 = 33 (dư 97) </p>
+<p>Số dư là  97</p>
+<p>Thử lại:    34369 : 952 = 36 (dư 97)</p>
+<p>(Do đề bài cho chia với số có 3 chữ số, chứ cả 2 số chia cho 1428 vẫn dư 97)</p>
+<p><strong>Đáp số: 97</strong></p>
+<p><strong>Bài 10: </strong>Tìm số tự nhiên, biết rằng nếu xoá 2 chữ số tận cùng của số đó ta được số mới nhỏ hơn số phải tìm 1957 đơn vị.</p>
+<p>Hướng dẫn </p>
+<p>&emsp;Gọi số cần tìm là: <img src="./media/img-0026.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /></p>
+<p>&emsp;Số mới là: <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /></p>
+<p>&emsp;Theo đề bài ta có: <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> - <img src="./media/img-0029.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> = 1957</p>
+<p>&emsp;&emsp;&emsp;&emsp;100 x <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + <img src="./media/img-0031.png" alt="" class="inline-eq" style="width:15.0pt;height:19.5pt;" /> - <img src="./media/img-0032.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> = 1957</p>
+<p>&emsp;&emsp;&emsp;&emsp;99 x <img src="./media/img-0033.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:15.0pt;height:19.5pt;" /> = 1957</p>
+<p>&emsp;a = 1 vì nếu a lớn hơn hoặc bằng 2 thì 99 x <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> nhỏ nhất = 1980 &gt; 1957</p>
+<p>&emsp;Nếu b = 9 thì 99 x 19 + <img src="./media/img-0036.png" alt="" class="inline-eq" style="width:15.0pt;height:19.5pt;" /> = 1957 suy ra <img src="./media/img-0037.png" alt="" class="inline-eq" style="width:15.0pt;height:19.5pt;" /> = 76</p>
+<p>&emsp;Nếu b nhỏ hơn hoặc bằng 8 thì: 99 x <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:15.0pt;height:19.5pt;" /> lớn nhất bằng:</p>
+<p> 99 x 18 + <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:15.0pt;height:19.5pt;" /> = 1957 suy ra <img src="./media/img-0041.png" alt="" class="inline-eq" style="width:15.0pt;height:19.5pt;" /> nhỏ nhất = 175 (loại)</p>
+<p>&emsp;Vậy số tự nhiên phải tìm là 1976</p>
+<p><strong>Đáp số: 1976</strong></p>
+<p><strong>Bài 11: </strong>Tìm số nhỏ nhất chia cho 2, 3 ,4, 5, 6 mà có dư lần lượt là 1,2,3,4,5.</p>
+<p>Hướng dẫn </p>
+<p> Gọi số phải tìm là A. </p>
+<p>A chia hết cho 2, 3, 4, 5, 6 mà số dư lần lượt là 1, 2, 3, 4, 5 nên (A + 1) sẽ chia hết cho 2, 3, 4, 5, 6.</p>
+<p>Vì (A + 1) vừa chia hết cho 3 và vừa chia hết 4 nên cũng chia hết cho 2 và cho 6 (4 chia hết cho 2, chia hết cho 2 và cho 3 thì chia hết cho 6 nên ta không nhân với 2 và 6 để được số nhỏ nhất).</p>
+<p>Vậy (A + 1) = 3 x 4 x 5 = 60.</p>
+<p>Số nhỏ nhất chia cho 2, 3, 4, 5, 6 mà có dư lần lượt là 1, 2, 3, 4, 5 là:</p>
+<p class="align-center">60 - 1 = 59</p>
+<p><strong>Đáp số: 59</strong></p>
+<p><strong>Bài 12:</strong> Cho số <img src="./media/img-0042.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" />, số này chia hết cho 5; chia cho 2 và 9 thì cùng số dư. Tìm a và b?</p>
+<p>Hướng dẫn </p>
+<p>&emsp;<img src="./media/img-0043.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> chia cho 2 và chia cho 9 cùng số dư nên <img src="./media/img-0044.png" alt="" class="inline-eq" style="width:31.5pt;height:19.5pt;" /> chia cho 2, 9 sẽ dư 1.</p>
+<p>Số chia cho 2 số dư là 1 và chia hết cho 5 thì tận cùng bằng 5 hay b = 5</p>
+<p>Để <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:30.8pt;height:19.5pt;" /> chia 9 dư 1 thì a = 3       (1 + 3 + 1 + 5 = 10 chia 9 dư 1)</p>
+<p>&emsp;Vậy số cần tìm là: 1315</p>
+<p>Đáp số: 1315</p>
+<p><strong>Bài 13:</strong> Tìm số lớn nhất có 4 chữ số <img src="./media/img-0046.png" alt="" class="inline-eq" style="width:33.0pt;height:19.5pt;" />biết, số đó chia hết cho 2 và 3 còn chia cho 5 dư 1.</p>
+<p>Hướng dẫn </p>
+<p>Chia 5 dư 1 và chia hết cho 2 thì số tận cùng là 6 (b = 6)</p>
+<p>Ta được <img src="./media/img-0047.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" />, để chia hết cho 3 thì a sẽ là: 2; 5; 8 </p>
+<p>&emsp;Để số lớn nhất có thể thì a = 8</p>
+<p><strong>Đáp số: 2886</strong></p>
+<p><strong>Bài 14: </strong>Hiệu của hai số bằng <img src="./media/img-0048.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số lớn. Tìm thương của phép chia số bé cho số lớn.</p>
+<p>Hướng dẫn </p>
+<p class="ascii-diagram">&emsp;Theo bài ta có sơ đồ:</p>
+<p class="ascii-diagram">&emsp;Hiệu:    |----------|----------|----------|</p>
+<p class="ascii-diagram">&emsp;Số lớn: |----------|----------|----------|----------|</p>
+<p class="ascii-diagram">&emsp;Nhìn vào sơ đồ ta thấy số lớn gồm 4 phần, hiệu số 3 phần</p>
+<p>&emsp;Số bé = Số lớn – hiệu = 4 – 3 = 1 (phần)</p>
+<p>Thương của phép chia số bé cho số lớn là:  1 : 4 = 0,25</p>
+<p>Đáp số: 0,25</p>
+<p><strong>Bài 15:</strong> Một số nguyên khi chia cho 1976 và 1977 đều dư 76. Hỏi số đó khi chia cho 39 dư bao nhiêu?    </p>
+<p>Hướng dẫn </p>
+<p>Tích của  1976 x 1977 thì chia hết cho cả 1976 và 1977</p>
+<p>Khi ta cộng thêm 76 thì được số chia cho 2 số này đều dư 76.</p>
+<p>Vậy  (1976 x 1977 + 76) : 39 = 100 169 (dư 37)</p>
+<p>Số dư cần tìm là:  37 </p>
+<p><strong>Đáp số: 37</strong></p>
+<p><strong>Bài 16: </strong>Tìm số tự nhiên nhỏ nhất khi chia cho 2, 3, 4, 5, 6, 7, 8, 9, 10 cho phần dư tương ứng là 1, 2, 3, 4, 5, 6, 7, 8, 9.</p>
+<p>Hướng dẫn </p>
+<p>Số nhỏ nhất chia hết cho 2, 3, 4, 5, 6, 7, 8, 9, 10 là  2520.</p>
+<p>Để có số dư bé hơn số chia 1 đơn vị thì số bị chia giảm đi 1 đơn vị. </p>
+<p>Số cần tìm là:  2520 – 1 = 2519</p>
+<p><strong>Đáp số: 2519</strong></p>
+<p><strong>Bài 17:</strong> Tìm một số có 2 chữ số sao cho khi viết thêm chữ số 1 vào bên trái và chữ số 3 vào bên phải số đó ta được số mới, chia số mới cho số cần tìm được thương là 31 dư 37.</p>
+<p>Hướng dẫn </p>
+<p>Gọi số cần tìm là  <img src="./media/img-0049.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />.</p>
+<p>Số mới là:   <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> : <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> = 31 (dư 37)</p>
+<p>Hay:      <img src="./media/img-0052.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> x 31 + 37 = <img src="./media/img-0053.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /></p>
+<p>310 x a + 31 x b + 37 = 1000 + 100 x a + 10 x b + 3</p>
+<p>210 x a  + 21 x b = 966</p>
+<p>10 x a + b = 46</p>
+<p>Vậy a = 4 và b = 6</p>
+<p>Số cần tìm 46</p>
+<p><strong>Bài 18: </strong>Trung bình cộng của 7 số là 49. Nếu cộng thêm 1 vào số đầu tiên, 2 vào số thứ hai, 3 vào số thứ 3, cứ như thế thêm 7 vào số thứ 7 thì trung bình cộng của các số mới là bao nhiêu?</p>
+<p>Hướng dẫn </p>
+<p>Tổng của 7 số là:  49 x 7 = 343</p>
+<p>Tổng các số từ 1 đến 7 là: (1 + 7) x 7 : 2 = 28</p>
+<p>Tổng mới là: 343 + 28 = 371</p>
+<p>Trung bình cộng các số mới là:  371 : 7 = 53</p>
+<p><strong>Đáp số: 53</strong></p>
+<p><strong>Bài 19: </strong>Hãy cho biết số dư của phép chia 111,816 : 8,9 là bao nhiêu, nếu lấy thương là số thập phân có 2 chữ số ở phần thập phân?</p>
+<p>Hướng dẫn </p>
+<p>Ở thương lấy 2 chữ số thập phân, ta được: 111,816 : 8,9 = 12,56</p>
+<p>Số dư của phép chia là: 111,816 – 12,56 x 8,9 = 0,032 </p>
+<p><strong>Đáp số:  0,032</strong></p>
+<p><strong>Bài 20: </strong>Tìm số <img src="./media/img-0054.png" alt="" class="inline-eq" style="width:33.0pt;height:19.5pt;" /> biết số đó đồng thời chia hết cho 2; 3; 5 và 9.</p>
+<p>Hướng dẫn </p>
+<p>Số vừa chia hết cho 2, vừa chia hết cho 5 thì có chữ số tận cùng bằng 0.</p>
+<p>Vậy b = 0. Ta được  <img src="./media/img-0055.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /></p>
+<p>Số chia hết cho 9 thì chia hết cho 3, mà để chia hết cho 9 thì tổng các chữ số chia hết cho 9 hay  a + 7 + 8 + 0 chia hết cho 9.</p>
+<p>Vậy a = 3</p>
+<p>Số cần tìm là:  3780</p>
+<p><strong>Đáp số: 3780</strong></p>
+<p><strong>Bài 21:</strong> HSG toàn quốc 1993-1994</p>
+<p>        Giáp đố Tuất: Khi thực hiện phép chia hai số tự nhiên thì được thương là 4 và dư 34. Nếu đem cộng số bị chia, số chia, thương và số dư thì được kết quả là 2522. Bạn có thể tìm được số bị chia và số chia trong phép chia này không?  Em hãy giúp bạn Tuất giải bài toàn này.</p>
+<p>Hướng dẫn </p>
+<p>Tổng của số bị chia và số chia là:  2552 - 4 - 34 = 2514</p>
+<p>Theo đề bài thì số bị chia gấp số chia 4 lần và 34 đơn vị</p>
+<p>Vậy số chia là:  (2514 - 34) : (4 + 1) =  496</p>
+<p>Số bị chia là:  496 x 4 + 34 = 2018    (hoặc 2514 - 496 = 2018)</p>
+<p><strong>Đáp số: 2018; 496</strong></p>
+<p><strong>Bài 22: </strong>A là số tự nhiên có 2004 chữ số. A là số chia hết cho 9; B là tổng các chữ số của A; C là tổng các chữ số của B; D là tổng các chữ số của C. Tìm D.</p>
+<p>Hướng dẫn </p>
+<p>B có thể lớn nhất là:  2004 x 9 = 18036  (2004 chữ số 9)</p>
+<p>C có thể lớn nhất là:  5 x 9 = 45     (5 chữ số 9)</p>
+<p>C là số chia hết cho 9 và lớn nhất là 45, bé nhất có thể là 9.</p>
+<p>Vậy tổng các chữ số của C là 9  (4 + 5; 3 + 6; 2 + 7; 1 + 8; 9) Hay D = 9 </p>
+<p><strong>Đáp số: 9</strong></p>
+<p><strong>Bài 23: </strong>Cho phép chia có trung bình cộng của số bị chia; số chia và thương là 134. Nếu thêm vào số bị chia 60 đơn vị thì thương được tăng thêm 2 đơn vị. Tìm số bị chia, số chia và số thương của phép chia đó?</p>
+<p>Hướng dẫn </p>
+<p>Tổng của số bị chia, số chia và thương là:  134 x 3 = 402</p>
+<p>Số chia là:   60 : 2 = 30</p>
+<p>Tổng của số bị chia và thương là:  402 – 30 = 372</p>
+<p>Cho ta biết Số bị chia gấp 30 lần Thương.</p>
+<p>Tổng số phần bằng nhau:  30 + 1 = 31 (phần)</p>
+<p>Thương là:  372 : 31 = 12</p>
+<p>Số bị chia:  30 x 12 = 360</p>
+<p>Đáp số:  360 : 30 = 12 </p>
+<p><strong>Bài 24: HSG toàn quốc 1993-1994</strong></p>
+<p>        Loan nói: Từ số có 3 chữ số <img src="./media/img-0056.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> nếu ta lập tất cả các số có 2 chữ số khác nhau. Cộng tất cả các số lập được như vậy, rồi chia cho 22 thì được thương bằng tổng các chữ số của số ban đầu.</p>
+<p>            Hãy cho biết câu nói của Loan đúng hay sai? Tại sao?</p>
+<p>Hướng dẫn </p>
+<p>Số có ba chữ số:  <img src="./media/img-0057.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" />      ( a # 0)</p>
+<p>Tổng các số có hai chữ số khác nhau lập được:</p>
+<p>       A =  <img src="./media/img-0058.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" /> + <img src="./media/img-0059.png" alt="" class="inline-eq" style="width:14.2pt;height:19.5pt;" />  + <img src="./media/img-0060.png" alt="" class="inline-eq" style="width:12.8pt;height:18.8pt;" /> + <img src="./media/img-0061.png" alt="" class="inline-eq" style="width:12.8pt;height:18.8pt;" /> + <img src="./media/img-0062.png" alt="" class="inline-eq" style="width:13.5pt;height:19.5pt;" /> + <img src="./media/img-0063.png" alt="" class="inline-eq" style="width:13.5pt;height:19.5pt;" /></p>
+<p>       A = a x 20 + a x 2 + b x 20 + b x 2 + c x 20 + c x 2</p>
+<p>       A = a x 22 + b x 22 + c x 22</p>
+<p>       A = (a + b + c ) x 22</p>
+<p>Vậy A : 22 = (a + b + c)</p>
+<p>&emsp;Vậy Loan nói đúng.</p>
+<p><strong>Bài 25:</strong> Có 5 rổ cam và quýt, mỗi rổ đựng một loại quả và khối lượng các rổ theo thứ tự như sau: 11kg, 16kg, 17kg, 18kg, 23kg. Sau khi bán đi 1 rổ quýt thì số quýt còn lại bằng <img src="./media/img-0064.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số cam. Hỏi trước khi bán thì còn bao nhiêu ki-lô-gam cam, bao nhiêu ki-lô-gam quýt và mỗi loại đựng trong rổ nào?</p>
+<p>Hướng dẫn </p>
+<p>Sau khi bán thì số ki-lô-gam còn lại phải chia hết cho 3 (2 + 1 = 3).</p>
+<p>Số ki-lô-gam cam và quýt của cả 5 rổ là:  </p>
+<p class="align-center">11 + 16 + 17 + 18 + 23 = 85 (kg)</p>
+<p>Mà 85 chia 3 dư 1. Vậy rổ quýt bán đi phải chia cho 3 dư 1 thì số còn lại mới chia hết cho 3. Vậy rổ quýt bán đi là rổ đựng 16kg (chia 3 dư 1).</p>
+<p>Số ki-lô-gam của 4 rổ còn lại: 85 – 16 = 69 (kg)</p>
+<p>Coi số ki-lô-gam quýt còn lại là 1 phần thì số ki-lô-gam cam còn lại là 2 phần. Tổng số phần bằng nhau là: 1 + 2 = 3 (phần)</p>
+<p>Số ki-lô-gam quýt còn lại là:  69 : 3 x 1 = 23 (kg quýt)</p>
+<p>Trước khi bán:</p>
+<p>Số quýt đựng trong 2 rổ 16kg và 23kg và có:  16 + 23 = 39 (kg)</p>
+<p>Số cam đựng trong các rổ: 11kg; 17kg; 18kg và có tất cả:  </p>
+<p class="align-center">11 + 17 + 18 = 46 (kg cam)</p>
+<p><strong>Bài 26:</strong> Tìm số có 4 chữ số chia hết cho 2; 3 và 5, biết rằng khi đổi chỗ các chữ số hàng đơn vị với hàng trăm hoặc hàng chục với hàng nghìn thì số đó không thay đổi.</p>
+<p>Hướng dẫn </p>
+<p>Khi đổi chỗ các chữ số hàng đơn vị với hàng trăm hoặc hàng chục với hàng nghìn thì số đó không thay đổi cho ta biết 2 cặp chữ số này giống nhau.</p>
+<p>Số chia hết cho 2, cho 3 và cho 5 là số tròn chục chia hết cho 3. </p>
+<p>Ta được:   <img src="./media/img-0065.png" alt="" class="inline-eq" style="width:29.2pt;height:19.5pt;" /></p>
+<p>Để <img src="./media/img-0066.png" alt="" class="inline-eq" style="width:29.2pt;height:19.5pt;" /> chia hết cho 3 khi: a + a là số chia hết cho 3.</p>
+<p>Tổng 2 số có 1 chữ số giống nhau chia hết cho 3 thì có: 3 và 3; 6 và 6 ; 9 và 9 (loại 0 và 0)</p>
+<p>Các số đó là:   <strong>3030; 6060; 9090</strong> </p>
+<p><strong>Bài 27: </strong>Tìm số tự nhiên nhỏ nhất, biết rằng khi chia số này cho 29 thì dư 5 và khi chia cho 31 thì dư 28.</p>
+<p>Hướng dẫn </p>
+<p>Nếu số đó bớt đi 5 đơn vị thì chia hết cho 29 và chia cho 31 dư:</p>
+<p class="align-center">28 – 5 = 23.</p>
+<p>Hiệu của 31 và 29:         31 - 29 = 2</p>
+<p>Thương của phép chia cho 31 là: (29 - 23) : 2 = 3</p>
+<p>            (Hoặc. Gọi a là thương lúc này của phép chia cho 31.</p>
+<p>                        2 x a + 23 = 29        =&gt;     a = 3)</p>
+<p>Số cần tìm là: 31 x 3 + 28 = 121</p>
+<p>Đáp số:  121 </p>
+<p><strong>Bài 28: </strong>Cho: M là số chia 5 dư 2; N là số chia 5 dư 3.</p>
+<p class="align-center">P = 2003 x M + 2004 x N</p>
+<p>Tính xem P chia 5 dư mấy?</p>
+<p>Hướng dẫn </p>
+<p>Do M chia 5 dư 2 nên M x 2003 chia 5 có số dư bằng số dư của:</p>
+<p> (2 x 2003) : 5 = 801 chia cho 5 (dư 1).</p>
+<p>Do N chia 5 dư 3 nên N x 2004 chia 5 có số dư bằng số dư của:</p>
+<p>(3 x 2004) : 5 = 1202 chia cho 5 (dư 2).</p>
+<p>Suy ra P chia cho 5 dư 1 + 2 = 3</p>
+<p> Đáp số: 3</p>
+<p><strong>Bài 29: </strong>Tìm tất cả các  số chẵn có ba chữ số mà khi chia mỗi số đó cho 9 ta được thương là số có 3 chữ số.</p>
+<p>                Giải</p>
+<p>Số có 3 chữ số nhỏ nhất là 100.</p>
+<p>Số chẵn có 3 chữ số nhỏ nhất chia hết cho 9 có thương là số có 3 chữ số là: &emsp;&emsp;&emsp;100 x 9 = 900</p>
+<p>Số chẵn có 3 chữ số lớn nhất chia hết cho 9 là: 999</p>
+<p>Để là số chẵn có 3 chữ số chia hết cho 9 nên số này cách liền số kia:</p>
+<p class="align-center">9 x 2 = 18 đơn vị.</p>
+<p>Các số đó là:  900 ; 918 ; 936 ; 954 ; 972 ; 990 </p>
+<p><strong>Bài 30: </strong>Tìm số tự nhiên a nhỏ nhất sao cho a chia cho 2 dư 1, chia cho 5 dư 1, chia cho 7 dư 3 và chia hết cho 9.</p>
+<p>Hướng dẫn </p>
+<p>Vì a chia cho 2 dư 1, chia cho 5 cũng dư 1 nên a có chữ số tận cùng là 1.</p>
+<p>Vì tận cùng là 1 nên số nhỏ nhất chia hết cho 9 là 81. Mà 81 : 7 = 11 (dư 4) _ Loại.</p>
+<p>Số nhỏ nhất có 3 chữ số có tận cùng là 1 mà chia hết cho 9 là 171. </p>
+<p>Ta có: 171 : 7 = 24 (dư 3) (thỏa mãn)</p>
+<p>Vậy  a = 171 </p>
+<p><strong>Đáp số: 171</strong></p>
+<p><strong>Bài 31: </strong>Tìm số tự nhiên, biết rằng số đó chia cho 72 dư 28 và chia cho 75 dư 7; hai thương bằng nhau.</p>
+<p>Hướng dẫn </p>
+<p>Số bị chia giảm đi 7 đơn vị thì chia hết cho 75 và chia cho 72 còn dư:</p>
+<p class="align-center">28 – 7 = 21.</p>
+<p>Do 72 kém hơn 75  là: 75 – 72 = 3</p>
+<p>Thương là:      21 : 3 = 7</p>
+<p>Số cần tìm:  7 x 72 + 28 = 532</p>
+<p><strong>Đáp số:  532</strong></p>
+<p><strong>Bài 32:</strong> Tìm số tự nhiên, biết rằng số đó chia cho 4 dư 1 và chia cho 9 dư 5; hiệu hai thương bằng 271.</p>
+<p>Hướng dẫn </p>
+<p>Cách 1:</p>
+<p>Do chia cho 4 dư 1 nên nếu số bị chia giảm đi 1 đơn vị sẽ chia hết cho 4 và lúc này chia cho 9 sẽ dư   5 – 1 = 4, thương của 2 phép chia không đổi.</p>
+<p>Cùng số bị chia thì Thương và Số chia tỉ lệ nghịch với nhau. Nên thương của phép chia cho 4 lớn hơn thương của phép chia cho 9.</p>
+<p>Giả sử thương của phép chia cho 9 bằng với thương của phép chia hết cho 4 thì số bị chia sẽ lớn hơn:     271 x 9 = 2439</p>
+<p>9 lớn hơn 4 là:    9 – 4 = 5</p>
+<p>Thương của phép chia cho 4 là:     (2439 – 4) : 5 = 487</p>
+<p>Số cần tìm:    487 x 4 + 1 = 1949</p>
+<p>Cách 2:</p>
+<p>Gọi thương phép chia cho 9 là a thì thương của phép chia cho 4 là a + 271</p>
+<p>Ta có: (a + 271) x 4 + 1 = a x 9 + 5</p>
+<p>4 x a + 1084 + 1 = 9 x a + 5</p>
+<p>5 x a     = 1080</p>
+<p>a = 1080 : 5 = 216</p>
+<p>Số cần tìm:    216 x 9 + 5 = 1949 </p>
+<p>Đáp số: 1949</p>
+<p><strong>Bài 33: </strong>Tính số học sinh của lớp 5A, biết rằng nếu chia 4 tổ thì thừa 3 bạn; nếu chia 5 tổ thì vừa hết. Số học sinh trong 1 tổ ở lần chia thứ nhất nhiều hơn lần chia thứ hai là 1 em.</p>
+<p>                Giải</p>
+<p>a) Cách 1 PP Đại số.</p>
+<p>- Gọi số HS trong mỗi tổ  khi chia cho 4 tổ là a (a&gt;3).</p>
+<p>Theo bài ra ta có: a x 4 + 3 = (a - 1) x 5</p>
+<p>=&gt; a x 4 + 3 = a x 5 - 5</p>
+<p>=&gt; a = 8</p>
+<p>Số HS của lớp 5 A là: 8 x 4 + 3 = 35 HS</p>
+<p>Đáp số: 35 HS</p>
+<p>b. Cách 2: PP thử chọn.</p>
+<p>Theo bài ra ta có số HS của lớp 5A là một số chia cho 4 dư 3 và chia hết cho 5; Số HS lớn hơn 4 x 3 + 3  = 15 em.</p>
+<p>Số chia cho 4 dư 3 là: 19; 23; 27; 31; 35; 39;...</p>
+<p>- Chỉ có 35 thoả mãn chia hết cho 5 và thoả mãn số em trong mỗi tổ bé hơn khi chia cho 4 tổ là 1.</p>
+<p> Vậy lớp 5A có 35 HS</p>
+<p>Đáp số: 35 em </p>
+<p><strong>Bài 34:</strong> Tìm A (A là số tự nhiên) biết nếu A : 54 dư 38, A chia 18 có thương bằng 14 và có số dư.</p>
+<p>Hướng dẫn </p>
+<p>Số 54 chia hết cho 18 có thương là 3 (54 : 18 = 3) và 38 : 18 = 2 (dư 2)</p>
+<p>Số A là:  18 x 14 + 2 = 254 </p>
+<p><strong>Đáp số: 254</strong></p>
+<p><strong>Bài 35: </strong>Cho:  12 x 13 x 14 x 15 x 16 x 17 = <img src="./media/img-0067.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" />. Tìm *</p>
+<p>Hướng dẫn </p>
+<p>Ta thấy:</p>
+<p>12 = 2 x 2 x 3</p>
+<p>14 = 2 x 7</p>
+<p>15 = 3 x 5</p>
+<p>Vậy tích <img src="./media/img-0068.png" alt="" class="inline-eq" style="width:59.2pt;height:19.5pt;" /> vừa chia hết cho 9 vừa chia hết cho 7.</p>
+<p>Để chia hết cho 9 thì * bằng 0 hoặc bằng 9  (8 + * + 1 + 0 + 7 + 2 + 0 chia hết cho 9).</p>
+<p>Nếu * = 0 thì 8010720 không chia hết cho 7 (loại)</p>
+<p>Nên   * = 9      (8910720 : 7 = 1272960 – thỏa mãn) </p>
+<p><strong>Đáp số: 9</strong></p>
+<p><strong>Bài 36: </strong>Tìm một số tự nhiên nhỏ nhất có các tính chất sau: khi chia số tự nhiên đó cho 3 dư 1, chia cho 4 dư 2, chia cho 5 dư 3, chia cho 6 dư 4, chia hết cho 11</p>
+<p>Hướng dẫn </p>
+<p>Số dư của các phép chia cho 3; 4; 5; 6 đều bé hơn số chia 2 đơn vị </p>
+<p>(3 – 1 = 4 – 2 = 5 – 3 = 6 – 4 = 2) nên khi thêm 2 vào số bị chia sẽ chia hết cho 3; 4; 5; 6 và số này chia cho 11 dư 2.</p>
+<p>Số bé nhất chia hết cho 3; 4; 5; 6 là:   3 x 4 x 5 = 60</p>
+<p>mà 60 : 11 = 5 (dư 5)</p>
+<p>Để chia cho 11 dư 2 thì gấp số dư lên một số lần thì số cần tìm cũng gấp 60 lên một số lần tương ứng.</p>
+<p>Thử chọn:</p>
+<p>5 x 1 = 5   chia cho 11 dư 5</p>
+<p>5 x 2 = 10 chia cho 11 dư 10</p>
+<p>5 x 3 = 15 chia cho 11 dư 4</p>
+<p>5 x 4 = 20 chia cho 11 dư 9</p>
+<p>5 x 5 = 25 chia cho 11 dư 3</p>
+<p>5 x 6 = 30 chia cho 11 dư 8</p>
+<p>5 x 7 = 35 chia cho 11 dư 2   (chọn)</p>
+<p>5 x 7 = 35 chia cho 11 dư 2 thì số cần tìm là:  (60 x 7) - 2 = 418</p>
+<p><strong>Đáp số: 418</strong></p>
+<p><strong>Bài 37: </strong>Tìm số tự nhiên nhỏ nhất khác 1 sao cho khi chia cho 2; 3; 4; 5 và 7 đều dư 1.</p>
+<p>Hướng dẫn </p>
+<p>Khi chia cho 2; 3; 4; 5 và 7 đều dư 1 thì số cần tìm giảm đi 1 đơn vị sẽ chia hết cho 2; 3; 4; 5; 7.</p>
+<p>Số chia hết cho 4 sẽ chia hết cho 2, vậy số nhỏ nhất chia hết cho 2; 3; 4; 5; 7 khác 1 là:   3 x 4 x 5 x 7 = 420</p>
+<p>Số cần tìm là:  420 + 1 = 421</p>
+<p><strong>Đáp số: 421</strong></p>
+<p><strong>Bài 38:</strong> Đem chia 449 và 826 cho cùng một số tự nhiên a thì được số dư lần lượt là 8 và 7. Số a lớn nhất thỏa mãn là:….</p>
+<p>Hướng dẫn </p>
+<p>Để 449 chia hết cho a khi  449 - 8 = 441</p>
+<p>            441= 3 x 3 x 7 x 7</p>
+<p>Để 826 chia hết cho a khi  826 - 7 = 819</p>
+<p>            819 = 3 x 3 x 7 x 13</p>
+<p>Số cần tìm là:  3 x 3 x 7 = 63</p>
+<p>Đáp số: 63</p>
+<p><strong>Bài 39: </strong>Có bao nhiêu số gồm 4 chữ số chia hết cho 11 và tổng các chữ số của số đó cũng chia hết cho 11</p>
+<p>Hướng dẫn </p>
+<p>Từ dấu hiệu số các số có 4 chữ số có tổng 4 chữ số chia hết cho 11 là tổng các chữ số ở hàng số chẵn và tổng các chữ số ở hàng số lẽ đều chia hết cho 11 ví dụ  2090 có 2 + 9 =11 chia hết cho 11 và 0 + 0 = 0 chia hết cho 11</p>
+<p>Có các cặp hàng ngàn và nhà chục:</p>
+<p>2*9*; 3*8*; 4*7*; 5*6*; 6*5*; 7*4*; 8*3*; 9*2*  có 8 trường hợp.</p>
+<p>Hàng trăm và hàng đơn vị:</p>
+<p>*0*0; *2*9; *3*8; *4*7; *5*6; *6*5; *7*4; 8*3*; *9*2 có 9 trường hợp</p>
+<p>Nên có   8 x 9 = 72 (số) </p>
+<p>Đáp số: 72 số</p>
+<p><strong>Bài 40:</strong> Trong một phép chia 2 số tự nhiên. Biết thương bằng 3, số dư bằng 7, và biết số bị chia hơn số chia 199 đơn vị. Tìm 2 số đó.</p>
+<p>Hướng dẫn </p>
+<p>Một phép chia có số dư là 7, khi bớt ở số bị chia 7 đơn vị thì trở thành phép chia hết. Lúc này số bị chia hơn số chia: 199 – 7 = 192 (đơn vị)</p>
+<p class="ascii-diagram">Ta có sơ đồ:</p>
+<p class="ascii-diagram">Số lớn đã giảm đi 7:      |-----|-----|-----|</p>
+<p class="ascii-diagram">Số bé:                            |-----|   192</p>
+<p class="ascii-diagram">Hiệu số phần bằng nhau:     3 - 1 = 2 (phần)</p>
+<p>Số bé:   192 : 2 = 96</p>
+<p>Số lớn:   96 + 199 = 295</p>
+<p>Đáp số: 96; 295</p>
+<p><strong>Bài 41: </strong>Tìm thương của một phép chia hết, biết số bị chia là 1339 và số chia là số tự nhiên có hai chữ số</p>
+<p>Hướng dẫn </p>
+<p>Ta thấy:   1339 = 13 x 103</p>
+<p>mà 13 là số có 2 chữ số nên thương của phép chia đó là 103</p>
+<p>(1339 : 13 = 103)</p>
+<p>Đáp số: 103</p>
+<p><strong>Bài 42: </strong>Cho số tự nhiên a. Khi chia 350 cho a thì dư 14, còn khi chia 320 cho a thì dư 26. Vậy a =....</p>
+<p>Hướng dẫn </p>
+<p>Để chia hết cho a thì  350 - 14 = 336</p>
+<p>Tương tự:   320 - 26 = 294           (a &gt; 26)</p>
+<p>Mà:  336 = 2 x 2 x 2 x 2 x 3 x 7  và  294 = 2 x 3 x 7 x 7</p>
+<p>Vậy để 336 và 294 cùng chia hết cho a thì a sẽ là: 2 x 3 x 7 = 42</p>
+<p>Đáp số:  42</p>
+<p><strong>Bài 43: </strong>Khi chia 1 số tự nhiên cho 41, một  học sinh đã chép nhầm chữ số hàng trăm của số bị chia là 3 thành 8 và chữ số hàng đơn vị là 8 thành 3 nên được thương là 155, dư 3. Tìm thương đúng và số dư trong phép chia đó.</p>
+<p>Hướng dẫn </p>
+<p>Số bị chia trong phép chia sai là: 41 x 155 + 3 = 6358</p>
+<p>Do chép nhần nên số bị chia đúng là: 6853</p>
+<p>Phép chia đó là: 6853 : 41 = 167 dư 6</p>
+<p>Đáp số: Thương 167; số dư 6 </p>
+<p><strong>Bài 44: </strong>Tìm số <img src="./media/img-0069.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" />. Biết  <img src="./media/img-0070.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> + <img src="./media/img-0071.png" alt="" class="inline-eq" style="width:22.5pt;height:19.5pt;" /> + <img src="./media/img-0072.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + a = 5135</p>
+<p>            (Cách giải bằng cách sử dụng tính chất PHÉP CHIA CÓ DƯ.)</p>
+<p>Hướng dẫn </p>
+<p><img src="./media/img-0073.png" alt="" class="inline-eq" style="width:30.0pt;height:19.5pt;" /> + <img src="./media/img-0074.png" alt="" class="inline-eq" style="width:22.5pt;height:19.5pt;" /> + <img src="./media/img-0075.png" alt="" class="inline-eq" style="width:15.8pt;height:19.5pt;" /> + a = 5135</p>
+<p>Sắp xếp lại các chữ số ta có: </p>
+<p><img src="./media/img-0076.png" alt="" class="inline-eq" style="width:27.0pt;height:18.8pt;" /> + <img src="./media/img-0077.png" alt="" class="inline-eq" style="width:23.2pt;height:19.5pt;" /> + <img src="./media/img-0078.png" alt="" class="inline-eq" style="width:12.0pt;height:18.8pt;" /> + d = 1111 x a + 111 x b + 11 x c + d = 5135</p>
+<p>Như vậy:</p>
+<p>5135 : 1111 = a (dư  _  111 x b + 11 x c + d)</p>
+<p>5135 : 1111 = 4 (dư  871)</p>
+<p>a = 4 và  111 x b + 11 x c + d = 871</p>
+<p>Tương tự: 871 : 111 = 7 (dư 94)</p>
+<p>b = 7 và 11 x c + d = 94</p>
+<p>Tương tự: 94 : 11 = 8 (dư 6)</p>
+<p>c = 8 và d = 6</p>
+<p>Số cần tìm là:  4786</p>
+<p><strong>Đáp số: 4786</strong></p>
+<p><strong>Bài 45: </strong>Cho một số có 6 chữ số. Nếu đem số này cộng với các số chỉ lớp đơn vị và lớp nghìn của số đó (mỗi số đều gồm ba chữ số được giữ nguyên thứ tự trong số đã cho) thì được kết quả là 124035. Tìm số đã cho.</p>
+<p>Hướng dẫn </p>
+<p>Số đã cho có dạng: <img src="./media/img-0079.png" alt="" class="inline-eq" style="width:42.0pt;height:19.5pt;" /> + <img src="./media/img-0080.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> + <img src="./media/img-0081.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" /> = 124035</p>
+<p><img src="./media/img-0082.png" alt="" class="inline-eq" style="width:44.2pt;height:19.5pt;" /> + <img src="./media/img-0083.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" /> + <img src="./media/img-0084.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> + <img src="./media/img-0085.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" />= 124035</p>
+<p><img src="./media/img-0086.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> x (1001) + <img src="./media/img-0087.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" /> x 2 = 124035</p>
+<p>Sử dụng tính chất phép chia có dư. Ta được:</p>
+<p>124035 : 1001 = <img src="./media/img-0088.png" alt="" class="inline-eq" style="width:21.0pt;height:19.5pt;" /> (dư:   <img src="./media/img-0089.png" alt="" class="inline-eq" style="width:24.8pt;height:19.5pt;" />x 2)</p>
+<p>124035 : 1001 = 123 (dư:   912)</p>
+<p>Suy ra:</p>
+<p><img src="./media/img-0090.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" /> x 2 = 912</p>
+<p><img src="./media/img-0091.png" alt="" class="inline-eq" style="width:21.8pt;height:19.5pt;" /> = 912 : 2 = 456</p>
+<p>Số cần tìm:   123456</p>
+<p><strong>Bài 46: </strong>Một phép chia có thương bằng 82, số dư bằng 47, số bị chia nhỏ hơn 4000.Tìm số chia.</p>
+<p>Hướng dẫn </p>
+<p>Ta thấy 4000 : 82 = 48 (dư 64)</p>
+<p>64 lớn hơn 47 nên số bị chia nhỏ hơn 4000 là:</p>
+<p>82 x 48 + 47 = 3983</p>
+<p>Vậy số chia là 48.</p>
+<p>Đáp số: 48</p>
+<p><strong>Bài 47:</strong> Thương của hai số là 30, số dư là 64. Nếu thêm 179 vào số bị chia giữ nguyên số chia thì phép chia vừa chia hết và thương là 33. Tìm số bị chia</p>
+<p>Hướng dẫn </p>
+<p>Tổng của 179 và 64 là: 179 + 64 = 243</p>
+<p>Thương tăng thêm là: 33 – 30 = 3</p>
+<p>Số chia là:&emsp;243 : 3 = 81</p>
+<p>Số bị chia là: 30 x 81 + 64 = 2494</p>
+<p>Đáp số:  2494</p>
+<p><strong>Bài 48:</strong> Số tự nhiên A được viết bởi 2015 chữ số 6. Hỏi nếu lấy số A chia cho 15 thì số dư là bao nhiêu, nếu lấy thương là số tự nhiên?</p>
+<p>Hướng dẫn </p>
+<p>Ta thấy 15 x 4 = 60 hay 60 chia hết cho 15.</p>
+<p>Số đó có dạng: 6 + 60 + 600 + 6000 + …….</p>
+<p>Nên số dư phép chia đó chính là số dư của phép chia: 6 : 15 = 0 (dư 6)</p>
+<p>Số dư đó là:  6</p>
+<p><strong>Đáp số: 6</strong></p>
+<p><strong>Bài 49: </strong>Khi chia một số tự nhiên A cho 23 ta được thương là 21 và còn dư. Chia số A này cho 92 ta được số dư là 30. Tìm số A.</p>
+<p>Hướng dẫn </p>
+<p>Ta thấy: 92 = 23 x 4.</p>
+<p>Số dư của phép chia A cho 23 là: 30 – 23 = 7.</p>
+<p>Số A là: 21 x 23 + 7 = 490</p>
+<p><strong>Đáp số:  490</strong></p>
+<p><strong>Bài 50: </strong>Chia hai số có 5 chữ số cho nhau, có số dư là 49993. Hãy tìm số bị chia  biết rằng nó chia hết cho 8?</p>
+<p>Hướng dẫn </p>
+<p>Gọi số chia là a và thương là b ta có:   a x b + 49993 chia hết cho 8.</p>
+<p>Số chia lớn hơn 49993 vậy thương bé hơn 2 (vì số bị chia có 5 chữ số). Thương bằng 1.</p>
+<p>Tổng a + 49993 &lt; 100 000 và chia hết cho 8.</p>
+<p>Ta thấy  49993 : 8 dư 1</p>
+<p>Vậy để a + 49993 chia hết cho 8 thì a bằng:</p>
+<p>49993 + (8 – 1 – 1) = 49999</p>
+<p>(Vì  a = 49993 + (8 x 2 – 1 – 1) thì số bị chia có nhiều hơn 5 chữ số)</p>
+<p>Số bị chia là:  1 x 49 999 + 49993 = 99992</p>
+<p>Đáp số:  99992</p>
+<p><strong>Bài 51: </strong>Một số được viết bằng 2006 chữ số 7. Hỏi phải cộng thêm vào số đó ít nhất bao nhiêu đơn vị để được một số chia hết cho 63</p>
+<p>Hướng dẫn </p>
+<p>Chia hết cho 63 thì chia hết cho 7 và chia hết cho 9 mà số có các chữ số 7 đều chia hết cho 7.</p>
+<p>Ta thấy  2006 x 7 = 14042</p>
+<p>Để 14042 chia hết cho 9 ta cần thêm vào 7 đơn vị để được 14049 chia hết cho 9.</p>
+<p>Số này chia hết cho 7 nên thêm vào 7 đơn vị cũng chia hết cho 7.</p>
+<p>Vậy để số này chia hết cho 63 cần thêm vào 7 đơn vị.</p>
+<p>Đáp số: 7</p>
+<p><strong>Bài 52:</strong> Một số được viết bằng 2003 chữ số 7. Hỏi phải cộng thêm vào số đó ít nhất bao nhiêu đơn vị để được một số chia hết cho 35</p>
+<p>Hướng dẫn </p>
+<p>Chia hết cho 35 thì chia hết cho 7 và chia hết cho 5 mà số có các chữ số 7 đều chia hết cho 7.</p>
+<p>Để chia hết cho 5 thì chữ số tận cùng bằng 0 hoặc bằng 5.</p>
+<p>Vậy cần thêm vào số đã cho một số chia hết cho 7 có hàng đơn vị bằng 3 hoặc bằng 8.</p>
+<p>Số bé nhất chia hết cho 7 có chữ số tận cùng là 3 hoặc 8 là số: 7 x 4 = 28</p>
+<p>Vậy để số này chia hết cho 35 cần thêm vào 28 đơn vị.</p>
+<p><strong>Đáp số: 28</strong></p>
+    </main>
+  </article>
+</body>
+</html>

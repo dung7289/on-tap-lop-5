@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 8: DANG TOAN TINH NGUOC TU CUOI</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 8: DANG TOAN TINH NGUOC TU CUOI</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>DẠNG TOÁN TÍNH NGƯỢC TỪ CUỐI</strong></p>
+<p><strong>Bài 1</strong>: Một cửa hàng lần thứ nhất bán được <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thóc trong kho, lần thứ hai bán được <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số thóc còn lại sau khi bán lần đầu, lần thứ ba bán được <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số thóc còn lại sau khi bán lần thứ hai. Sau ba lần bán, trong kho còn lại 600kg thóc. Hỏi lúc đầu trong kho có bao nhiêu ki-lô-gam thóc?</p>
+<p class="align-justify"><strong>Bài 2</strong>: Một người bán 1 can dầu; lần thứ nhất bán <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" />can; lần thứ hai bán <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />số dầu còn lại. Cuối cùng còn lại 6lít trong can. Lúc đầu can chứa số lít là : ……….. lít.</p>
+<p><strong>Bài 3:</strong> Một người bán 1 bao gạo; lần thứ nhất bán 3kg; lần thứ hai bán<img src="./media/img-0006.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /> số còn lại thì còn lại 18kg. Lúc đầu bao gạo nặng ….. kg.  </p>
+<p><strong>Bài 4:</strong> Một kho nhập về 2 đợt được 168 tấn. Nếu đợt thứ nhất bớt đi 34 tấn và đợt thứ hai nhập thêm 34 tấn thì số tấn nhập 2 đợt bằng nhau.  Đợt thứ I : ….. tấn; đợt thứ hai : ….. tấn.       </p>
+<p><strong>Bài 5:</strong> Tìm độ dài một cuộn dây, biết nếu lấy<img src="./media/img-0007.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />cuộn dây bớt đi<img src="./media/img-0008.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> rồi gấp 3 lần được 18 m. Độ dài sợi dây đó là : ……. m </p>
+<p class="align-justify"><strong>Bài 6:</strong> Một quầy vải bán lần thứ nhất 2m, lần thứ nhất bán <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số mét vải còn lại và <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> m, lần thứ ba bán <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số mét vải còn lại sau 2 lần bán và <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />m, lần thứ tư bán <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số mét vải còn lại sau 3 lần bán và <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />m, như vậy là vừa hết. Hỏi quầy đã bán tất cả bao nhiêu mét vải?</p>
+<p class="align-justify"><strong>Bài 7:</strong> Có ba thùng đựng nước. Người ta đổ <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />lượng nước của thùng thứ nhất sang thùng thứ hai, sau đó lại đổ <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> lượng nước ở thùng thứ hai sang thùng thứ ba và cuối cùng đổ <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> lượng nước ở thùng thứ ba sang thùng thứ nhất thì mỗi thùng đều có đúng 9 lít nước. Tính xem mỗi thùng lúc đầu chứa bao nhiêu lít nước?</p>
+<p><strong>Bài 8:</strong>  Hai kho thóc chứa 10 tấn thóc. Nếu chuyển từ kho thứ nhất sang kho thứ hai 600 kg thì số thóc ở 2 kho bằng nhau. Tính số thóc ở kho thứ nhất.</p>
+<p><strong>Bài 9:</strong> Có một người có một cuộn dây. Ban đầu anh ta cắt một nửa cho bạn. Sau đó anh ta lấy một nửa của phần còn lại làm dây gầu múc nước. Tiếp theo anh ta lấy một nửa của số còn lại để buộc đồ, số còn lại được anh ta chia 2/5 cho một chú bé làm đồ chơi. Cuối cùng sợi dây của anh ta chỉ còn lại có 30cm. Hỏi chiều dài ban đầu của sợi dây?</p>
+<p><strong>Bài 10:</strong> Người lái xe trước khi đi thấy chỉ còn <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> bình xăng. Sợ không đủ , người đó mua thêm 15 lít xăng nữa .Khi về tới nhà thấy chỉ còn <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> thùng xăng và tính ra đã tiêu thụ hết 30 lít xăng trong chuyến đi đó .Hỏi thùng xăng của xe đó chứa được bao nhiêu lít xăng?</p>
+<p><strong>Bài 11:</strong> Người ta cộng 5 số và chia cho 5 thì được 138. Nếu xếp các số theo thứ tự lớn dần thì cộng 3 số đầu tiên và chia cho 3 sẽ được 127, cộng 3 số cuối và chia cho 3 sẽ được 148. Bạn có biết số đứng giữa theo thứ tự trên là số nào không ?<br /></p>
+<hr class="page-break" />
+<p class="align-center">Hướng dẫn giải</p>
+<p>Bài 1: Một cửa hàng lần thứ nhất bán được <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thóc trong kho, lần thứ hai bán được <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số thóc còn lại sau khi bán lần đầu, lần thứ ba bán được <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số thóc còn lại sau khi bán lần thứ hai. Sau ba lần bán, trong kho còn lại 600kg thóc. Hỏi lúc đầu trong kho có bao nhiêu ki-lô-gam thóc?</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Sau khi bán lần thứ 2 kho còn lại số thóc là:</p>
+<p class="align-center">600 : ( 1 - <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) = 900 (kg)</p>
+<p class="align-center">Sau khi bán lần thứ nhất kho còn lại số thóc là:</p>
+<p class="align-center">900 : ( 1 - <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) = 1350 (kg)</p>
+<p class="align-center">Lúc đầu cửa hàng có số thóc là:</p>
+<p class="align-center">1350 : ( 1 - <img src="./media/img-0025.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) =2025 (kg)</p>
+<p class="align-center">&emsp;&emsp;&emsp;Đáp số: 2025kg thóc</p>
+<p class="align-justify">Bài 2: Một người bán 1 can dầu; lần thứ nhất bán <img src="./media/img-0026.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" />can; lần thứ hai bán <img src="./media/img-0027.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />số dầu còn lại. Cuối cùng còn lại 6lít trong can. Lúc đầu can chứa số lít là : ……….. lít.</p>
+<p>Bài giải </p>
+<p class="align-center">Sau khi bán lần 1 trong can còn số dầu là: 6 : ( 1 - <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) = 24 (l)</p>
+<p class="align-center">Số dầu trong can lúc đầu là:  24 : (1 - <img src="./media/img-0029.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) = 36 (l)</p>
+<p class="align-center">&emsp;&emsp;&emsp;Đáp số: 36l dầu</p>
+<p>Bài 3: Một người bán 1 bao gạo; lần thứ nhất bán 3kg; lần thứ hai bán<img src="./media/img-0030.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /> số còn lại thì còn lại 18kg. Lúc đầu bao gạo nặng ….. kg.  </p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Sau khi bán lần 1 bao gạo còn lại số ki-lô-gam là:</p>
+<p class="align-center">18 : ( 1 - <img src="./media/img-0031.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) = 27 (kg)</p>
+<p class="align-center">Bao gạo nặng số ki-lô-gam là: 27 + 3 = 30 (kg)</p>
+<p class="align-center">&emsp;&emsp;Đáp số: 30kg gạo</p>
+<p>Bài 4: Một kho nhập về 2 đợt được 168 tấn. Nếu đợt thứ nhất bớt đi 34 tấn và đợt thứ hai nhập thêm 34 tấn thì số tấn nhập 2 đợt bằng nhau. </p>
+<p>Đợt thứ I : ….. tấn; đợt thứ hai : ….. tấn.      </p>
+<p class="align-center">Bài giải</p>
+<p class="align-justify">Nếu đợt thứ nhất bớt đi 34 tấn và đợt thứ hai nhập thêm 34 tấn thì mỗi kho có số tấn là: 168 : 2 = 84 (kg)</p>
+<p class="align-justify">Đợt I nhập về số tấn là: 84 + 34 = 118 (tấn)</p>
+<p class="align-justify">Đợt II nhập về số tấn là: 84 – 34 = 50 (tấn)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;Đáp số: 118 tấn; 34 tấn</p>
+<p>Bài 5: Tìm độ dài một cuộn dây, biết nếu lấy<img src="./media/img-0032.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />cuộn dây bớt đi<img src="./media/img-0033.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> rồi gấp 3 lần được 18m.</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Độ dài cuộn dây khi chưa gấp lên 3 lần là: 18 : 3 = 6 (m)</p>
+<p class="align-center">Độ dài cuộn dây khi chưa bớt đi <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> là: 6 : ( 1 - <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />) = 7 (m)</p>
+<p class="align-center">Độ dài cuộn dây là: 7 x 4 = 28 (m)</p>
+<p class="align-center">&emsp;&emsp;&emsp;Đáp số: 28m</p>
+<p class="align-justify">Bài 6: Một quầy vải bán lần thứ nhất 2m, lần thứ nhất bán <img src="./media/img-0036.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số mét vải còn lại và <img src="./media/img-0037.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />m, lần thứ ba bán <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />số mét vải còn lại sau 2 lần bán và <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />m, lần thứ tư bán <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số mét vải còn lại sau 3 lần bán và <img src="./media/img-0041.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />m, như vậy là vừa hết. Hỏi quầy đã bán tất cả bao nhiêu mét vải?</p>
+<p class="align-justify">Hướng dẫn:</p>
+<p class="align-justify">&emsp;Số mét vải còn lại sau lần bán thứ 3 là: <img src="./media/img-0042.png" alt="" class="inline-eq" style="width:12.0pt;height:34.0pt;" />x 2 = 1 (m)</p>
+<p class="align-justify">&emsp;Số mét vải còn lại sau lần bán thứ 2 là: <img src="./media/img-0043.png" alt="" class="inline-eq" style="width:77.0pt;height:37.0pt;" /> (m)</p>
+<p class="align-justify">&emsp;Số mét vải còn lại sau lần bán thứ nhất là: <img src="./media/img-0044.png" alt="" class="inline-eq" style="width:79.0pt;height:37.0pt;" /> (m)</p>
+<p class="align-justify">&emsp;Quầy đã bán số mét vải là: 7 + 2 = 9 (mét)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;Đáp số: 9m</p>
+<p class="align-justify"><strong>Bài 7:</strong> Có ba thùng đựng nước. Người ta đổ <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />lượng nước của thùng thứ nhất sang thùng thứ hai, sau đó lại đổ <img src="./media/img-0046.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> lượng nước ở thùng thứ hai sang thùng thứ ba và cuối cùng đổ <img src="./media/img-0047.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> lượng nước ở thùng thứ ba sang thùng thứ nhất thì mỗi thùng đều có đúng 9 lít nước. Tính xem mỗi thùng lúc đầu chứa bao nhiêu lít nước?</p>
+<p>Hướng dẫn </p>
+<div class="doc-svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="720.0 -159.0 5220.0 2779.0" width="348" height="185"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker></defs><rect x="900.0" y="668.0" width="900.0" height="900.0" rx="30" fill="#EFF6FF" stroke="#2563EB" stroke-width="11.6"/><text x="1350.0" y="1167.0" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="140" fill="#0F172A">9 lít</text><rect x="2880.0" y="668.0" width="900.0" height="900.0" rx="30" fill="#EFF6FF" stroke="#2563EB" stroke-width="11.6"/><text x="3330.0" y="1167.0" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="140" fill="#0F172A">9 lít</text><rect x="4860.0" y="668.0" width="900.0" height="900.0" rx="30" fill="#EFF6FF" stroke="#2563EB" stroke-width="11.6"/><text x="5310.0" y="1167.0" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="140" fill="#0F172A">9 lít</text><rect x="2010.0" y="21.0" width="624.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="11.6"/><text x="2322.0" y="297.0" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="140" fill="#0F172A">1/3</text><rect x="3960.0" y="21.0" width="624.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="11.6"/><text x="4272.0" y="297.0" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="140" fill="#0F172A">1/4</text><rect x="2985.0" y="1986.0" width="746.0" height="454.0" rx="30" fill="#FFFFFF" stroke="none" stroke-width="11.6"/><text x="3358.0" y="2262.0" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="140" fill="#0F172A">1/10</text></svg></div>
+<p>Thùng 3 đổ sang thùng thứ nhất <img src="./media/img-0048.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> nên còn lại <img src="./media/img-0049.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> là 9 lít nên trước khi đổ có 10 lít.</p>
+<p>Thùng thứ nhất sau khi đổ <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thì còn:  9 – 1 = 8 (lit)</p>
+<p>8 lít ứng với <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thì lượng nước thùng I ban đầu là: 8 : 2 x 3 = 12 (lít)</p>
+<p>Thùng I đổ sang thùng II: 12 x <img src="./media/img-0052.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 4 (lit)</p>
+<p><img src="./media/img-0053.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thùng II bằng 9 lít nên trước khi đổ sang thùng III sẽ là: 9 : 3 x 4 = 12 (lít)</p>
+<p>Lượng nước thùng II ban đầu là: 12 – 4 = 8 (lit)</p>
+<p>Lượng nước thùng III ban đầu là: 9 x 3 – (12 + 8) = 7 (lít)</p>
+<p>Đáp số:  <strong>I:  12 lít  ;  II:  8 lít  ;  III:  7 lít</strong></p>
+<p><strong>Bài 8:</strong>  Hai kho thóc chứa 10 tấn thóc. Nếu chuyển từ kho thứ nhất sang kho thứ hai 600 kg thì số thóc ở 2 kho bằng nhau. Tính số thóc ở kho thứ nhất.</p>
+<p>Hướng dẫn </p>
+<p>10 tấn = 10 000kg</p>
+<p>Số thóc kho thứ nhất hơn số thóc kho thứ hai là: 600 x 2 = 1200 (kg)</p>
+<p>Số thóc kho thứ nhất là: (10 000 + 1200) : 2 = 5600 (kg)</p>
+<p>Đáp số:  <strong>5600 kg</strong></p>
+<p><strong>Bài 9:</strong> Có một người có một cuộn dây. Ban đầu anh ta cắt một nửa cho bạn. Sau đó anh ta lấy một nửa của phần còn lại làm dây gầu múc nước. Tiếp theo anh ta lấy một nửa của số còn lại để buộc đồ, số còn lại được anh ta chia 2/5 cho một chú bé làm đồ chơi. Cuối cùng sợi dây của anh ta chỉ còn lại có 30cm. Hỏi chiều dài ban đầu của sợi dây?</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0054.png" alt="" class="block-fig" /></p>
+<p class="align-justify">Xem trước khi cho chú bé làm đồ chơi có 5 phần thì đoạn dây còn lại có số phần ứng với 30cm là: &emsp;5 – 2 = 3 (phần)</p>
+<p class="align-justify">Số phần bằng nhau của cả đoạn dây là: 5 x 2 x 2 x 2 = 40 (phần)</p>
+<p class="align-justify">Chiều dài sợi dây là:  30 : 3 x 40 = 400 (cm)</p>
+<p class="align-justify">Đáp số:  <strong>400 chứng minh</strong></p>
+<p><strong>Bài 10:</strong> Người lái xe trước khi đi thấy chỉ còn <img src="./media/img-0055.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> bình xăng. Sợ không đủ , người đó mua thêm 15 lít xăng nữa .Khi về tới nhà thấy chỉ còn <img src="./media/img-0056.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> thùng xăng và tính ra đã tiêu thụ hết 30 lít xăng trong chuyến đi đó .Hỏi thùng xăng của xe đó chứa được bao nhiêu lít xăng?</p>
+<p>Hướng dẫn </p>
+<p>Số lít xăng tiêu thụ nhiều hơn số xăng mua thêm là: 30 – 15 = 15 (lít)</p>
+<p>15 lít xăng này tương ứng với: <img src="./media/img-0057.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> – <img src="./media/img-0058.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0059.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (bình xăng)</p>
+<p>Số lít xăng mà bình xăng xe chứa được là: 15 : 3 x 10 = 50 (lít)</p>
+<p class="align-justify">Đáp số:   <strong>50 lít</strong>                          </p>
+<p><strong>Bài 11:</strong> Người ta cộng 5 số và chia cho 5 thì được 138. Nếu xếp các số theo thứ tự lớn dần thì cộng 3 số đầu tiên và chia cho 3 sẽ được 127, cộng 3 số cuối và chia cho 3 sẽ được 148. Bạn có biết số đứng giữa theo thứ tự trên là số nào không ?<br />Hướng dẫn </p>
+<p>138 là trung bình cộng của 5 số, nên tổng 5 số là : 138 x 5 = 690.<br />Tổng của ba số đầu tiên là : 127 x 3 = 381.<br />Tổng của ba số cuối cùng là : 148 x 3 = 444.<br />Tổng của hai số đầu tiên là : 690 - 444 = 246.<br />Số ở giữa là số đứng thứ ba, nên số ở giữa là : 381 - 246 = <strong>135.</strong></p>
+    </main>
+  </article>
+</body>
+</html>

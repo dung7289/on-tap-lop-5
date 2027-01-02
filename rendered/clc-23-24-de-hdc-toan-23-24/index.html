@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DE+ HDC TOÁN 23-24</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">DE+ HDC TOÁN 23-24</h1>
+      <span class="doc-banner-meta">Đề CLC Lê Quý Đôn (2023–2025) • Toán • 2023-2024</span>
+    </header>
+    <main class="doc-content">
+<p>&emsp;</p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center">PHÒNG GD&amp;ĐT TP. BẮC GIANG</p>
+<p class="align-center"><strong>HĐ TUYỂN SINH VÀO LỚP 6</strong><strong> CLC</strong></p>
+<p class="align-center"><strong>NĂM HỌC 2023-2024</strong></p></td><td><p class="align-center"><strong>ĐỀ</strong><strong> KIỂM TRA NĂNG LỰC MÔN </strong><strong>TOÁN</strong></p>
+<p class="align-center"><em>Thời gian làm bài: </em><em>60</em><em> phút (không kể thời gian phát đề) </em></p>
+<p class="align-center"><em>Ngày kiểm tra: 26/5/2023</em></p></td></tr></table></div>
+<p class="align-justify"><strong>PHẦN I. GHI KẾT QUẢ CÁC BÀI TOÁN SAU</strong></p>
+<p><strong>Câu 1.</strong> <em>(2 điểm).</em></p>
+<p>a) Tính: <img src="./media/image1_wmf.png" alt="" class="inline-eq" style="width:75.5pt;height:15.6pt;" />.</p>
+<p>b) Biết 85% của một số là 510. Tìm số đó.</p>
+<p class="align-justify">Đáp án:</p>
+<p class="align-center">a) ………………………………………&emsp;b) ………………………………………</p>
+<p><strong>Câu 2.</strong> <em>(2 điểm).</em></p>
+<p class="align-justify">a) Tìm số trung bình cộng của các số sau: 10,1; 11,2 và 15,3.</p>
+<p class="align-justify">b) Tính diện tích hình tam giác có độ dài đáy là 6m và chiều cao là 25dm.</p>
+<p class="align-justify">Đáp án:</p>
+<p class="align-center">a) ………………………………………&emsp;b) ………………………………………</p>
+<p><strong>Câu </strong><strong>3</strong><strong>.</strong> <em>(2 điểm).</em></p>
+<p class="align-justify">a) Một bánh xe đạp có đường kính là 65cm. Hỏi người đi xe đạp sẽ đi được bao nhiêu mét nếu bánh xe lăn trên mặt đất được 200 vòng ?</p>
+<p class="align-justify">b) Trước đây mua 60kg gạo phải trả 840 000 đồng. Hiện nay, giá bán mỗi ki-lô-gam gạo đã giảm 2000 đồng. Hỏi với 840 000 đồng, có thể mua được bao nhiêu ki-lô-gam gạo như thế ?</p>
+<p class="align-justify">Đáp án:</p>
+<p class="align-center">a) ………………………………………&emsp;b) ………………………………………</p>
+<p><strong>Câu </strong><strong>4</strong><strong>.</strong> <em>(2 điểm).</em> Cho dãy số: 0,2; 0,02; 0,002; … Hỏi:</p>
+<p class="align-justify">a) Số hạng thứ 1000 có bao nhiêu chữ số 0 ở phần thập phân ?</p>
+<p class="align-justify">b) Để viết từ số hạng thứ nhất đến số hạng thứ 100 phải dùng bao nhiêu chữ số 2 ?</p>
+<p class="align-justify">Đáp án:</p>
+<p class="align-center">a) ………………………………………&emsp;b) ………………………………………</p>
+<p><strong>Câu </strong><strong>5</strong><strong>.</strong> <em>(2 điểm)</em>.</p>
+<p>a) Tìm số tự nhiên <em>y</em><em>,</em> sao cho: <img src="./media/image2_wmf.png" alt="" class="inline-eq" style="width:51.6pt;height:32.1pt;" />.</p>
+<p class="align-justify">b) Một bể nước dạng hình hộp chữ nhật có thể tích 5,76m<sup>3</sup>. Đáy bể có chiều dài 2,4m, chiều rộng bằng <img src="./media/image3_wmf.png" alt="" class="inline-eq" style="width:12.2pt;height:32.1pt;" /> chiều dài. Tính chiều cao của bể.</p>
+<p class="align-justify">Đáp án:</p>
+<p class="align-center">a) ………………………………………&emsp;b) ………………………………………</p>
+<p class="align-justify"><strong>PHẦN II. TRÌNH BÀY LỜI GIẢI CÁC BÀI TOÁN SAU</strong></p>
+<p><strong>Câu </strong><strong>6</strong><strong>.</strong> <em>(2 điểm)</em>. </p>
+<p>a) Tìm <em>x</em>, biết: <img src="./media/image4_wmf.png" alt="" class="inline-eq" style="width:68.1pt;height:32.1pt;" /></p>
+<p>b) Tính bằng cách thuận tiện nhất: <img src="./media/image5_wmf.png" alt="" class="inline-eq" style="width:177.4pt;height:20.4pt;" /></p>
+<p class="align-justify"><strong>Câu 7.</strong> <em>(2 điểm)</em>. Một thư viện có 12 000 quyển sách. Cứ sau mỗi năm, số sách của thư viện lại được tăng thêm 25% (so với số sách của năm trước). Hỏi sau hai năm, thư viện đó có tất cả bao nhiêu quyển sách ?</p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-justify"><strong>Câu </strong><strong>8</strong><strong>.</strong> <em>(2 điểm). </em></p>
+<p class="align-justify">      Một mảnh đất có dạng hình bình hành ABCD, với AB = 50m. Người ta mở rộng mảnh đất đó thành hình bình hành AHKD <em>(như hình vẽ bên)</em>. Phần đất mở rộng là hình bình hành BHKC có diện tích 200m<sup>2</sup> và cạnh BH = 8m.</p>
+<p class="align-justify">      a) Tính diện tích mảnh đất ban đầu.</p>
+<p class="align-justify">      b) Diện tích phần đất tăng thêm bằng bao nhiêu phần trăm diện tích mảnh đất ban đầu ? </p></td><td><p class="align-justify"><strong>   </strong><strong> </strong>A<strong>                   </strong>50m                   B<strong> </strong>8m  H</p>
+<p><strong><img src="./media/image6_emf.png" alt="" class="inline-eq" style="width:192.0pt;height:80.2pt;" /></strong></p>
+<div class="doc-textbox"><p>200m<sup>2</sup></p></div>
+<p>D<strong>                                           </strong>C<strong>        </strong>K</p></td></tr></table></div>
+<p class="align-justify"><strong>Câu </strong><strong>9</strong><strong>.</strong> <em>(2 điểm)</em>. Xe thứ nhất đi từ A đến B hết 3 giờ. Xe thứ hai đi từ B về A hết 4 giờ. Sau khi khởi hành cùng một lúc từ A và B được 2 giờ thì hai xe cách nhau 6km. </p>
+<p class="align-justify">Hỏi quãng đường AB dài bao nhiêu ki-lô-mét ?</p>
+<p><strong>Câu </strong><strong>10</strong><strong>.</strong> <em>(2 điểm). </em></p>
+<p class="align-justify">a) Tìm số tự nhiên có ba chữ số giống nhau, biết rằng số đó chia hết cho 12 và chia cho 5 dư 4.</p>
+<p>b) Tính: B <img src="./media/image7_wmf.png" alt="" class="inline-eq" style="width:228.2pt;height:33.4pt;" /></p>
+<p class="align-center"><strong>---- HẾT ----</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center">PHÒNG GD&amp;ĐT TP. BẮC GIANG</p>
+<p class="align-center"><strong>HĐ TUYỂN SINH VÀO LỚP 6</strong><strong> CLC </strong></p>
+<p class="align-center"><strong>NĂM HỌC 2023-2024</strong></p></td><td><p class="align-center"><strong>HƯỚNG DẪN CHẤM </strong></p>
+<p class="align-center"><strong>BÀI </strong><strong>KIỂM TRA</strong><strong> NĂNG LỰC </strong><strong>MÔN</strong><strong> TOÁN</strong></p></td></tr></table></div>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><strong>Câu</strong></p></td><td><p class="align-center"><strong>Đáp án</strong></p></td><td><p class="align-center"><strong>Điểm</strong></p></td></tr><tr><td rowspan="2"><p class="align-center"><strong>Câu 1</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p class="align-justify">a)  18,8</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td><p>b)  600</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td rowspan="2"><p class="align-center"><strong>Câu 2</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p class="align-justify">a)  12,2</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td><p class="align-justify">b)  750dm<sup>2</sup> (hoặc 7,5m<sup>2</sup>)</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td rowspan="2"><p class="align-center"><strong>Câu 3</strong></p>
+<p class="align-center"><em><strong>(2 </strong></em><em><strong>điểm)</strong></em></p></td><td><p class="align-justify">a) 408,2m (hoặc 408,2)</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td><p class="align-justify">b) 70kg (hoặc 70)</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td rowspan="2"><p class="align-center"><strong>Câu 4</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p class="align-justify">a)  999 chữ số 0 (hoặc 999)</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td><p>b)  100 chữ số 2 (hoặc 100)</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td rowspan="2"><p class="align-center"><strong>Câu 5</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p>a)  y = 5</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td><p>b)  1,5m</p></td><td><p class="align-center"><em>1 điểm</em></p></td></tr><tr><td rowspan="12"><p class="align-center"><strong>Câu </strong><strong>6</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p class="align-justify">a)<img src="./media/image8_wmf.png" alt="" class="inline-eq" style="width:65.0pt;height:30.8pt;" /></p></td><td>&nbsp;</td></tr><tr><td><p class="align-justify"><img src="./media/image9_wmf.png" alt="" class="inline-eq" style="width:65.0pt;height:30.8pt;" /></p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p class="align-justify"><img src="./media/image10_wmf.png" alt="" class="inline-eq" style="width:52.9pt;height:30.8pt;" /></p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p class="align-justify"><img src="./media/image11_wmf.png" alt="" class="inline-eq" style="width:51.2pt;height:30.8pt;" /></p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p class="align-justify"><img src="./media/image12_wmf.png" alt="" class="inline-eq" style="width:29.9pt;height:30.8pt;" /></p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>b) <img src="./media/image13_wmf.png" alt="" class="inline-eq" style="width:174.3pt;height:19.5pt;" /></p></td><td>&nbsp;</td></tr><tr><td><p><img src="./media/image14_wmf.png" alt="" class="inline-eq" style="width:162.7pt;height:19.5pt;" /></p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p><img src="./media/image15_wmf.png" alt="" class="inline-eq" style="width:146.6pt;height:19.5pt;" /></p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p><img src="./media/image16_wmf.png" alt="" class="inline-eq" style="width:121.5pt;height:19.5pt;" /></p></td><td rowspan="2"><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p><img src="./media/image17_wmf.png" alt="" class="inline-eq" style="width:82.8pt;height:16.5pt;" /></p></td></tr><tr><td><p><img src="./media/image18_wmf.png" alt="" class="inline-eq" style="width:95.0pt;height:13.4pt;" /></p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p><em>Lưu ý: HS không tính bằng cách thuận tiện</em><em> nhất</em><em> nhưng kết quả đúng được 0,5 điểm</em><em>.</em></p></td><td>&nbsp;</td></tr><tr><td rowspan="5"><p class="align-center"><strong>Câu </strong><strong>7</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p>Sau năm thứ nhất số sách tăng thêm là:</p>
+<p class="align-center"><img src="./media/image19_wmf.png" alt="" class="inline-eq" style="width:87.6pt;height:28.6pt;" /> (quyển)</p></td><td><p class="align-center"><em>0,5 điểm</em></p></td></tr><tr><td><p>Sau năm thứ nhất thư viện có số sách là:</p>
+<p class="align-center"><img src="./media/image20_wmf.png" alt="" class="inline-eq" style="width:102.8pt;height:12.2pt;" /> (quyển)</p></td><td><p class="align-center"><em>0,5 điểm</em></p></td></tr><tr><td><p>Sau năm thứ hai số sách tăng thêm là:</p>
+<p class="align-center"><img src="./media/image21_wmf.png" alt="" class="inline-eq" style="width:90.2pt;height:29.5pt;" /> (quyển)</p></td><td><p class="align-center"><em>0,5 điểm</em></p></td></tr><tr><td><p>Sau hai năm thư viện có số sách là:</p>
+<p class="align-center"><img src="./media/image22_wmf.png" alt="" class="inline-eq" style="width:95.4pt;height:11.7pt;" /> (quyển)</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p class="align-right">                            Đáp số: 18750 quyển sách.</p></td><td><p class="align-center"><em>0,25 điể</em><em>m</em></p></td></tr><tr><td rowspan="8"><p class="align-center"><strong>Câu </strong><strong>8</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p class="align-justify">                          A                        50m             B  8m  H</p>
+<div class="doc-textbox"><p>200m<sup>2</sup></p></div>
+<p class="align-justify">                   D                                             C       K</p></td><td>&nbsp;</td></tr><tr><td><p class="align-justify">a) Hình bình hành ABCD và hình bình hành BHKC có chung chiều cao hạ từ B xuống đáy DC và CK</p></td><td><p class="align-center"><em>0,</em><em>2</em><em>5 điểm</em></p></td></tr><tr><td><p class="align-justify">Chiều cao đó là:</p>
+<p class="align-center">200 : 8 = 25 (m)</p></td><td><p class="align-center"><em>0,</em><em>2</em><em>5 điểm</em></p></td></tr><tr><td><p class="align-justify">Diện tích mảnh đất ban đầu là:</p>
+<p class="align-center">50 x 25 = 1250 (m<sup>2</sup>)</p></td><td><p class="align-center"><em>0,</em><em>2</em><em>5 điểm</em></p></td></tr><tr><td><p class="align-justify">b) Diện tích phần đất tăng thêm so với diện tích mảnh đất ban đầu là:</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p class="align-center">200 : 1250 = 0,16</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p class="align-center">0,16 = 16%</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>Đáp số: </p>
+<p>a) 1250m<sup>2</sup>.</p>
+<p>b) 16%.</p></td><td><p class="align-center"><em>0,25 điểm</em></p>
+<p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td rowspan="8"><p class="align-center"><strong>Câu </strong><strong>9</strong></p>
+<p class="align-center"><em><strong>(2 điểm)</strong></em></p></td><td><p>Trong một giờ xe thứ nhất đi được số phần quãng đường AB là:</p>
+<p class="align-center"><img src="./media/image23_wmf.png" alt="" class="inline-eq" style="width:40.8pt;height:33.0pt;" /> (quãng đường)</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>Trong một giờ xe thứ hai đi được số phần quãng đường AB là:</p>
+<p class="align-center"><img src="./media/image24_wmf.png" alt="" class="inline-eq" style="width:44.2pt;height:33.9pt;" /> (quãng đường)</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>Trong hai giờ xe thứ nhất đi được số phần quãng đường AB là:</p>
+<p class="align-center"><img src="./media/image25_wmf.png" alt="" class="inline-eq" style="width:50.8pt;height:34.7pt;" /> (quãng đường)</p></td><td><p><em>0,25 điểm</em></p></td></tr><tr><td><p>Trong hai giờ xe thứ hai đi được số phần quãng đường AB là:</p>
+<p class="align-center"><img src="./media/image26_wmf.png" alt="" class="inline-eq" style="width:52.5pt;height:33.9pt;" /> (quãng đường)</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>Trong hai giờ cả hai xe đi được số phần quãng đường AB là:</p>
+<p class="align-center"><img src="./media/image27_wmf.png" alt="" class="inline-eq" style="width:52.0pt;height:33.0pt;" /> (quãng đường)</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>6km tương ứng với số phần quãng đường AB là: <em>(</em><em>hoặc</em><em> Sau 2 giờ hai xe gặp nhau và đi tiếp được số phần quãng đường AB là:)</em></p>
+<p class="align-center"> <img src="./media/image28_wmf.png" alt="" class="inline-eq" style="width:48.1pt;height:33.0pt;" /> (quãng đường)</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>Quãng đường AB là:</p>
+<p class="align-center"><img src="./media/image29_wmf.png" alt="" class="inline-eq" style="width:50.3pt;height:33.9pt;" />(km)</p></td><td><p><em>0,25 điểm</em></p></td></tr><tr><td><p class="align-right">Đáp số: 36km.</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td rowspan="12"><p class="align-center"><strong>Câu 10</strong><strong> </strong></p>
+<p class="align-center"><em><strong>(2</strong></em><strong> </strong><em><strong>điểm)</strong></em></p></td><td><p class="align-justify">a) Gọi số cần tìm là <img src="./media/image30_wmf.png" alt="" class="inline-eq" style="width:23.0pt;height:17.8pt;" /> (a khác 0; a &lt; 10)</p>
+<p class="align-justify">Vì số tự nhiên cần tìm chia hết cho 12 nên số cần tìm là số chẵn. Khi đó, a chỉ có thể là 2; 4; 6; 8.</p></td><td><p class="align-center"><em>0,25 điểm</em></p></td></tr><tr><td><p>Với a = 2, ta có: 222 : 12 = 18 (dư 6) (không thỏa mãn)</p></td><td rowspan="2"><p class="align-center"><em>0,</em><em>2</em><em>5 điểm</em></p></td></tr><tr><td><p>Với a = 4, ta có: 444 : 12=37 và 444 : 5 = 88 (dư 4) (thỏa mãn)</p></td></tr><tr><td><p>Với a = 6, ta có: 666:12 = 55 (dư 6) (không thỏa mãn)</p></td><td rowspan="2"><p class="align-center"><em>0,</em><em>2</em><em>5 điểm</em></p></td></tr><tr><td><p>Với a = 8, ta có: 888 : 12 = 74 và 888 : 5 = 177 (dư 3) (không thỏa mãn)</p></td></tr><tr><td><p>Vậy số cần tìm là 444.</p></td><td><p class="align-center"><em>0,</em><em>2</em><em>5 điểm</em></p></td></tr><tr><td><p class="align-justify">b) B<img src="./media/image31_wmf.png" alt="" class="inline-eq" style="width:225.6pt;height:34.7pt;" /></p></td><td>&nbsp;</td></tr><tr><td><p class="align-justify"><img src="./media/image32_wmf.png" alt="" class="inline-eq" style="width:229.4pt;height:34.7pt;" /></p></td><td rowspan="2"><p class="align-center"><em>0,25</em><em> điểm</em></p></td></tr><tr><td><p class="align-justify"><img src="./media/image33_wmf.png" alt="" class="block-fig" /></p></td></tr><tr><td><p class="align-justify"><img src="./media/image34_wmf.png" alt="" class="inline-eq" style="width:160.2pt;height:30.9pt;" /><img src="./media/image35_wmf.png" alt="" class="inline-eq" style="width:161.8pt;height:30.8pt;" /></p></td><td><p class="align-center"><em>0,25</em><em> điểm</em></p></td></tr><tr><td><p class="align-justify"><img src="./media/image36_wmf.png" alt="" class="inline-eq" style="width:210.3pt;height:30.8pt;" /></p></td><td><p class="align-center"><em>0,25</em><em> điểm</em></p></td></tr><tr><td><p class="align-justify"><img src="./media/image37_wmf.png" alt="" class="inline-eq" style="width:75.0pt;height:30.8pt;" /></p></td><td><p class="align-center"><em>0,25</em><em> điểm</em></p></td></tr></table></div>
+<p class="align-justify"><em><strong>Lưu ý:</strong></em><em> Học sinh có thể giải bằng nhiều cách khác nhau, nếu đúng và lập luận chặt chẽ thì vẫn cho điểm </em><em>theo thang điểm tương</em><em> ứng</em><em>.</em></p>
+    </main>
+  </article>
+</body>
+</html>

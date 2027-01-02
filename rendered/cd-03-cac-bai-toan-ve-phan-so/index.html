@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 3: CAC BAI TOAN VE PHAN SO</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 3: CAC BAI TOAN VE PHAN SO</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ 3 -  PHÂN SỐ</strong></p>
+<p class="align-justify">Trong đợt kiểm tra học kì  vừa qua ở khối 4 thầy giáo nhận thấy. <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />  số học sinh đạt  điểm giỏi ,<img src="./media/img-0002.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" /> số học sinh đạt điểm khá ,<img src="./media/img-0003.png" alt="" class="inline-eq" style="width:15.0pt;height:37.5pt;" /> số học sinh  đạt trung bình còn lại là số học sinh đạt điểm yếu .Tính số học sinh đạt điểm yếu biết số học sinh giỏi là 45 em.</p>
+<p class="align-justify">Một cửa hàng nhận về một số hộp xà phòng. Người bán hàng để lại <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:15.0pt;height:37.5pt;" />số hộp bày ở quầy ,còn lại đem cất vào tủ quầy .Sau khi bán 4 hộp ở quầy người đo nhận thấy <em><strong>số hộp xà phòng cất đi gấp 15 lần số hộp xà phòng còn lại ở quầy</strong></em>. Tính số hộp xà phòng cửa hàng đã nhập.</p>
+<p class="align-justify"> Một cửa hàng nhận về một số xe đạp . Người bán hàng để lại <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" />số xe đạp bày bán, còn lại đem cất vào kho. Sau khi bán 5 xe đạp ở quầy người đó nhận thấy <em><strong>số </strong></em>xe đạp <em><strong>cất đi gấp 10 lần số </strong></em>xe đạp <em><strong>còn lại ở quầy</strong></em>. Tính số xe đạp cửa hàng đã nhập.</p>
+<p class="align-justify">Một giá sách có 2 ngăn. Số sách ở ngăn dưới gấp 3 lần số sách ở ngăn trên.  Nếu <em><strong>chuyển 2 quyển từ ngăn trên xuống ngăn dưới</strong></em> thì số sách ở ngăn dưới sẽ gấp 4 lấn số sách ở ngăn trên .Tính số sách ở mỗi ngăn.</p>
+<p class="align-justify">Cho phân số<img src="./media/img-0006.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />. Hỏi phải chuyển ở tử số xuống mẫu số bao nhiêu đơn vị để được phân số có giá trị bằng <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" />?</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />. Hỏi cùng thêm vào tử số và mẫu số bao nhiêu đơn vị để được phân số có giá trị bằng <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />?</p>
+<p class="align-justify">Tìm một phân số biết nếu chuyển 5 đơn vị từ mẫu số lên tử số thì được phân số có giá trị bằng 1. Nếu chuyển 1 đơn vị từ tử số xuống mẫu số thì được phân số có giá trị bằng<img src="./media/img-0010.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />?</p>
+<p class="align-justify">Tìm một phân số biết phân số đó có giá trị bằng <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> và biết nếu thêm vào tử số 45 đơn vị thì ta được phân số mới có giá trị bằng <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" />.</p>
+<p class="align-justify">Tìm phân số nếu thêm vào tử 5 đơn vị được phân số có giá trị <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />, còn nếu bớt 5 đơn vị ở tử số thì được phân số có giá trị <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />.</p>
+<p class="align-justify">Mẫu số của phân số lớn hơn tử số của phân số đó là 3521. Sau khi rút gọn được phân số <img src="./media/img-0015.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" />. Tìm phân số đó khi chưa rút gọn.</p>
+<p class="align-justify">Tổng của tử số và mẫu số của một phân số là 4140. Sau khi rút gon phân số đó ta được phân số <img src="./media/img-0016.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" />. Tìm phân số khi chưa rút gọn.</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0017.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" />. Hỏi phải bớt ở tử số bao nhiêu và thêm voà mẫu sô báy nhiêu để được phân số mới bằng phân số <img src="./media/img-0018.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Cho phân số <img src="./media/img-0019.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /> Hỏi phải thêm vào tử số và mẫu số cùng một số tự nhiên là bao nhiêu để được phân số bằng phân số <img src="./media/img-0020.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />.</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0021.png" alt="" class="inline-eq" style="width:33.0pt;height:31.0pt;" /> . Nếu a cộng thêm 28 , giữ nguyên b thì được phân số mới bằng phân số <img src="./media/img-0022.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /> . Tìm phân số <img src="./media/img-0023.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> .</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0024.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />. Rút gọn phân số<img src="./media/img-0025.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> được phân số<img src="./media/img-0026.png" alt="" class="inline-eq" style="width:9.0pt;height:17.0pt;" /><img src="./media/img-0027.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />. Nếu lấy tử số trừ đi 7 và giữ nguyên mẫu số thì được phân số mới bằng phân số <img src="./media/img-0028.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />. Tìm phân số đã cho. </p>
+<p class="align-justify">Cho phân số <img src="./media/img-0029.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" />. Hãy tìm một số tự nhiên sao cho khi lấy tử số và mẫu số của phân số đã cho trừ đi số đó ta được phân số có giá trị bằng  <img src="./media/img-0030.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Tìm một phân số có tổng tử số và mẫu số là 12, tử số hơn mẫu số 2 đơn vị.</p>
+<p class="align-justify">Tìm một phân số biết tổng của từ số và mẫu số của phân số đó bằng 154 và biết nếu thêm vào tử số 18 đơn vị và giữ nguyên mẫu số thì ta được phân số mới có giá trị bằng 1.</p>
+<p class="align-justify">Cho phân số có tổng của tử số và mẫu số bằng 86. Biết nếu bớt mẫu số đi 7 đơn vị và thêm vào tử số 7 đơn vị thì ta được phân số mới bằng 1. Tìm phân số đó.</p>
+<p class="align-justify">Tìm một phân số biết nếu chuyển 8 đơn vị từ mẫu số lên tử số ta được phân số mới có giá trị bằng 1 và có tổng của tử số và mẫu số bằng 186.</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0031.png" alt="" class="inline-eq" style="width:17.2pt;height:37.5pt;" />. Thêm vào tử số của phân số đó a đơn vị và bớt mẫu số đi a đơn vị ta được phân số mới có giá trị bằng <img src="./media/img-0032.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />. Tìm a.</p>
+<p class="align-justify">Tìm một phân số biết tổng của tử số và mẫu số của phân số đó bằng 162 và biết phân số đó có giá trị bằng <img src="./media/img-0033.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /></p>
+<p class="align-justify">Cho phân số <img src="./media/img-0034.png" alt="" class="inline-eq" style="width:11.2pt;height:38.2pt;" /> hỏi cùng phải bớt cả tử số và mẫu số đi bao nhiêu đơn vị để phân số mới có giá trị bằng <img src="./media/img-0035.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />.</p>
+<p class="align-justify">Tìm một phân số biết, nếu thêm vào tử số đó 5 đơn vị và giữ nguyên mẫu số ta được phân số có giá trị bằng 1 còn nếu chuyển từ tử số xuống mẫu số 1 đơn vị ta được phân số mới có giá trị bằng <img src="./media/img-0036.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />.</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0037.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" />. Hỏi phải thêm số tự nhiên nào vào tử số và giữ nguyên mẫu số để được phân số mới có giá trị bằng <img src="./media/img-0038.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />.</p>
+<p class="align-justify">Trong hai phân số: <img src="./media/img-0039.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> và <img src="./media/img-0040.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />, phân số nào lớn hơn?</p>
+<p class="align-justify">Hãy sắp xếp các phân số sau theo thứ tự từ bé đến lớn:</p>
+<p class="align-center"><img src="./media/img-0041.png" alt="" class="inline-eq" style="width:126.8pt;height:34.5pt;" /></p>
+<p class="align-justify">So sánh các cặp phân số sau bằng cách nhanh nhất (Không quy đồng)</p>
+<p class="align-justify">        a. <img src="./media/img-0042.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0043.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" />                b. <img src="./media/img-0044.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> và <img src="./media/img-0045.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />                 c. <img src="./media/img-0046.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> và <img src="./media/img-0047.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh S với 2, biết:                  S = 1 + <img src="./media/img-0048.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0049.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0050.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> +….+ <img src="./media/img-0051.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong> </strong>Chứng tỏ rằng:  <img src="./media/img-0052.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0053.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0054.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0055.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0056.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0057.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0058.png" alt="" class="inline-eq" style="width:71.2pt;height:26.2pt;" />  &lt; 1   </p>
+<p class="align-justify">So sánh các phân số sau bằng cách thuận tiện nhất.</p>
+<p class="align-center"><img src="./media/img-0059.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0060.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p><strong>So sánh: </strong><img src="./media/img-0061.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0062.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" />.</p>
+<p>So sánh: <img src="./media/img-0063.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0064.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p>So sánh: <img src="./media/img-0065.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0066.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh: <img src="./media/img-0067.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /> và <img src="./media/img-0068.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh: <img src="./media/img-0069.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0070.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh 2 phân số bằng cách nhanh nhất:  <img src="./media/img-0071.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> và <img src="./media/img-0072.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh 2 phân số bằng cách hợp lý nhất <img src="./media/img-0073.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> và <img src="./media/img-0074.png" alt="" class="inline-eq" style="width:23.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh: <img src="./media/img-0075.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /> và <img src="./media/img-0076.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh  <img src="./media/img-0077.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> và <img src="./media/img-0078.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số có tổng tử số và mẫu số bằng 2009.<strong> </strong></p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số có tổng tử số và mẫu số bằng 2008.</p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số có tích tử số và mẫu số bằng 100?</p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số có tích tử số và mẫu số bằng 1000?</p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số bằng phân số <img src="./media/img-0079.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> mà tử số và mẫu số đều là số có 2 chữ số ?</p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số bằng phân số <img src="./media/img-0080.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> mà tử số và mẫu số đều là số có 2 chữ số ?</p>
+<p>Cho các số từ 0 đến 9. Hỏi có bao nhiêu phân số nhận các số đã cho làm tử số và mẫu số?</p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số bằng <img src="./media/img-0081.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> mà tử số và mẫu số đều là số có hai chữ số.</p>
+<p class="align-justify">Có bao nhiêu phân số lớn hơn 1 có mẫu số bằng 29 và tử số nhỏ hơn 100.</p>
+<p class="align-justify">Hãy cho biết có bao nhiêu phân số mà tích của tử số và mẫu số của mỗi phân số đó bằng 70. Số phân số thỏa mãn là: a/ 8 ; b/ 5 ; c/ 10 ; d/12.<span style="color:#ff0000"><strong>  </strong></span></p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số mà tích giữa tử số và mấu số của mỗi phân số đó bằng 120?</p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số mà tử số và mẫu số đều có hai chữ số và mẫu số hơn tử số 28 đơn vị.</p>
+<p class="align-justify">Tính tổng: <img src="./media/img-0082.png" alt="" class="inline-eq" style="width:181.5pt;height:26.2pt;" />.</p>
+<p class="align-justify">Tính nhanh: <img src="./media/img-0083.png" alt="" class="inline-eq" style="width:198.8pt;height:26.2pt;" />.</p>
+<p class="align-justify">Tính nhanh: <img src="./media/img-0084.png" alt="" class="inline-eq" style="width:183.8pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính nhanh: <img src="./media/img-0085.png" alt="" class="inline-eq" style="width:162.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính <img src="./media/img-0086.png" alt="" class="inline-eq" style="width:209.9pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính <img src="./media/img-0087.png" alt="" class="block-fig" /></p>
+<p class="align-justify">Tính nhanh: A = <img src="./media/img-0088.png" alt="" class="inline-eq" style="width:117.8pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính: <img src="./media/img-0089.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính: <img src="./media/img-0090.png" alt="" class="inline-eq" style="width:171.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính nhanh: <img src="./media/img-0091.png" alt="" class="block-fig" /></p>
+<p class="align-justify">Tính: <img src="./media/img-0092.png" alt="" class="inline-eq" style="width:180.8pt;height:26.2pt;" /></p>
+<p>Tính tích 10 hỗn số đầu tiên trong dãy các hỗn số sau:</p>
+<p><img src="./media/img-0093.png" alt="" class="inline-eq" style="width:191.2pt;height:26.2pt;" /> </p>
+<p class="align-justify">Tính: <img src="./media/img-0094.png" alt="" class="inline-eq" style="width:174.0pt;height:26.2pt;" />…</p>
+<p class="align-justify">Tính: <img src="./media/img-0095.png" alt="" class="inline-eq" style="width:141.0pt;height:26.2pt;" /> = </p>
+<p>Tính nhanh: <img src="./media/img-0096.png" alt="" class="inline-eq" style="width:183.0pt;height:26.2pt;" />  </p>
+<p class="align-justify">Tính nhanh:</p>
+<p class="align-justify">  A = <img src="./media/img-0097.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> + <img src="./media/img-0098.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0099.png" alt="" class="inline-eq" style="width:34.5pt;height:26.2pt;" /> </p>
+<p class="align-justify">B=<img src="./media/img-0100.png" alt="" class="inline-eq" style="width:87.0pt;height:26.2pt;" /> </p>
+<p>Tính nhanh:<strong> </strong>A = <img src="./media/img-0101.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /></p>
+<p>Tính nhanh</p>
+<p class="align-justify">a. <img src="./media/img-0102.png" alt="" class="inline-eq" style="width:73.5pt;height:26.2pt;" />              b. <img src="./media/img-0103.png" alt="" class="inline-eq" style="width:85.5pt;height:26.2pt;" />                  c.<img src="./media/img-0104.png" alt="" class="inline-eq" style="width:87.0pt;height:26.2pt;" /></p>
+<p class="align-justify">d. <img src="./media/img-0105.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0106.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0107.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0108.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0109.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> + <img src="./media/img-0110.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />                             e,<img src="./media/img-0111.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" /> + <img src="./media/img-0112.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  + <img src="./media/img-0113.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0114.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0115.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  + <img src="./media/img-0116.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />                            </p>
+<p class="align-justify">g. <img src="./media/img-0117.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" />  + <img src="./media/img-0118.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" />  + <img src="./media/img-0119.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" />  + …+ <img src="./media/img-0120.png" alt="" class="inline-eq" style="width:36.0pt;height:26.2pt;" />                    h.<img src="./media/img-0121.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />  + <img src="./media/img-0122.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  + <img src="./media/img-0123.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  + <img src="./media/img-0124.png" alt="" class="inline-eq" style="width:25.5pt;height:26.2pt;" />…+ <img src="./media/img-0125.png" alt="" class="inline-eq" style="width:29.2pt;height:26.2pt;" /></p>
+<p class="align-justify">i, <img src="./media/img-0126.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  + <img src="./media/img-0127.png" alt="" class="inline-eq" style="width:152.2pt;height:26.2pt;" />                   k. 1 + <img src="./media/img-0128.png" alt="" class="inline-eq" style="width:28.5pt;height:26.2pt;" /> + <img src="./media/img-0129.png" alt="" class="inline-eq" style="width:68.2pt;height:26.2pt;" /></p>
+<p class="align-justify">l. <img src="./media/img-0130.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0131.png" alt="" class="inline-eq" style="width:102.0pt;height:26.2pt;" />                                m.3 + <img src="./media/img-0132.png" alt="" class="inline-eq" style="width:102.0pt;height:26.2pt;" /></p>
+<p class="align-justify">n, <img src="./media/img-0133.png" alt="" class="inline-eq" style="width:125.2pt;height:26.2pt;" />                                e. <img src="./media/img-0134.png" alt="" class="inline-eq" style="width:142.5pt;height:26.2pt;" /></p>
+<p class="align-justify">o. <img src="./media/img-0135.png" alt="" class="inline-eq" style="width:247.4pt;height:26.2pt;" />         p.<img src="./media/img-0136.png" alt="" class="inline-eq" style="width:144.8pt;height:26.2pt;" /></p>
+<p class="align-justify">q.<img src="./media/img-0137.png" alt="" class="block-fig" /></p>
+<p class="align-justify">r, <img src="./media/img-0138.png" alt="" class="inline-eq" style="width:189.0pt;height:26.2pt;" /></p>
+<p>Tính nhanh: <img src="./media/img-0139.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  + <img src="./media/img-0140.png" alt="" class="inline-eq" style="width:153.0pt;height:26.2pt;" /> + <img src="./media/img-0141.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>Cho hai phân số <img src="./media/img-0142.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> và <img src="./media/img-0143.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />. Hãy tìm phân số <img src="./media/img-0144.png" alt="" class="inline-eq" style="width:6.8pt;height:24.8pt;" /> sao cho khi đem phân số <img src="./media/img-0145.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> cộng với phân số <img src="./media/img-0146.png" alt="" class="inline-eq" style="width:6.8pt;height:24.8pt;" /> và đem phân số <img src="./media/img-0147.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> trừ đi phân số <img src="./media/img-0148.png" alt="" class="inline-eq" style="width:6.8pt;height:24.8pt;" /> thì ta được hai phân số có tỉ số là 2.</p>
+<p>Một người bán táo, lần thứ nhất bán được <img src="./media/img-0149.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số táo. Lần thứ hai bán hơn lần thứ nhất <img src="./media/img-0150.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số táo. Lần thứ ba băng <img src="./media/img-0151.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tổng số táo của hai lần đầu. Biết lần thứ nhất bán hơn lần thứ ba là 5 quả. Hỏi: Người đó đem đi bao nhiêu quả táo để bán? Số táo còn lại là bao nhiêu quả?</p>
+<p> Có hai kệ sách, kệ thứ nhất có 152 quyển, kệ thứ hai có 88 quyển. Hỏi cùng phải chuyển đi ở mỗi kệ bao nhiêu quyển sách để tỉ số của số sách ở kệ thứ nhất và số sách ở kệ thứ hai là <img src="./media/img-0152.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />?</p>
+<p>Một cửa hàng bán một tấm vải. Lần thứ nhất bán <img src="./media/img-0153.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tấm vải, lần thứ hai bán <img src="./media/img-0154.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số vải còn lại. Sau hai lần bán tấm vải còn lại 16m. Hỏi tấm vải dài bao nhiêu m? Mỗi lần bán bao nhiêu m?</p>
+<p>Tìm một phân số biết phân số đó có giá trị bằng 36/45 và biết nếu chuyển 7 đơn vị từ mẫu số lên tử số thì được phân số mới có gia trị bằng 1</p>
+<p> Tìm một phân số biết tổng của tử số và mẫu số là 210 và biết nếu chuyển từ mẫu số lên tử  số 12 đơn vị thì ta được 1 phân số mới có giá trị bằng 1.</p>
+<p>Một cửa hàng có ba thùng A, B, C để đựng dầu. Trong đó thùng A đựng đầy dầu còn thùng B và C thì đang để không. Nếu đổ dầu ở thùng A vào đầy thùng B thì thùng A còn <img src="./media/img-0155.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thùng. Nếu đổ dầu ở thùng A vào đầy thùng C thì thùng A còn <img src="./media/img-0156.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thùng. Muốn đổ dầu ở thùng A vào đầy cả thùng B và thùng C thì phải thêm 4 lít nữa. Hỏi mỗi thùng chứa bao nhiêu lít dầu?</p>
+<p>Cho phân số 5/16. Hãy tìm một số để khi cùng thêm số đó vào ở tử số và mẫu số của phân số đã cho thì được phân số mới có giá trị bằng phân số <img src="./media/img-0157.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />.</p>
+<p>Cho A = <img src="./media/img-0158.png" alt="" class="inline-eq" style="width:216.7pt;height:26.2pt;" />. Hãy so sánh A với <img src="./media/img-0159.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />&emsp;</p>
+<p>So sánh các phân số sau (n là số tự nhiên):<br />        <img src="./media/img-0160.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" />     và      <img src="./media/img-0161.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /><br />82. Chứng tỏ rằng:</p>
+<p> <img src="./media/img-0162.png" alt="" class="inline-eq" style="width:181.5pt;height:26.2pt;" /></p>
+<p> <img src="./media/img-0163.png" alt="" class="inline-eq" style="width:174.8pt;height:26.2pt;" /> &lt; 1</p>
+<p>83. Chứng tỏ rằng : <img src="./media/img-0164.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0165.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0166.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-0167.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-0168.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0169.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>84. Chứng tỏ rằng: </p>
+<p>100 – (1 + <img src="./media/img-0170.png" alt="" class="block-fig" /></p>
+<p>85. Tính: (1 + <img src="./media/img-0171.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) x (1 + <img src="./media/img-0172.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />)  x (1 + <img src="./media/img-0173.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) x ... x (1 + <img src="./media/img-0174.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) x (1 + <img src="./media/img-0175.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />)</p>
+<p>86. Chứng minh rằng: A = <img src="./media/img-0176.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> + <img src="./media/img-0177.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +<img src="./media/img-0178.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +…+ <img src="./media/img-0179.png" alt="" class="inline-eq" style="width:48.8pt;height:26.2pt;" /> &lt; <img src="./media/img-0180.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>87. Chứng minh rằng: A = <img src="./media/img-0181.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> + <img src="./media/img-0182.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +<img src="./media/img-0183.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +…+ <img src="./media/img-0184.png" alt="" class="inline-eq" style="width:48.8pt;height:26.2pt;" /> &lt; 3</p>
+<p>88. Tìm <em>x</em> là số tự nhiên biết: <img src="./media/img-0185.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0186.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0187.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + … + <img src="./media/img-0188.png" alt="" class="inline-eq" style="width:40.5pt;height:28.5pt;" /> = <img src="./media/img-0189.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />&emsp;</p>
+<p>89. Tìm <em>x</em> là số tự nhiên biết: <em>x</em> - <img src="./media/img-0190.png" alt="" class="inline-eq" style="width:198.8pt;height:26.2pt;" /> = <img src="./media/img-0191.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>90.  Có 3 nhóm học sinh đi lao động. Nếu lấy <img src="./media/img-0192.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số học sinh của nhóm thứ nhất chia đều cho 2 nhóm kia thì số học sinh của 3 nhóm sẽ bằng nhau. Nếu bớt ở nhóm thứ nhất 3 em thì số học sinh còn lại của nhóm này sẽ bằng tổng số học sinh của 2 nhóm kia. Tính số học sinh đi lao động?<br /></p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p class="align-justify">Trong đợt kiểm tra học kì  vừa qua ở khối 4 thầy giáo nhận thấy. <img src="./media/img-0193.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />  số học sinh đạt  điểm giỏi ,<img src="./media/img-0194.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" /> số học sinh đạt điểm khá ,<img src="./media/img-0195.png" alt="" class="inline-eq" style="width:15.0pt;height:37.5pt;" /> số học sinh  đạt trung bình còn lại là số học sinh đạt điểm yếu .Tính số học sinh đạt điểm yếu biết số học sinh giỏi là 45 em.</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số học sinh của cả khối là: 45 : <img src="./media/img-0196.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> = 90 (học sinh).</p>
+<p class="align-center">Số học sinh đạt điểm yếu ứng với số phần là:</p>
+<p class="align-center">1 – <img src="./media/img-0197.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> – <img src="./media/img-0198.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" />– <img src="./media/img-0199.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" />= <img src="./media/img-0200.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /></p>
+<p class="align-center">Số học sinh đạt điểm yếu là: 90 x <img src="./media/img-0201.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> = 6 (học sinh).</p>
+<p class="align-center">Đáp số: 6 học sinh</p>
+<p class="align-justify">Một cửa hàng nhận về một số hộp xà phòng. Người bán hàng để lại <img src="./media/img-0202.png" alt="" class="inline-eq" style="width:15.0pt;height:37.5pt;" />số hộp bày ở quầy ,còn lại đem cất vào tủ quầy .Sau khi bán 4 hộp ở quầy người đo nhận thấy <em><strong>số hộp xà phòng cất đi gấp 15 lần số hộp xà phòng còn lại ở quầy</strong></em>. Tính số hộp xà phòng cửa hàng đã nhập.</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số hộp cất đi chiếm số phần là: 1 - <img src="./media/img-0203.png" alt="" class="inline-eq" style="width:44.2pt;height:37.5pt;" />  tổng số hộp</p>
+<p class="align-center">Số hộp còn lại ở quầy sau khi bán chiếm số phần là:</p>
+<p class="align-center"><img src="./media/img-0204.png" alt="" class="inline-eq" style="width:68.2pt;height:37.5pt;" /> tổng số hộp</p>
+<p class="align-center">4 hộp đã bán chiếm số phần là: <img src="./media/img-0205.png" alt="" class="inline-eq" style="width:69.8pt;height:37.5pt;" /> tổng số hộp</p>
+<p class="align-center">Số hộp bánh xà phòng cửa hàng đã nhập là: 4 : <img src="./media/img-0206.png" alt="" class="inline-eq" style="width:53.2pt;height:37.5pt;" /> (hộp)</p>
+<p class="align-center">Đáp số: 100 hộp</p>
+<p class="align-justify">Một cửa hàng nhận về một số xe đạp . Người bán hàng để lại <img src="./media/img-0207.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" />số xe đạp bày bán, còn lại đem cất vào kho. Sau khi bán 5 xe đạp ở quầy người đó nhận thấy <em><strong>số </strong></em>xe đạp <em><strong>cất đi gấp 10 lần số </strong></em>xe đạp <em><strong>còn lại ở quầy</strong></em>. Tính số xe đạp cửa hàng đã nhập.</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số xe đạp cất vào kho bằng: 1 – <img src="./media/img-0208.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> = <img src="./media/img-0209.png" alt="" class="inline-eq" style="width:9.0pt;height:38.2pt;" />số xe đạp.</p>
+<p class="align-center">Số xe đạp còn lại sau khi bán chiếm số phần là:</p>
+<p class="align-center"><img src="./media/img-0210.png" alt="" class="inline-eq" style="width:66.0pt;height:38.2pt;" /> số xe đạp</p>
+<p class="align-center">5 xe đạp chiếm số phần là:</p>
+<p class="align-center"><img src="./media/img-0211.png" alt="" class="inline-eq" style="width:63.8pt;height:37.5pt;" /> số xe đạp</p>
+<p class="align-center">Số xe đạp của hàng đã nhập là:</p>
+<p class="align-center">5 : <img src="./media/img-0212.png" alt="" class="inline-eq" style="width:15.0pt;height:37.5pt;" />= 60 (xe đạp)</p>
+<p class="align-center">Đáp số : 60 xe đạp.</p>
+<p class="align-justify">Một giá sách có 2 ngăn. Số sách ở ngăn dưới gấp 3 lần số sách ở ngăn trên.  Nếu <em><strong>chuyển 2 quyển từ ngăn trên xuống ngăn dưới</strong></em> thì số sách ở ngăn dưới sẽ gấp 4 lấn số sách ở ngăn trên .Tính số sách ở mỗi ngăn.</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Ban đầu số sách ngăn trên so với tổng số sách là:</p>
+<p class="align-center">1: (3 + 1) = <img src="./media/img-0213.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" />tổng số sách</p>
+<p class="align-center">Sau khi chuyển 2 quyển sách thì số sách ngăn trên so với tổng số sách là:</p>
+<p class="align-center">1 : (4 + 1) =<img src="./media/img-0214.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" /> tổng số sách.</p>
+<p class="align-center">2 quyển sách có giá trị bằng: <img src="./media/img-0215.png" alt="" class="inline-eq" style="width:64.5pt;height:37.5pt;" />tổng số sách.</p>
+<p class="align-center">Vậy tổng số sách 2 ngăn là: 2 : <img src="./media/img-0216.png" alt="" class="inline-eq" style="width:15.0pt;height:37.5pt;" />= 40 quyển.</p>
+<p class="align-center">Số sách ở  ngăn trên là: 40 x <img src="./media/img-0217.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> = 10 quyển.</p>
+<p class="align-center">Số sách ở ngăn dưới là: 10 x 3 = 30 quyển.</p>
+<p class="align-center">Đáp số: 10 quyển và 30 quyển.</p>
+<p class="align-justify">Cho phân số<img src="./media/img-0218.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />. Hỏi phải chuyển ở tử số xuống mẫu số bao nhiêu đơn vị để được phân số có giá trị bằng <img src="./media/img-0219.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" />?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;&emsp;Khi bớt tử số và thêm MS cùng một số đơn vị thì tổng không thay đổi. Nên tổng của TS và MS của phân số mới bằng: 51 +  61 = 112</p>
+<p class="align-justify">&emsp;&emsp;Tử số của phân số mới là: 112 : (3 + 5) × 3 = 42</p>
+<p class="align-justify">&emsp;&emsp;Số đơn vị phải chuyển: 51 - 42 = 9</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0220.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />. Hỏi cùng thêm vào tử số và mẫu số bao nhiêu đơn vị để được phân số có giá trị bằng <img src="./media/img-0221.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;&emsp;Hiệu của ts và ms là: 81 - 56 = 25</p>
+<p class="align-justify">&emsp;&emsp;Tử số của phân số sau khi thêm: 25 : (4 - 3) ×3 = 75</p>
+<p class="align-justify">&emsp;&emsp;Số đơn vị phải thêm: 75 – 56 = 19</p>
+<p class="align-justify">Tìm một phân số biết nếu chuyển 5 đơn vị từ mẫu số lên tử số thì được phân số có giá trị bằng 1. Nếu chuyển 1 đơn vị từ tử số xuống mẫu số thì được phân số có giá trị bằng<img src="./media/img-0222.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;&emsp;Chuyển 5 đơn vị từ mẫu lên tử thì được phân số có giá trị bằng 1 nên hiệu sẽ là:  5 x 2 = 10</p>
+<p class="align-justify">&emsp;&emsp;Chuyển 1 đơn vị ở tử mẫu nhận thêm 1 đơn vị hiệu mới là: 10 + 1 + 1 = 12</p>
+<p class="align-justify">&emsp;&emsp;Tử số mới là:  12 : (2 - 1) x 1 = 12; </p>
+<p class="align-justify">&emsp;&emsp;Mẫu số mới là:  12: (2 - 1) x 2 = 24</p>
+<p class="align-justify">&emsp;&emsp;Chuyển 1 đơn vị =12 thì tử số cũ là: 12 + 1 = 13</p>
+<p class="align-justify">&emsp;&emsp;Mẫu nhận 1 đơn vị=24 thì mẫu số cũ là: 24 – 1 = 23</p>
+<p class="align-justify">Tìm một phân số biết phân số đó có giá trị bằng <img src="./media/img-0223.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> và biết nếu thêm vào tử số 45 đơn vị thì ta được phân số mới có giá trị bằng <img src="./media/img-0224.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" />.<strong> </strong></p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;- Quy đồng mẫu <img src="./media/img-0225.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> và <img src="./media/img-0226.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /> thành <img src="./media/img-0227.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /> và <img src="./media/img-0228.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;- Hiệu của hai tử số là: 13 – 8 = 5 </p>
+<p class="align-justify">&emsp;- Giá trị một phần là: 45 : 5 = 9</p>
+<p class="align-justify">&emsp;- Tử số cần tìm là. 8 x 9 = 72</p>
+<p class="align-justify">&emsp;- Mẫu số cần tìm là 20 x 9 = 180</p>
+<p class="align-justify">&emsp;Vậy Phân số cần tìm là: <img src="./media/img-0229.png" alt="" class="inline-eq" style="width:22.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Tìm phân số nếu thêm vào tử 5 đơn vị được phân số có giá trị <img src="./media/img-0230.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />, còn nếu bớt 5 đơn vị ở tử số thì được phân số có giá trị <img src="./media/img-0231.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />.<strong> </strong></p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">&emsp;Mẫu số không thay đổi ta Quy đồng mẫu <img src="./media/img-0232.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />và <img src="./media/img-0233.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> thành <img src="./media/img-0234.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />và <img src="./media/img-0235.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />. </p>
+<p class="align-justify">&emsp;Mẫu số 4 phần</p>
+<p class="align-justify ascii-diagram">&emsp;Ta có sơ đồ: </p>
+<p class="align-justify ascii-diagram">- Tử số: &emsp;&emsp;|---------|---------|----|-5-|</p>
+<p class="align-justify ascii-diagram">- Mẫu số: &emsp;&emsp;|---------|---------|---------|---------|</p>
+<p class="align-justify ascii-diagram">&emsp;Ta thấy giá trị một phần 5 + 5 = 10</p>
+<p class="align-justify">&emsp;Tử số là: 2 x 10 + 5 = 25</p>
+<p class="align-justify"> &emsp;Mẫu số: 4 x 10 = 40</p>
+<p class="align-justify">&emsp;Vậy Phân số cần tìm là: <img src="./media/img-0236.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Mẫu số của phân số lớn hơn tử số của phân số đó là 3521. Sau khi rút gọn được phân số <img src="./media/img-0237.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" />. Tìm phân số đó khi chưa rút gọn.</p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Cách 1: Phân số sau khi rút gọn được phân số <img src="./media/img-0238.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" />, ta coi tử số có 4 phần bằng nhau và mẫu số có 11 phần như thế.</p>
+<div class="doc-textbox"><p>3521</p></div>
+<p class="align-justify">Ta có sơ đồ:  Tử số: </p>
+<p class="align-justify"> Mẫu số:</p>
+<p class="align-justify">&emsp; Hiệu số phần bằng nhau là: 11 – 4 = 7 ( phần)</p>
+<p class="align-justify">&emsp; Tử số của phân số đó là: 3521 : 7 x 4 = 2012</p>
+<p class="align-justify">&emsp;Mẫu số của phân số đó là: 3521 + 2012 = 5533</p>
+<p class="align-justify">&emsp;Vậy phân số khi chưa rút gọn là: <img src="./media/img-0239.png" alt="" class="inline-eq" style="width:30.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Cách 2: </p>
+<p class="align-justify">- Phân số khi chưa rút gọn có dạng <img src="./media/img-0240.png" alt="" class="inline-eq" style="width:32.0pt;height:31.0pt;" /></p>
+<p class="align-justify"><em>Theo bài ra ta có:                   </em><img src="./media/img-0241.png" alt="" class="inline-eq" style="width:99.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;<em>    </em><img src="./media/img-0242.png" alt="" class="inline-eq" style="width:90.0pt;height:17.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0243.png" alt="" class="inline-eq" style="width:60.9pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0244.png" alt="" class="inline-eq" style="width:59.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0245.png" alt="" class="inline-eq" style="width:40.0pt;height:14.0pt;" /></p>
+<p class="align-justify">Vậy phân số khi chưa rút gọn là: <img src="./media/img-0246.png" alt="" class="inline-eq" style="width:82.0pt;height:31.0pt;" /></p>
+<p class="align-justify"> Tổng của tử số và mẫu số của một phân số là 4140. Sau khi rút gon phân số đó ta được phân số <img src="./media/img-0247.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" />. Tìm phân số khi chưa rút gọn.</p>
+<p class="align-justify">Khi rút gọn được phân số <img src="./media/img-0248.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" />, vậy tử số có mấy phần bằng nhau và mẫu có mấy phần như thế? ( Tử số có 7 phần bằng nhau thì mẫu số có 13 phần như thế)</p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Cách 1: </p>
+<p class="align-justify">&emsp;&emsp;Phân số sau khi rút gọn được phân số <img src="./media/img-0249.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" />. Coi tử số có 7 phần bằng nhau và mẫu số là 13 phần như thế.</p>
+<p class="align-justify">&emsp;&emsp;Tổng số phần bằng nhau là: <img src="./media/img-0250.png" alt="" class="inline-eq" style="width:56.0pt;height:14.0pt;" /> ( phần)</p>
+<p class="align-justify">&emsp;&emsp; Tử số của phân số là: <img src="./media/img-0251.png" alt="" class="inline-eq" style="width:99.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp; Mẫu số phân số đó là: <img src="./media/img-0252.png" alt="" class="inline-eq" style="width:97.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;     Vậy phân số khi chưa rút gọn là: <img src="./media/img-0253.png" alt="" class="inline-eq" style="width:29.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Cách 2: </p>
+<p class="align-justify">&emsp;&emsp;Phân số khi chưa rút gọn có dạng: <img src="./media/img-0254.png" alt="" class="inline-eq" style="width:32.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;Theo bài ra ta có: <img src="./media/img-0255.png" alt="" class="inline-eq" style="width:101.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;<img src="./media/img-0256.png" alt="" class="inline-eq" style="width:92.0pt;height:17.0pt;" /> </p>
+<p class="align-justify">&emsp;&emsp;&emsp;<img src="./media/img-0257.png" alt="" class="inline-eq" style="width:69.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;<img src="./media/img-0258.png" alt="" class="inline-eq" style="width:66.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;<img src="./media/img-0259.png" alt="" class="inline-eq" style="width:41.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;Vậy phân số khi chưa rút gọn là: <img src="./media/img-0260.png" alt="" class="inline-eq" style="width:82.0pt;height:31.0pt;" /></p>
+<p class="align-justify"> Cho phân số <img src="./media/img-0261.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" />. Hỏi phải bớt ở tử số bao nhiêu và thêm voà mẫu sô báy nhiêu để được phân số mới bằng phân số <img src="./media/img-0262.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /></p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Cách 1: </p>
+<p class="align-justify">&emsp;Khi bớt ở  tử sô và thêm vào mẫu số cùng một số tự nhiên, thì tổng mẫu số và tử số không thay đổi.</p>
+<p class="align-justify">&emsp;Tổng tử số và mẫu số phân số <img src="./media/img-0263.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" /> là: <img src="./media/img-0264.png" alt="" class="inline-eq" style="width:54.0pt;height:14.0pt;" /></p>
+<p class="align-justify ascii-diagram">Ta có sơ đồ:</p>
+<p class="align-justify ascii-diagram">Tử số phân số mới:&emsp;  |---|</p>
+<div class="doc-textbox"><p>16</p></div>
+<p class="align-justify ascii-diagram">&emsp;Mẫu số phân số mới:&emsp;|---|---|---|</p>
+<p class="align-justify ascii-diagram">&emsp;Tổng số phần bằng nhau là: <img src="./media/img-0265.png" alt="" class="inline-eq" style="width:43.0pt;height:14.0pt;" />( phần)</p>
+<p class="align-justify">&emsp;Tử sô phân số mới là: <img src="./media/img-0266.png" alt="" class="inline-eq" style="width:60.9pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;Mẫu số phân số mới là: <img src="./media/img-0267.png" alt="" class="inline-eq" style="width:43.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;Đáp số: 1</p>
+<p class="align-justify">Cách 2: </p>
+<p class="align-justify">&emsp;Gọi số cần bớt ở tử số và thêm vào mẫu số là <em><strong>a.</strong></em></p>
+<p class="align-justify">&emsp;Theo bài ra ta có: <img src="./media/img-0268.png" alt="" class="inline-eq" style="width:53.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0269.png" alt="" class="inline-eq" style="width:120.0pt;height:33.0pt;" /><strong> </strong><em>(Quy đồng mẫu số hai phân số)</em></p>
+<p class="align-justify">&emsp;<img src="./media/img-0270.png" alt="" class="inline-eq" style="width:90.0pt;height:17.0pt;" /><em> (Hai phân số bằng nhau, mẫu số bằng nhau suy ra tử số bằng nhau)</em></p>
+<p class="align-justify">&emsp;<img src="./media/img-0271.png" alt="" class="inline-eq" style="width:88.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0272.png" alt="" class="inline-eq" style="width:88.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0273.png" alt="" class="inline-eq" style="width:45.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0274.png" alt="" class="inline-eq" style="width:27.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;<em>Vậy số cần tìm là: 1</em></p>
+<p class="align-justify"><strong> </strong>Cho phân số <img src="./media/img-0275.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /> Hỏi phải thêm vào tử số và mẫu số cùng một số tự nhiên là bao nhiêu để được phân số bằng phân số <img src="./media/img-0276.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />.</p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Cách 1:  Hiệu mẫu số và tử số của phân số <img src="./media/img-0277.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" />là:<img src="./media/img-0278.png" alt="" class="inline-eq" style="width:55.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp;Khi thêm vào tử số và mẫu số của phân số cùng một sô tự nhiên thì hiệu trên không thay đổi.</p>
+<p class="align-justify ascii-diagram">Ta có sơ đồ: </p>
+<p class="align-justify ascii-diagram">Tử số phân số mới:&emsp;|---------|---------| 12 </p>
+<p class="align-justify ascii-diagram">&emsp;Mẫu số phân số mới:&emsp;|---------|---------|---------|</p>
+<p class="align-justify ascii-diagram"> &emsp;Hiệu số phần bằng nhau là:  <img src="./media/img-0279.png" alt="" class="inline-eq" style="width:43.0pt;height:14.0pt;" /> (phần)</p>
+<p class="align-justify">&emsp; Tử số phân số mới: <img src="./media/img-0280.png" alt="" class="inline-eq" style="width:67.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp; Số phải thêm vào tử số và mẫu số là: <img src="./media/img-0281.png" alt="" class="inline-eq" style="width:57.0pt;height:14.0pt;" /></p>
+<p class="align-justify"> Đáp số: 17</p>
+<p class="align-justify">Cách 2: </p>
+<p class="align-justify">&emsp;Gọi số cần tìm thêm vào tử và mẫu số là <em><strong>a</strong></em>.</p>
+<p class="align-justify">&emsp;Theo bài ra ta có: <img src="./media/img-0282.png" alt="" class="inline-eq" style="width:34.0pt;height:31.0pt;" /> = <img src="./media/img-0283.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0284.png" alt="" class="inline-eq" style="width:123.0pt;height:33.0pt;" /> <em>(Quy đồng mẫu số hai phân số)</em></p>
+<p class="align-justify">&emsp; <img src="./media/img-0285.png" alt="" class="inline-eq" style="width:114.0pt;height:17.0pt;" /> </p>
+<p class="align-justify">&emsp;<em>Hai phân số bằng nhau, mẫu số bằng nhau suy ra tử số bằng nhau</em></p>
+<p class="align-justify">&emsp; <img src="./media/img-0286.png" alt="" class="inline-eq" style="width:106.0pt;height:14.0pt;" /></p>
+<p class="align-justify">&emsp; <img src="./media/img-0287.png" alt="" class="inline-eq" style="width:57.0pt;height:32.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0288.png" alt="" class="inline-eq" style="width:34.0pt;height:14.0pt;" />. Vậy <img src="./media/img-0289.png" alt="" class="inline-eq" style="width:34.0pt;height:14.0pt;" /></p>
+<p class="align-justify"><strong> </strong>Cho phân số <img src="./media/img-0290.png" alt="" class="inline-eq" style="width:33.0pt;height:31.0pt;" /> . Nếu a cộng thêm 28 , giữ nguyên b thì được phân số mới bằng phân số <img src="./media/img-0291.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /> . Tìm phân số <img src="./media/img-0292.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> .</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Cách 1</p>
+<p class="align-justify">&emsp;Nếu a cộng thêm 28 và giữ nguyên b ta được phân số <img src="./media/img-0293.png" alt="" class="inline-eq" style="width:35.0pt;height:31.0pt;" /> .</p>
+<p class="align-justify">&emsp;Theo bài ra ta có : </p>
+<p class="align-justify">&emsp;<img src="./media/img-0294.png" alt="" class="inline-eq" style="width:35.0pt;height:31.0pt;" /> = <img src="./media/img-0295.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp; <img src="./media/img-0296.png" alt="" class="inline-eq" style="width:64.0pt;height:31.0pt;" /> </p>
+<p class="align-justify"> &emsp;<img src="./media/img-0297.png" alt="" class="inline-eq" style="width:64.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp; <img src="./media/img-0298.png" alt="" class="inline-eq" style="width:64.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0299.png" alt="" class="inline-eq" style="width:49.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0300.png" alt="" class="inline-eq" style="width:39.0pt;height:14.0pt;" /> suy ra <img src="./media/img-0301.png" alt="" class="inline-eq" style="width:43.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;<img src="./media/img-0302.png" alt="" class="inline-eq" style="width:53.0pt;height:31.0pt;" /> =&gt;<img src="./media/img-0303.png" alt="" class="inline-eq" style="width:34.0pt;height:14.0pt;" />.</p>
+<p class="align-justify">Vậy phân số cần tìm là : <img src="./media/img-0304.png" alt="" class="inline-eq" style="width:22.0pt;height:31.0pt;" /> .</p>
+<p class="align-justify">Cách 2: </p>
+<p class="align-justify">&emsp; Nếu a cộng thêm 28 và giữ nguyên b ta được phân số <img src="./media/img-0305.png" alt="" class="inline-eq" style="width:35.0pt;height:31.0pt;" /> .</p>
+<p class="align-justify">&emsp; Theo bài ra ta có : </p>
+<p class="align-justify">&emsp; <img src="./media/img-0306.png" alt="" class="inline-eq" style="width:35.0pt;height:31.0pt;" /> = <img src="./media/img-0307.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /></p>
+<p class="align-justify"> &emsp;<img src="./media/img-0308.png" alt="" class="inline-eq" style="width:35.0pt;height:31.0pt;" /> - <img src="./media/img-0309.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />= <img src="./media/img-0310.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /> - <img src="./media/img-0311.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp; <img src="./media/img-0312.png" alt="" class="inline-eq" style="width:88.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp; <img src="./media/img-0313.png" alt="" class="inline-eq" style="width:101.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp; <img src="./media/img-0314.png" alt="" class="inline-eq" style="width:64.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp; <img src="./media/img-0315.png" alt="" class="inline-eq" style="width:102.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Vậy phân số cần tìm là:<img src="./media/img-0316.png" alt="" class="inline-eq" style="width:22.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Cho phân số <img src="./media/img-0317.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />. Rút gọn phân số<img src="./media/img-0318.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> được phân số<img src="./media/img-0319.png" alt="" class="inline-eq" style="width:9.0pt;height:17.0pt;" /><img src="./media/img-0320.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />. Nếu lấy tử số trừ đi 7 và giữ nguyên mẫu số thì được phân số mới bằng phân số <img src="./media/img-0321.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />. Tìm phân số đã cho. </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Cách 1: Nếu lấy tử số trừ đi 7 và giữ nguyên mẫu số ta được phân số <img src="./media/img-0322.png" alt="" class="inline-eq" style="width:29.0pt;height:31.0pt;" />.</p>
+<p class="align-justify">&emsp;&emsp;&emsp;Theo bài ra ta có:   <img src="./media/img-0323.png" alt="" class="inline-eq" style="width:55.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <img src="./media/img-0324.png" alt="" class="inline-eq" style="width:57.0pt;height:31.0pt;" /></p>
+<p class="align-justify"> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0325.png" alt="" class="inline-eq" style="width:57.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <img src="./media/img-0326.png" alt="" class="inline-eq" style="width:57.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <img src="./media/img-0327.png" alt="" class="inline-eq" style="width:84.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <img src="./media/img-0328.png" alt="" class="inline-eq" style="width:58.0pt;height:31.0pt;" /></p>
+<p class="align-justify"> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0329.png" alt="" class="inline-eq" style="width:91.0pt;height:31.0pt;" /> Vậy phân số cần tìm là: <img src="./media/img-0330.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify"> Cách 2: </p>
+<p><em>Theo bài ra ta có:</em> <img src="./media/img-0331.png" alt="" class="inline-eq" style="width:55.0pt;height:31.0pt;" /></p>
+<p>&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0332.png" alt="" class="inline-eq" style="width:94.0pt;height:31.0pt;" /></p>
+<p>&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0333.png" alt="" class="inline-eq" style="width:77.0pt;height:31.0pt;" /></p>
+<p>&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0334.png" alt="" class="inline-eq" style="width:73.0pt;height:31.0pt;" /></p>
+<p>&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0335.png" alt="" class="inline-eq" style="width:57.0pt;height:31.0pt;" /></p>
+<p>&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0336.png" alt="" class="inline-eq" style="width:84.0pt;height:31.0pt;" /></p>
+<p>&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0337.png" alt="" class="inline-eq" style="width:58.0pt;height:31.0pt;" /></p>
+<p class="align-center"><img src="./media/img-0338.png" alt="" class="inline-eq" style="width:91.0pt;height:31.0pt;" /> . Vậy phân số cần tìm là <img src="./media/img-0339.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />.</p>
+<p class="align-justify">Cho phân số <img src="./media/img-0340.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" />. Hãy tìm một số tự nhiên sao cho khi lấy tử số và mẫu số của phân số đã cho trừ đi số đó ta được phân số có giá trị bằng  <img src="./media/img-0341.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Hướng dẫn</p>
+<p>&emsp;Gọi số đó là a (a &gt; 0)</p>
+<p>&emsp;&emsp;&emsp;Theo đề bài ta có: <img src="./media/img-0342.png" alt="" class="inline-eq" style="width:54.0pt;height:31.0pt;" />=&gt;  <img src="./media/img-0343.png" alt="" class="inline-eq" style="width:124.0pt;height:35.0pt;" /></p>
+<p>                      &emsp;&emsp;&emsp;(67 – a) x 7 = 91 – a</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;469 – 7 x a = 91 – a</p>
+<p>– 91 = 7 x a – a</p>
+<p>&emsp;= 6 x a</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a&emsp;&emsp;= 378 : 6</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a&emsp;&emsp;= 63</p>
+<p>&emsp;&emsp;Vậy số cần tìm là: 63</p>
+<p class="align-justify">Tìm một phân số có tổng tử số và mẫu số là 12, tử số hơn mẫu số 2 đơn vị.</p>
+<p class="align-justify ascii-diagram">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">&emsp;Ta có sơ đồ: &emsp;Tử số:   |-------------|-----|</p>
+<div class="doc-textbox"><p>12</p></div>
+<p class="align-justify ascii-diagram">&emsp;&emsp;&emsp;&emsp;Mẫu số: |-------------|  2</p>
+<p class="align-justify ascii-diagram">&emsp;Tử số là: (12 + 2) : 2 = 7</p>
+<p class="align-justify">&emsp;Mẫu số là: 12 – 7 = 5</p>
+<p class="align-justify">&emsp;Phân số cần tìm là: <img src="./media/img-0344.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tìm một phân số biết tổng của từ số và mẫu số của phân số đó bằng 154 và biết nếu thêm vào tử số 18 đơn vị và giữ nguyên mẫu số thì ta được phân số mới có giá trị bằng 1.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Gọi phân số cần tìm là: <img src="./media/img-0345.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />(b ≠ 0)</p>
+<p class="align-justify">&emsp;Theo đề bài ta có: a + b = 154 (1)</p>
+<p class="align-justify">&emsp;Phân số có giá trị bằng 1 khi tử số bằng mẫu số suy ra: a + 18 = b (2)</p>
+<p class="align-justify">&emsp;Thay b = a + 18 vào (1) ta được: a + a + 18 = 154</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;2 x a&emsp;    = 154 – 18 </p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;2 x a&emsp;    = 136</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a   = 136 : 2</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a   = 68</p>
+<p class="align-justify">&emsp;Thay a = 68 vào 2 ta được: b = 68 + 18 = 86</p>
+<p class="align-justify">&emsp;Vậy phân số cần tìm là: <img src="./media/img-0346.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Cho phân số có tổng của tử số và mẫu số bằng 86. Biết nếu bớt mẫu số đi 7 đơn vị và thêm vào tử số 7 đơn vị thì ta được phân số mới bằng 1. Tìm phân số đó.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-center">&emsp;Gọi phân số là: <img src="./media/img-0347.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" />(b ≠ 0)</p>
+<p class="align-center">Theo đề bài ta có: a + b = 86 (1)</p>
+<p>&emsp;&emsp;&emsp;Phân số bằng 1 là phân số có tử số = mẫu số </p>
+<p>=&gt; a + 7 = b – 7 hay a = b – 14 (2)</p>
+<p>&emsp;Thay a = b – 14 vào (1) ta được: b – 14 + b = 86</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;2 x b &emsp;= 86 + 14</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;2 x b&emsp;= 100</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b&emsp;= 100 : 2</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b&emsp;= 50</p>
+<p>&emsp;&emsp;Thay b = 50 vào (2) ta được: a = 50 – 14 = 36</p>
+<p class="align-justify">&emsp;&emsp;Vậy phân số cần tìm là: <img src="./media/img-0348.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />&emsp;</p>
+<p class="align-justify">Tìm một phân số biết nếu chuyển 8 đơn vị từ mẫu số lên tử số ta được phân số mới có giá trị bằng 1 và có tổng của tử số và mẫu số bằng 186.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-center">&emsp;Mẫu số hơn tử số số đơn vị là: 8 x 2 = 16 (đơn vị)</p>
+<p class="ascii-diagram">&emsp;&emsp;&emsp;Ta có sơ đồ:</p>
+<p class="ascii-diagram">&emsp;&emsp;&emsp;&emsp;Tử số:    |---------------------------|    16</p>
+<div class="doc-textbox"><p>186</p></div>
+<p class="ascii-diagram">&emsp;&emsp;&emsp;&emsp;Mẫu số: |---------------------------|----------|</p>
+<p class="align-center ascii-diagram">Tử số là:  (186 – 16) : 2 = 85</p>
+<p class="align-center">Mẫu số là: 85 + 16 = 101</p>
+<p class="align-center">Phân số đó là: <img src="./media/img-0349.png" alt="" class="inline-eq" style="width:23.0pt;height:34.0pt;" /></p>
+<p class="align-justify">Cho phân số <img src="./media/img-0350.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />. Thêm vào tử số của phân số đó a đơn vị và bớt mẫu số đi a đơn vị ta được phân số mới có giá trị bằng <img src="./media/img-0351.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />. Tìm a.</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">&emsp;Theo đề bài ta có: <img src="./media/img-0352.png" alt="" class="inline-eq" style="width:64.0pt;height:34.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;Quy đồng ta được: <img src="./media/img-0353.png" alt="" class="inline-eq" style="width:146.0pt;height:36.0pt;" /></p>
+<p class="align-justify">&emsp;Suy ra: (64 + a) x 5 = 4 x (107 – a)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;      64 x 5 + a x 5 = 4 x 107 – a x 4</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;320 + a x 5 = 428 – a x 4</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;a x 5 + a x 4 = 428 – 320</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;a x (5 + 4)&emsp;= 108</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;a x 9 &emsp;&emsp;= 108</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;a&emsp;&emsp;= 108 : 9</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;a   &emsp;&emsp;= 12</p>
+<p class="align-justify">&emsp;Vậy a = 12</p>
+<p class="align-justify">Tìm một phân số biết tổng của tử số và mẫu số của phân số đó bằng 162 và biết phân số đó có giá trị bằng <img src="./media/img-0354.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify ascii-diagram">&emsp;Ta có sơ đồ:</p>
+<p class="align-justify ascii-diagram">&emsp;&emsp;Tử số:     |-----|-----|-----|-----|</p>
+<div class="doc-textbox"><p>162</p></div>
+<p class="align-justify ascii-diagram">&emsp;&emsp;Mẫu số:  |-----|-----|-----|-----|-----|</p>
+<p class="align-justify ascii-diagram">&emsp;&emsp;Tổng số phần bằng nhau là: 4 + 5 = 9 (phần)</p>
+<p class="align-justify">&emsp;&emsp;Tử số là: 162 : 9 x 4 = 72</p>
+<p class="align-justify">&emsp;&emsp;Mẫu số là: 162 – 72 = 90</p>
+<p class="align-justify">&emsp;&emsp;Phân số cần tìm là: <img src="./media/img-0355.png" alt="" class="inline-eq" style="width:18.0pt;height:34.0pt;" /></p>
+<p class="align-justify">Cho phân số <img src="./media/img-0356.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> hỏi cùng phải bớt cả tử số và mẫu số đi bao nhiêu đơn vị để phân số mới có giá trị bằng <img src="./media/img-0357.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-center">&emsp;Gọi số đơn vị phải bớt là a.</p>
+<p>&emsp;&emsp;&emsp;Ta có:</p>
+<p>&emsp;&emsp;&emsp;&emsp; <img src="./media/img-0358.png" alt="" class="inline-eq" style="width:136.0pt;height:74.0pt;" /></p>
+<p>&emsp;&emsp;&emsp;Suy ra: (52 – a) x 2 = 1 x (91 – a)</p>
+<p>&emsp;&emsp;&emsp;&emsp;52 x 2 – 2 x a = 91 – a</p>
+<p>&emsp;&emsp;&emsp;&emsp;104 – 91&emsp;= 2 x a – a</p>
+<p>&emsp;&emsp;&emsp;&emsp;13&emsp;&emsp;= a</p>
+<p>&emsp;&emsp;Vậy phải bớt cả tử số và mẫu số đi 13 đơn vị.</p>
+<p class="align-justify">Tìm một phân số biết, nếu thêm vào tử số đó 5 đơn vị và giữ nguyên mẫu số ta được phân số có giá trị bằng 1 còn nếu chuyển từ tử số xuống mẫu số 1 đơn vị ta được phân số mới có giá trị bằng <img src="./media/img-0359.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />.</p>
+<p><strong>Hướng dẫn</strong></p>
+<p class="align-justify">&emsp;Nếu thêm vào tử số đó 5 đơn vị và giữ nguyên mẫu số ta được phân số có giá trị bằng 1 suy ra: Tử số kém mẫu số 5 đơn vị.</p>
+<p class="align-justify">&emsp;&emsp;Nếu chuyển từ tử số xuống mẫu số 1 đơn vị ta được phân số mới có giá trị bằng <img src="./media/img-0360.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tử số mới kém mẫu số mới: 5 + 1 x 2 = 7</p>
+<p class="align-justify ascii-diagram">&emsp;&emsp;Ta có sơ đồ mới: </p>
+<p class="align-justify ascii-diagram">&emsp;&emsp;&emsp;Tử số mới:     |---------------|      7</p>
+<p class="align-justify ascii-diagram">&emsp;&emsp;&emsp;Mẫu số mới:  |---------------|---------------|</p>
+<p class="align-justify ascii-diagram">&emsp;&emsp;&emsp;Hiệu số phần bằng nhau là: 2 – 1 = 1 (phần)</p>
+<p class="align-justify">&emsp;&emsp;&emsp;Tử số mới là: 7 : 1 x 1 = 7</p>
+<p class="align-justify">&emsp;&emsp;&emsp;Tử số của phân số cần tìm là: 7 + 1 = 8</p>
+<p class="align-justify">&emsp;&emsp;&emsp;Mẫu số của phân số cần tìm là: 8 + 5 = 13</p>
+<p class="align-justify">&emsp;&emsp;&emsp;Vậy phân số cần tìm là: <img src="./media/img-0361.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>Cho phân số <img src="./media/img-0362.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />. Hỏi phải thêm số tự nhiên nào vào tử số và giữ nguyên mẫu số để được phân số mới có giá trị bằng <img src="./media/img-0363.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />.</p>
+<p><strong>Hướng dẫn</strong></p>
+<p>&emsp;Ta có: <img src="./media/img-0364.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0365.png" alt="" class="inline-eq" style="width:24.8pt;height:26.2pt;" /> =  <img src="./media/img-0366.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> </p>
+<p>&emsp;Số tự nhiên phải thêm vào tử số là: 33 – 27 = 6</p>
+<p class="align-justify">Trong hai phân số: <img src="./media/img-0367.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> và <img src="./media/img-0368.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />, phân số nào lớn hơn?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Ta có: <img src="./media/img-0369.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0370.png" alt="" class="inline-eq" style="width:37.5pt;height:26.2pt;" /> = <img src="./media/img-0371.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 1 - <img src="./media/img-0372.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />; <img src="./media/img-0373.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0374.png" alt="" class="inline-eq" style="width:37.5pt;height:26.2pt;" /> = <img src="./media/img-0375.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 1 - <img src="./media/img-0376.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;Vì <img src="./media/img-0377.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &gt; <img src="./media/img-0378.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> nên <img src="./media/img-0379.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &lt; <img src="./media/img-0380.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> hay <img src="./media/img-0381.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0382.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;Vậy phân số <img src="./media/img-0383.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> lớn hơn</p>
+<p class="align-justify">Hãy sắp xếp các phân số sau theo thứ tự từ bé đến lớn:</p>
+<p class="align-center"><img src="./media/img-0384.png" alt="" class="inline-eq" style="width:126.8pt;height:34.5pt;" /></p>
+<p class="align-justify">Hướng dẫn</p>
+<p>&emsp;Các phân số lớn hơn 1 là: <img src="./media/img-0385.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /><strong>; </strong><img src="./media/img-0386.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>&emsp;Phân số bằng 1: <img src="./media/img-0387.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>&emsp;Phân số nhỏ hơn 1: <img src="./media/img-0388.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />; <img src="./media/img-0389.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p>&emsp;Sắp xếp: <img src="./media/img-0390.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0391.png" alt="" class="inline-eq" style="width:20.2pt;height:26.2pt;" />&lt; <img src="./media/img-0392.png" alt="" class="inline-eq" style="width:26.2pt;height:26.2pt;" /> <img src="./media/img-0393.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0394.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh các cặp phân số sau bằng cách nhanh nhất (Không quy đồng)</p>
+<p class="align-justify">          a. <img src="./media/img-0395.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0396.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" />                b. <img src="./media/img-0397.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> và <img src="./media/img-0398.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />                 c. <img src="./media/img-0399.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> và <img src="./media/img-0400.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> </p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Ta có: <img src="./media/img-0401.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0402.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0403.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> nên <img src="./media/img-0404.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0405.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Ta có: <img src="./media/img-0406.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = 1 - <img src="./media/img-0407.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />; <img src="./media/img-0408.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = 1 - <img src="./media/img-0409.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> </p>
+<p class="align-justify">Vì <img src="./media/img-0410.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0411.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> nên <img src="./media/img-0412.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> &gt; <img src="./media/img-0413.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Ta có: <img src="./media/img-0414.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0415.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />; <img src="./media/img-0416.png" alt="" class="inline-eq" style="width:41.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Vì <img src="./media/img-0417.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &lt; <img src="./media/img-0418.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &lt; <img src="./media/img-0419.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> nên <img src="./media/img-0420.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &lt; <img src="./media/img-0421.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> hay <img src="./media/img-0422.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0423.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh S với 2, biết:                  S = 1 + <img src="./media/img-0424.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0425.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0426.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> +….+ <img src="./media/img-0427.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Ta có: <img src="./media/img-0428.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x S = <img src="./media/img-0429.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0430.png" alt="" class="inline-eq" style="width:175.5pt;height:27.8pt;" /></p>
+<p class="align-justify">&emsp;&emsp;= <img src="./media/img-0431.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0432.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0433.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0434.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + … + <img src="./media/img-0435.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;= <img src="./media/img-0436.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + <img src="./media/img-0437.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + <img src="./media/img-0438.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + <img src="./media/img-0439.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + … + <img src="./media/img-0440.png" alt="" class="inline-eq" style="width:24.0pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;= 1 -  <img src="./media/img-0441.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0442.png" alt="" class="inline-eq" style="width:28.5pt;height:26.2pt;" /> + <img src="./media/img-0443.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> - <img src="./media/img-0444.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0445.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> - <img src="./media/img-0446.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + … +<img src="./media/img-0447.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" /> - <img src="./media/img-0448.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;= 1 - <img src="./media/img-0449.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0450.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;S = <img src="./media/img-0451.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> : <img src="./media/img-0452.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0453.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0454.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 2 (Đpcm)</p>
+<p class="align-justify"><strong> </strong>Chứng tỏ rằng:  <img src="./media/img-0455.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0456.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0457.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0458.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0459.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0460.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0461.png" alt="" class="inline-eq" style="width:71.2pt;height:26.2pt;" />  &lt; 1   </p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Ta có: <img src="./media/img-0462.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &lt; <img src="./media/img-0463.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />;  <img src="./media/img-0464.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &lt; <img src="./media/img-0465.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />;  <img src="./media/img-0466.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0467.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> ; <img src="./media/img-0468.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0469.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />;  <img src="./media/img-0470.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0471.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />;  <img src="./media/img-0472.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0473.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />;  <img src="./media/img-0474.png" alt="" class="inline-eq" style="width:103.5pt;height:26.2pt;" /></p>
+<p class="align-justify"><img src="./media/img-0475.png" alt="" class="inline-eq" style="width:40.5pt;height:26.2pt;" />;</p>
+<p class="align-justify">Đặt: S = <img src="./media/img-0476.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0477.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0478.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0479.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0480.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0481.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0482.png" alt="" class="inline-eq" style="width:71.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Suy ra: <img src="./media/img-0483.png" alt="" class="inline-eq" style="width:6.8pt;height:18.8pt;" /> &lt; <img src="./media/img-0484.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0485.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0486.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0487.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0488.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0489.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0490.png" alt="" class="inline-eq" style="width:71.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;S &lt; <img src="./media/img-0491.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + <img src="./media/img-0492.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + <img src="./media/img-0493.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + <img src="./media/img-0494.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" /> + … + <img src="./media/img-0495.png" alt="" class="inline-eq" style="width:24.0pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;S &lt; 1 -  <img src="./media/img-0496.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0497.png" alt="" class="inline-eq" style="width:28.5pt;height:26.2pt;" /> + <img src="./media/img-0498.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> - <img src="./media/img-0499.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0500.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> - <img src="./media/img-0501.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + … +<img src="./media/img-0502.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" /> - <img src="./media/img-0503.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 1 - <img src="./media/img-0504.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0505.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; 1</p>
+<p class="align-justify">Vậy: <img src="./media/img-0506.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0507.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0508.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0509.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0510.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0511.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0512.png" alt="" class="inline-eq" style="width:71.2pt;height:26.2pt;" />  &lt; 1   (Đpcm)</p>
+<p class="align-justify">So sánh các phân số sau bằng cách thuận tiện nhất.</p>
+<p class="align-center"><img src="./media/img-0513.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0514.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Bước 1:</strong> Tìm phần bù</p>
+<p class="align-justify">Ta có: 1 - <img src="./media/img-0515.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0516.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;&emsp;1 - <img src="./media/img-0517.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0518.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Bước 2:</strong> So sánh phần bù với nhau, kết luận 2 phân số cần so sánh.</p>
+<p class="align-justify">Vì <img src="./media/img-0519.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &gt; <img src="./media/img-0520.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> nên <img src="./media/img-0521.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0522.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh: <img src="./media/img-0523.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0524.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" />. Ta có: <img src="./media/img-0525.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0526.png" alt="" class="inline-eq" style="width:80.2pt;height:26.2pt;" /> </p>
+<p class="align-justify"><strong>Bước 1:</strong> Ta có : 1 - <img src="./media/img-0527.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0528.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;1 - <img src="./media/img-0529.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0530.png" alt="" class="inline-eq" style="width:22.5pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Bước 2</strong>: Vì <img src="./media/img-0531.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0532.png" alt="" class="inline-eq" style="width:22.5pt;height:26.2pt;" /><img src="./media/img-0533.png" alt="" class="inline-eq" style="width:9.0pt;height:17.0pt;" />nên  <img src="./media/img-0534.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &gt; <img src="./media/img-0535.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" />  hay <img src="./media/img-0536.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &gt; <img src="./media/img-0537.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> </p>
+<p class="align-justify">So sánh: <img src="./media/img-0538.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0539.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Bước 1:</strong> Ta có: <img src="./media/img-0540.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> - 1 = <img src="./media/img-0541.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">     &emsp;&emsp;&emsp;    <img src="./media/img-0542.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> - 1 = <img src="./media/img-0543.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Bước 2:</strong> So sánh phần hơn của đơn vị, kết luận về 2 phân số cần so sánh</p>
+<p class="align-justify">   Vì <img src="./media/img-0544.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &gt; <img src="./media/img-0545.png" alt="" class="inline-eq" style="width:26.2pt;height:26.2pt;" />nên <img src="./media/img-0546.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &gt; <img src="./media/img-0547.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"> So sánh: <img src="./media/img-0548.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0549.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Bước 1:</strong> Ta có:<img src="./media/img-0550.png" alt="" class="inline-eq" style="width:26.2pt;height:26.2pt;" /> = <img src="./media/img-0551.png" alt="" class="inline-eq" style="width:36.0pt;height:26.2pt;" /> = <img src="./media/img-0552.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" />  </p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;<img src="./media/img-0553.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> - 1 = <img src="./media/img-0554.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;&emsp;&emsp;<img src="./media/img-0555.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> - 1 = <img src="./media/img-0556.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Bước 2:</strong> Vì <img src="./media/img-0557.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0558.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> nên <img src="./media/img-0559.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0560.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" />  Hay <img src="./media/img-0561.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; <img src="./media/img-0562.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh: <img src="./media/img-0563.png" alt="" class="inline-eq" style="width:11.0pt;height:31.0pt;" /> và <img src="./media/img-0564.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /></p>
+<p class="align-justify"><strong>Bước 1:</strong> Ta thấy  <img src="./media/img-0565.png" alt="" class="inline-eq" style="width:52.0pt;height:31.0pt;" /></p>
+<p class="align-justify">     &emsp;&emsp;&emsp;&emsp; <img src="./media/img-0566.png" alt="" class="inline-eq" style="width:53.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Bước 2: Vì <img src="./media/img-0567.png" alt="" class="inline-eq" style="width:53.0pt;height:31.0pt;" /> nên <img src="./media/img-0568.png" alt="" class="inline-eq" style="width:32.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh: <img src="./media/img-0569.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> và <img src="./media/img-0570.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify"><strong>Bước 1:</strong> Vì <img src="./media/img-0571.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &gt; 1 và  <img src="./media/img-0572.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &lt; 1  nên<img src="./media/img-0573.png" alt="" class="inline-eq" style="width:26.2pt;height:26.2pt;" /> &gt; 1 &gt;  <img src="./media/img-0574.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> </p>
+<p class="align-justify"><strong>Bước 2:</strong> Vậy: <img src="./media/img-0575.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> &gt; <img src="./media/img-0576.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">So sánh 2 phân số bằng cách nhanh nhất:  <img src="./media/img-0577.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> và <img src="./media/img-0578.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /></p>
+<p class="align-justify"><em>Chọn một phân số trung gian thứ 3 có cùng tử số với một trong hai phân số đã cho, cùng mẫu số với phân số còn lại</em></p>
+<p class="align-justify">Chọn phân số trung gian là <img src="./media/img-0579.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Bước 1: Ta thấy <img src="./media/img-0580.png" alt="" class="inline-eq" style="width:69.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Bước 2: Vậy : <img src="./media/img-0581.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" />  &gt; <img src="./media/img-0582.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh 2 phân số bằng cách hợp lý nhất <img src="./media/img-0583.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> và <img src="./media/img-0584.png" alt="" class="inline-eq" style="width:23.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Bước 1: Ta có : <img src="./media/img-0585.png" alt="" class="inline-eq" style="width:88.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;Ta so sánh <img src="./media/img-0586.png" alt="" class="inline-eq" style="width:23.0pt;height:31.0pt;" /> với <img src="./media/img-0587.png" alt="" class="inline-eq" style="width:22.0pt;height:31.0pt;" /></p>
+<p class="align-justify"> &emsp;Bước 2 : Chọn phân số trung gian là <img src="./media/img-0588.png" alt="" class="inline-eq" style="width:22.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Bước 3: Vì <img src="./media/img-0589.png" alt="" class="inline-eq" style="width:83.0pt;height:31.0pt;" /> nên  <img src="./media/img-0590.png" alt="" class="inline-eq" style="width:54.0pt;height:31.0pt;" />  hay  <img src="./media/img-0591.png" alt="" class="inline-eq" style="width:49.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh: <img src="./media/img-0592.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" /> và <img src="./media/img-0593.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">&emsp;Ta có: <img src="./media/img-0594.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" />= 3<img src="./media/img-0595.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;<img src="./media/img-0596.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> = 3<img src="./media/img-0597.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;Vì <img src="./media/img-0598.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /> &gt; <img src="./media/img-0599.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />  nên  3<img src="./media/img-0600.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /> &gt; 3<img src="./media/img-0601.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> Hay <img src="./media/img-0602.png" alt="" class="inline-eq" style="width:18.0pt;height:31.0pt;" />  &gt;  <img src="./media/img-0603.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">So sánh  <img src="./media/img-0604.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> và <img src="./media/img-0605.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;Hướng dẫn</p>
+<p class="align-justify">Ta có:    <img src="./media/img-0606.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />= 3<img src="./media/img-0607.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;<img src="./media/img-0608.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> = 2<img src="./media/img-0609.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /></p>
+<p class="align-justify">&emsp;&emsp;    Vì 3 &gt; 2   Nên 3<img src="./media/img-0610.png" alt="" class="inline-eq" style="width:15.0pt;height:31.0pt;" /> &gt; 2<img src="./media/img-0611.png" alt="" class="inline-eq" style="width:16.0pt;height:31.0pt;" /> hay <img src="./media/img-0612.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" />  &gt;  <img src="./media/img-0613.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /></p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số có tổng tử số và mẫu số bằng 2009.<strong> </strong></p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có: 2009 = 0 + 2009 = 1 + 2008 = 2 + 2007 = … = 1004 + 1005.</p>
+<p>Thấy các cặp (1; 2008), (2; 2007), .. (1004, 1005) mỗi cặp là tạo được 2 phân số khác nhau và ta có tất cả: 1004 – 1 + 1 = 1004 cặp như vậy.</p>
+<p>Riêng cặp (0; 2009) chỉ lập được một phân số là: <img src="./media/img-0614.png" alt="" class="inline-eq" style="width:22.5pt;height:26.2pt;" /></p>
+<p>Do đó, số các phân số có tổng tử số và mẫu số bằng 2009 là:</p>
+<p> + 1 = 2009 (phân số)</p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số có tổng tử số và mẫu số bằng 2008.</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có: 2008 = 0 + 2008 = 1 + 2007 = 2 + 2006 = …= 1003 +1005 = 1004 + 1004.</p>
+<p>Thấy các cặp (1; 2007), (2; 2006)… (1003; 1005) mỗi cặp lập được 2 phân số khác nhau.</p>
+<p>Riêng cặp (0; 2008) và (1004; 1004) mỗi cặp chỉ lập được 1 phân số là: <img src="./media/img-0615.png" alt="" class="inline-eq" style="width:57.8pt;height:26.2pt;" /></p>
+<p>Số phân số có tổng tử số và mẫu số bằng 2008 là:</p>
+<p class="align-center"> + 1 + 1 = 2008 (phân số)</p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số có tích tử số và mẫu số bằng 100?</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có: 100 = 1 x 100 = 2 x 50 = 4 x 25 = 5 x 20 = 10 x 10</p>
+<p>Các cặp (1; 100), (2; 50), (4; 25), (5; 20) mỗi cặp tạo được 2 phân số khác nhau và ta các tất cả 4 cặp.</p>
+<p>Riêng cặp (10; 10) chỉ tạo được một phân số duy nhất.</p>
+<p>Số phân số có tích tử số và mẫu số bằng 100 là:</p>
+<p class="align-center">4 x 2  +1 = 9 (phân số)</p>
+<p>Đ/S: 9 phân số.</p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số có tích tử số và mẫu số bằng 1000?</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có: 1000 = 1 x 1000 = 2 x 500 = 4 x 250 = 5 x 200 = 8 x 125 = 10 x 100 = 20 x 50 = 25 x 40</p>
+<p>Thấy có tất cả 8 cặp thừa số có tích là 1000 và mỗi thừa số trong các cặp đều khác nhau. Do đó, mỗi cặp như vậy tạo được  2 phân số khác nhau.</p>
+<p>Số phân số có tích tử số và mẫu số bằng 1000 là: 8 x 2 = 16 (phân số)</p>
+<p>Đ/S: 16 phân số.</p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số bằng phân số <img src="./media/img-0616.png" alt="" class="inline-eq" style="width:12.0pt;height:31.0pt;" /> mà tử số và mẫu số đều là số có 2 chữ số ?</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có: <img src="./media/img-0617.png" alt="" class="inline-eq" style="width:200.2pt;height:26.2pt;" /></p>
+<p>Phân số đầu tiên thỏa mãn đề bài là: <img src="./media/img-0618.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />; phân số cuối cùng thỏa mãn đề bài là: <img src="./media/img-0619.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>Do số phân số = số tử số = số mẫu số.</p>
+<p>Thấy các tử số lập thành dãy các đều: 10; 12; 14; 16; …; 66.</p>
+<p>Số phân số thỏa mãn đề bài là: (66 - 10) : 2 + 1 = 29 (phân số)</p>
+<p>Đ/S: 29 phân số.</p>
+<p>Hãy cho biết có tất cả bao nhiêu phân số bằng phân số <img src="./media/img-0620.png" alt="" class="inline-eq" style="width:17.0pt;height:31.0pt;" /> mà tử số và mẫu số đều là số có 2 chữ số ?</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Thấy: <img src="./media/img-0621.png" alt="" class="inline-eq" style="width:39.0pt;height:26.2pt;" />.</p>
+<p>Ta có: <img src="./media/img-0622.png" alt="" class="inline-eq" style="width:167.2pt;height:26.2pt;" /></p>
+<p>Các tử số của các phân số thỏa mãn đề bài lập thành dãy các đều: 10; 11; 12; ..; 24.</p>
+<p>Số các phân số bằng <img src="./media/img-0623.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> mà tử số và mẫu số đều là số có 2 chữ số là:</p>
+<p class="align-center">(24 - 10) : 1  +1 = 15 (phân số)</p>
+<p>Đ/S: 15 phân số.</p>
+<p class="align-justify">Cho các số từ 0 đến 9. Hỏi có bao nhiêu phân số nhận các số đã cho làm tử số và mẫu số?</p>
+<p><span style="color:#002060"><strong>Hướng dẫn </strong></span></p>
+<p>Có 10 cách chọn tử số từ các số 0; 1; 2; ..; 9</p>
+<p>Có 9 cách chọn mẫu số từ các số: 1; 2; 3; ..; 9</p>
+<p>Số các phân số nhận các số từ 0 đến 9 làm tử số và mẫu số là: </p>
+<p class="align-center">10 x 9 = 90 (phân số)</p>
+<p>Đ/S: 90 phân số.</p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số bằng <img src="./media/img-0624.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> mà tử số và mẫu số đều là số có hai chữ số.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Các số bằng phân số <img src="./media/img-0625.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />mà tử số và mẫu số có hai chữ số là: </p>
+<p class="align-justify">&emsp;<img src="./media/img-0626.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" />; <img src="./media/img-0627.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" />; <img src="./media/img-0628.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" />; </p>
+<p class="align-justify"><img src="./media/img-0629.png" alt="" class="inline-eq" style="width:176.2pt;height:26.2pt;" /> ; <img src="./media/img-0630.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Vậy số phân số viết được là: 6</p>
+<p class="align-justify">Có bao nhiêu phân số lớn hơn 1 có mẫu số bằng 29 và tử số nhỏ hơn 100.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Phân số lớn hơn 1 là phân số có tử lớn hơn mẫu.</p>
+<p class="align-justify">&emsp;Các tử số thỏa mãn là: 30; 31; …; 99 và có: (99 – 30) : 1 + 1 = 70 số.</p>
+<p class="align-justify">&emsp;Vậy số phân số lớn hơn 1 và có mẫu số bằng 29 và tử số nhỏ hơn 100 là 70 phân số.</p>
+<p class="align-justify">Hãy cho biết có bao nhiêu phân số mà tích của tử số và mẫu số của mỗi phân số đó bằng 70. Số phân số thỏa mãn là: a/ 8 ; b/ 5 ; c/ 10 ; d/12.<span style="color:#ff0000"><strong>  </strong></span></p>
+<p class="align-justify"><span style="color:#ff0000"><strong>Hướng dẫn</strong></span></p>
+<p class="align-justify">&emsp;Ta có: </p>
+<p class="align-justify">&emsp;70 = 1 x 70 = 70 x 1 = 7 x 10 = 10 x 7 = 2 x 35 = 35 x 2 = 5 x 14 = 14 x 5</p>
+<p class="align-justify">&emsp;Vậy số phân số thỏa mãn là: 8</p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số mà tích giữa tử số và mấu số của mỗi phân số đó bằng 120?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Tích 120 gồm những cặp phân số sau: (1; 120), (2; 60), (3; 40), (4; 30), (5; 24), (6; 20), (8,15), (10; 12)</p>
+<p class="align-justify">&emsp;Mỗi cặp số viết được 2 phân số.</p>
+<p class="align-justify">&emsp;Vậy có tất cả: 8 x 2 = 16 (phân số) </p>
+<p class="align-justify">Hãy cho biết có tất cả bao nhiêu phân số mà tử số và mẫu số đều có hai chữ số và mẫu số hơn tử số 28 đơn vị.</p>
+<p class="align-justify">Hướng dẫn</p>
+<p>&emsp;Tử số nhỏ nhất là: 10</p>
+<p>&emsp;&emsp;Mẫu số lớn nhất là: 99 =&gt; tử số lớn nhất là: 99 – 28 = 71</p>
+<p>&emsp;&emsp;Số phân số thỏa mãn để bài bằng số từ số có 2 chữ số từ 10 đến 71 là:</p>
+<p class="align-center">(71 – 10) : 1 + 1 = 62 phân số</p>
+<p class="align-justify">&emsp;Vậy có 62 phân số mà tử số và mẫu số đều có hai chữ số và mẫu số hơn tử số 28 đơn vị.</p>
+<p>Tính tổng: <img src="./media/img-0631.png" alt="" class="inline-eq" style="width:181.5pt;height:26.2pt;" />.</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Tính: <img src="./media/img-0632.png" alt="" class="inline-eq" style="width:198.0pt;height:26.2pt;" /></p>
+<p>Ta có: </p>
+<p>A = <img src="./media/img-0633.png" alt="" class="block-fig" /></p>
+<p>= <img src="./media/img-0634.png" alt="" class="inline-eq" style="width:72.0pt;height:26.2pt;" /></p>
+<p>Vậy: <img src="./media/img-0635.png" alt="" class="inline-eq" style="width:42.0pt;height:26.2pt;" /></p>
+<p><em>Cách làm khác:</em></p>
+<p><img src="./media/img-0636.png" alt="" class="inline-eq" style="width:181.5pt;height:26.2pt;" /><em> </em></p>
+<p><em>=</em> <img src="./media/img-0637.png" alt="" class="block-fig" /></p>
+<p>= <img src="./media/img-0638.png" alt="" class="inline-eq" style="width:72.0pt;height:26.2pt;" /> </p>
+<p>Tính nhanh: <img src="./media/img-0639.png" alt="" class="inline-eq" style="width:198.8pt;height:26.2pt;" />.</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Tính: <img src="./media/img-0640.png" alt="" class="inline-eq" style="width:210.7pt;height:26.2pt;" /></p>
+<p>Ta có: </p>
+<p><img src="./media/img-0641.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0642.png" alt="" class="inline-eq" style="width:186.8pt;height:26.2pt;" /> </p>
+<p><img src="./media/img-0643.png" alt="" class="inline-eq" style="width:114.8pt;height:26.2pt;" /> </p>
+<p>Vậy A = <img src="./media/img-0644.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p>Tính nhanh: <img src="./media/img-0645.png" alt="" class="inline-eq" style="width:183.8pt;height:26.2pt;" /></p>
+<p>Phân tích:</p>
+<p>Có:  2 = 1 x 2; 6 = 2 x 3; 12 = 3 x 4.; 20 = 4x5; 30 = 5 x6 và 42 = 6 x7</p>
+<p>Như vậy A = <img src="./media/img-0646.png" alt="" class="inline-eq" style="width:210.7pt;height:26.2pt;" /></p>
+<p>Thấy: <img src="./media/img-0647.png" alt="" class="inline-eq" style="width:139.5pt;height:26.2pt;" />…</p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có:</p>
+<p>A = <img src="./media/img-0648.png" alt="" class="inline-eq" style="width:156.8pt;height:26.2pt;" /></p>
+<p><img src="./media/img-0649.png" alt="" class="inline-eq" style="width:257.2pt;height:26.2pt;" /> </p>
+<p><img src="./media/img-0650.png" alt="" class="inline-eq" style="width:257.9pt;height:26.2pt;" /> </p>
+<p><img src="./media/img-0651.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0652.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0653.png" alt="" class="inline-eq" style="width:103.5pt;height:26.2pt;" /> </p>
+<p>Tính nhanh: <img src="./media/img-0654.png" alt="" class="inline-eq" style="width:162.0pt;height:26.2pt;" /></p>
+<p><strong>Hướng dẫn </strong></p>
+<p><img src="./media/img-0655.png" alt="" class="inline-eq" style="width:162.0pt;height:26.2pt;" /> </p>
+<p><img src="./media/img-0656.png" alt="" class="inline-eq" style="width:214.4pt;height:26.2pt;" /> </p>
+<p><img src="./media/img-0657.png" alt="" class="inline-eq" style="width:252.7pt;height:26.2pt;" /> </p>
+<p><img src="./media/img-0658.png" alt="" class="inline-eq" style="width:200.2pt;height:27.8pt;" /> </p>
+<p>Vậy <img src="./media/img-0659.png" alt="" class="inline-eq" style="width:42.0pt;height:26.2pt;" /></p>
+<p>Tính <img src="./media/img-0660.png" alt="" class="inline-eq" style="width:209.9pt;height:26.2pt;" /></p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có:</p>
+<p> <img src="./media/img-0661.png" alt="" class="block-fig" /></p>
+<p><img src="./media/img-0662.png" alt="" class="block-fig" /> </p>
+<p>…</p>
+<p><img src="./media/img-0663.png" alt="" class="inline-eq" style="width:183.8pt;height:26.2pt;" /> </p>
+<p>Cộng vế với vế ta được:</p>
+<p><img src="./media/img-0664.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0665.png" alt="" class="inline-eq" style="width:169.5pt;height:27.8pt;" /> </p>
+<p>Tính <img src="./media/img-0666.png" alt="" class="block-fig" /></p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Ta có: </p>
+<p><img src="./media/img-0667.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0668.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0669.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0670.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0671.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0672.png" alt="" class="inline-eq" style="width:173.2pt;height:27.8pt;" /> </p>
+<p>Vậy <img src="./media/img-0673.png" alt="" class="inline-eq" style="width:48.0pt;height:26.2pt;" /></p>
+<p>Tính nhanh: A = <img src="./media/img-0674.png" alt="" class="inline-eq" style="width:117.8pt;height:26.2pt;" /></p>
+<p><strong>Hướng dẫn </strong></p>
+<p>A = <img src="./media/img-0675.png" alt="" class="inline-eq" style="width:237.7pt;height:28.5pt;" /></p>
+<p><img src="./media/img-0676.png" alt="" class="block-fig" /></p>
+<p>Vậy A = 1.</p>
+<p>Tính: <img src="./media/img-0677.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /></p>
+<p>Hướng dẫn </p>
+<p><img src="./media/img-0678.png" alt="" class="block-fig" /> </p>
+<p><img src="./media/img-0679.png" alt="" class="inline-eq" style="width:130.5pt;height:26.2pt;" /> </p>
+<p>Tính: <img src="./media/img-0680.png" alt="" class="inline-eq" style="width:171.0pt;height:26.2pt;" /></p>
+<p>Hướng dẫn </p>
+<p><img src="./media/img-0681.png" alt="" class="block-fig" /></p>
+<p>Tính nhanh: <img src="./media/img-0682.png" alt="" class="block-fig" /></p>
+<p><strong>Hướng dẫn </strong></p>
+<p>Thấy: 20042004 = 10001 x 2004; 20052005 = 10001 x 2005; ….</p>
+<p>Vậy: <img src="./media/img-0683.png" alt="" class="block-fig" /> </p>
+<p>= <img src="./media/img-0684.png" alt="" class="inline-eq" style="width:221.9pt;height:29.2pt;" /></p>
+<p><img src="./media/img-0685.png" alt="" class="inline-eq" style="width:192.8pt;height:26.2pt;" /><strong> </strong></p>
+<p><strong>= </strong><img src="./media/img-0686.png" alt="" class="inline-eq" style="width:80.2pt;height:26.2pt;" /></p>
+<p>Tính: <img src="./media/img-0687.png" alt="" class="inline-eq" style="width:180.8pt;height:26.2pt;" /></p>
+<p>Hướng dẫn </p>
+<p><img src="./media/img-0688.png" alt="" class="inline-eq" style="width:180.8pt;height:26.2pt;" /> </p>
+<p>= <img src="./media/img-0689.png" alt="" class="inline-eq" style="width:192.0pt;height:26.2pt;" /> = <img src="./media/img-0690.png" alt="" class="inline-eq" style="width:146.2pt;height:26.2pt;" /> = 1</p>
+<p>Tính tích 10 hỗn số đầu tiên trong dãy các hỗn số sau:</p>
+<p><img src="./media/img-0691.png" alt="" class="inline-eq" style="width:191.2pt;height:26.2pt;" /> </p>
+<p><strong>Giải</strong></p>
+<p><img src="./media/img-0692.png" alt="" class="block-fig" /> </p>
+<p>= <img src="./media/img-0693.png" alt="" class="block-fig" /></p>
+<p>= <img src="./media/img-0694.png" alt="" class="block-fig" /></p>
+<p>= <img src="./media/img-0695.png" alt="" class="inline-eq" style="width:97.5pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính: <img src="./media/img-0696.png" alt="" class="inline-eq" style="width:244.4pt;height:26.2pt;" /> = <img src="./media/img-0697.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 5</p>
+<p class="align-justify">Tính: <img src="./media/img-0698.png" alt="" class="inline-eq" style="width:141.0pt;height:26.2pt;" /> = <img src="./media/img-0699.png" alt="" class="inline-eq" style="width:189.0pt;height:26.2pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0700.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0701.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0702.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0703.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0704.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0705.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 6 x <img src="./media/img-0706.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 3</p>
+<p class="align-justify">Tính nhanh: <img src="./media/img-0707.png" alt="" class="inline-eq" style="width:183.0pt;height:26.2pt;" />  </p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;<img src="./media/img-0708.png" alt="" class="inline-eq" style="width:183.0pt;height:26.2pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0709.png" alt="" class="inline-eq" style="width:190.5pt;height:29.2pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0710.png" alt="" class="inline-eq" style="width:92.2pt;height:29.2pt;" /> = <img src="./media/img-0711.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính nhanh:</p>
+<p class="align-justify">  A = <img src="./media/img-0712.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> + <img src="./media/img-0713.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0714.png" alt="" class="inline-eq" style="width:34.5pt;height:26.2pt;" /> =  <img src="./media/img-0715.png" alt="" class="inline-eq" style="width:43.5pt;height:26.2pt;" /> + <img src="./media/img-0716.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0717.png" alt="" class="inline-eq" style="width:66.0pt;height:26.2pt;" /> </p>
+<p class="align-justify">= <img src="./media/img-0718.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0719.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0720.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0721.png" alt="" class="inline-eq" style="width:49.5pt;height:26.2pt;" />&emsp;= <img src="./media/img-0722.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />&emsp;= 3</p>
+<p class="align-justify">B = <img src="./media/img-0723.png" alt="" class="inline-eq" style="width:87.0pt;height:26.2pt;" /> = <img src="./media/img-0724.png" alt="" class="inline-eq" style="width:103.5pt;height:29.2pt;" /></p>
+<p class="align-justify"><img src="./media/img-0725.png" alt="" class="inline-eq" style="width:111.0pt;height:26.2pt;" /> = 1</p>
+<p><span style="color:#002060"><strong>Tính nhanh: </strong></span>A = <img src="./media/img-0726.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /> </p>
+<p><span style="color:#002060"><strong>Hướng dẫn</strong></span></p>
+<p>&emsp;A = <img src="./media/img-0727.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /> = <img src="./media/img-0728.png" alt="" class="inline-eq" style="width:87.8pt;height:27.0pt;" /> = <img src="./media/img-0729.png" alt="" class="inline-eq" style="width:96.8pt;height:26.2pt;" /> = <img src="./media/img-0730.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /> = 1 </p>
+<p><span style="color:#002060"><strong>Tính nhanh</strong></span></p>
+<p class="align-justify">a. <img src="./media/img-0731.png" alt="" class="inline-eq" style="width:73.5pt;height:26.2pt;" /> = <img src="./media/img-0732.png" alt="" class="inline-eq" style="width:75.8pt;height:29.2pt;" /> = <img src="./media/img-0733.png" alt="" class="inline-eq" style="width:36.0pt;height:26.2pt;" /> = <img src="./media/img-0734.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" />  = 2         </p>
+<p class="align-justify">b. <img src="./media/img-0735.png" alt="" class="inline-eq" style="width:85.5pt;height:26.2pt;" /> = <img src="./media/img-0736.png" alt="" class="inline-eq" style="width:102.0pt;height:29.2pt;" /> = <img src="./media/img-0737.png" alt="" class="inline-eq" style="width:48.0pt;height:26.2pt;" /> = <img src="./media/img-0738.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = 1               </p>
+<p class="align-justify">c.<img src="./media/img-0739.png" alt="" class="inline-eq" style="width:87.0pt;height:26.2pt;" /> = <img src="./media/img-0740.png" alt="" class="inline-eq" style="width:87.8pt;height:27.0pt;" /> = <img src="./media/img-0741.png" alt="" class="inline-eq" style="width:96.8pt;height:26.2pt;" /> = <img src="./media/img-0742.png" alt="" class="inline-eq" style="width:84.0pt;height:26.2pt;" /> = 1</p>
+<p class="align-justify">d. <img src="./media/img-0743.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0744.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0745.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0746.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0747.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> + <img src="./media/img-0748.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = A</p>
+<p class="align-justify">3 x A = 3 x <img src="./media/img-0749.png" alt="" class="inline-eq" style="width:200.2pt;height:27.8pt;" /></p>
+<p class="align-justify">= 1 +  <img src="./media/img-0750.png" alt="" class="inline-eq" style="width:143.2pt;height:26.2pt;" />   </p>
+<p class="align-justify">3 x A – A = 1 + <img src="./media/img-0751.png" alt="" class="inline-eq" style="width:118.5pt;height:26.2pt;" /> - <img src="./media/img-0752.png" alt="" class="inline-eq" style="width:172.5pt;height:27.8pt;" /> </p>
+<p class="align-justify">2 x A =        1 -   <img src="./media/img-0753.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0754.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">A = <img src="./media/img-0755.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> : 2 = <img src="./media/img-0756.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">e,<img src="./media/img-0757.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" /> + <img src="./media/img-0758.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  + <img src="./media/img-0759.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0760.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0761.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  + <img src="./media/img-0762.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = B</p>
+<p class="align-justify">2 x B = 2 x <img src="./media/img-0763.png" alt="" class="inline-eq" style="width:189.0pt;height:27.8pt;" /> </p>
+<p class="align-justify">= 1 +  <img src="./media/img-0764.png" alt="" class="inline-eq" style="width:135.0pt;height:26.2pt;" />   </p>
+<p class="align-justify">2xB–B =1+ <img src="./media/img-0765.png" alt="" class="inline-eq" style="width:135.0pt;height:26.2pt;" /> - <img src="./media/img-0766.png" alt="" class="inline-eq" style="width:189.0pt;height:27.8pt;" /> </p>
+<p class="align-justify">B = 1 -  <img src="./media/img-0767.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />   = <img src="./media/img-0768.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />                </p>
+<p class="align-justify">g. <img src="./media/img-0769.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" />  + <img src="./media/img-0770.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" />  + <img src="./media/img-0771.png" alt="" class="inline-eq" style="width:18.8pt;height:26.2pt;" />  + …+ <img src="./media/img-0772.png" alt="" class="inline-eq" style="width:36.0pt;height:26.2pt;" />  </p>
+<p class="align-justify">=     <img src="./media/img-0773.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0774.png" alt="" class="inline-eq" style="width:212.9pt;height:27.8pt;" />       </p>
+<p class="align-justify">=       <img src="./media/img-0775.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />x <img src="./media/img-0776.png" alt="" class="inline-eq" style="width:221.9pt;height:27.8pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0777.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0778.png" alt="" class="inline-eq" style="width:53.2pt;height:27.8pt;" /> = <img src="./media/img-0779.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0780.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0781.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">h.<img src="./media/img-0782.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />  + <img src="./media/img-0783.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  + <img src="./media/img-0784.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  + <img src="./media/img-0785.png" alt="" class="inline-eq" style="width:25.5pt;height:26.2pt;" />…+ <img src="./media/img-0786.png" alt="" class="inline-eq" style="width:29.2pt;height:26.2pt;" /> = C</p>
+<p class="align-justify">5 x C = 5 x <img src="./media/img-0787.png" alt="" class="inline-eq" style="width:208.4pt;height:27.8pt;" /> = 1 + <img src="./media/img-0788.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0789.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0790.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + … + <img src="./media/img-0791.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Tính: D = <img src="./media/img-0792.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0793.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0794.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + … + <img src="./media/img-0795.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;2 x D = 2 x <img src="./media/img-0796.png" alt="" class="inline-eq" style="width:155.2pt;height:27.8pt;" /> = 1 + <img src="./media/img-0797.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0798.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0799.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + … + <img src="./media/img-0800.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">2 x D – D = 1 + <img src="./media/img-0801.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0802.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0803.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + … + <img src="./media/img-0804.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> – <img src="./media/img-0805.png" alt="" class="inline-eq" style="width:155.2pt;height:27.8pt;" /></p>
+<p class="align-justify">D = 1 - <img src="./media/img-0806.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0807.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Vậy 5 x  C = 1 + <img src="./media/img-0808.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> = <img src="./media/img-0809.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">&emsp;C = <img src="./media/img-0810.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /> : 5 = <img src="./media/img-0811.png" alt="" class="inline-eq" style="width:29.2pt;height:26.2pt;" /></p>
+<p class="align-justify">i, <img src="./media/img-0812.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  + <img src="./media/img-0813.png" alt="" class="inline-eq" style="width:152.2pt;height:26.2pt;" />  = 2 x <img src="./media/img-0814.png" alt="" class="inline-eq" style="width:198.0pt;height:27.8pt;" />  </p>
+<p class="align-justify">= 2 x E      </p>
+<p class="align-justify">3 x E = <img src="./media/img-0815.png" alt="" class="inline-eq" style="width:183.8pt;height:26.2pt;" /> = 1 + <img src="./media/img-0816.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0817.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0818.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0819.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0820.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0821.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  </p>
+<p class="align-justify">= 1 + 1 - <img src="./media/img-0822.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />  = <img src="./media/img-0823.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />  </p>
+<p class="align-justify">E =   <img src="./media/img-0824.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> : 3 = <img src="./media/img-0825.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">k. 1 + <img src="./media/img-0826.png" alt="" class="inline-eq" style="width:28.5pt;height:26.2pt;" /> + <img src="./media/img-0827.png" alt="" class="inline-eq" style="width:68.2pt;height:26.2pt;" /> = 1 + 5 x <img src="./media/img-0828.png" alt="" class="inline-eq" style="width:132.8pt;height:27.8pt;" /> = 1 + 5 x F</p>
+<p class="align-justify">Tính F</p>
+<p class="align-justify">4 x F = 4 x <img src="./media/img-0829.png" alt="" class="inline-eq" style="width:132.8pt;height:27.8pt;" /> = 1 + <img src="./media/img-0830.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0831.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0832.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0833.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 1 + 1 - <img src="./media/img-0834.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0835.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">F = <img src="./media/img-0836.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> : 4 = <img src="./media/img-0837.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">1 + <img src="./media/img-0838.png" alt="" class="inline-eq" style="width:28.5pt;height:26.2pt;" /> + <img src="./media/img-0839.png" alt="" class="inline-eq" style="width:68.2pt;height:26.2pt;" /> = 1 + 5 x <img src="./media/img-0840.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 1 + <img src="./media/img-0841.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0842.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">l. <img src="./media/img-0843.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0844.png" alt="" class="inline-eq" style="width:102.0pt;height:26.2pt;" /> =   <img src="./media/img-0845.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  x <img src="./media/img-0846.png" alt="" class="inline-eq" style="width:141.0pt;height:27.8pt;" />  = <img src="./media/img-0847.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  x (1 + G)</p>
+<p class="align-justify">Tính G</p>
+<p class="align-justify">4 x G = 1 + <img src="./media/img-0848.png" alt="" class="inline-eq" style="width:68.2pt;height:26.2pt;" />          </p>
+<p class="align-justify">4 x G – G = 1 + <img src="./media/img-0849.png" alt="" class="inline-eq" style="width:68.2pt;height:26.2pt;" />  - <img src="./media/img-0850.png" alt="" class="inline-eq" style="width:116.2pt;height:27.8pt;" /> = 1 -    <img src="./media/img-0851.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />  = <img src="./media/img-0852.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">3 x G =  <img src="./media/img-0853.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />   </p>
+<p class="align-justify">G = <img src="./media/img-0854.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> : 3 = <img src="./media/img-0855.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Vậy: <img src="./media/img-0856.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0857.png" alt="" class="inline-eq" style="width:102.0pt;height:26.2pt;" /> = <img src="./media/img-0858.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  x (1 + <img src="./media/img-0859.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />) = <img src="./media/img-0860.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  x <img src="./media/img-0861.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0862.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">m.3 + <img src="./media/img-0863.png" alt="" class="inline-eq" style="width:102.0pt;height:26.2pt;" /> = 3 + 3 x <img src="./media/img-0864.png" alt="" class="inline-eq" style="width:115.5pt;height:27.8pt;" /> = 3 + 3 x H</p>
+<p class="align-justify">Tính: H = <img src="./media/img-0865.png" alt="" class="inline-eq" style="width:102.0pt;height:26.2pt;" /></p>
+<p class="align-justify">5 x H = 1 + <img src="./media/img-0866.png" alt="" class="inline-eq" style="width:68.2pt;height:26.2pt;" /></p>
+<p class="align-justify">5 x H – H = 1 + <img src="./media/img-0867.png" alt="" class="inline-eq" style="width:68.2pt;height:26.2pt;" /> - <img src="./media/img-0868.png" alt="" class="inline-eq" style="width:115.5pt;height:27.8pt;" /> = 1 - <img src="./media/img-0869.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0870.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">H = <img src="./media/img-0871.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> : 4 = <img src="./media/img-0872.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p class="align-justify">Vậy 3 + <img src="./media/img-0873.png" alt="" class="inline-eq" style="width:102.0pt;height:26.2pt;" /> = 3 + 3 x <img src="./media/img-0874.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = 3 + <img src="./media/img-0875.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-0876.png" alt="" class="inline-eq" style="width:23.2pt;height:26.2pt;" /></p>
+<p class="align-justify">n, <img src="./media/img-0877.png" alt="" class="inline-eq" style="width:125.2pt;height:26.2pt;" /> = <img src="./media/img-0878.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +  <img src="./media/img-0879.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +  <img src="./media/img-0880.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +  <img src="./media/img-0881.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> =  <img src="./media/img-0882.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> <img src="./media/img-0883.png" alt="" class="inline-eq" style="width:21.8pt;height:26.2pt;" /> = <img src="./media/img-0884.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />                            </p>
+<p class="align-justify">e. <img src="./media/img-0885.png" alt="" class="inline-eq" style="width:142.5pt;height:26.2pt;" /> = <img src="./media/img-0886.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +  <img src="./media/img-0887.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +  <img src="./media/img-0888.png" alt="" class="inline-eq" style="width:36.8pt;height:26.2pt;" /> +  <img src="./media/img-0889.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> = <img src="./media/img-0890.png" alt="" class="inline-eq" style="width:36.8pt;height:26.2pt;" /> = <img src="./media/img-0891.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p class="align-justify">o. <img src="./media/img-0892.png" alt="" class="inline-eq" style="width:247.4pt;height:26.2pt;" />  </p>
+<p class="align-justify">=     <img src="./media/img-0893.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +  <img src="./media/img-0894.png" alt="" class="inline-eq" style="width:36.8pt;height:26.2pt;" /> +  <img src="./media/img-0895.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> +  <img src="./media/img-0896.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" />  + <img src="./media/img-0897.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> +  <img src="./media/img-0898.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0899.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />- <img src="./media/img-0900.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0901.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify"> p.<img src="./media/img-0902.png" alt="" class="inline-eq" style="width:144.8pt;height:26.2pt;" /> = <img src="./media/img-0903.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0904.png" alt="" class="inline-eq" style="width:158.2pt;height:27.8pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0905.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0906.png" alt="" class="inline-eq" style="width:233.9pt;height:27.8pt;" /> = <img src="./media/img-0907.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0908.png" alt="" class="inline-eq" style="width:54.0pt;height:27.8pt;" /> = <img src="./media/img-0909.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0910.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0911.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> </p>
+<p class="align-justify">q.<img src="./media/img-0912.png" alt="" class="block-fig" /></p>
+<p class="align-justify">= <img src="./media/img-0913.png" alt="" class="inline-eq" style="width:242.2pt;height:26.2pt;" /> +2x<img src="./media/img-0914.png" alt="" class="inline-eq" style="width:171.8pt;height:27.8pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0915.png" alt="" class="inline-eq" style="width:36.8pt;height:26.2pt;" /> + 2 x <img src="./media/img-0916.png" alt="" class="inline-eq" style="width:247.4pt;height:27.8pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0917.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + 2 x <img src="./media/img-0918.png" alt="" class="inline-eq" style="width:52.5pt;height:27.8pt;" /> = <img src="./media/img-0919.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + 2 x <img src="./media/img-0920.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0921.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-0922.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0923.png" alt="" class="inline-eq" style="width:24.8pt;height:26.2pt;" /> = <img src="./media/img-0924.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0925.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p class="align-justify">r, <img src="./media/img-0926.png" alt="" class="inline-eq" style="width:189.0pt;height:26.2pt;" /> = <img src="./media/img-0927.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0928.png" alt="" class="inline-eq" style="width:202.4pt;height:27.8pt;" /></p>
+<p class="align-justify">= <img src="./media/img-0929.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0930.png" alt="" class="block-fig" /></p>
+<p class="align-justify">= <img src="./media/img-0931.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0932.png" alt="" class="inline-eq" style="width:51.0pt;height:27.8pt;" /> = <img src="./media/img-0933.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> x <img src="./media/img-0934.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-0935.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Tính nhanh: <img src="./media/img-0936.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  + <img src="./media/img-0937.png" alt="" class="inline-eq" style="width:153.0pt;height:26.2pt;" /> + <img src="./media/img-0938.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>Hướng dẫn</p>
+<p>&emsp;<img src="./media/img-0939.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  + <img src="./media/img-0940.png" alt="" class="inline-eq" style="width:153.0pt;height:26.2pt;" /> + <img src="./media/img-0941.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> </p>
+<p>= 1 - <img src="./media/img-0942.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  +1 - <img src="./media/img-0943.png" alt="" class="block-fig" /> +1- <img src="./media/img-0944.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>= 8 - <img src="./media/img-0945.png" alt="" class="inline-eq" style="width:216.7pt;height:27.8pt;" /></p>
+<p>= 8 - <img src="./media/img-0946.png" alt="" class="block-fig" /></p>
+<p>= 8 - <img src="./media/img-0947.png" alt="" class="inline-eq" style="width:215.9pt;height:27.8pt;" /> = 8 - <img src="./media/img-0948.png" alt="" class="inline-eq" style="width:51.0pt;height:27.8pt;" /> = 8 - <img src="./media/img-0949.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0950.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>Cho hai phân số <img src="./media/img-0951.png" alt="" class="inline-eq" style="width:6.0pt;height:38.2pt;" /> và <img src="./media/img-0952.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" />. Hãy tìm phân số <img src="./media/img-0953.png" alt="" class="inline-eq" style="width:6.8pt;height:36.0pt;" /> sao cho khi đem phân số <img src="./media/img-0954.png" alt="" class="inline-eq" style="width:6.0pt;height:38.2pt;" /> cộng với phân số <img src="./media/img-0955.png" alt="" class="inline-eq" style="width:6.8pt;height:36.0pt;" /> và đem phân số <img src="./media/img-0956.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> trừ đi phân số <img src="./media/img-0957.png" alt="" class="inline-eq" style="width:6.8pt;height:36.0pt;" /> thì ta được hai phân số có tỉ số là 2.</p>
+<p>Hướng dẫn </p>
+<p>Ta có: <img src="./media/img-0958.png" alt="" class="inline-eq" style="width:6.0pt;height:38.2pt;" /> = <img src="./media/img-0959.png" alt="" class="inline-eq" style="width:11.2pt;height:38.2pt;" />; <img src="./media/img-0960.png" alt="" class="inline-eq" style="width:6.0pt;height:37.5pt;" /> = <img src="./media/img-0961.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /></p>
+<p>Sau khi thêm và bớt cùng một phân số thì tổng chúng vẫn không đổi.</p>
+<p>Tổng chúng là:   <img src="./media/img-0962.png" alt="" class="inline-eq" style="width:9.0pt;height:37.5pt;" />+ <img src="./media/img-0963.png" alt="" class="inline-eq" style="width:6.0pt;height:38.2pt;" /> = <img src="./media/img-0964.png" alt="" class="inline-eq" style="width:11.2pt;height:38.2pt;" /></p>
+<p>Tổng số phần bằng nhau: 1 + 2 = 3 (phần)</p>
+<p>Phân số bé lúc này là: <img src="./media/img-0965.png" alt="" class="inline-eq" style="width:11.2pt;height:38.2pt;" />: 3 = <img src="./media/img-0966.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /></p>
+<p>Phân số <img src="./media/img-0967.png" alt="" class="inline-eq" style="width:9.8pt;height:36.0pt;" />là: <img src="./media/img-0968.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /> - <img src="./media/img-0969.png" alt="" class="inline-eq" style="width:15.0pt;height:37.5pt;" />= <img src="./media/img-0970.png" alt="" class="inline-eq" style="width:11.2pt;height:37.5pt;" /></p>
+<p>Một người bán táo, lần thứ nhất bán được <img src="./media/img-0971.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số táo. Lần thứ hai bán hơn lần thứ nhất <img src="./media/img-0972.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số táo. Lần thứ ba băng <img src="./media/img-0973.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tổng số táo của hai lần đầu. Biết lần thứ nhất bán hơn lần thứ ba là 5 quả. Hỏi: Người đó đem đi bao nhiêu quả táo để bán? Số táo còn lại là bao nhiêu quả?</p>
+<p>Hướng dẫn </p>
+<p>Phân số chỉ số táo bán lần thứ hai: <img src="./media/img-0974.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />+<img src="./media/img-0975.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" /> = <img src="./media/img-0976.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (số táo)</p>
+<p>Phân số chỉ số táo bán 2 lần đầu: <img src="./media/img-0977.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-0978.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= <img src="./media/img-0979.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  (số táo)</p>
+<p>Phân số chỉ số táo bán lần thứ ba: <img src="./media/img-0980.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />  x <img src="./media/img-0981.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />   = <img src="./media/img-0982.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />   (số táo)</p>
+<p>Phân số chỉ 5 quả táo: <img src="./media/img-0983.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> - <img src="./media/img-0984.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0985.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (số táo)</p>
+<p>Số táo người đó đem bán: 5 x 8 = 40 (quả)</p>
+<p>Phân số chỉ số táo còn lại: 1 – (<img src="./media/img-0986.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />+ <img src="./media/img-0987.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />+ <img src="./media/img-0988.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) = <img src="./media/img-0989.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (số táo)</p>
+<p>Số táo còn lại: 40 x <img src="./media/img-0990.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= 10 (quả)</p>
+<p>Đáp số: <strong>có 40 quả; còn lại 10 quả.</strong></p>
+<p><br />74. Có hai kệ sách, kệ thứ nhất có 152 quyển, kệ thứ hai có 88 quyển. Hỏi cùng phải chuyển đi ở mỗi kệ bao nhiêu quyển sách để tỉ số của số sách ở kệ thứ nhất và số sách ở kệ thứ hai là <img src="./media/img-0991.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />?<br />Hướng dẫn </p>
+<p>Nếu cùng chuyển mỗi kệ với số sách như nhau thì hiệu vẫn không đổi và bằng:&emsp;&emsp;&emsp;&emsp;&emsp;152 – 88 = 64 (quyển)</p>
+<p>Hiệu số phần bằng nhau: &emsp;3 – 1 = 2 (phần)</p>
+<p>Số sách ở kệ thứ hai sau khi đã chuyển là: 64 : 2 = 32 (quyển)</p>
+<p>Số sách đã chuyển đi ở mỗi kệ là: 88 – 32 = 56 (quyển)<br />Đáp số:  <strong>56 quyển.</strong><br /><br />75.  Một cửa hàng bán một tấm vải. Lần thứ nhất bán <img src="./media/img-0992.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tấm vải, lần thứ hai bán <img src="./media/img-0993.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số vải còn lại. Sau hai lần bán tấm vải còn lại 16m. Hỏi tấm vải dài bao nhiêu m? Mỗi lần bán bao nhiêu m?<br />Hướng dẫn </p>
+<p>Phân số tương ứng chỉ số phần còn lại của tấm vải sau lần bán thứ nhất là:</p>
+<p>1 - <img src="./media/img-0994.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0995.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tấm vải)</p>
+<p>Phân số tương ứng chỉ số phần của tấm vải khi bán lần thứ hai là:</p>
+<p><img src="./media/img-0996.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />x <img src="./media/img-0997.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0998.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tấm vải)</p>
+<p>Phân số tương ứng với 16m vải còn lại là: 1 - (<img src="./media/img-0999.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-1000.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) = <img src="./media/img-1001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tấm vải)</p>
+<p>Chiều dài ban đầu của tấm vải là: 16 : <img src="./media/img-1002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 40 (m)</p>
+<p>Lần thứ nhất cửa hàng đã bán: 40 x <img src="./media/img-1003.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />= 16 (m)</p>
+<p>Lần thứ hai cửa hàng đã bán: (40 - 16) x <img src="./media/img-1004.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 8 (m)<br />Đáp số:Tấm vải  <strong>40m</strong>; lần 1: <strong>16m</strong>; lần 2: <strong>8m</strong></p>
+<p>76. Tìm một phân số biết phân số đó có giá trị bằng 36/45 và biết nếu chuyển 7 đơn vị từ mẫu số lên tử số thì được phân số mới có gia trị bằng 1<br />Hướng dẫn </p>
+<p>Phân  số có giá trị bằng 1 tức là tử số bằng mấu số.</p>
+<p>Mẫu số hơn tử số: 7 x 2= 14<br /><img src="./media/img-1005.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-1006.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br />Hiệu số phần bằng nhau: 5 – 4 = 1 (phần )<br />Tử số là: 14 x 4 = 56<br />Mẫu số là:  14 x 5 = 70<br />Phân số đó là:  <img src="./media/img-1007.png" alt="" class="inline-eq" style="width:12.0pt;height:27.0pt;" /></p>
+<p>77. Tìm một phân số biết tổng của tử số và mẫu số là 210 và biết nếu chuyển từ mẫu số lên tử  số 12 đơn vị thì ta được 1 phân số mới có giá trị bằng 1.<br />Hướng dẫn </p>
+<p>Chuyển từ mẫu số lên tử số thì tổng vẫn không đổi. </p>
+<p>Vì sau khi chuyển ta có phân số bằng 1 hay tử số bằng mẫu số.</p>
+<p>Tử số mới:  210 : 2 = 105</p>
+<p>Tử số cũ:  105 – 12 = 93</p>
+<p>Mẫu số:  210 – 93 = 117</p>
+<p>Phân số đó là:  <img src="./media/img-1008.png" alt="" class="inline-eq" style="width:18.0pt;height:26.2pt;" /></p>
+<p>78. Một cửa hàng có ba thùng A, B, C để đựng dầu. Trong đó thùng A đựng đầy dầu còn thùng B và C thì đang để không. Nếu đổ dầu ở thùng A vào đầy thùng B thì thùng A còn <img src="./media/img-1009.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thùng. Nếu đổ dầu ở thùng A vào đầy thùng C thì thùng A còn <img src="./media/img-1010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> thùng. Muốn đổ dầu ở thùng A vào đầy cả thùng B và thùng C thì phải thêm 4 lít nữa. Hỏi mỗi thùng chứa bao nhiêu lít dầu?<br />Hướng dẫn </p>
+<p>Phân số chỉ số dầu thùng B là: 1 - <img src="./media/img-1011.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1012.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (thùng A).</p>
+<p>Phân số chỉ số dầu thùng C là: 1 - <img src="./media/img-1013.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1014.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (thùng A).</p>
+<p>Phân số chỉ 4 lít dầu là: (<img src="./media/img-1015.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-1016.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) - 1 = <img src="./media/img-1017.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (thùng A).</p>
+<p>Số dầu ở thùng A là: 4 : 2 x 45 = <strong>90 (lít).</strong></p>
+<p>Số dầu thùng B có thể chứa được là: 90 x <img src="./media/img-1018.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <strong>54 (lít).</strong></p>
+<p>Số dầu thùng C có thể chứa được là: 90 x <img src="./media/img-1019.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <strong>40 (lít).</strong></p>
+<p>79. Cho phân số 5/16. Hãy tìm một số để khi cùng thêm số đó vào ở tử số và mẫu số của phân số đã cho thì được phân số mới có giá trị bằng phân số <img src="./media/img-1020.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />.<br />Hướng dẫn </p>
+<p>Khi cùng thêm một số vào tử số và mẫu số của một phân số thì hiệu của mẫu số và tử số vẫn không đổi.. Hiệu là:   16 – 5 = 11</p>
+<p>Hiệu số phần bằng nhau:  3 – 2 = 1 (phần)</p>
+<p>Tử số của phân số mới là:         11 x 2 = 22</p>
+<p>Số cần tìm là:  22 – 5 = 17<br />Đáp số:  <strong>17</strong> </p>
+<p>80. Cho A = <img src="./media/img-1021.png" alt="" class="inline-eq" style="width:216.7pt;height:26.2pt;" />. Hãy so sánh A với <img src="./media/img-1022.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Hướng dẫn </p>
+<p>&emsp;Mỗi phân số <img src="./media/img-1023.png" alt="" class="inline-eq" style="width:129.0pt;height:26.2pt;" /> đều lớn hơn <img src="./media/img-1024.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p>&emsp;Do đó: A &gt; <img src="./media/img-1025.png" alt="" class="inline-eq" style="width:132.8pt;height:26.2pt;" />…+<img src="./media/img-1026.png" alt="" class="inline-eq" style="width:85.5pt;height:26.2pt;" /></p>
+<p>&emsp;Từ 51; 52; … 99; 100 có: (100 – 51) : 1 + 1 = 50 (số) nên có 50 phân số <img src="./media/img-1027.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /></p>
+<p>&emsp;Suy ra: A &gt; <img src="./media/img-1028.png" alt="" class="block-fig" /></p>
+<p>.&emsp;Vậy A &gt; <img src="./media/img-1029.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>81. So sánh các phân số sau (n là số tự nhiên):<br />         <img src="./media/img-1030.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" />     và      <img src="./media/img-1031.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /><br />Hướng dẫn </p>
+<p>&emsp;Ta xét: <img src="./media/img-1032.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /> có phần bù với 1 là: <img src="./media/img-1033.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /></p>
+<p>&emsp;&emsp;<img src="./media/img-1034.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /> có phần bù với 1 là: <img src="./media/img-1035.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /></p>
+<p>&emsp;Do <img src="./media/img-1036.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /> &gt; <img src="./media/img-1037.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /> (hai phân số có cùng tử, mẫu số nào lớn hơn thì phân số đó nhỏ hơn) nên <img src="./media/img-1038.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" />     &lt;      <img src="./media/img-1039.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /></p>
+<p><br />82. Chứng tỏ rằng:</p>
+<p> <img src="./media/img-1040.png" alt="" class="inline-eq" style="width:181.5pt;height:26.2pt;" /></p>
+<p> <img src="./media/img-1041.png" alt="" class="inline-eq" style="width:174.8pt;height:26.2pt;" /> &lt; 1</p>
+<p>Hướng dẫn <br />a).Từ <img src="./media/img-1042.png" alt="" class="inline-eq" style="width:51.0pt;height:26.2pt;" />đến <img src="./media/img-1043.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> có 9 số hạng.</p>
+<p>Mà mỗi phân số  <img src="./media/img-1044.png" alt="" class="inline-eq" style="width:72.0pt;height:26.2pt;" /> đều lớn hơn <img src="./media/img-1045.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> nên </p>
+<p><img src="./media/img-1046.png" alt="" class="block-fig" /> (đpcm)<br /><br />b) Ta có:  <img src="./media/img-1047.png" alt="" class="inline-eq" style="width:33.8pt;height:26.2pt;" /> &lt; <img src="./media/img-1048.png" alt="" class="inline-eq" style="width:28.5pt;height:26.2pt;" /> = <img src="./media/img-1049.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1050.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p><img src="./media/img-1051.png" alt="" class="block-fig" /> = <img src="./media/img-1052.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-1053.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Vậy: <img src="./media/img-1054.png" alt="" class="inline-eq" style="width:174.8pt;height:26.2pt;" /> &lt; <img src="./media/img-1055.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-1056.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-1057.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1058.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> &lt; 1(đpcm)<br /></p>
+<p>83. Chứng tỏ rằng : <img src="./media/img-1059.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-1060.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1061.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1062.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1063.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-1064.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /><br />Hướng dẫn <br /><strong>Ta có:</strong><img src="./media/img-1065.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" /> = <img src="./media/img-1066.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1067.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-1068.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-1069.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1070.png" alt="" class="inline-eq" style="width:39.8pt;height:26.2pt;" /></p>
+<p><img src="./media/img-1071.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1072.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1073.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1074.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> </p>
+<p>= (<img src="./media/img-1075.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1076.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1077.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1078.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) + (<img src="./media/img-1079.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1080.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1081.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1082.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />)</p>
+<p>&gt; (<img src="./media/img-1083.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1084.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1085.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />+ <img src="./media/img-1086.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) + (<img src="./media/img-1087.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1088.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1089.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />+ <img src="./media/img-1090.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) = <img src="./media/img-1091.png" alt="" class="inline-eq" style="width:39.8pt;height:26.2pt;" /> = <img src="./media/img-1092.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> (1)</p>
+<p>Mặt khác: <img src="./media/img-1093.png" alt="" class="inline-eq" style="width:159.8pt;height:26.2pt;" /></p>
+<p><img src="./media/img-1094.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1095.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1096.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1097.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> </p>
+<p>= (<img src="./media/img-1098.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1099.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1100.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1101.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) + (<img src="./media/img-1102.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1103.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1104.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1105.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />)</p>
+<p>&lt; (<img src="./media/img-1106.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> +<img src="./media/img-1107.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1108.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />+ <img src="./media/img-1109.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) + (<img src="./media/img-1110.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1111.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1112.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />+ <img src="./media/img-1113.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) = <img src="./media/img-1114.png" alt="" class="inline-eq" style="width:39.8pt;height:26.2pt;" /> = <img src="./media/img-1115.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (2)</p>
+<p>&emsp;Từ (1) và (2) suy ra: <img src="./media/img-1116.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-1117.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1118.png" alt="" class="inline-eq" style="width:42.8pt;height:26.2pt;" /> + … + <img src="./media/img-1119.png" alt="" class="inline-eq" style="width:14.2pt;height:26.2pt;" />+ <img src="./media/img-1120.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> &lt; <img src="./media/img-1121.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (đpcm)</p>
+<p>84. Chứng tỏ rằng: 100 – (1 + <img src="./media/img-1122.png" alt="" class="block-fig" /><br />Hướng dẫn </p>
+<p>Ta có: </p>
+<p>VT = <img src="./media/img-1123.png" alt="" class="inline-eq" style="width:90.0pt;height:34.5pt;" /> - <img src="./media/img-1124.png" alt="" class="inline-eq" style="width:206.9pt;height:27.8pt;" /></p>
+<p>= (1 – 1) + (1 - <img src="./media/img-1125.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) +  (1 - <img src="./media/img-1126.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) + … + (1 - <img src="./media/img-1127.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) + (1 - <img src="./media/img-1128.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" />)</p>
+<p>= 0 + <img src="./media/img-1129.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-1130.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> + <img src="./media/img-1131.png" alt="" class="inline-eq" style="width:90.0pt;height:26.2pt;" /> = VT (đpcm)<br /></p>
+<p>85. Tính: (1 + <img src="./media/img-1132.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) x (1 + <img src="./media/img-1133.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />)  x (1 + <img src="./media/img-1134.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) x ... x (1 + <img src="./media/img-1135.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) x (1 + <img src="./media/img-1136.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />)<br />Hướng dẫn</p>
+<p>&emsp;(1 + <img src="./media/img-1137.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) x (1 + <img src="./media/img-1138.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />)  x (1 + <img src="./media/img-1139.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" />) x ... x (1 + <img src="./media/img-1140.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />) x (1 + <img src="./media/img-1141.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" />)</p>
+<p>&emsp;= <img src="./media/img-1142.png" alt="" class="inline-eq" style="width:137.2pt;height:26.2pt;" /> = <img src="./media/img-1143.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> 50</p>
+<p>86. Chứng minh rằng: </p>
+<p>&emsp;A = <img src="./media/img-1144.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> + <img src="./media/img-1145.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +<img src="./media/img-1146.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +…+ <img src="./media/img-1147.png" alt="" class="inline-eq" style="width:48.8pt;height:26.2pt;" /> &lt; <img src="./media/img-1148.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Hướng dẫn</p>
+<p>&emsp;Ta có: A =<img src="./media/img-1149.png" alt="" class="inline-eq" style="width:34.5pt;height:26.2pt;" /> + <img src="./media/img-1150.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +<img src="./media/img-1151.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +…+ <img src="./media/img-1152.png" alt="" class="inline-eq" style="width:48.8pt;height:26.2pt;" /> </p>
+<p>&emsp;&emsp;A = <img src="./media/img-1153.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />x <img src="./media/img-1154.png" alt="" class="inline-eq" style="width:250.4pt;height:27.8pt;" /></p>
+<p>&emsp;A = <img src="./media/img-1155.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />x <img src="./media/img-1156.png" alt="" class="block-fig" /></p>
+<p>&emsp;A = <img src="./media/img-1157.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />x <img src="./media/img-1158.png" alt="" class="inline-eq" style="width:79.5pt;height:27.8pt;" /> = <img src="./media/img-1159.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />x <img src="./media/img-1160.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-1161.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> &lt; <img src="./media/img-1162.png" alt="" class="inline-eq" style="width:17.2pt;height:26.2pt;" /> = <img src="./media/img-1163.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (đpcm)</p>
+<p>87. Chứng minh rằng: A = <img src="./media/img-1164.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> + <img src="./media/img-1165.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +<img src="./media/img-1166.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +…+ <img src="./media/img-1167.png" alt="" class="inline-eq" style="width:48.8pt;height:26.2pt;" /> &lt; 3</p>
+<p>Hướng dẫn</p>
+<p>&emsp;Ta có: A = <img src="./media/img-1168.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> + <img src="./media/img-1169.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +<img src="./media/img-1170.png" alt="" class="inline-eq" style="width:31.5pt;height:26.2pt;" /> +…+ <img src="./media/img-1171.png" alt="" class="inline-eq" style="width:48.8pt;height:26.2pt;" /></p>
+<p>= 9 x <img src="./media/img-1172.png" alt="" class="inline-eq" style="width:250.4pt;height:27.8pt;" /></p>
+<p>&emsp;&emsp;= 9 x <img src="./media/img-1173.png" alt="" class="block-fig" /></p>
+<p>&emsp;&emsp;= 9 x <img src="./media/img-1174.png" alt="" class="inline-eq" style="width:79.5pt;height:27.8pt;" /> = 9 x <img src="./media/img-1175.png" alt="" class="inline-eq" style="width:30.0pt;height:26.2pt;" /> = <img src="./media/img-1176.png" alt="" class="inline-eq" style="width:60.0pt;height:26.2pt;" /> &lt; 3 (đpcm)</p>
+<p>88. Tìm <em>x</em> là số tự nhiên biết: <img src="./media/img-1177.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1178.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1179.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + … + <img src="./media/img-1180.png" alt="" class="inline-eq" style="width:40.5pt;height:28.5pt;" /> = <img src="./media/img-1181.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>Hướng dẫn</p>
+<p>&emsp;Nhân cả tử và mẫu của VT với 2 ta được:</p>
+<p>&emsp;  <img src="./media/img-1182.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1183.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1184.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + … + <img src="./media/img-1185.png" alt="" class="inline-eq" style="width:40.5pt;height:28.5pt;" /> = <img src="./media/img-1186.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>&emsp;2 x <img src="./media/img-1187.png" alt="" class="inline-eq" style="width:193.5pt;height:29.2pt;" /> = <img src="./media/img-1188.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>&emsp;2 x <img src="./media/img-1189.png" alt="" class="inline-eq" style="width:244.4pt;height:27.8pt;" /> = <img src="./media/img-1190.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>&emsp;2 x <img src="./media/img-1191.png" alt="" class="inline-eq" style="width:58.5pt;height:27.8pt;" /> = <img src="./media/img-1192.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>&emsp;<img src="./media/img-1193.png" alt="" class="inline-eq" style="width:42.0pt;height:26.2pt;" /> = <img src="./media/img-1194.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /></p>
+<p>&emsp;<img src="./media/img-1195.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /> = <img src="./media/img-1196.png" alt="" class="inline-eq" style="width:28.5pt;height:26.2pt;" /></p>
+<p>&emsp;<img src="./media/img-1197.png" alt="" class="inline-eq" style="width:19.5pt;height:26.2pt;" /> = <img src="./media/img-1198.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>&emsp;<em>x</em> + 1 = 18</p>
+<p>&emsp;<em>x</em> = 18 – 1</p>
+<p>&emsp;<em>x</em> = 17</p>
+<p>89. Tìm <em>x</em> là số tự nhiên biết: <em>x</em> - <img src="./media/img-1199.png" alt="" class="inline-eq" style="width:198.8pt;height:26.2pt;" /> = <img src="./media/img-1200.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>Hướng dẫn</p>
+<p>&emsp;<em>x</em> – <img src="./media/img-1201.png" alt="" class="inline-eq" style="width:198.8pt;height:26.2pt;" /> = <img src="./media/img-1202.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /></p>
+<p>&emsp;<em>x </em>= <img src="./media/img-1203.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1204.png" alt="" class="inline-eq" style="width:198.8pt;height:26.2pt;" /></p>
+<p>&emsp;<em>x</em> = <img src="./media/img-1205.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + 10 x <img src="./media/img-1206.png" alt="" class="inline-eq" style="width:212.9pt;height:27.8pt;" /></p>
+<p>&emsp;<em>x</em> = <img src="./media/img-1207.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + 10 x <img src="./media/img-1208.png" alt="" class="inline-eq" style="width:251.2pt;height:27.8pt;" /></p>
+<p>&emsp;<em>x</em> = <img src="./media/img-1209.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + 10 x <img src="./media/img-1210.png" alt="" class="inline-eq" style="width:53.2pt;height:27.8pt;" /> = <img src="./media/img-1211.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> + <img src="./media/img-1212.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = <img src="./media/img-1213.png" alt="" class="inline-eq" style="width:11.2pt;height:26.2pt;" /> = 1</p>
+<p>90. Có 3 nhóm học sinh đi lao động. Nếu lấy <img src="./media/img-1214.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số học sinh của nhóm thứ nhất chia đều cho 2 nhóm kia thì số học sinh của 3 nhóm sẽ bằng nhau. Nếu bớt ở nhóm thứ nhất 3 em thì số học sinh còn lại của nhóm này sẽ bằng tổng số học sinh của 2 nhóm kia. Tính số học sinh đi lao động?<br />Hướng dẫn </p>
+<p>Phân số chỉ số học sinh  còn lại của nhóm 1 sau khi chia đều cho 2 nhóm kia:</p>
+<p class="align-center">1 – <img src="./media/img-1215.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1216.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (nhóm 1)</p>
+<p>Mỗi nhóm 2 và 3 nhận được:       <img src="./media/img-1217.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />: 2 = <img src="./media/img-1218.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (nhóm 1)</p>
+<p>Phân số chỉ số học sinh của nhóm 2 và 3:   <img src="./media/img-1219.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> – <img src="./media/img-1220.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1221.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (nhóm 1)</p>
+<p>Phân số chỉ tổng số học sinh của 2 nhóm 2 và 3:     <img src="./media/img-1222.png" alt="" class="inline-eq" style="width:9.0pt;height:26.2pt;" />x 2 = <img src="./media/img-1223.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (nhóm 1)</p>
+<p>Phân số chỉ 3 học sinh:  1 – <img src="./media/img-1224.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-1225.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (nhóm 1)</p>
+<p>Số học sinh nhóm 1:    3 x 5 = 15 (em)</p>
+<p>Tổng số học sinh 2 nhóm 2 và 3:  15 x <img src="./media/img-1226.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 12 (học sinh)</p>
+<p>&emsp;Số học sinh đi lao động là:      15 + 12 = 27 (học sinh)</p>
+<p>Đáp số:   <strong>27 học sinh</strong><br /><br /></p>
+    </main>
+  </article>
+</body>
+</html>

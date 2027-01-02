@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề thi thử 18 (dap an)</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Đề thi thử 18 (dap an)</h1>
+      <span class="doc-banner-meta">20 Đề thi thử Toán • Toán</span>
+    </header>
+    <main class="doc-content">
+<div class="doc-table-wrap"><table class="doc-table"><tr><td>&nbsp;</td><td><p class="align-center">ĐỀ KIỂM TRA NĂNG LỰC VÀO LỚP 6<strong><br /></strong>TRƯỜNG THCS TRỌNG ĐIỂM</p>
+<p class="align-center">NĂM HỌC 2023-2024</p></td></tr></table></div>
+<p class="align-center"><strong><br /></strong>Môn: TOÁN<strong><br /></strong>Thời gian làm bài: 40 phút (không kể thời gian phát đề)<br />Học sinh làm bài trực tiếp trên đề kiểm tra</p>
+<p class="align-center"><em>(Đề</em><em> thi có 04</em><em> trang</em>)</p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td colspan="2"><p class="align-center">Điểm bài kiểm tra</p></td><td><p class="align-center">Họ, tên và chữ ký</p></td><td><p class="align-center">Số phách</p></td></tr><tr><td><p class="align-center">Bằng chữ</p></td><td><p class="align-center">Bằng số</p></td><td><p class="align-justify">Giám thị số 1:</p>
+<p class="align-justify">……………………………………….......</p>
+<p class="align-justify">Giám thị số 2:</p>
+<p class="align-justify">……………………………………….......</p></td><td>&nbsp;</td></tr></table></div>
+<p class="align-justify"><strong>PHẦN I: TRẮC NGHIỆM (6,0 điểm)</strong></p>
+<p class="align-justify"><em><strong>Từ câu 1 đến câu 24 học sinh khoanh vào chữ đặt trước câu trả lời đúng.</strong></em></p>
+<p class="align-justify"><strong>Câu1:</strong> Một nhà máy theo kế hoạch sẽ sản xuất 800 sản phẩm một ngày, nhưng </p>
+<p class="align-justify">thực tế lại sản xuất được 1000 sản phẩm. Hỏi nhà máy đã sản xuất vượt kế hoạch</p>
+<p class="align-justify">bao nhiêu %?</p>
+<p class="align-justify"><strong>A.</strong> 80 %               <strong>B.</strong> 25%                 <strong>C.</strong> 20 %                     <strong>D.</strong> 125%&emsp;</p>
+<p class="align-justify"><strong><img src="./media/image1.png" alt="" class="inline-eq" style="width:105.3pt;height:13.1pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image2.png" alt="" class="inline-eq" style="width:96.6pt;height:13.2pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image3.png" alt="" class="inline-eq" style="width:79.3pt;height:13.8pt;" /></strong></p>
+<p class="align-justify"><strong>Câu 2:</strong> Hình lập phương cạnh 5 dm có thể tích là:</p>
+<p class="align-justify"><strong><img src="./media/image4.png" alt="" class="inline-eq" style="width:17.0pt;height:20.8pt;" /></strong><strong>A.</strong> 25 dm<sup>3</sup>                 <strong>B.</strong> 125 dm<sup>3</sup>       <strong>C.</strong> 100 dm<sup>3</sup>               <strong>D.</strong> 105 dm<sup>3</sup></p>
+<p class="align-justify"><strong><img src="./media/image5.png" alt="" class="inline-eq" style="width:46.9pt;height:15.3pt;" /></strong></p>
+<p class="align-justify"><strong>Câu 3:</strong> Đáp số đúng của phép tính:&emsp;</p>
+<p class="align-justify"><img src="./media/image6.png" alt="" class="inline-eq" style="width:41.6pt;height:22.0pt;" /><img src="./media/image7.png" alt="" class="inline-eq" style="width:7.0pt;height:6.2pt;" /><img src="./media/image8.png" alt="" class="inline-eq" style="width:43.4pt;height:16.1pt;" /><img src="./media/image9.png" alt="" class="inline-eq" style="width:28.9pt;height:22.3pt;" /><img src="./media/image10.png" alt="" class="inline-eq" style="width:62.0pt;height:22.4pt;" />2 giờ 48 phút x 5 = ?</p>
+<p class="align-justify"><strong><img src="./media/image11.png" alt="" class="inline-eq" style="width:16.5pt;height:18.0pt;" /></strong><strong>A.</strong> 12 giờ 40 phút      <strong>B.</strong> 12 giờ 24 phút       <strong>C.</strong> 13 giờ           <strong>D.</strong> 14 giờ</p>
+<p class="align-justify"><strong>Câu 4:</strong> Cho hai hình tròn. Bán kính hình tròn lớn gấp 3 lần bán kính hình tròn bé.</p>
+<p class="align-justify">Hỏi diện tích hình tròn lớn gấp mấy lần diện tích hình tròn bé?</p>
+<p class="align-justify"><strong><img src="./media/image12.png" alt="" class="inline-eq" style="width:17.3pt;height:18.4pt;" /></strong><strong>A.</strong> 3 lần              <strong>B.</strong> 6 lần              <strong>C.</strong> 9 lần                    <strong>D.</strong> 12 lần&emsp;</p>
+<p class="align-justify"><strong><img src="./media/image13.png" alt="" class="inline-eq" style="width:15.0pt;height:21.7pt;" /></strong><strong><img src="./media/image14.png" alt="" class="inline-eq" style="width:7.0pt;height:8.6pt;" /></strong><strong><img src="./media/image15.png" alt="" class="inline-eq" style="width:9.2pt;height:10.1pt;" /></strong><strong><img src="./media/image16.png" alt="" class="inline-eq" style="width:7.8pt;height:12.6pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image17.png" alt="" class="inline-eq" style="width:112.7pt;height:47.7pt;" /></strong><strong><img src="./media/image18.png" alt="" class="inline-eq" style="width:23.7pt;height:2.9pt;" /></strong><strong><img src="./media/image19.png" alt="" class="inline-eq" style="width:2.2pt;height:2.4pt;" /></strong><strong><img src="./media/image20.png" alt="" class="inline-eq" style="width:40.4pt;height:21.6pt;" /></strong><strong><img src="./media/image21.png" alt="" class="inline-eq" style="width:14.8pt;height:10.2pt;" /></strong><strong><img src="./media/image22.png" alt="" class="inline-eq" style="width:88.8pt;height:32.6pt;" /></strong><strong><img src="./media/image23.png" alt="" class="inline-eq" style="width:29.0pt;height:33.6pt;" /></strong><strong><img src="./media/image24.png" alt="" class="inline-eq" style="width:6.9pt;height:10.4pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image25.png" alt="" class="inline-eq" style="width:29.8pt;height:5.0pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image26.png" alt="" class="inline-eq" style="width:43.0pt;height:13.8pt;" /></strong><strong><img src="./media/image27.png" alt="" class="inline-eq" style="width:28.8pt;height:14.6pt;" /></strong><strong>Câu 5: </strong>Biết v = 12 <span class="math-expr"><span class="math-frac"><span class="num">  3</span><span class="den">5</span></span></span> km/giờ; t = 2 <span class="math-expr"><span class="math-frac"><span class="num">  1</span><span class="den">2</span></span></span> giờ. Hỏi s = ? </p>
+<p class="align-justify"><strong><img src="./media/image28.png" alt="" class="inline-eq" style="width:17.6pt;height:18.2pt;" /></strong><strong>A.</strong> 24 <span class="math-expr"><span class="math-frac"><span class="num">  3</span><span class="den">10</span></span></span> km            <strong>B.</strong> 24,6 km      <strong>C.</strong> 31,5 km        <strong>D.</strong> 25 <span class="math-expr"><span class="math-frac"><span class="num">  1</span><span class="den">5</span></span></span>  km</p>
+<p class="align-justify"><strong>Câu</strong><strong> 6:</strong> Chữ số 5 trong số thập phân 62,359 có giá trị là bao nhiêu?</p>
+<p class="align-justify"><strong><img src="./media/image29.png" alt="" class="inline-eq" style="width:9.1pt;height:8.0pt;" /></strong><strong><img src="./media/image30.png" alt="" class="inline-eq" style="width:103.7pt;height:8.6pt;" /></strong><strong><img src="./media/image31.png" alt="" class="inline-eq" style="width:18.3pt;height:20.3pt;" /></strong><strong>A.</strong> 5                    <strong>B.</strong> <span class="math-expr"><span class="math-frac"><span class="num">  5</span><span class="den">10</span></span></span>                     <strong>C.</strong> <span class="math-expr"><span class="math-frac"><span class="num">  5</span><span class="den">100</span></span></span>                      <strong>D.</strong> <span class="math-expr"><span class="math-frac"><span class="num">  5</span><span class="den">1000</span></span></span>       &emsp;</p>
+<p class="align-justify"><strong><img src="./media/image32.png" alt="" class="inline-eq" style="width:6.9pt;height:7.0pt;" /></strong><strong>Câu</strong><strong> 7:</strong> ( 2007 – 2005 ) + ( 2003 – 2001 ) +…+ ( 7 – 5 ) + ( 3 -1 ) kết quả của dãy </p>
+<p class="align-justify">tính trên là:</p>
+<p class="align-justify"><strong>A.</strong> 1003                   <strong>B.</strong> 1004                    <strong>C.</strong> 1005                  <strong>D.</strong> 1006</p>
+<p class="align-justify"><strong><img src="./media/image33.png" alt="" class="block-fig" /></strong></p>
+<p class="align-justify"><strong>Câu</strong><strong> 8:</strong> Năm nay mẹ hơn con 25 tuổi. Hỏi sau 10 năm nữa con kém hơn mẹ bao </p>
+<p class="align-justify">nhiêu tuổi?</p>
+<p class="align-justify"><strong><img src="./media/image34.png" alt="" class="inline-eq" style="width:18.6pt;height:25.7pt;" /></strong><strong>A.</strong> 25 tuổi                <strong>B.</strong> 10 tuổi                   <strong>C.</strong> 15 tuổi                   <strong>D.</strong> 35 tuổi</p>
+<p class="align-justify"><strong>Câu</strong><strong> 9:</strong> Tích 1 x 2 x 3 x 4 …. x 99 x 100 tận cùng bằng bao nhiêu chữ số 0?</p>
+<p class="align-justify"><strong><img src="./media/image35.png" alt="" class="inline-eq" style="width:17.6pt;height:18.4pt;" /></strong><strong>A.</strong> 11 chữ số 0        <strong>B.</strong> 18 chữ số 0      <strong>C.</strong> 24 chữ số 0         <strong>D.</strong> 27 chữ số 0  </p>
+<p class="align-justify"><strong><img src="./media/image36.png" alt="" class="inline-eq" style="width:20.1pt;height:25.4pt;" /></strong><strong><img src="./media/image37.png" alt="" class="inline-eq" style="width:17.8pt;height:14.8pt;" /></strong><strong><img src="./media/image38.png" alt="" class="inline-eq" style="width:111.6pt;height:19.9pt;" /></strong><strong><img src="./media/image39.png" alt="" class="inline-eq" style="width:56.1pt;height:16.3pt;" /></strong><strong><img src="./media/image40.png" alt="" class="inline-eq" style="width:36.1pt;height:12.4pt;" /></strong><strong><img src="./media/image41.png" alt="" class="inline-eq" style="width:11.8pt;height:10.3pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image42.png" alt="" class="inline-eq" style="width:7.7pt;height:2.2pt;" /></strong><strong><img src="./media/image43.png" alt="" class="inline-eq" style="width:6.8pt;height:2.5pt;" /></strong><strong><img src="./media/image44.png" alt="" class="inline-eq" style="width:146.8pt;height:20.4pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image45.png" alt="" class="inline-eq" style="width:115.2pt;height:36.3pt;" /></strong><strong><img src="./media/image46.png" alt="" class="inline-eq" style="width:224.3pt;height:21.8pt;" /></strong><strong><img src="./media/image47.png" alt="" class="inline-eq" style="width:25.2pt;height:16.1pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image48.png" alt="" class="inline-eq" style="width:29.5pt;height:19.1pt;" /></strong><strong><img src="./media/image49.png" alt="" class="inline-eq" style="width:165.8pt;height:29.3pt;" /></strong><strong><img src="./media/image50.png" alt="" class="inline-eq" style="width:142.1pt;height:21.9pt;" /></strong><strong><img src="./media/image51.png" alt="" class="inline-eq" style="width:5.8pt;height:10.2pt;" /></strong><strong><img src="./media/image52.png" alt="" class="inline-eq" style="width:36.0pt;height:19.6pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image53.png" alt="" class="inline-eq" style="width:21.1pt;height:16.1pt;" /></strong></p>
+<p class="align-justify"><strong>Câu</strong><strong> 10:</strong> Muốn lên tầng 3 một nhà cao tầng phải đi qua 54 bậc thang. Vậy phải đi </p>
+<p class="align-justify">qua bao nhiêu bậc thang để lên tầng 6 ngôi nhà?</p>
+<p class="align-justify"><strong><img src="./media/image54.png" alt="" class="inline-eq" style="width:14.8pt;height:18.8pt;" /></strong><strong>A.</strong> 108                        <strong>B.</strong> 135                         <strong>C.</strong> 81                            <strong>D.</strong> 162</p>
+<p class="align-justify"><strong><img src="./media/image55.png" alt="" class="inline-eq" style="width:42.7pt;height:16.4pt;" /></strong></p>
+<p><strong><img src="./media/image56.png" alt="" class="inline-eq" style="width:21.1pt;height:12.2pt;" /></strong><strong><img src="./media/image57.png" alt="" class="inline-eq" style="width:7.2pt;height:7.1pt;" /></strong></p>
+<p><strong><img src="./media/image58.png" alt="" class="inline-eq" style="width:84.5pt;height:13.4pt;" /></strong></p>
+<p><strong>Câu</strong><strong> 11:</strong> Tâm đi ngủ lúc 21 giờ, thức dậy lúc 5 giờ 15 phút. Hỏi Tâm đã ngủ</p>
+<p><img src="./media/image59.png" alt="" class="inline-eq" style="width:32.0pt;height:14.7pt;" /><img src="./media/image60.png" alt="" class="inline-eq" style="width:91.8pt;height:17.1pt;" />trong bao lâu?</p>
+<p><strong><img src="./media/image61.png" alt="" class="inline-eq" style="width:16.6pt;height:19.2pt;" /></strong><strong>A.</strong> 7 giờ 15 phút       <strong>B.</strong>  6 giờ 15 phút      <strong>C.</strong> 8 giờ 45 phút       <strong>D.</strong> 8 giờ15 phút</p>
+<p><strong><img src="./media/image62.png" alt="" class="inline-eq" style="width:43.5pt;height:19.1pt;" /></strong><strong><img src="./media/image63.png" alt="" class="inline-eq" style="width:46.5pt;height:19.0pt;" /></strong><strong>      </strong><strong>Câu</strong><strong> 12:</strong> Có 20 viên bi, trong đó có 3 viên bi nâu, 4 viên bi xanh, 5 viên bi đỏ,</p>
+<p><img src="./media/image64.png" alt="" class="inline-eq" style="width:17.9pt;height:39.2pt;" />8 viên bi vàng. Như vậy <span class="math-expr"><span class="math-frac"><span class="num">1</span><span class="den">5</span></span></span> số viên bi có màu:</p>
+<p><strong><img src="./media/image65.png" alt="" class="inline-eq" style="width:15.6pt;height:18.4pt;" /></strong><strong>A.</strong> nâu                <strong>B.</strong> xanh                <strong>C.</strong> đỏ                       <strong>D.</strong> vàng</p>
+<p><strong>Câu</strong><strong> 13:</strong> Chuyển hỗn số 6<span class="math-expr"> <span class="math-frac"><span class="num">1</span><span class="den">5</span></span></span> thành số thập phân ta được:</p>
+<p><strong><img src="./media/image66.png" alt="" class="inline-eq" style="width:16.1pt;height:18.8pt;" /></strong><strong>A.</strong> 6,2                     <strong>B.</strong> 6,5                    <strong>C.</strong> 6,15                          <strong>D.</strong> 6,015</p>
+<p><strong><img src="./media/image67.png" alt="" class="inline-eq" style="width:2.0pt;height:3.8pt;" /></strong><strong><img src="./media/image68.png" alt="" class="inline-eq" style="width:168.0pt;height:93.8pt;" /></strong><strong>Câu</strong><strong> 14:</strong> Cho hình chữ nhật ABCD (như hình vẽ).</p>
+<p>Diện tích của hình tứ giác AEFB là:</p>
+<p><strong>A.</strong> 11,9 dm</p>
+<p><strong><img src="./media/image69.png" alt="" class="inline-eq" style="width:17.1pt;height:17.9pt;" /></strong><strong><img src="./media/image70.png" alt="" class="inline-eq" style="width:91.0pt;height:36.2pt;" /></strong><strong>B.</strong> 11,9 dm<sup>2</sup></p>
+<p><strong>C.</strong> 17,5 dm<sup>2</sup></p>
+<p><strong><img src="./media/image71.png" alt="" class="inline-eq" style="width:49.6pt;height:12.4pt;" /></strong><strong>D.</strong> 11,2 dm<sup>2</sup></p>
+<p><strong>Câu</strong><strong> 15:</strong> Hai kho có tất cả 16 500 kg lạc. Nếu</p>
+<p>kho A nhận về số lạc đúng bằng số lạc đã có thì số lạc ở cả hai kho khi đó là 23 616 kg.</p>
+<p><img src="./media/image72.png" alt="" class="inline-eq" style="width:90.7pt;height:45.2pt;" /><img src="./media/image73.png" alt="" class="inline-eq" style="width:136.3pt;height:47.9pt;" /><img src="./media/image74.png" alt="" class="inline-eq" style="width:21.4pt;height:14.6pt;" /> Hỏi kho A có bao nhiêu ki- lô- gam lạc?</p>
+<p><strong><img src="./media/image75.png" alt="" class="inline-eq" style="width:4.8pt;height:13.0pt;" /></strong><strong><img src="./media/image76.png" alt="" class="inline-eq" style="width:75.3pt;height:42.1pt;" /></strong><strong><img src="./media/image77.png" alt="" class="inline-eq" style="width:171.1pt;height:20.6pt;" /></strong><strong><img src="./media/image78.png" alt="" class="inline-eq" style="width:18.4pt;height:19.9pt;" /></strong><strong>A.</strong> 7116 kg                   <strong>B.</strong> 3558 kg                <strong>C.</strong> 7126 kg                <strong>D.</strong> 14232 kg</p>
+<p><strong><img src="./media/image79.png" alt="" class="inline-eq" style="width:37.8pt;height:29.2pt;" /></strong><strong><img src="./media/image80.png" alt="" class="inline-eq" style="width:8.1pt;height:27.8pt;" /></strong><strong><img src="./media/image81.png" alt="" class="inline-eq" style="width:175.9pt;height:34.0pt;" /></strong><strong><img src="./media/image82.png" alt="" class="inline-eq" style="width:48.2pt;height:32.0pt;" /></strong><strong>Câu</strong><strong> 16:</strong> A = <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">9 x 11</span></span></span>   + <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">11 x 13</span></span></span>   + <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">13 x 15</span></span></span>   +… + <span class="math-expr"><span class="math-frac"><span class="num">  4</span><span class="den">97 x 99</span></span></span></p>
+<p>Giá trị của A là:</p>
+<p><strong><img src="./media/image83.png" alt="" class="inline-eq" style="width:19.6pt;height:21.9pt;" /></strong><strong>A.</strong> <span class="math-expr"><span class="math-frac"><span class="num">20</span><span class="den">99 </span></span></span>                  <strong>B.</strong> <span class="math-expr"><span class="math-frac"><span class="num">97</span><span class="den">99</span></span></span>           <strong>               C.</strong> <span class="math-expr"><span class="math-frac"><span class="num">11</span><span class="den">99</span></span></span>                 <strong>D.</strong> <span class="math-expr"><span class="math-frac"><span class="num">2</span><span class="den">99</span></span></span></p>
+<p><strong><img src="./media/image84.png" alt="" class="inline-eq" style="width:7.5pt;height:9.7pt;" /></strong></p>
+<p><strong><img src="./media/image85.png" alt="" class="inline-eq" style="width:9.9pt;height:34.8pt;" /></strong><strong><img src="./media/image86.png" alt="" class="inline-eq" style="width:37.2pt;height:31.8pt;" /></strong><strong><img src="./media/image87.png" alt="" class="inline-eq" style="width:33.8pt;height:33.3pt;" /></strong><strong><img src="./media/image88.png" alt="" class="inline-eq" style="width:43.3pt;height:22.1pt;" /></strong><strong><img src="./media/image89.png" alt="" class="inline-eq" style="width:82.8pt;height:9.9pt;" /></strong><strong><img src="./media/image90.png" alt="" class="inline-eq" style="width:7.2pt;height:6.0pt;" /></strong></p>
+<p><strong><img src="./media/image91.png" alt="" class="inline-eq" style="width:148.7pt;height:70.0pt;" /></strong></p>
+<p><strong><img src="./media/image92.png" alt="" class="inline-eq" style="width:81.7pt;height:26.2pt;" /></strong><strong><img src="./media/image93.png" alt="" class="inline-eq" style="width:10.6pt;height:25.1pt;" /></strong><strong><img src="./media/image94.png" alt="" class="inline-eq" style="width:137.3pt;height:28.2pt;" /></strong><strong><img src="./media/image95.png" alt="" class="inline-eq" style="width:9.1pt;height:8.2pt;" /></strong></p>
+<p><strong><img src="./media/image96.png" alt="" class="inline-eq" style="width:68.2pt;height:33.4pt;" /></strong><strong><img src="./media/image97.png" alt="" class="inline-eq" style="width:53.9pt;height:14.1pt;" /></strong><strong><img src="./media/image98.png" alt="" class="inline-eq" style="width:10.6pt;height:3.0pt;" /></strong></p>
+<p><strong><img src="./media/image99.png" alt="" class="inline-eq" style="width:19.4pt;height:32.2pt;" /></strong><strong><img src="./media/image100.png" alt="" class="inline-eq" style="width:100.8pt;height:39.4pt;" /></strong><strong><img src="./media/image101.png" alt="" class="inline-eq" style="width:6.8pt;height:2.2pt;" /></strong></p>
+<p><strong>Câu</strong><strong> 17:</strong> Hà và Nam có một số viên bi. Sau khi lấy đi  <span class="math-expr"><span class="math-frac"><span class="num">1</span><span class="den">3</span></span></span> số bi của Hà và <span class="math-expr"><span class="math-frac"><span class="num">2</span><span class="den">5</span></span></span> số bi</p>
+<p>của Nam thì số bi của hai bạn bằng nhau. Hỏi lúc đầu Hà có bao nhiêu viên bi?</p>
+<p>( Biết rằng lúc đầu cả   hai bạn có 57 viên bi).</p>
+<p><strong><img src="./media/image102.png" alt="" class="inline-eq" style="width:17.2pt;height:19.7pt;" /></strong><strong>A.</strong> 27 viên                     <strong>B.</strong> 28 viên                     <strong>C.</strong> 25 viên               <strong>D. </strong>18 viên</p>
+<p><strong><img src="./media/image103.png" alt="" class="inline-eq" style="width:49.1pt;height:33.4pt;" /></strong><strong><img src="./media/image104.png" alt="" class="inline-eq" style="width:24.1pt;height:11.7pt;" /></strong></p>
+<p><strong><img src="./media/image105.png" alt="" class="inline-eq" style="width:83.0pt;height:33.5pt;" /></strong></p>
+<p><strong><img src="./media/image106.png" alt="" class="inline-eq" style="width:2.7pt;height:2.5pt;" /></strong></p>
+<p><strong><img src="./media/image107.png" alt="" class="inline-eq" style="width:102.7pt;height:20.7pt;" /></strong><strong><img src="./media/image108.png" alt="" class="inline-eq" style="width:15.2pt;height:31.8pt;" /></strong><strong><img src="./media/image109.png" alt="" class="inline-eq" style="width:21.2pt;height:12.9pt;" /></strong><strong><img src="./media/image110.png" alt="" class="inline-eq" style="width:61.2pt;height:17.5pt;" /></strong><strong><img src="./media/image111.png" alt="" class="inline-eq" style="width:6.2pt;height:5.8pt;" /></strong><strong><img src="./media/image112.png" alt="" class="inline-eq" style="width:8.3pt;height:10.8pt;" /></strong><strong><img src="./media/image113.png" alt="" class="inline-eq" style="width:41.4pt;height:18.2pt;" /></strong></p>
+<p><strong><img src="./media/image114.png" alt="" class="inline-eq" style="width:13.9pt;height:19.0pt;" /></strong></p>
+<p><strong><img src="./media/image115.png" alt="" class="inline-eq" style="width:189.4pt;height:10.6pt;" /></strong><strong><img src="./media/image116.png" alt="" class="inline-eq" style="width:32.5pt;height:22.6pt;" /></strong></p>
+<p><strong><img src="./media/image117.png" alt="" class="inline-eq" style="width:139.5pt;height:31.8pt;" /></strong><strong><img src="./media/image118.png" alt="" class="inline-eq" style="width:66.5pt;height:2.2pt;" /></strong><strong><img src="./media/image119.png" alt="" class="inline-eq" style="width:6.4pt;height:11.8pt;" /></strong></p>
+<p><strong><img src="./media/image120.png" alt="" class="inline-eq" style="width:12.9pt;height:14.9pt;" /></strong></p>
+<p><strong><img src="./media/image121.png" alt="" class="inline-eq" style="width:68.2pt;height:21.9pt;" /></strong><strong><img src="./media/image122.png" alt="" class="inline-eq" style="width:27.4pt;height:16.4pt;" /></strong><strong><img src="./media/image123.png" alt="" class="inline-eq" style="width:136.8pt;height:18.1pt;" /></strong></p>
+<p><strong><img src="./media/image124.png" alt="" class="block-fig" /></strong></p>
+<p><strong>Câu</strong><strong> 18:</strong> Cho hình chữ nhật có chiều rộng 4cm. Hãy tính chiều dài của hình chữ</p>
+<p>nhật đó, biết rằng diện tích của hình chữ nhật bằng diện tích hình vuông có cạnh</p>
+<p>8 cm.</p>
+<p><strong><img src="./media/image125.png" alt="" class="inline-eq" style="width:16.6pt;height:20.5pt;" /></strong><strong>A.</strong> 12 cm                        <strong>B.</strong> 16 cm                    <strong>C.</strong> 32 cm                  <strong>D.</strong> 24 cm</p>
+<p><strong><img src="./media/image126.png" alt="" class="inline-eq" style="width:35.0pt;height:22.6pt;" /></strong><strong><img src="./media/image127.png" alt="" class="inline-eq" style="width:4.3pt;height:7.5pt;" /></strong><strong><img src="./media/image128.png" alt="" class="inline-eq" style="width:63.0pt;height:29.8pt;" /></strong></p>
+<p><strong><img src="./media/image129.png" alt="" class="inline-eq" style="width:111.8pt;height:20.9pt;" /></strong></p>
+<p><strong><img src="./media/image130.png" alt="" class="inline-eq" style="width:166.0pt;height:21.4pt;" /></strong></p>
+<p><strong>Câu</strong><strong> 19:</strong> Trung bình cộng của số thứ nhất và số thứ hai là 36, trung bình cộng</p>
+<p>số thứ hai và số thứ ba là 44, trung bình cộng số thứ nhất và số thứ 3 là 40. Tìm</p>
+<p>số thứ nhất</p>
+<p><strong><img src="./media/image131.png" alt="" class="inline-eq" style="width:16.4pt;height:21.1pt;" /></strong><strong>A.</strong> 36                <strong>B.</strong> 32                <strong>C.</strong> 35                    <strong>D.</strong> 40</p>
+<p><strong><img src="./media/image132.png" alt="" class="inline-eq" style="width:6.5pt;height:7.9pt;" /></strong><strong><img src="./media/image133.png" alt="" class="inline-eq" style="width:55.9pt;height:23.1pt;" /></strong><strong><img src="./media/image134.png" alt="" class="inline-eq" style="width:27.3pt;height:15.4pt;" /></strong><strong><img src="./media/image135.png" alt="" class="inline-eq" style="width:6.4pt;height:7.1pt;" /></strong><strong><img src="./media/image136.png" alt="" class="inline-eq" style="width:6.0pt;height:11.9pt;" /></strong><strong><img src="./media/image137.png" alt="" class="inline-eq" style="width:33.4pt;height:13.6pt;" /></strong></p>
+<p><strong><img src="./media/image138.png" alt="" class="inline-eq" style="width:47.5pt;height:51.2pt;" /></strong><strong><img src="./media/image139.png" alt="" class="inline-eq" style="width:27.1pt;height:14.9pt;" /></strong><strong><img src="./media/image140.png" alt="" class="inline-eq" style="width:121.0pt;height:51.6pt;" /></strong></p>
+<p><strong><img src="./media/image141.png" alt="" class="inline-eq" style="width:216.2pt;height:91.4pt;" /></strong><strong><img src="./media/image142.png" alt="" class="inline-eq" style="width:18.8pt;height:3.8pt;" /></strong><strong><img src="./media/image143.png" alt="" class="inline-eq" style="width:22.6pt;height:33.1pt;" /></strong><strong><img src="./media/image144.png" alt="" class="inline-eq" style="width:10.7pt;height:23.9pt;" /></strong><strong><img src="./media/image145.png" alt="" class="inline-eq" style="width:44.3pt;height:14.8pt;" /></strong></p>
+<p><strong><img src="./media/image146.png" alt="" class="inline-eq" style="width:76.8pt;height:43.0pt;" /></strong><strong><img src="./media/image147.png" alt="" class="inline-eq" style="width:44.9pt;height:12.5pt;" /></strong></p>
+<p><strong><img src="./media/image148.png" alt="" class="inline-eq" style="width:38.3pt;height:12.7pt;" /></strong></p>
+<p><strong><img src="./media/image149.png" alt="" class="inline-eq" style="width:24.6pt;height:14.2pt;" /></strong><strong><img src="./media/image150.png" alt="" class="inline-eq" style="width:79.3pt;height:16.9pt;" /></strong></p>
+<p><strong><img src="./media/image151.png" alt="" class="inline-eq" style="width:3.8pt;height:7.7pt;" /></strong><strong><img src="./media/image152.png" alt="" class="inline-eq" style="width:23.4pt;height:21.8pt;" /></strong><strong><img src="./media/image153.png" alt="" class="inline-eq" style="width:21.8pt;height:12.1pt;" /></strong><strong>Câu</strong><strong> 20:</strong> 0,07 dm<sup>3 </sup>= ……..m<sup>3</sup></p>
+<p><strong><img src="./media/image154.png" alt="" class="inline-eq" style="width:1.9pt;height:1.6pt;" /></strong><strong><img src="./media/image155.png" alt="" class="inline-eq" style="width:17.2pt;height:20.4pt;" /></strong><strong><img src="./media/image156.png" alt="" class="inline-eq" style="width:9.6pt;height:3.8pt;" /></strong><strong>A.</strong> 0,007 m<sup>3</sup>          <strong>B.</strong> 0,0007 m<sup>3</sup>               <strong>C.</strong> 0,00007 m<sup>3</sup>           <strong>D.</strong> 0,000007 m<sup>3</sup></p>
+<p><strong><img src="./media/image157.png" alt="" class="inline-eq" style="width:28.9pt;height:8.2pt;" /></strong></p>
+<p><strong><img src="./media/image158.png" alt="" class="inline-eq" style="width:19.6pt;height:18.7pt;" /></strong></p>
+<p><strong><img src="./media/image159.png" alt="" class="inline-eq" style="width:231.2pt;height:57.0pt;" /></strong></p>
+<p><strong><img src="./media/image160.png" alt="" class="inline-eq" style="width:69.2pt;height:17.4pt;" /></strong><strong><img src="./media/image161.png" alt="" class="inline-eq" style="width:18.2pt;height:14.9pt;" /></strong></p>
+<p><strong>Câu</strong><strong> 21:</strong> Hai địa điểm A và B cách nhau 250 km. Cùng một lúc có hai xe đi</p>
+<p>ngược chiều nhau. Xe thứ nhất đi từ A về B với vận tốc 44,5 km/ giờ. Xe thứ</p>
+<p>hai đi từ B về A với vận  tốc 45,5 km/ giờ. Hỏi sau khi cùng đi được 2 giờ rưỡi</p>
+<p>hai xe còn cách nhau bao nhiêu km?</p>
+<p><strong><img src="./media/image162.png" alt="" class="inline-eq" style="width:17.6pt;height:20.4pt;" /></strong><strong>A.</strong> 25 km                 <strong>B.</strong> 50 km               <strong>C.</strong> 75 km                <strong>D.</strong> 60 km</p>
+<p><strong><img src="./media/image163.png" alt="" class="inline-eq" style="width:45.1pt;height:13.2pt;" /></strong><strong><img src="./media/image164.png" alt="" class="inline-eq" style="width:43.0pt;height:14.1pt;" /></strong><strong><img src="./media/image165.png" alt="" class="inline-eq" style="width:110.8pt;height:21.6pt;" /></strong></p>
+<p><strong><img src="./media/image166.png" alt="" class="inline-eq" style="width:124.1pt;height:11.6pt;" /></strong></p>
+<p><strong>Câu</strong><strong> 22:</strong> Tính diện tích phần tô màu là:</p>
+<p><img src="./media/image167.png" alt="" class="inline-eq" style="width:41.4pt;height:15.9pt;" /><img src="./media/image168.png" alt="" class="inline-eq" style="width:107.2pt;height:15.0pt;" /><img src="./media/image169.png" alt="" class="inline-eq" style="width:51.9pt;height:22.4pt;" /><img src="./media/image170.png" alt="" class="inline-eq" style="width:44.8pt;height:16.4pt;" /><img src="./media/image171.png" alt="" class="inline-eq" style="width:120.6pt;height:23.7pt;" /><img src="./media/image172.png" alt="" class="inline-eq" style="width:84.0pt;height:83.2pt;" /><strong>A.</strong> 7,065 cm<sup>2</sup></p>
+<p><strong><img src="./media/image173.png" alt="" class="inline-eq" style="width:10.2pt;height:3.2pt;" /></strong><strong>B.</strong> 28,26 cm<sup>2</sup></p>
+<p><strong><img src="./media/image174.png" alt="" class="inline-eq" style="width:16.4pt;height:17.8pt;" /></strong><strong><img src="./media/image175.png" alt="" class="inline-eq" style="width:45.2pt;height:14.4pt;" /></strong><strong><img src="./media/image176.png" alt="" class="inline-eq" style="width:67.7pt;height:25.0pt;" /></strong><strong>C.</strong> 14,13 cm<sup>2</sup></p>
+<p><strong><img src="./media/image177.png" alt="" class="inline-eq" style="width:114.3pt;height:15.2pt;" /></strong><strong>D.</strong> 20 cm<sup>2</sup></p>
+<p class="align-justify"><strong><img src="./media/image178.png" alt="" class="inline-eq" style="width:134.2pt;height:18.2pt;" /></strong><strong> </strong></p>
+<p class="align-justify"><strong><img src="./media/image179.png" alt="" class="inline-eq" style="width:9.8pt;height:22.6pt;" /></strong><strong><img src="./media/image180.png" alt="" class="inline-eq" style="width:78.2pt;height:61.7pt;" /></strong><strong><img src="./media/image181.png" alt="" class="inline-eq" style="width:24.1pt;height:26.2pt;" /></strong><strong><img src="./media/image182.png" alt="" class="inline-eq" style="width:7.3pt;height:16.5pt;" /></strong><strong> Câu</strong><strong> 23:</strong> Số “ mười bảy phẩy bốn mươi hai” viết là:</p>
+<p class="align-justify"><strong><img src="./media/image183.png" alt="" class="inline-eq" style="width:3.4pt;height:2.0pt;" /></strong><strong><img src="./media/image184.png" alt="" class="inline-eq" style="width:17.4pt;height:19.4pt;" /></strong><strong>   A.</strong> 107,402        <strong>B.</strong> 17,402         <strong>C.</strong> 17,42           <strong>D.</strong> 107,42</p>
+<p class="align-justify"><strong> </strong></p>
+<p class="align-justify"><strong><img src="./media/image185.png" alt="" class="inline-eq" style="width:185.8pt;height:31.6pt;" /></strong><strong> Câu</strong><strong> 24:</strong> Có 5 rổ cam và quýt, mỗi rổ đựng một loại quả và khối lượng các rổ theo thứ tự như sau:     11 kg; 16kh; 17 kg; 18 kg và 23 kg. Sau khi bán đi một rổ quýt thì số quýt còn lại bằng <span class="math-expr"><span class="math-frac"><span class="num">1</span><span class="den">2</span></span></span> số cam.  Hỏi trước khi bán thì có bao nhiêu kg cam ?</p>
+<p class="align-justify"><strong><img src="./media/image186.png" alt="" class="inline-eq" style="width:17.2pt;height:20.9pt;" /></strong><strong>             A.</strong> 39 kg                        <strong>B.</strong> 46 kg                         <strong>C.</strong> 23 kg                     <strong> D.</strong> 35 kg</p>
+<p class="align-justify"><strong><img src="./media/image187.png" alt="" class="block-fig" /></strong><strong><img src="./media/image188.png" alt="" class="inline-eq" style="width:8.6pt;height:14.3pt;" /></strong></p>
+<p class="align-justify"><strong><img src="./media/image189.png" alt="" class="inline-eq" style="width:27.6pt;height:15.7pt;" /></strong><strong><img src="./media/image190.png" alt="" class="inline-eq" style="width:57.0pt;height:8.0pt;" /></strong><strong><img src="./media/image191.png" alt="" class="inline-eq" style="width:3.4pt;height:9.1pt;" /></strong><strong><img src="./media/image192.png" alt="" class="inline-eq" style="width:163.8pt;height:21.6pt;" /></strong><strong><img src="./media/image193.png" alt="" class="inline-eq" style="width:68.0pt;height:44.6pt;" /></strong><strong><img src="./media/image194.png" alt="" class="inline-eq" style="width:6.5pt;height:7.7pt;" /></strong><strong><img src="./media/image195.png" alt="" class="inline-eq" style="width:6.7pt;height:8.0pt;" /></strong><strong><img src="./media/image196.png" alt="" class="inline-eq" style="width:3.5pt;height:7.5pt;" /></strong><strong><img src="./media/image197.png" alt="" class="inline-eq" style="width:20.3pt;height:28.8pt;" /></strong><strong><img src="./media/image198.png" alt="" class="inline-eq" style="width:8.8pt;height:10.1pt;" /></strong><strong><img src="./media/image199.png" alt="" class="inline-eq" style="width:17.4pt;height:24.0pt;" /></strong><strong><img src="./media/image200.png" alt="" class="block-fig" /></strong><strong><img src="./media/image201.png" alt="" class="inline-eq" style="width:1.4pt;height:1.4pt;" /></strong><strong><img src="./media/image202.png" alt="" class="inline-eq" style="width:1.9pt;height:2.8pt;" /></strong></p>
+<p class="align-justify"><strong>PHẦN II: TỰ LUẬN </strong>( 4,0 điểm)    </p>
+<p class="align-justify"><strong><img src="./media/image203.png" alt="" class="inline-eq" style="width:92.2pt;height:21.6pt;" /></strong><strong>Câu 25:</strong> Một cửa hàng rau quả có hai rổ đựng cam và chanh. Sau khi bán <span class="math-expr"><span class="math-frac"><span class="num">2</span><span class="den">5</span></span>  </span>số cam và  <span class="math-expr"><span class="math-frac"><span class="num">4</span><span class="den">9</span></span></span>  số chanh thì thấy còn lại 120 quả hai loại, trong đó số cam bằng <span class="math-expr"> <span class="math-frac"><span class="num">3</span><span class="den">5 </span></span>  </span>số chanh. Hỏi lúc đầu có bao nhiêu quả chanh?</p>
+<p class="align-justify"><img src="./media/image204.png" alt="" class="inline-eq" style="width:1.4pt;height:1.6pt;" /><img src="./media/image205.png" alt="" class="inline-eq" style="width:20.0pt;height:17.6pt;" /><img src="./media/image206.png" alt="" class="inline-eq" style="width:23.9pt;height:17.1pt;" /><img src="./media/image207.png" alt="" class="inline-eq" style="width:5.0pt;height:2.5pt;" /><img src="./media/image208.png" alt="" class="block-fig" /></p>
+<p class="align-justify"><img src="./media/image209.png" alt="" class="inline-eq" style="width:1.5pt;height:1.9pt;" /><img src="./media/image210.png" alt="" class="inline-eq" style="width:3.5pt;height:2.0pt;" /><img src="./media/image211.png" alt="" class="inline-eq" style="width:1.9pt;height:2.0pt;" /><img src="./media/image212.png" alt="" class="inline-eq" style="width:3.2pt;height:26.8pt;" /><img src="./media/image213.png" alt="" class="inline-eq" style="width:3.1pt;height:3.7pt;" /><img src="./media/image214.png" alt="" class="inline-eq" style="width:7.0pt;height:12.3pt;" /><img src="./media/image215.png" alt="" class="block-fig" /><strong>Câu 26:  </strong>Cho hình thang ABCD có hai đáy là AB và CD. Biết AB = 15 cm, CD = 20 cm; chiều cao hình thang là 14cm. Hai đường chéo AC và BD cắt nhau ở E.</p>
+<p class="align-justify"><img src="./media/image216.png" alt="" class="inline-eq" style="width:179.7pt;height:106.7pt;" /><img src="./media/image217.png" alt="" class="inline-eq" style="width:101.8pt;height:87.2pt;" /><img src="./media/image218.png" alt="" class="block-fig" /><img src="./media/image219.png" alt="" class="inline-eq" style="width:6.7pt;height:14.3pt;" /><img src="./media/image220.png" alt="" class="inline-eq" style="width:2.5pt;height:2.6pt;" /><img src="./media/image221.png" alt="" class="inline-eq" style="width:2.2pt;height:2.5pt;" /><img src="./media/image222.png" alt="" class="inline-eq" style="width:123.5pt;height:90.0pt;" />Tính diện tích hình thang ABCD. </p>
+<p class="align-justify"><img src="./media/image223.png" alt="" class="inline-eq" style="width:3.5pt;height:2.2pt;" /><img src="./media/image224.png" alt="" class="block-fig" /><img src="./media/image225.png" alt="" class="inline-eq" style="width:1.9pt;height:1.6pt;" /><img src="./media/image226.png" alt="" class="inline-eq" style="width:4.2pt;height:5.8pt;" />So sánh diện tích tam giác AED và tam giác BEC.</p>
+<p class="align-justify"><img src="./media/image227.png" alt="" class="inline-eq" style="width:4.0pt;height:3.5pt;" /><img src="./media/image228.png" alt="" class="inline-eq" style="width:15.2pt;height:24.4pt;" />Tính diện tích tam giác CED.</p>
+<p class="align-justify"><img src="./media/image229.png" alt="" class="inline-eq" style="width:3.2pt;height:2.7pt;" /><img src="./media/image230.png" alt="" class="inline-eq" style="width:5.2pt;height:3.4pt;" /><img src="./media/image231.png" alt="" class="inline-eq" style="width:2.7pt;height:3.8pt;" /><img src="./media/image232.png" alt="" class="inline-eq" style="width:42.2pt;height:24.6pt;" /><img src="./media/image233.png" alt="" class="inline-eq" style="width:71.2pt;height:34.5pt;" /><img src="./media/image234.png" alt="" class="inline-eq" style="width:23.6pt;height:11.8pt;" /><img src="./media/image235.png" alt="" class="inline-eq" style="width:26.9pt;height:20.1pt;" /><img src="./media/image236.png" alt="" class="inline-eq" style="width:20.9pt;height:13.8pt;" /><img src="./media/image237.png" alt="" class="inline-eq" style="width:51.9pt;height:14.7pt;" /><img src="./media/image238.png" alt="" class="inline-eq" style="width:58.3pt;height:13.8pt;" /><img src="./media/image239.png" alt="" class="inline-eq" style="width:35.1pt;height:22.2pt;" /><img src="./media/image240.png" alt="" class="inline-eq" style="width:41.1pt;height:20.4pt;" /><img src="./media/image241.png" alt="" class="inline-eq" style="width:40.3pt;height:21.1pt;" /><img src="./media/image242.png" alt="" class="inline-eq" style="width:47.9pt;height:19.1pt;" /><img src="./media/image243.png" alt="" class="inline-eq" style="width:47.9pt;height:22.8pt;" /><img src="./media/image244.png" alt="" class="inline-eq" style="width:145.5pt;height:40.1pt;" /><img src="./media/image245.png" alt="" class="inline-eq" style="width:3.4pt;height:2.2pt;" /><img src="./media/image246.png" alt="" class="inline-eq" style="width:7.4pt;height:15.4pt;" /><img src="./media/image247.png" alt="" class="inline-eq" style="width:9.8pt;height:8.1pt;" /><img src="./media/image248.png" alt="" class="inline-eq" style="width:56.0pt;height:18.5pt;" /><img src="./media/image249.png" alt="" class="inline-eq" style="width:7.4pt;height:10.2pt;" /><img src="./media/image250.png" alt="" class="inline-eq" style="width:37.1pt;height:19.1pt;" /><img src="./media/image251.png" alt="" class="inline-eq" style="width:59.5pt;height:22.1pt;" /><img src="./media/image252.png" alt="" class="block-fig" /><img src="./media/image253.png" alt="" class="inline-eq" style="width:71.1pt;height:25.7pt;" /><img src="./media/image254.png" alt="" class="inline-eq" style="width:29.9pt;height:19.6pt;" /><img src="./media/image255.png" alt="" class="inline-eq" style="width:37.0pt;height:24.2pt;" /><img src="./media/image256.png" alt="" class="inline-eq" style="width:8.8pt;height:6.1pt;" /><img src="./media/image257.png" alt="" class="inline-eq" style="width:10.2pt;height:12.4pt;" /><img src="./media/image258.png" alt="" class="inline-eq" style="width:15.1pt;height:19.1pt;" /><img src="./media/image259.png" alt="" class="inline-eq" style="width:77.9pt;height:22.1pt;" /><img src="./media/image260.png" alt="" class="inline-eq" style="width:131.9pt;height:16.2pt;" /><img src="./media/image261.png" alt="" class="inline-eq" style="width:70.0pt;height:20.4pt;" /><img src="./media/image262.png" alt="" class="inline-eq" style="width:39.6pt;height:18.9pt;" /><img src="./media/image263.png" alt="" class="inline-eq" style="width:49.6pt;height:18.6pt;" /><img src="./media/image264.png" alt="" class="inline-eq" style="width:43.9pt;height:21.3pt;" />………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………<img src="./media/image265.png" alt="" class="inline-eq" style="width:16.1pt;height:19.0pt;" /><img src="./media/image266.png" alt="" class="inline-eq" style="width:76.9pt;height:34.2pt;" /><img src="./media/image267.png" alt="" class="inline-eq" style="width:59.0pt;height:27.9pt;" /><img src="./media/image268.png" alt="" class="inline-eq" style="width:12.2pt;height:17.9pt;" /><img src="./media/image269.png" alt="" class="inline-eq" style="width:65.5pt;height:29.9pt;" /><img src="./media/image270.png" alt="" class="inline-eq" style="width:47.5pt;height:62.5pt;" /><img src="./media/image271.png" alt="" class="block-fig" /></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p class="align-center"><strong>HƯỚNG DẪN CHẤ</strong><strong>M   </strong><strong>ĐỀ KIỂM TRA NĂNG LỰC VÀO LỚP 6</strong></p></td></tr><tr><td><p class="align-center"><strong>TRƯỜNG THCS TRỌNG </strong><strong>ĐIỂM</strong><strong>  </strong><strong>NĂM</strong><strong> HỌC 2023-2024</strong></p>
+<p class="align-center">Môn: Toán</p></td></tr></table></div>
+<p class="align-center"><em><strong>Điểm toàn bài làm tròn đến 0,25 điểm</strong></em></p>
+<p><strong>PHẦN 1: TRẮC NGHIỆM</strong> <strong>( 6</strong><strong>,0 điểm)</strong></p>
+<p><strong><img src="./media/image272.png" alt="" class="inline-eq" style="width:12.3pt;height:21.7pt;" /></strong><strong><img src="./media/image273.png" alt="" class="inline-eq" style="width:20.2pt;height:17.4pt;" /></strong><strong><img src="./media/image274.png" alt="" class="inline-eq" style="width:83.0pt;height:18.0pt;" /></strong><strong>* Mỗi câu đúng được 0,25 điểm.</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p>1: B</p></td><td><p>2:B</p></td><td><p>3:D</p></td><td><p>4:C</p></td><td><p>5:C</p></td><td><p>6:C</p></td><td><p>7:B</p></td><td><p>8:A</p></td><td><p>9:C</p></td><td><p>10:B</p></td></tr><tr><td><p>11:D</p></td><td><p>12:B</p></td><td><p>13:A</p></td><td><p>14:B</p></td><td><p>15:A</p></td><td><p>16:A</p></td><td><p>17:A</p></td><td><p>18:B</p></td><td><p>19:B</p></td><td><p>20:C</p></td></tr><tr><td><p>21:A</p></td><td><p>22:C</p></td><td><p>23:C</p></td><td><p>24:B</p></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+<p><strong>PHẦN 2: TỰ LUẬN</strong> <strong>(4,0 điểm)</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td><p><strong>Câu</strong></p></td><td><p class="align-center"><strong>Đáp án</strong></p></td><td><p><strong>Điểm</strong></p></td></tr><tr><td><p><strong>25</strong></p></td><td>&nbsp;</td><td><p class="align-center">2,0</p></td></tr><tr><td>&nbsp;</td><td><p>Theo bài ra ta có sơ đồ:</p>
+<p>Số cam còn lại : <img src="./media/image275.png" alt="" class="inline-eq" style="width:151.7pt;height:24.6pt;" />&emsp;120 quả</p>
+<p>&emsp;&emsp;</p>
+<p>Số chanh còn lại:<img src="./media/image276.png" alt="" class="inline-eq" style="width:236.7pt;height:19.0pt;" /></p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Tổng số phần bằng nhau là: 3 + 5 = 8 ( phần)</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Số chanh còn lại là: 120 : 8 x 5 = 75 ( quả)</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Phân số chỉ số chanh còn lại là: 1 - <span class="math-expr"><span class="math-frac"><span class="num">4</span><span class="den">9</span></span></span> = <span class="math-expr"><span class="math-frac"><span class="num">5</span><span class="den">9</span></span></span> ( số quả chanh)</p></td><td><p class="align-center">0,5</p></td></tr><tr><td>&nbsp;</td><td><p>Số chanh lúc đầu là: 75: <span class="math-expr"><span class="math-frac"><span class="num">5</span><span class="den">9</span></span></span>  = 135(quả) </p></td><td><p class="align-center">0,5</p></td></tr><tr><td>&nbsp;</td><td><p class="align-center">Đáp số: 135 quả</p></td><td><p class="align-center">0,25</p></td></tr><tr><td><p>26</p></td><td>&nbsp;</td><td><p class="align-center">2,0</p></td></tr><tr><td>&nbsp;</td><td><p>a. S<sub>ABCD </sub>= (20 + 15) x 14 : 2 = 245 (cm<sup>2</sup>)  </p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>b. S<sub>ACD = </sub>S<sub>BCD </sub>( Vì hai tam giác có chung đáy CD, chiều cao hạ từ đỉnh A xuống đáy CD = chiều cao hạ từ đỉnh B xuống đáy CD và bằng chiều cao của hình thang).</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Mà: S<sub>ACD</sub> - S<sub>AED = </sub>S<sub> ECD</sub></p>
+<p><sub>           </sub>S<sub>BCD </sub> - S<sub>BCE = </sub>S<sub> ECD</sub></p>
+<p>Suy ra: S<sub>AED </sub>= S<sub>BCE</sub> ( Vì hiệu hai tam giác bằng nhau).</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>c. Tỉ số độ dài đoạn thẳng AB và đoạn thẳng CD là: 15 : 20 = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span></p>
+<p>S<sub>ABD </sub>= <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span> </span>S<sub>BCD</sub> ( Vì đáy AB = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span> đáy CD, chiều cao hạ từ đỉnh D xuống đáy AB = chiều cao hạ từ đỉnh B xuống đáy CD và bằng chiều cao hình thang).</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>Tam giác ABD và tam giác BCD có chung đáy BD, S<sub>ABD </sub>= <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span> </span>S<sub>BCD</sub>  suy ra chiều cao hạ từ đỉnh A xuống đáy BD = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span>  chiều cao hạ từ đỉnh C xuống đáy BD.</p>
+<p>Suy ra: S<sub>AED</sub> = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span> S<sub>ECD</sub> ( Vì hai tam giác có chung đáy ED, chiều cao hạ từ đỉnh A xuống đáy ED = <span class="math-expr"><span class="math-frac"><span class="num">3</span><span class="den">4</span></span></span> chiều cao hạ từ đỉnh C xuống đáy ED.</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>S<sub>ACD = </sub>20 x 14 : 2 = 140 ( cm<sup>2</sup>)</p></td><td><p>0,25</p></td></tr><tr><td>&nbsp;</td><td><p>S<sub>ACD </sub>= S<sub>AED </sub>+ S<sub>ECD </sub>= 140( cm<sup>2</sup>)</p>
+<p>Suy ra : S<sub>ECD </sub> = 140 : (3+ 4 ) x 4 = 80 (cm<sup>2</sup>)</p></td><td><p class="align-center">0,25</p></td></tr><tr><td>&nbsp;</td><td><p>  Đáp số : a, 245 cm<sup>2</sup>    </p>
+<p>                b, S<sub>AED </sub>= S<sub>BCE</sub> </p>
+<p>                c, 80 cm<sup>2</sup> </p></td><td><p class="align-center">0,25</p></td></tr><tr><td colspan="3"><p><em><strong>Lưu ý: Câu 25, câu 26 học sinh có thể làm theo cách khác, giáo viên căn cứ vào bài làm của học sinh để chấm điểm.</strong></em></p></td></tr></table></div>
+    </main>
+  </article>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 20: GIA THIET TAM</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 20: GIA THIET TAM</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ</strong> <strong>20.GIẢ THIẾT TẠM</strong></p>
+<p><strong>Bài 1:</strong> 2 người thợ làm chung một công việc thì phải làm trong 7 giờ mới xong. Nhưng người  thợ cả chỉ làm 4 giờ rồi nghỉ do đó người thứ hai phải làm 9 giờ nữa mới xong.Hỏi nếu làm riêng thì mỗi người phải làm mấy giờ mới xong? </p>
+<p><strong>Bài 2: </strong>Hai người cùng làm một công việc trong 16 giờ thì xong . Nếu người thứ nhất làm trong 3 giờ, người thứ hai làm trong 6 giờ thì họ làm 25% công việc. Hỏi mỗi người làm công việc đó một mình thì trong bao lâu sẽ hoàn thành công việc đó?</p>
+<p><strong>Bài 3:</strong> Một quầy bán hàng có 48 gói kẹo gồm loại 0,5kg; loại 0,2kg và loại 0,1kg. Khối lượng cả 48 gói la 9kg. Hỏi mỗi loại có bao nhiêu gói (biết số gói 0,1kg gấp 3 lần số gói 0,2kg)</p>
+<p><strong>Bài 4:</strong> Có một số dầu hỏa, nếu đổ vào các can 6 lít thì vừa hết. nếu đổ vào các can 10 lít thì thừa 2 lít và số can giảm đi 5can. Hỏi có bao nhiêu lít dầu?<br /><strong>Bài 5:</strong> Cô giáo đem chia một số kẹo cho các em. Cô nhẩm tính, nếu chia cho mỗi em 5 chiếc thì thừa 3 chiếc, nếu chia cho mỗi em 6 chiếc thì thiếu 5 chiếc. Hỏi cô giáo có bao nhiêu cái kẹo ?</p>
+<p><strong>Bài 6:</strong> Có 145 tờ tiền mệnh giá 5000đ, 2000đ và 1000đ. Số tiền của 145 tờ tiền giấy trên là 312 000đ. Số tiền loại mệnh giá 2000đ gấp đôi<strong> </strong>loại 1000đ. Hỏi mỗi loại tiền có mấy tờ.<br /><strong>Bài 7:</strong> Bác Toàn mua 5 cái bàn và 7 cái ghế với tổng tiền phải trả là 3 010 000 đồng . Giá 1 cái bàn đắt hơn 1 cái ghế 170 000 đồng. Nếu mua 1 cái bàn và 2 cái ghế thì hết bao nhiêu tiền?</p>
+<p><strong>Bài 8:</strong> Một nhóm học sinh lớp 4 tham gia sinh hoạt ngoại khóa được chia thành các tổ để sinh hoạt.Nếu mỗi tổ 6 nam và 6 nữ thì thừa 20 bạn nam .Nếu mỗi tổ 7 nam và 5 nữ thì thừa 20 nữ . Hỏi có bao nhiêu nam ,bao nhiêu nữ?</p>
+<p><strong>Bài 9:</strong> Có một số l dầu và một số can. Nếu mỗi can chứa 5l dầu thì còn thừa 5l; nếu mỗi can chứa 6l dầu thì có một can để không. Hỏi có bao nhiêu can, bao nhiêu lít dầu?<br /><strong>Bài 10</strong>: Nhà trưòng giao cho một số lớp trồng cả hai loại cây là cây thông và cây bạch đàn. Số lượng cây cả hai loại đều bằng nhau. Thầy Hiệu phó tính rằng: nếu mỗi lớp trồng 35 cây thông thì còn thừa 20 cây thông; nếu mỗi lớp trồng 40 cây bạch đàn thì còn thiếu 20 cây bạch đàn. Hỏi nhà trường đã giao tất cả bao nhiêu cây thông và cây bạch đàn cho mấy lớp đem trồng, biết toàn bộ số cây đó đã được trồng hết.<br /><strong>Bài 11:</strong> Tổng hai số bằng 104. Tìm hai số đó biết rằng <img src="./media/img-0001.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ nhất kém <img src="./media/img-0002.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ hai là 4 đơn vị.</p>
+<p><strong>Bài 12:</strong> Một người mua 50 quả trứng, vừa trứng gà và trứng vịt hết tất cả 119000 đồng. Biết giá mỗi quả trứng gà là 2500 đồng, mỗi quả trứng vịt là 2200 đồng. Hỏi người đó mua bao nhiêu quả trứng mỗi loại?</p>
+<p><strong>Bài 13:</strong> Một vận động viên bắn súng trong một lần tập huấn phải bắn tất cả 50 viên đạn. Mỗi viên trúng đích được cộng 10 điểm, mỗi viên trượt đích bị trừ 5 điểm. Sau khi bắn hết 50 viên đạn vận động viên đó đạt được 440 điểm. Hỏi vận động viên đó bắn trúng đích bao nhiêu viên?</p>
+<p><strong>Bài 14:</strong> Để chuẩn bị cho kì thi học sinh giỏi .Một học sịnh phải giải 40 bài toán. Biết 1 bài đạt loại  giỏi được cộng 20 điểm, mỗi bài khá hay trung bình được cộng 5 điểm, 1 bài yếu kém trứ bớt đi 10 điểm. Làm xong 40 bài học sinh đó được tổng điểm là 155 điểm. Hỏi em làm được bao nhiêu bài bài loại giỏi, yếu kém. Biết số bài khá và trung bình là 13 bài.</p>
+<p><strong>Bài 15:</strong> Hôm nay cô Tư bán <img src="./media/img-0003.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tấm vải theo 20.000đ một mét được lãi 200.000đ. Hôm nay cô bán chỗ còn lại của tấm vải với giá 18.000đ một mét thì được lãi 90.000đ. Tính chiều dài tấm vải?    </p>
+<p><strong>Bài 16:</strong>  Có 22 ô tô gồm 3 loại: loại 4 bánh chở được 6 tấn, loại 6 bánh chở được 8 tấn, loại 8 bánh chở được 8 tấn. Số xe đó có tất cả 126 bánh và có thể chở cùng một lúc được 158 tấn. Hỏi mỗi loại có bao nhiêu xe?</p>
+<p><strong>Bài 17:</strong> Theo kế hoạch thì xưởng mộc mỗi ngày đóng 48 ghế. Nhưng vì mỗi ngày đóng vượt mức 2 cái nên xong trước thời hạn qui định 3 ngày, xưởng chỉ còn phải đóng 100 cái ghế nữa thì hoàn thành kế hoạch. Hỏi theo kế hoạch xưởng phải đóng bao nhiêu ghế và trong bao nhiêu ngày?</p>
+<p><strong>Bài 18:</strong> Một cửa hàng mua 200 con vừa cua vừa ếch. Biết rằng số chân cua nhiều hơn số chân ếch là 180 chân. Hỏi có bao nhiêu con mỗi loại ( coi càng cua cũng là chân cua)?</p>
+<p class="align-justify"><strong>Bài 19: </strong></p>
+<p class="align-center">“<em>Thuyền to chở được sáu người,</em></p>
+<p class="align-center"><em>Thuyền nhỏ chở được bốn người là đông,</em></p>
+<p class="align-center"><em>Một đoàn trai gái sang sông,</em></p>
+<p class="align-center"><em>Mười thuyền to nho giữa dòng đang trôi,</em></p>
+<p class="align-center"><em>Toàn đoàn có cả trăm người,</em></p>
+<p class="align-center"><em>Trên bờ còn bốn tám người đợi sang”.</em></p>
+<p class="align-center">Hỏi trên sông có bao nhiêu thuyền to, nhỏ mỗi loại?</p>
+<p><strong>Bài 20: </strong>Thống kê điểm 10 môn Toán trong học kì I của lớp 6A người ta thấy :có 40 hs đạt ít nhất 1 điểm 10;27 hs đạt ít nhất 2 điểm 10;19 hs đạt ít nhất 3 điểm 10;14 hs đạt ít nhất 4 điểm 10 và không có hs nào đạt được 5 điểm 10 hoặc nhiều hơn.Tổng số điểm 10 môn Toán lớp 6A đạt được trong học kì I là bao nhiêu?</p>
+<hr class="page-break" />
+<p><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p><strong>Bài 1:</strong> 2 người thợ làm chung một công việc thì phải làm trong 7 giờ mới xong. Nhưng người  thợ cả chỉ làm 4 giờ rồi nghỉ do đó người thứ hai phải làm 9 giờ nữa mới xong.Hỏi nếu làm riêng thì mỗi người phải làm mấy giờ mới xong? <br />Hướng dẫn </p>
+<p>Lấy 4 giờ của người thợ thứ hai để cùng làm với thợ cả thì được:</p>
+<p class="align-center">4 : 7 = <img src="./media/img-0004.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (công việc)</p>
+<p>Thời gian còn lại của người thứ hai: 9 - 4 = 5 (giờ)<br />5 giờ của người thứ hai làm được:  1 – <img src="./media/img-0005.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0006.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (công việc)<br />Thời gian người thợ thứ hai làm xong công việc:   5 : 3 x 7 = 11 giờ 40 phút.<br />7 giờ người thứ hai làm được:   <img src="./media/img-0007.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> : 5 x 7 = 0,6 (công việc)<br />7 giờ người thợ cả làm được:  1 – 0,6 = 0,4 (công việc)<br />Thời gian người thợ cả làm xong công việc:  1 : 0,4 x 7 = 17 giờ 30 phút</p>
+<p><br /><strong>Bài 2: </strong>Hai người cùng làm một công việc trong 16 giờ thì xong . Nếu người thứ nhất làm trong 3 giờ, người thứ hai làm trong 6 giờ thì họ làm 25% công việc. Hỏi mỗi người làm công việc đó một mình thì trong bao lâu sẽ hoàn thành công việc đó?<br />Hướng dẫn </p>
+<p>Lấy 3 giờ của người thứ 2 để cùng làm chung 3 giờ với người thứ nhất thì được <img src="./media/img-0008.png" alt="" class="inline-eq" style="width:15.0pt;height:26.2pt;" />công việc, tương đương với 3 : 16 = 0,1875 = 18,75% (công việc)<br />3 giờ còn lại của người thứ 2 làm được:  25% - 18,75% = 6,25%<br />Thời gian người <strong>thứ hai</strong> làm xong công việc:  3 x 100 : 6,25 = <strong>48 (giờ</strong>)<br />3 gời người thứ nhất làm được:   18,75% - 6,25% = 12,5%<br />Thời gian người <strong>thứ nhất</strong> làm xong công việc:  3 x 100 : 12,5 = <strong>24 (giờ)</strong></p>
+<p>Đáp số:   24 giờ;   48 giờ<br /><strong>Bài 3:</strong> Một quầy bán hàng có 48 gói kẹo gồm loại 0,5kg; loại 0,2kg và loại 0,1kg. Khối lượng cả 48 gói la 9kg. Hỏi mỗi loại có bao nhiêu gói (biết số gói 0,1kg gấp 3 lần số gói 0,2kg)<br />Hướng dẫn </p>
+<p>Như vậy nếu có 1 gói 0,2kg thì có 3 gói 0,1kg.<br />Tổng khối lượng 1 gói 0,2kg và 3 gói 0,1kg: 0,2 + 0,1 x 3 = 0,5 (kg)<br />Giả sử đều là gói 0,5kg thì sẽ có tất cả: 9 : 0,5 = 18 (gói)<br />Như vậy sẽ còn thiếu: 48 – 18 = 30 (gói)<br />Còn thiếu 30 gói là do ta đã tính (3+1=4) 4 gới (vừa 0,2g vừa 0,1kg) thành 1 gói.<br />Mỗi lần như vậy số gói sẽ thiếu đi: 4 – 1 = 3 (gói)<br />Số gói cần phải thay là:  30 : 3 = 10 (gói)<br />Số gói 0,5 kg:    18 – 10 = 8 (gói 0,5kg)<br />10 gói 0,2kg thì có số gói 0,1kg:  10 x 3 = 30 (gói 0,1kg)</p>
+<p><strong>Đáp số: 0,5kg có 8 gói  ;  0,2kg có 10 gói  ;  0,1kg có  30 gói</strong> <br /><strong>Bài 4:</strong> Có một số dầu hỏa, nếu đổ vào các can 6 lít thì vừa hết. nếu đổ vào các can 10 lít thì thừa 2 lít và số can giảm đi 5can. Hỏi có bao nhiêu lít dầu?<br />Hướng dẫn </p>
+<p>Nếu đổ đầy số can 10 lít bằng với số can 6 lít thì còn thiếu:</p>
+<p class="align-center">10 x 5 – 2 = 48 (lít)</p>
+<p>Thiếu 48 lít này do mỗi can 6 lít ít hơn: 10 – 6 = 4 (lít)<br />Số can 6 lít:   48 : 4 = 12 (can)<br />Số lít dầu:   6 x 12 = <strong>72 (lít)</strong></p>
+<p>Đáp số: 72 lít<br /><strong>Bài 5:</strong> Cô giáo đem chia một số kẹo cho các em. Cô nhẩm tính, nếu chia cho mỗi em 5 chiếc thì thừa 3 chiếc, nếu chia cho mỗi em 6 chiếc thì thiếu 5 chiếc. Hỏi cô giáo có bao nhiêu cái kẹo ?<br />Hướng dẫn </p>
+<p>Do mỗi bạn thêm 1 chiếc kẹo nên mất số kẹo thừa ra 3 chiếc và phải thiếu đi 5 chiếc.<br />Số bạn là:  3 + 5 = 8 (bạn)<br />Số kẹo của cô là: 5 x 8 + 3 = <strong>43 (chiếc)</strong> </p>
+<p>Đáp số: 43 chiếc<br /><strong>Bài 6:</strong> Có 145 tờ tiền mệnh giá 5000đ, 2000đ và 1000đ. Số tiền của 145 tờ tiền giấy trên là 312 000đ. Số tiền loại mệnh giá 2000đ gấp đôi<strong> </strong>loại 1000đ. Hỏi mỗi loại tiền có mấy tờ.<br />Hướng dẫn </p>
+<p>* Do Số tiền loại mệnh giá 2000đ gấp đôi loại 1000đ Nên số tờ mệnh giá 2000 bằng số tờ mệnh giá 1000<br />- Giả sử 145 tờ toàn là tiền mệnh giá 5000 đ thì tổng số tiền lúc này là:<br />5000 x 145 = 725000 đ<br />- Số tiền dôi lên là: 725000 - 312000 = 413000 đ<br />- Mỗi lần thay 2 tờ 5000đ bởi 1 tờ 2000 và 1 tờ 1000đ<br />Thì số tiền dôi lên là: 2 x 5000 – (2000 + 1000) = 7000 đ<br />- Số lần thay thế là: 413000 : 7000 = 59 lần<br />=&gt;Có 59  tờ mệnh giá 2000đ, và 59 tờ mệnh giá 1000đ.<br />Số tờ mệnh giá 5000đ là: 145 - (59 x 2) = 27 tờ<br /><strong> Đáp số:</strong><br /><strong>-</strong> Loại <strong>5000</strong> đ có <strong>27 tờ</strong><br /><strong>-</strong> Loài <strong>2000</strong> đ có <strong>59 tờ</strong><br /><strong>-</strong> Loại <strong>1000</strong> đ có <strong>59 tờ</strong><br /><strong>Bài 7:</strong> Bác Toàn mua 5 cái bàn và 7 cái ghế với tổng tiền phải trả là 3 010 000 đồng . Giá 1 cái bàn đắt hơn 1 cái ghế 170 000 đồng. Nếu mua 1 cái bàn và 2 cái ghế thì hết bao nhiêu tiền?<br />Hướng dẫn </p>
+<p>Bây giờ ta giả sử giá của 1 cái ghế tăng thêm 170.000 đồng<br />Khi đó giá 1 cái bàn bằng giá 1 cái ghế<br />Khi đó tổng số tiền phải trả là: 3.010.000 + 170.000x7 = 4.200.000 (đồng)<br />Do đó:<br />Giá một cái bàn là: 4.200.000 : (5 + 7) = 350.000 (đồng)<br />Giá một cái ghế là: 350.000 - 170.000 = 180.000 (đồng)<br />Vậy số tiền để mua 1 cái bàn và 2 cái ghế là:<br />350.000 x 1 + 180.000 x 2 = 710.000 (đồng)</p>
+<p><strong>ĐS: 710.000 (đồng)</strong> </p>
+<p><strong>Bài 8:</strong> Một nhóm học sinh lớp 4 tham gia sinh hoạt ngoại khóa được chia thành các tổ để sinh hoạt.Nếu mỗi tổ 6 nam và 6 nữ thì thừa 20 bạn nam .Nếu mỗi tổ 7 nam và 5 nữ thì thừa 20 nữ . Hỏi có bao nhiêu nam ,bao nhiêu nữ?<br />Hướng dẫn </p>
+<p>Nếu mỗi tổ 6 nam thì ít hơn:   7 – 6 = 1 (nam).<br />Do cách chia mỗi tổ ít hơn 1 nam nên số tổ là: 20 : 1 =  20 (tổ)<br />Số nam là:   6 x 20 + 20 = <strong>140 (nam)</strong><br />Số nữ là:     6 x 20 = <strong>120 (nữ)</strong><br /><strong>Thứ lại:</strong><br />Mỗi tổ trường hợp thứ hai:140 : 20 = 7 (nam)</p>
+<p>(120 - 20) : 20 = 5 (nữ) </p>
+<p><strong>Bài 9:</strong> Có một số l dầu và một số can. Nếu mỗi can chứa 5l dầu thì còn thừa 5l; nếu mỗi can chứa 6l dầu thì có một can để không. Hỏi có bao nhiêu can, bao nhiêu lít dầu?<br /><strong>Hướng dẫn </strong><br />Mỗi can đựng 6 lít thì nhiều hơn mỗi can đựng 5 lít là: 6 – 5 = 1 (lít)<br />Giả sử mỗi can đựng đầy 6 lít mà vẫn còn dư 5 lít thì số lít dầu sẽ hơn:<br />6 + 5 = 11 (lít)<br />Do mỗi can nhiều hơn 1 lít nên số dầu nhiều hơn chính là số can. Vậy số can là 11 can.<br />Số dầu là:  5 x 11 + 5 = 60 (lít)<br />Đáp số:  <strong>11 can;  60 lít</strong><br /><strong>Bài 10</strong>: Nhà trưòng giao cho một số lớp trồng cả hai loại cây là cây thông và cây bạch đàn. Số lượng cây cả hai loại đều bằng nhau. Thầy Hiệu phó tính rằng: nếu mỗi lớp trồng 35 cây thông thì còn thừa 20 cây thông; nếu mỗi lớp trồng 40 cây bạch đàn thì còn thiếu 20 cây bạch đàn. Hỏi nhà trường đã giao tất cả bao nhiêu cây thông và cây bạch đàn cho mấy lớp đem trồng, biết toàn bộ số cây đó đã được trồng hết.<br />Hướng dẫn <br />Giả sử mỗi lớp trồng 40 cây mà vẫn còn dư 20 cây thì số cây sẽ nhiều hơn:<br />20 + 20 = 40 (cây)<br />Mỗi lớp trồng 40 cây nhiều hơn mỗi lớp tròng 35 cây là: 40 – 35 = 5 (cây)<br />Số lớp là:    40 : 5 = 8 (lớp)<br />Số cây là:  35 x 8 + 20 = 300 (cây)<br />Đáp số:   <strong>8 lớp  ;  300 cây</strong><br /><strong>Bài 11:</strong> Tổng hai số bằng 104. Tìm hai số đó biết rằng 1/4 số thứ nhất kém 1/6 số thứ hai là 4 đơn vị.<br />Hướng dẫn </p>
+<p>Giả sử mỗi <img src="./media/img-0009.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ nhất thêm 4 đơn vị thì sẽ bằng <img src="./media/img-0010.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> số thứ hai.<br />Lúc này:<br />Số thứ nhất tăng thêm:   4 x 4 = 16<br />Tổng mới sẽ là:  104 + 16 =120<br />Số thứ nhất có 4 phần, số thứ hai có 6 phần.<br />Tổng số phần bằng nhau:  4 + 6=10 (phần)<br />Số thứ hai:  120 : 10 x 6 = 72<br />Số thứ nhất:  104 – 72 = 32</p>
+<p>Đáp số:   <strong>32 và 72</strong> <br /><strong>Bài 12:</strong> Một người mua 50 quả trứng, vừa trứng gà và trứng vịt hết tất cả 119000 đồng. Biết giá mỗi quả trứng gà là 2500 đồng, mỗi quả trứng vịt là 2200 đồng. Hỏi người đó mua bao nhiêu quả trứng mỗi loại?</p>
+<p>Hướng dẫn </p>
+<p>Giả sử tất cả đều là trứng gà thì số tiền sẽ là: 2500 x 50 = 125 000 (đồng)</p>
+<p>Số tiền nhiều hơn: 125000 – 119000 = 6 000 (đồng)</p>
+<p>Giá tiền mỗi trứng gà hơn mỗi trứng vịt là: 2500 – 2200 = 300 (đồng)</p>
+<p>Số trứng vịt là: 6000 : 300 = 20 (trứng vịt)</p>
+<p>Số trứng gà là: 50 – 20 = 30 (trứng gà)</p>
+<p>Đáp số:<strong> 20 trứng vịt;  30 trứng gà</strong><br /><strong>Bài 13:</strong> Một vận động viên bắn súng trong một lần tập huấn phải bắn tất cả 50 viên đạn. Mỗi viên trúng đích được cộng 10 điểm, mỗi viên trượt đích bị trừ 5 điểm. Sau khi bắn hết 50 viên đạn vận động viên đó đạt được 440 điểm. Hỏi vận động viên đó bắn trúng đích bao nhiêu viên?</p>
+<p>Hướng dẫn </p>
+<p>Mỗi viên trúng đích và trượt sẽ lệch nhau 10 + 5 = 15 (điểm)</p>
+<p>Giả sử tất cả 50 viên đều trúng đích thì số điểm là: 10 x 50 = 500 (điểm)</p>
+<p>Số điểm nhiều hơn: 500 – 440 = 60 (điểm)</p>
+<p>Số viên bắt trượt là: 60 : 15 = 4 (viên)</p>
+<p>Số viên trúng đích là: 50 – 4 = 46 (viên)</p>
+<p><strong>Đáp số:  46 viên</strong><br /><strong>Bài 14:</strong> Để chuẩn bị cho kì thi học sinh giỏi .Một học sịnh phải giải 40 bài toán. Biết 1 bài đạt loại  giỏi được cộng 20 điểm, mỗi bài khá hay trung bình được cộng 5 điểm, 1 bài yếu kém trứ bớt đi 10 điểm. Làm xong 40 bài học sinh đó được tổng điểm là 155 điểm. Hỏi em làm được bao nhiêu bài bài loại giỏi, yếu kém. Biết số bài khá và trung bình là 13 bài.</p>
+<p>Hướng dẫn </p>
+<p>Số bài còn lại:    40 – 13 = 27 (bài)</p>
+<p>Số điểm của 13 bài loại Khá và TB là:  13 x 5 = 65 (điểm)</p>
+<p>Số điểm còn lại của loại Giỏi và Yếu:  155 – 65 = 90 (điểm)</p>
+<p>Nếu 27 bài còn lại đều loại giỏi thì số điểm là:   27 x 20 = 540 (điểm)</p>
+<p>Số điểm nhiều hơn:   540 – 90 = 450 (điểm)</p>
+<p>Nếu 1 bài loại Giỏi trở thành loại Yếu thì số điểm lệch đi:</p>
+<p> 20 + 10 = 30 (điểm)</p>
+<p>Số bài đạt loại Yếu là:  450 : 30 = 15 (bài)</p>
+<p>Số bài đạt loại Giỏi là:  27 – 15 = 12 (bài)</p>
+<p>Đáp số:  <strong>Giỏi  12 bài</strong> ; <strong>Khá và TB  15 bài</strong><br /><strong>Bài 15:</strong> Hôm nay cô Tư bán <img src="./media/img-0011.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> tấm vải theo 20.000đ một mét được lãi 200.000đ. Hôm nay cô bán chỗ còn lại của tấm vải với giá 18.000đ một mét thì được lãi 90.000đ. Tính chiều dài tấm vải?    </p>
+<p>Hướng dẫn </p>
+<p>Phân số chỉ số tấm vải còn lại: 1 – <img src="./media/img-0012.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = <img src="./media/img-0013.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> (tấm vải)</p>
+<p>Nếu hôm nay cũng bán với giá 20 000 đồng/mét thì sẽ lãi:</p>
+<p>200 000 : 5 x 3 = 120 000 (đồng)</p>
+<p>Tiền lãi vượt hơn: 120 000 – 90 000 = 30 000 (đồng)</p>
+<p>Mỗi mét đắt hơn: 20 000 – 18 000 = 2000 (đồng)</p>
+<p>Số mét vải bán hôm nay: 30 000 : 2 000 = 15 (m)</p>
+<p>Chiều dài tấm vải: 15 : <img src="./media/img-0014.png" alt="" class="inline-eq" style="width:6.0pt;height:26.2pt;" /> = 40 (mét)</p>
+<p>Đáp số: <strong>40 mét</strong></p>
+<p><strong>Bài 16:</strong>  Có 22 ô tô gồm 3 loại: loại 4 bánh chở được 6 tấn, loại 6 bánh chở được 8 tấn, loại 8 bánh chở được 8 tấn. Số xe đó có tất cả 126 bánh và có thể chở cùng một lúc được 158 tấn. Hỏi mỗi loại có bao nhiêu xe?</p>
+<p>Hướng dẫn </p>
+<p>Nếu mỗi xe đều chở được 8 tấn thì số hàng sẽ là: 8 x 22 = 176 (tấn)</p>
+<p>Số hàng dư ra:  176 – 158 = 18 (tấn)</p>
+<p>8 tấn hơn 6 tấn:  8 – 6 = 2 (tấn)</p>
+<p>Số xe 4 bánh là:   18 : 2 = 9 (xe 4 bánh)</p>
+<p>Tổng số xe 6 bánh và 8 bánh là:  22 – 9 = 13 (xe)</p>
+<p>Xe 4 bánh có số bánh xe tất cả:   4 x 9 = 36 (bánh xe)</p>
+<p>Số bánh xe của 2 loại còn lại:   126 – 36 = 90 (bánh xe)</p>
+<p>Nếu 13 xe còn lại đều có 8 bánh thì số bánh xe sẽ là: 8 x 13 = 104 (bánh xe)</p>
+<p>Số bánh xe dư ra:   104 – 90 = 14 (bánh xe)</p>
+<p>8 bánh xe hơn 6 bánh xe:  8 – 6 = 2 (bánh xe)</p>
+<p>Số xe 6 bánh là:  14 : 2 = 7 (xe 6 bánh)</p>
+<p>Số xe 8 bánh là :  13 – 7 = 6 (xe 8 bánh)</p>
+<p>Đáp số :<strong>9 xe 4 bánh</strong>; <strong>7 xe 6 bánh</strong>; <strong>6 xe 8 bánh.</strong><br /><strong>Bài 17:</strong> Theo kế hoạch thì xưởng mộc mỗi ngày đóng 48 ghế. Nhưng vì mỗi ngày đóng vượt mức 2 cái nên xong trước thời hạn qui định 3 ngày, xưởng chỉ còn phải đóng 100 cái ghế nữa thì hoàn thành kế hoạch. Hỏi theo kế hoạch xưởng phải đóng bao nhiêu ghế và trong bao nhiêu ngày?</p>
+<p>Hướng dẫn </p>
+<p>Mỗi ngày vượt mức 2 ghế nên số ghế là:    48 + 2 = 50 (ghế)</p>
+<p>Nếu 3 ngày nữa với mức 50 ghế mỗi ngày thì được:   50 x 3 = 150 (ghế)</p>
+<p>Số ghế sẽ thừa là:   150 – 100 = 50 (ghế)</p>
+<p>Số ngày làm theo kế hoạch:   50 : 2 = 25 (ngày)</p>
+<p>Số ghế cần làm theo kế hoạch:   48 x 25 = 1344 (ghế)</p>
+<p>Đáp số:  <strong>25 ngày; 1200 ghế.</strong></p>
+<p><strong>Bài 18:</strong> Một cửa hàng mua 200 con vừa cua vừa ếch. Biết rằng số chân cua nhiều hơn số chân ếch là 180 chân. Hỏi có bao nhiêu con mỗi loại ( coi càng cua cũng là chân cua)?</p>
+<p>Hướng dẫn </p>
+<p>Chân mỗi con của nhiều hơn ếch là: 10 – 4 = 6 (chân)</p>
+<p>Giả sử số cua và số ếch bằng nhau thì chân cua sẽ nhiều hơn: </p>
+<p>(200 : 2) x 6 = 600 (chân)</p>
+<p>Số chân lệch nhau: 600 – 180 = 420 (chân)</p>
+<p>Nếu giảm 1 con của và tăng 1 con ếch thì số chân sẽ lệch đi: 10 + 4 = 14 (chân)</p>
+<p>Vậy số cua sẽ giảm đi: 420 : 14 = 30 (cua)</p>
+<p>Số cua là: 100 – 30 = <strong>70 (cua)</strong></p>
+<p>Số ếch là : 200 – 70 = <strong>130 (ếch)</strong></p>
+<p>Đáp số: 70 con cua, 130 con ếch</p>
+<p class="align-justify"><strong>Bài 19: </strong></p>
+<p class="align-center">“<em>Thuyền to chở được sáu người,</em></p>
+<p class="align-center"><em>Thuyền nhỏ chở được bốn người là đông,</em></p>
+<p class="align-center"><em>Một đoàn trai gái sang sông,</em></p>
+<p class="align-center"><em>Mười thuyền to nho giữa dòng đang trôi,</em></p>
+<p class="align-center"><em>Toàn đoàn có cả trăm người,</em></p>
+<p class="align-center"><em>Trên bờ còn bốn tám người đợi sang”.</em></p>
+<p class="align-center">Hỏi trên sông có bao nhiêu thuyền to, nhỏ mỗi loại?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">Số người ở trên thuyền là: 100 – 48 = 52 (người)</p>
+<p class="align-justify">Giả sử tất cả các thuyền là thuyền to. </p>
+<p class="align-justify">Khi ấy số người trên thuyền là:  10 × 6 = 60 (người)</p>
+<p class="align-justify">Số người dư ra là:  60 – 52 = 8 (người)</p>
+<p class="align-justify">Số người ở trên thuyền nhỏ ít hơn số người ở trên thuyền to là:</p>
+<p class="align-justify">                           6 - 4 = 2 (người)</p>
+<p class="align-justify">Số thuyền nhỏ là: 8 : 2 = 4 (thuyền)</p>
+<p class="align-justify">Số thuyền to là:10 – 4 =6 (thuyền)</p>
+<p class="align-justify">Đáp số: Thuyền to : 6 thuyền; Thuyền nhỏ: 4 thuyền</p>
+<p><strong>Bài 20: </strong>Thống kê điểm 10 môn Toán trong học kì I của lớp 6A người ta thấy :có 40 hs đạt ít nhất 1 điểm 10;27 hs đạt ít nhất 2 điểm 10;19 hs đạt ít nhất 3 điểm 10;14 hs đạt ít nhất 4 điểm 10 và không có hs nào đạt được 5 điểm 10 hoặc nhiều hơn.Tổng số điểm 10 môn Toán lớp 6A đạt được trong học kì I là bao nhiêu?</p>
+<p>Hướng dẫn </p>
+<p>Giả sử có 40 học sinh đạt mỗi em 1 điểm 10. Có 40 điểm 10</p>
+<p>Trong đó có 27 em đạt thêm 1 điểm 10 nữa. Thêm 27 điểm 10</p>
+<p>Trong 27 em này có 19 em đạt thêm điểm 10 thứ 3. Thêm 19 điểm 10</p>
+<p>Trong 19 em lại có 14 em đạt thêm điểm 10 thứ 4. Có thêm 14 điểm 10.</p>
+<p>Tất cả:  40 + 27 + 19 + 14 = <strong>100 (điểm 10)</strong></p>
+    </main>
+  </article>
+</body>
+</html>

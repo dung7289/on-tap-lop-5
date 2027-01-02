@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyên đề 21: SUY LUAN LOGIC</title>
+  <style>
+:root {
+  --bg: #EFF6FF;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --muted: #475569;
+  --primary: #2563EB;
+  --border: #DCE7FE;
+  --soft: #F1F5FD;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-page {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.doc-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.doc-banner-title {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+.doc-banner-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.doc-content p {
+  margin: 0.45em 0;
+  word-wrap: break-word;
+}
+.doc-content p.align-center { text-align: center; }
+.doc-content p.align-right { text-align: right; }
+.doc-content p.align-justify { text-align: justify; }
+.doc-content p.ascii-diagram {
+  white-space: pre-wrap;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.94em;
+  line-height: 1.45;
+  background: #F8FAFC;
+  border-left: 3px solid #93C5FD;
+  padding: 6px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+}
+.doc-content img.inline-eq {
+  vertical-align: middle;
+  display: inline-block;
+  margin: 0 2px;
+}
+.doc-content img.block-fig {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.doc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96em;
+  background: #FFFFFF;
+}
+.doc-table td, .doc-table th {
+  border: 1px solid #CBD5E1;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+.doc-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.doc-textbox {
+  background: #F8FAFF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.doc-svg-wrap {
+  margin: 14px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.doc-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+}
+.math-expr {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'Times New Roman', serif;
+  margin: 0 2px;
+}
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  font-size: 0.92em;
+  line-height: 1.1;
+}
+.math-frac .num {
+  padding: 0 3px 2px;
+  border-bottom: 1.5px solid currentColor;
+}
+.math-frac .den {
+  padding: 2px 3px 0;
+}
+hr.page-break {
+  border: 0;
+  border-top: 2px dashed #CBD5E1;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .doc-page {
+    margin: 8px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .doc-page {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+  }
+}
+  </style>
+</head>
+<body>
+  <article class="doc-page">
+    <header class="doc-banner">
+      <h1 class="doc-banner-title">Chuyên đề 21: SUY LUAN LOGIC</h1>
+      <span class="doc-banner-meta">21 Chuyên đề nâng cao Toán 5 • Toán</span>
+    </header>
+    <main class="doc-content">
+<p class="align-center"><strong>CHUYÊN ĐỀ</strong> <strong>21 – SUY LUẬN LÔGIC</strong></p>
+<p><strong>Bài 1:</strong> Mẹ mua về 7 đôi tất gồm ba màu: tím, đỏ, xanh. Số đôi tất màu tím nhiều hơn số đôi tất mau đỏ, nhưng lại ít hơn số đôi tất màu xanh. Hỏi mỗi loại có mấy đôi tất?</p>
+<p><strong>Bài 2:</strong> Trong một chiếc hộp có 8 bi đỏ, 4 bi xanh và 15 bi vàng. Không nhìn vào hộp, hỏi phải lấy ít nhất bao nhiêu viên bi để chắc chắn có 6 viên bi cùng màu?</p>
+<p><strong>Bài 3: </strong>Bốn bạn An, Bình,Can, Danh cùng chơi trò chia bi như sau.Đầu tiên, An chia cho từng bạn của mình số bi bằng số bi của mỗi bạn hiện có . Tiếp đó, Bình cũng chia cho từng bạn của mình số bi bằng số bi mỗi bạn hiện có . Sau đó, bạn Can rồi bạn Danh cũng chia như vậy, cuối cùng mỗi bạn đều có 16 bi. Hỏi trước khi chơi mỗi bạn có bao nhiêu viên bi</p>
+<p><strong>Bài 4:</strong>  Một công ty có 100 nhân viên, biết rằng có 25 người đi học thêm tiếng Pháp , 32 người học tiếng Anh , và 37 người học thêm tiếng Nga , trong đó có 7 người học cả tiếng Anh và tiếng Pháp, 12 người học cả tiếng Anh và tiếng Nga , 16 người học cả tiếng Pháp và tiếng Nga, và 3 người học cả 3 thứ tiếng . Hỏi công ty có bao nhiêu người không học thêm ngoại ngữ ?</p>
+<p class="align-justify"><strong>Bài 5: </strong>Một lớp học có 20 bạn thích bóng đá,17 bạn thích bơi,36 bạn thích bóng chuyền. 14 bạn thích bóng đá và bơi.13 bạn thích bơi và bóng chuyền.15 bạn thích bóng đá và bóng chuyền.10 bạn thích cả ba môn và 12 bạn ko thích môn nào. Hỏi lớp đó có bao nhiêu học sinh?    </p>
+<p class="align-justify"><strong>Bài 6:</strong> Trên 1 hội nghị các đại biểu sử dụng một hoặc hai trong 3 thứ tiếng: Nga, Anh hoặc Pháp. Có 30 đại biểu nói được tiếng Pháp, 35 đại biểu nói được tiếng Anh, 20 đại biểu nói được tiếng Nga và 15 đại biểu nói được cả tiếng Anh và tiếng Nga. Hỏi hội nghị đó có bao nhiêu đại biểu tham dự?</p>
+<p class="align-justify"><strong>Bài 7:</strong> Bốn mươi em học sinh của trường X dự thi 3 môn: ném tạ, chạy và đá cầu. Trong đội có 8 em chỉ thi ném tạ, 20 em thi chạy và 18 em thi đá cầu. Hỏi có bao nhiêu em vừa thi chạy vừa thi đá cầu?.</p>
+<p class="align-justify"><strong>Bài 8:</strong> Một lớp học có 20 bạn thích bóng đá,17 bạn thích bơi,36 bạn thích bóng chuyền. 14 bạn thích bóng đá và bơi.13 bạn thích bơi và bóng chuyền.15 bạn thích bóng đá và bóng chuyền.10 bạn thích cả ba môn và 12 bạn ko thích môn nào. Hỏi lớp đó có bao nhiêu học sinh?    </p>
+<p><strong>Bài 9:</strong> Trong một hội nghị có 100 người tham dự, trong đó có 10 người không biết tiếng Nga và tiếng Anh, có 75 người biết tiếng Nga và 83 người biết Tiếng Anh. Hỏi trong hội nghị có bao nhiêu người biết cả 2 thứ tiếng Nga và Anh?</p>
+<p class="align-justify"><strong>Bài 10:</strong> Trong hộp có 1025 viên bi đỏ, 1205 viên bi vàng và 1502 viên bi xanh. Theo em không nhìn vào hộp, phải lấy ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy ra có đủ 3 màu và mỗi màu phải có nhiều hơn 2 viên?</p>
+<p class="align-justify"><strong>Bài 11:</strong> Người ta bỏ vào trong hộp 45 viên bi màu đỏ, 39 viên bi màu xanh và 51 viên bi màu vàng.Không được nhìn vào hộp,hỏi phải lấy trong hộp ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy ra có cả 3 màu?</p>
+<p class="align-justify"><strong>Bài 12:</strong> Trong hộp có tất cả 45 viên bi đỏ; 38 viên bi xanh và 51 viên bi vàng. Không nhìn vào trong hộp hỏi phải lấy ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy ra có ít nhất 5 viên bi xanh?</p>
+<p class="align-justify"><strong>Bài 13:</strong> Trong hộp có tất cả 25 viên bi đỏ; 17 viên bi xanh và 22 viên bi vàng. Hỏi nếu không được nhìn vào hộp thì phải lấy trong hộp ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy được có cả 3 màu?</p>
+<p class="align-justify"><strong>Bài 14:</strong> Trong hộp có tất cả 16 viên bi đỏ; 19 viên bi xanh và 21 viên bi vàng. Hỏi nếu không được nhìn vào hộp thì phải lấy trong hộp ra ít nhất bao nhiêu viên bi để chắc chắn lấy được 1 viên bi đỏ?</p>
+<p class="align-justify"><strong>Bài 15:</strong> Trong hộp bút có tất cả 15 cái bút mực màu xanh, 10 chiếc bút mực màu đỏ và 21 chiếc bút mực màu đen. Hỏi phải lấy ra ít nhất bao nhiêu chiếc bút để chắc chắn số bút lấy ra có cả 3 màu mực?</p>
+<p class="align-justify"><strong>Bài 16:</strong> Tất cả các bạn trong lớp đều dự thi môn nhảy xa hoặc nhảy cao, biết số học sinh thi môn nhảy xa là 32 bạn, số học sinh thi môn nhảy cao là 17 bạn, số học sinh thi cả hai môn là 11 bạn. Hỏi số học sinh thi môn nhảy cao nhưng không thi môn nhảy xa là bao nhiêu bạn?</p>
+<p class="align-justify"><strong>Bài 17:</strong> Trong cuộc thi học sinh giỏi văn và toán của một tỉnh, biết số học sinh thi môn Văn là 35 bạn, số học sinh thi môn Toán là 10 bạn, số học sinh thi cả hai môn là 2 bạn. Hỏi tổng số học sinh dự thi là bao nhiêu bạn?</p>
+<p class="align-justify">Bài 18: Tất cả các bạn trong lớp đều thích môn Tiếng Việt hoặc môn Toán, biết tổng số học sinh của lớp là 26 bạn, trong đó số học sinh thích môn Tiếng Việt là 18 bạn và số học sinh thích môn Toán là 17 bạn. Hỏi số học sinh thích cả hai môn bao nhiêu bạn?</p>
+<p class="align-justify"><strong>Bài 19:</strong> Trong hội nghị quốc tế, người ta huy động một số người phiên dịch tiếng Anh và tiếng Nga, biết số cán bộ phiên dịch tiếng Anh là 25 người, số cán bộ phiên dịch tiếng Nga 10 người, số cán bộ phiên dịch được cả hai thứ tiếng là 3 người. Hỏi tổng số cán bộ phiên dịch là bao nhiêu người?</p>
+<p class="align-justify"><strong>Câu 20:</strong> Cảnh sát bắt giữ 4 nghi phạm có quen biết nhau. Các nghi phạm  biết một trong số chúng đã ăn trộm chiếc ví, nhưng cảnh sát không thể tìm được chiếc ví trên những người nghi phạm.</p>
+<p class="align-justify">&emsp;Sơn: Tôi không ăn trộm nó</p>
+<p class="align-justify">&emsp;Tùng: Sơn đang nói dối.</p>
+<p class="align-justify">&emsp;Tiến: Tùng mới là kẻ ăn trộm</p>
+<p class="align-justify">&emsp;Dũng: Tùng đang nói dối.</p>
+<p class="align-justify">Nếu như chỉ có một trong các nghi phạm khai đúng sự thật thì ai là kẻ đã ăn cắp chiếc ví?</p>
+<p class="align-justify"><strong>Câu 21: </strong>Trong  một giải cờ vua, mỗi đấu thủ sẽ lần lượt đấu với các đấu thủ khác một trận. có năm kì thủ, Alvaro, Ben, Calvin, Diego và Elise đã tham gia giải. Đến thời điểm hiện tại, mỗi người đều đã chơi ít nhất một trận và số trận mà Alvaro, Ben, Calvin, Diego đã chơi đôi một khác nhau. Hỏi Elise đã chơi bao nhiêu trận?</p>
+<p class="align-justify"><strong>Câu 22:</strong> John đến cửa hàng thú cưng để mua một chú chó. Có năm chú chó có tên là Mix, Fofo, Mickey, Tom và Wendy. Mỗi chú chó có một trong các màu long đen hoặc trắng (nhưng không có cả hai màu).</p>
+<p class="align-justify">Có ba chú chó màu đen và hai chú chó màu trắng.</p>
+<p class="align-justify">Fofo và Wendy có cùng màu long.</p>
+<p class="align-justify">Mickey và Tom có màu lông khác nhau.</p>
+<p class="align-justify">Có 3 chú chó đực và 2 chú chó cái.</p>
+<p class="align-justify">Mix và Mickey cùng giống</p>
+<p class="align-justify">Tom và Wendy khác giống.</p>
+<p class="align-justify">John đã chọn mua một chú chó cái màu trắng, hỏi tên của nó là gì?</p>
+<hr class="page-break" />
+<p class="align-center"><strong>HƯỚNG DẪN GIẢI</strong></p>
+<p><strong>Bài 1:</strong> Mẹ mua về 7 đôi tất gồm ba màu: tím, đỏ, xanh. Số đôi tất màu tím nhiều hơn số đôi tất mau đỏ, nhưng lại ít hơn số đôi tất màu xanh. Hỏi mỗi loại có mấy đôi tất?<br />Hướng dẫn <br />Số lượng của 3 màu khác nhau nên chỉ có 1 trường hợp xảy ra: (1 ; 2 ; 4)<br />Vậy:<br />Tất màu TÍM có 2 đôi<br />Tất màu ĐỎ có 1 đôi<br />Tất màu XANH có 4 đôi. </p>
+<p><strong>Bài 2:</strong> Trong một chiếc hộp có 8 bi đỏ, 4 bi xanh và 15 bi vàng. Không nhìn vào hộp, hỏi phải lấy ít nhất bao nhiêu viên bi để chắc chắn có 6 viên bi cùng màu?<br />Hướng dẫn <br />Trường hợp xấu nhất là  5 đỏ + 4 xanh + 5 vàng = 14 (viên bi)<br />Để lấy có chắc chắn 6 viên bi cùng màu thì phải lấy nhất: 14 + 1 = 15 (viên bi)<br />Đáp số: <strong>15 viên bi. </strong></p>
+<p><strong>Bài 3: </strong>Bốn bạn An, Bình,Can, Danh cùng chơi trò chia bi như sau.Đầu tiên, An chia cho từng bạn của mình số bi bằng số bi của mỗi bạn hiện có . Tiếp đó, Bình cũng chia cho từng bạn của mình số bi bằng số bi mỗi bạn hiện có . Sau đó, bạn Can rồi bạn Danh cũng chia như vậy, cuối cùng mỗi bạn đều có 16 bi. Hỏi trước khi chơi mỗi bạn có bao nhiêu viên bi</p>
+<p>Hướng dẫn </p>
+<p>Với sơ đồ sau đây bạn lập bài giải từ dưới lên sẽ có được số bi ban đầu là:</p>
+<p>An có <strong>33 bi</strong>, Bình có <strong>17 bi</strong>, Can có <strong>9 bi</strong> và Danh có <strong>5 bi</strong>.</p>
+<p class="align-center"><img src="./media/img-0001.png" alt="" class="inline-eq" style="width:240.2pt;height:78.7pt;" /></p>
+<p>Tổng số bi của 4 bạn là:  16 x 4 = 64 (bi)</p>
+<p>Trước khi Danh chia thì số bi mỗi bạn là:</p>
+<p>            An, Bình, Can có:   16 : 2 = 8 (bi)</p>
+<p>            Số bi của Danh:  64 – (8+8+8) = 40 (bi)</p>
+<p>Trước khi Can chia thì số bi của mỗi bạn là :</p>
+<p>            An, Bình có :  8 : 2 = 4 (bi)</p>
+<p>            Danh là :   40 : 2 = 20 (bi)</p>
+<p>            Số bi của Can :  64 – (4+4+20) = 36</p>
+<p>Trước khi Bình chia thì số bi của mỗi bạn là :</p>
+<p>            An  4 : 2 = 2 (bi)</p>
+<p>            Can  36 : 2 = 18 (bi)</p>
+<p>            Danh  20 : 2 = 10 (bi)</p>
+<p>            Bình   64 – (2+18+10) = 34 (bi)</p>
+<p>Số bi ban đầu của mỗi bạn là :</p>
+<p>            Bình :   34 : 2 = <strong>17 (bi)</strong></p>
+<p>            Can :    18 : 2 = <strong>9 (bi)</strong></p>
+<p>            Danh :  10 : 2 = <strong>5 (bi)</strong></p>
+<p>            An :      64 – (17+9+5) = <strong>33 (bi)</strong></p>
+<p><strong>Bài 4:</strong>  Một công ty có 100 nhân viên, biết rằng có 25 người đi học thêm tiếng Pháp , 32 người học tiếng Anh , và 37 người học thêm tiếng Nga , trong đó có 7 người học cả tiếng Anh và tiếng Pháp, 12 người học cả tiếng Anh và tiếng Nga , 16 người học cả tiếng Pháp và tiếng Nga, và 3 người học cả 3 thứ tiếng . Hỏi công ty có bao nhiêu người không học thêm ngoại ngữ ?</p>
+<p>Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0002.png" alt="" class="block-fig" /></p>
+<p>Tổng số người học ngoại ngữ:   5+4+16+13+3+9+12 =  62 (người)</p>
+<p>Số người không học thêm ngoại ngữ:   100 – 62 = <strong>38 (người)</strong></p>
+<p class="align-justify"><strong>Bài 5: </strong>Một lớp học có 20 bạn thích bóng đá,17 bạn thích bơi,36 bạn thích bóng chuyền. 14 bạn thích bóng đá và bơi.13 bạn thích bơi và bóng chuyền.15 bạn thích bóng đá và bóng chuyền.10 bạn thích cả ba môn và 12 bạn ko thích môn nào. Hỏi lớp đó có bao nhiêu học sinh?    </p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0003.png" alt="" class="block-fig" /></p>
+<p class="align-justify">Do 10 bạn thích cả 3 môn nên:</p>
+<p class="align-justify">-Số bạn chỉ thích bóng đá và bơi:  14 – 10 = 4 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng đá và bóng chuyền:  15 – 10 = 5 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng chuyền và bơi:  13 – 10 = 3 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng đá:  20 – 4 – 5 – 10 = 1 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng chuyền:  36 – 3 – 5 – 10 = 18 (bạn)</p>
+<p class="align-justify">-Không có bạn nào chỉ thích riêng môn bơi:  17-10-4-3=0</p>
+<p class="align-justify">-Số học sinh của lớp là:  1+18+10+4+5+3+12= <strong>53 (học sinh)</strong></p>
+<p class="align-justify"><strong>Bài 6:</strong> Trên 1 hội nghị các đại biểu sử dụng một hoặc hai trong 3 thứ tiếng: Nga, Anh hoặc Pháp. Có 30 đại biểu nói được tiếng Pháp, 35 đại biểu nói được tiếng Anh, 20 đại biểu nói được tiếng Nga và 15 đại biểu nói được cả tiếng Anh và tiếng Nga. Hỏi hội nghị đó có bao nhiêu đại biểu tham dự?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Qua sơ đồ cho ta thấy 20 đại biểu biết nói tiếng Nga có 15 đại biểu nói được tiếng Anh. Ngược lại trong 35 đại biểu nói tiếng Anh có 15 đại biểu nói được tiếng Nga.</p>
+<p class="align-justify">Tổng số đại biểu tham dự là:</p>
+<p class="align-justify">30 + 35 + 20 – 15 = 70 (đại biểu)</p>
+<p class="align-justify">    (hoặc:   20 + 5 + 15 + 30 = 70)</p>
+<p class="align-justify">Đáp số:  <strong>70 đại biểu</strong>. </p>
+<p class="align-justify"><strong>Bài 7:</strong> Bốn mươi em học sinh của trường X dự thi 3 môn: ném tạ, chạy và đá cầu. Trong đội có 8 em chỉ thi ném tạ, 20 em thi chạy và 18 em thi đá cầu. Hỏi có bao nhiêu em vừa thi chạy vừa thi đá cầu?</p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-justify">Tổng sô các em dự thi theo các môn. 8 + 20 + 18 = 46 (học sinh)</p>
+<p class="align-justify">Số học sinh dự thi 2 môn chạy và đá cầu là: 46 – 40 = 6 (học sinh)</p>
+<p class="align-justify">Đáp số:  6 học sinh.</p>
+<p class="align-justify"><strong>Bài 8:</strong> Một lớp học có 20 bạn thích bóng đá,17 bạn thích bơi,36 bạn thích bóng chuyền. 14 bạn thích bóng đá và bơi.13 bạn thích bơi và bóng chuyền.15 bạn thích bóng đá và bóng chuyền.10 bạn thích cả ba môn và 12 bạn ko thích môn nào. Hỏi lớp đó có bao nhiêu học sinh?    </p>
+<p class="align-justify">Hướng dẫn </p>
+<p class="align-center"><img src="./media/img-0004.png" alt="" class="block-fig" /></p>
+<p class="align-justify">Do 10 bạn thích cả 3 môn nên:</p>
+<p class="align-justify">-Số bạn chỉ thích bóng đá và bơi:  14 – 10 = 4 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng đá và bóng chuyền:  15 – 10 = 5 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng chuyền và bơi:  13 – 10 = 3 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng đá:  20 – 4 – 5 – 10 = 1 (bạn)</p>
+<p class="align-justify">-Số bạn chỉ thích bóng chuyền:  36 – 3 – 5 – 10 = 18 (bạn)</p>
+<p class="align-justify">-Không có bạn nào chỉ thích riêng môn bơi:  17-10-4-3=0</p>
+<p class="align-justify">-Số học sinh của lớp là:  1+18+10+4+5+3+12= <strong>53 (học sinh)</strong></p>
+<p><strong>Bài 9:</strong> Trong một hội nghị có 100 người tham dự, trong đó có 10 người không biết tiếng Nga và tiếng Anh, có 75 người biết tiếng Nga và 83 người biết Tiếng Anh. Hỏi trong hội nghị có bao nhiêu người biết cả 2 thứ tiếng Nga và Anh?<br /><strong>Hướng dẫn </strong><br /><strong>Cách 1 :</strong><br />Số người biết ít nhất 1 trong 2 thứ tiếng Nga và Anh là : 100 - 10 = 90 (người).<br />Số người chỉ biết tiếng Anh là : 90 - 75 = 15 (người)<br />Số người biết cả tiếng Nga và tiếng Anh là : 83 - 15 = 68 (người)<br /><strong>Cách 2 :</strong><br />Số người biết ít nhất 1 trong 2 thứ tiếng là : 100 - 10 = 90 (người).<br />Số người chỉ biết tiếng Nga là : 90 - 83 = 7(người)<br />Số người biết cả 2 thứ tiếng Nga và Anh là : 75 – 7 = 68 (người)<br />Đáp số:  <strong>68 người</strong><br /><strong>Cách 3 :</strong><br />Số người biết ít nhất một trong 2 thứ tiếng là : 100 - 10 = 90 (người).<br />Số người chỉ biết tiếng Nga là : 90 - 83 = 7 (người).<br />Số người chỉ biết tiếng Anh là : 90 - 75 = 15 (người).<br />Số người biết cả 2 thứ tiếng Nga và Anh là :  90 - (7 + 15) = 68 (người)<br /><strong>Cách 4 : </strong></p>
+<p>Số người biết ngoại ngữ :  100 - 10 = 90 ( người )</p>
+<p>Số người biết cả 2 thứ tiếng :  75 + 83 - 90 = 68 ( người )</p>
+<p>Đáp số : <strong>68 người</strong></p>
+<p class="align-justify">Bài 10: Trong hộp có 1025 viên bi đỏ, 1205 viên bi vàng và 1502 viên bi xanh. Theo em không nhìn vào hộp, phải lấy ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy ra có đủ 3 màu và mỗi màu phải có nhiều hơn 2 viên?</p>
+<p class="align-center">BÀI GIẢI</p>
+<p class="align-center">Số viên bi phải lấy ra ít nhất để số bi lấy là có đủ 3 màu và mỗi màu nhiều hơn 2 viên là: 1502 + 1205 + 3 = 2710 (viên)</p>
+<p class="align-center">&emsp;&emsp;Đáp số: 2710 viên</p>
+<p class="align-justify">Bài 11: Người ta bỏ vào trong hộp 45 viên bi màu đỏ, 39 viên bi màu xanh và 51 viên bi màu vàng.Không được nhìn vào hộp, hỏi phải lấy trong hộp ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy ra có cả 3 màu?</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số bi ít nhất cần lấy ra là:</p>
+<p class="align-center">51 + 45 + 1 = 97 (viên)</p>
+<p class="align-center">&emsp;&emsp;&emsp;Đáp số: 97 viên</p>
+<p class="align-justify">Bài 12: Trong hộp có tất cả 45 viên bi đỏ; 38 viên bi xanh và 51 viên bi vàng. Không nhìn vào trong hộp hỏi phải lấy ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy ra có ít nhất 5 viên bi xanh?</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số bi ít nhất cần lấy ra là:</p>
+<p class="align-center">51 + 45 + 5 = 101 (viên)</p>
+<p class="align-center">&emsp;&emsp;Đáp số: 101 viên</p>
+<p class="align-justify">Bài 13: Trong hộp có tất cả 25 viên bi đỏ; 17 viên bi xanh và 22 viên bi vàng. Hỏi nếu không được nhìn vào hộp thì phải lấy trong hộp ra ít nhất bao nhiêu viên bi để chắc chắn số bi lấy được có cả 3 màu?</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số bi ít nhất cần lấy ra là:</p>
+<p class="align-center">25 + 22 + 1 = 48 (viên)</p>
+<p class="align-center">&emsp;&emsp;Đáp số: 48 viên</p>
+<p class="align-justify">Bài 14: Trong hộp có tất cả 16 viên bi đỏ; 19 viên bi xanh và 21 viên bi vàng. Hỏi nếu không được nhìn vào hộp thì phải lấy trong hộp ra ít nhất bao nhiêu viên bi để chắc chắn lấy được 1 viên bi đỏ?</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số bi ít nhất cần lấy ra là:</p>
+<p class="align-center">21 + 19 + 1 = 41 (viên)</p>
+<p class="align-center">&emsp;&emsp;&emsp;Đáp số: 41 viên</p>
+<p class="align-justify">Bài 15: Trong hộp bút có tất cả 15 cái bút mực màu xanh, 10 chiếc bút mực màu đỏ và 21 chiếc bút mực màu đen. Hỏi phải lấy ra ít nhất bao nhiêu chiếc bút để chắc chắn số bút lấy ra có cả 3 màu mực?</p>
+<p class="align-center">Bài giải</p>
+<p class="align-center">Số bút ít nhất phải lấy ra là:</p>
+<p class="align-center">21 + 15 + 1 = 37 (cái)</p>
+<p class="align-center">&emsp;&emsp;&emsp;Đáp số: 37 cái</p>
+<p class="align-justify">Bài 16: Tất cả các bạn trong lớp đều dự thi môn nhảy xa hoặc nhảy cao, biết số học sinh thi môn nhảy xa là 32 bạn, số học sinh thi môn nhảy cao là 17 bạn, số học sinh thi cả hai môn là 11 bạn. Hỏi số học sinh thi môn nhảy cao nhưng không thi môn nhảy xa là bao nhiêu bạn?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Theo đề bài ta có sơ đồ:</p>
+<p class="align-justify">&emsp;<img src="./media/img-0005.png" alt="" class="block-fig" /></p>
+<p class="align-justify">&emsp;Nhìn vào sơ đồ ta có: Số học sinh thi môn nhảy cao nhưng không thi môn nhảy xa bằng số học sinh môn nhảy cao trừ đi số học sinh thi cả hai môn.</p>
+<p class="align-justify">&emsp;Số học sinh thi môn nhảy cao nhưng không thi môn nhảy xa là:</p>
+<p class="align-justify">&emsp;&emsp;&emsp;&emsp;&emsp; 17 – 11 = 6 (bạn)</p>
+<p class="align-justify">Đáp số: 6 bạn</p>
+<p class="align-justify">Bài 17: Trong cuộc thi học sinh giỏi văn và toán của một tỉnh, biết số học sinh thi môn Văn là 35 bạn, số học sinh thi môn Toán là 10 bạn, số học sinh thi cả hai môn là 2 bạn. Hỏi tổng số học sinh dự thi là bao nhiêu bạn?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Theo đề bài ta có sơ đồ: </p>
+<p class="align-justify">&emsp;<img src="./media/img-0006.png" alt="" class="block-fig" /></p>
+<p class="align-justify">&emsp;Nhìn vào sơ đồ ta thấy: Nếu cộng số học sinh thi môn văn với số học sinh thi môn Toán thì số học sinh thi cả hai môn được tính 2 lần. </p>
+<p class="align-justify">&emsp;Vậy số học sinh dư thi là: 35 + 10 – 2 = 43 (bạn)</p>
+<p class="align-justify">Đáp số: 43 bạn</p>
+<p class="align-justify">Bài 18: Tất cả các bạn trong lớp đều thích môn Tiếng Việt hoặc môn Toán, biết tổng số học sinh của lớp là 26 bạn, trong đó số học sinh thích môn Tiếng Việt là 18 bạn và số học sinh thích môn Toán là 17 bạn. Hỏi số học sinh thích cả hai môn bao nhiêu bạn?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Theo đề bài ta có sơ đồ:</p>
+<p class="align-justify">&emsp;<img src="./media/img-0007.png" alt="" class="block-fig" /></p>
+<p class="align-justify">&emsp;Nhìn vào sơ đồ ta thấy: Nếu cộng số học sinh thích môn Tiếng Việt với số học sinh thích môn toán thì số học sinh thích cả hai môn được tính hai lần.</p>
+<p class="align-justify">&emsp;Vậy số học sinh thích cả hai môn là: 18 + 17 – 26 = 9 (bạn)</p>
+<p class="align-justify">Đáp số: 9 bạn</p>
+<p class="align-justify">Bài 19: Trong hội nghị quốc tế, người ta huy động một số người phiên dịch tiếng Anh và tiếng Nga, biết số cán bộ phiên dịch tiếng Anh là 25 người, số cán bộ phiên dịch tiếng Nga 10 người, số cán bộ phiên dịch được cả hai thứ tiếng là 3 người. Hỏi tổng số cán bộ phiên dịch là bao nhiêu người?</p>
+<p class="align-justify">Hướng dẫn</p>
+<p class="align-justify">&emsp;Theo đề bài ta có sơ đồ:</p>
+<p class="align-justify">&emsp;<img src="./media/img-0008.png" alt="" class="block-fig" /></p>
+<p class="align-justify">&emsp;Nhìn vào sơ đồ ta thấy cán bộ phiên dịch bằng số cán bộ tiếng Anh cộng với cán bộ phiên dịch tiếng Nga, sau đó trừ đi số cán bộ phiên dịch được cả hai thứ tiếng.</p>
+<p class="align-justify">&emsp;Vậy tổng số cán bộ phiên dịch là: 25 + 10 – 3 = 32 (người)</p>
+<p class="align-justify"><strong>Câu 20:</strong> Cảnh sát bắt giữ 4 nghi phạm có quen biết nhau. Các nghi phạm  biết một trong số chúng đã ăn trộm chiếc ví, nhưng cảnh sát không thể tìm được chiếc ví trên những người nghi phạm.</p>
+<p class="align-justify">&emsp;Sơn: Tôi không ăn trộm nó</p>
+<p class="align-justify">&emsp;Tùng: Sơn đang nói dối.</p>
+<p class="align-justify">&emsp;Tiến: Tùng mới là kẻ ăn trộm</p>
+<p class="align-justify">&emsp;Dũng: Tùng đang nói dối.</p>
+<p class="align-justify">Nếu như chỉ có một trong các nghi phạm khai đúng sự thật thì ai là kẻ đã ăn cắp chiếc ví?</p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">&emsp;Nếu Sơn khai đúng sự thật thì Tùng đang nói dối suy ra Dũng nói sự thật. Mẫu thuẫn với giả thiết.</p>
+<p class="align-justify">&emsp;Nếu Tiến Khai thật thì Sơn không ăn trộm nó suy ra Sơn cũng nói thật. Mâu thuẫn với giả thiết.</p>
+<p class="align-justify">&emsp;Nếu Dũng nói thật thì Tùng đang nói dối, tức Sơn nói thật là Sơn không ăn trộm, nhưng Sơn đang nói dối nên Sơn ăn trộm. Vậy mẫu thuẫn,.</p>
+<p class="align-justify">&emsp;Nếu Tùng nói thật thì Sơn nói dối, Tiếng nói dối và Dũng cũng nói dối. Thỏa mãn với giả thiết đề bài nên Sơn là người ăn trộm</p>
+<p class="align-justify">Kết Luận: Sơn là kẻ đã ăn cắp chiếc ví</p>
+<p class="align-justify"><strong>Câu 21: </strong>Trong  một giải cờ vua, mỗi đấu thủ sẽ lần lượt đấu với các đấu thủ khác một trận. có năm kì thủ, Alvaro, Ben, Calvin, Diego và Elise đã tham gia giải. Đến thời điểm hiện tại, mỗi người đều đã chơi ít nhất một trận và số trận mà Alvaro, Ben, Calvin, Diego đã chơi đôi một khác nhau. Hỏi Elise đã chơi bao nhiêu trận?</p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Có 5 người nên mỗi người chơi nhiều nhất là 4 trận</p>
+<p class="align-justify">1 ≤ A, B, C, D, E ≤ 4.</p>
+<p class="align-justify">Giả sử: A = 4; B = 3; C = 2, D = 1 (các trường hợp khác tương tự)</p>
+<p class="align-justify">Ta có bảng: </p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><td>&nbsp;</td><td><p class="align-justify">Alvaro</p></td><td><p class="align-justify">Ben</p></td><td><p class="align-justify">Calvin</p></td><td><p class="align-justify">Diego</p></td><td><p class="align-justify">Elise</p></td></tr><tr><td><p class="align-justify">Alvaro</p></td><td><p class="align-justify">O</p></td><td><p class="align-justify">X</p></td><td><p class="align-justify">X</p></td><td><p class="align-justify">X</p></td><td><p class="align-justify">X</p></td></tr><tr><td><p class="align-justify">Ben</p></td><td><p class="align-justify">X</p></td><td><p class="align-justify">O</p></td><td><p class="align-justify">X</p></td><td>&nbsp;</td><td><p class="align-justify">X</p></td></tr><tr><td><p class="align-justify">Calvin</p></td><td><p class="align-justify">X</p></td><td><p class="align-justify">X</p></td><td><p class="align-justify">O</p></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><p class="align-justify">Diego</p></td><td><p class="align-justify">X</p></td><td>&nbsp;</td><td>&nbsp;</td><td><p class="align-justify">O</p></td><td>&nbsp;</td></tr><tr><td><p class="align-justify">Elise</p></td><td><p class="align-justify">X</p></td><td><p class="align-justify">X</p></td><td>&nbsp;</td><td>&nbsp;</td><td><p class="align-justify">O</p></td></tr></table></div>
+<p class="align-justify">Theo bảng suy ra Elise chơi 2 trận</p>
+<p class="align-justify">Câu 22: John đến cửa hàng thú cưng để mua một chú chó. Có năm chú chó có tên là Mix, Fofo, Mickey, Tom và Wendy. Mỗi chú chó có một trong các màu long đen hoặc trắng (nhưng không có cả hai màu).</p>
+<p class="align-justify">Có ba chú chó màu đen và hai chú chó màu trắng.</p>
+<p class="align-justify">Fofo và Wendy có cùng màu long.</p>
+<p class="align-justify">Mickey và Tom có màu lông khác nhau.</p>
+<p class="align-justify">Có 3 chú chó đực và 2 chú chó cái.</p>
+<p class="align-justify">Mix và Mickey cùng giống</p>
+<p class="align-justify">Tom và Wendy khác giống.</p>
+<p class="align-justify">John đã chọn mua một chú chó cái màu trắng, hỏi tên của nó là gì?</p>
+<p class="align-justify"><strong>Hướng dẫn</strong></p>
+<p class="align-justify">Giả sử Fofo và Wendy có màu trắng thì Mickey và Tom cũng cùng màu lông đen – Mâu thuẫn với giả thiết c)</p>
+<p class="align-justify">Vậy <strong>Fofo và Wendy có cùng màu đen.</strong> =&gt; Loại</p>
+<p class="align-justify">Giả sử Mix và Mickey cùng là giống cái thì Tom và Wendy cùng là giống đực, mâu thuẫn với giả thiết f). Vậy <strong>Mix và Mickey là giống đực. =&gt; Loại</strong></p>
+<p class="align-justify"> chỉ còn lại chú chó tên Tom.</p>
+<p class="align-justify">Vậy John đã mua một chú chó cái màu trắng nên chú chó John mua tên là Tom.</p>
+    </main>
+  </article>
+</body>
+</html>
