@@ -1,8 +1,11 @@
 import { useState } from 'react';
 import { AlertTriangle, Loader2 } from 'lucide-react';
+import { AccountModal } from './components/AccountModal';
 import { Layout } from './components/Layout';
 import { useAppData } from './hooks/useAppData';
+import { useAuth } from './hooks/useAuth';
 import { useProgress } from './hooks/useProgress';
+import { formatAccountHandle } from './lib/supabase';
 import { Dashboard } from './pages/Dashboard';
 import { ExamRoomPage } from './pages/ExamRoomPage';
 import { LibraryPage } from './pages/LibraryPage';
@@ -18,10 +21,19 @@ export function App() {
   const [requestedTopicLevel, setRequestedTopicLevel] = useState<'basic' | 'advanced' | undefined>(
     undefined
   );
+  const [accountModalOpen, setAccountModalOpen] = useState(false);
   const { catalog, searchMap, quizzes, topicsContentMap, loading, error, byId } = useAppData();
+  const auth = useAuth();
   const {
     progress,
+    syncStatus,
+    syncError,
+    lastSyncedAt,
+    hasGuestLocalData,
+    syncNow,
+    importGuestProgressToAccount,
     setStudentName,
+    setAvatar,
     toggleDocCompleted,
     toggleTopicProblemDone,
     markTopicProblemDone,
@@ -30,7 +42,7 @@ export function App() {
     saveNote,
     savePageBookmark,
     resetProgress,
-  } = useProgress();
+  } = useProgress(auth.user);
 
   if (loading) {
     return (
@@ -61,6 +73,13 @@ export function App() {
       onChangeTab={setActiveTab}
       progress={progress}
       onUpdateName={setStudentName}
+      accountLabel={auth.user ? formatAccountHandle(auth.user.email) : undefined}
+      isSignedIn={Boolean(auth.user)}
+      syncStatus={syncStatus}
+      onOpenAccount={() => {
+        auth.clearAuthError();
+        setAccountModalOpen(true);
+      }}
     >
       {activeTab === 'dashboard' && (
         <Dashboard
@@ -180,6 +199,31 @@ export function App() {
           onSavePageBookmark={savePageBookmark}
         />
       )}
+      <AccountModal
+        open={accountModalOpen}
+        onClose={() => setAccountModalOpen(false)}
+        user={auth.user}
+        authLoading={auth.loading}
+        configured={auth.configured}
+        configSource={auth.configSource}
+        configUrl={auth.configUrl}
+        authError={auth.authError}
+        clearAuthError={auth.clearAuthError}
+        progress={progress}
+        syncStatus={syncStatus}
+        syncError={syncError}
+        lastSyncedAt={lastSyncedAt}
+        hasGuestLocalData={hasGuestLocalData}
+        onSignIn={auth.signIn}
+        onSignUp={auth.signUp}
+        onSignOut={auth.signOut}
+        onSaveConfig={auth.saveConfig}
+        onClearConfig={auth.clearConfig}
+        onSyncNow={syncNow}
+        onImportGuestData={importGuestProgressToAccount}
+        onUpdateName={setStudentName}
+        onUpdateAvatar={setAvatar}
+      />
     </Layout>
   );
 }
