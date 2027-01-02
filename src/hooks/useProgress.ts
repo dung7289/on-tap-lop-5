@@ -1,12 +1,36 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { User } from '@supabase/supabase-js';
-import { formatAccountHandle, getSupabaseClient } from '../lib/supabase';
-import type { ExamHistoryEntry, SyncStatus, UserProgress } from '../types';
+import type { ExamHistoryEntry, UserProfileMeta, UserProgress } from '../types';
 
-const GUEST_STORAGE_KEY = 'on_tap_lop_5_progress_v1';
+const LEGACY_STORAGE_KEY = 'on_tap_lop_5_progress_v1';
+const USERS_STORAGE_KEY = 'on_tap_lop_5_users_v1';
+const PROFILE_PREFIX = 'on_tap_lop_5_progress_profile_';
 
-function storageKeyForUser(userId?: string | null): string {
-  return userId ? `on_tap_lop_5_progress_u_${userId}` : GUEST_STORAGE_KEY;
+export const AVATAR_OPTIONS = ['🦊', '🐼', '🦁', '🐰', '🐸', '🦄', '🚀', '⭐'] as const;
+
+interface StoredUsersState {
+  activeUserId: string;
+  users: UserProfileMeta[];
+}
+
+interface ExportPayloadSingle {
+  version: 1;
+  kind: 'single_profile';
+  exportedAt: string;
+  profile: UserProfileMeta;
+  progress: UserProgress;
+}
+
+interface ExportPayloadAll {
+  version: 1;
+  kind: 'all_profiles';
+  exportedAt: string;
+  entries: { profile: UserProfileMeta; progress: UserProgress }[];
+}
+
+type ExportPayload = ExportPayloadSingle | ExportPayloadAll;
+
+function profileKey(userId: string): string {
+  return `${PROFILE_PREFIX}${userId}`;
 }
 
 function todayKey(): string {
@@ -93,7 +117,7 @@ function normalizeProgress(
   };
 }
 
-function loadProgressFromKey(key: string, fallbackName = 'Bé Lớp 5', fallbackAvatar = '🦊'): UserProgress {
+function loadProgressRaw(key: string, fallbackName = 'Bé Lớp 5', fallbackAvatar = '🦊'): UserProgress {
   try {
     const raw = localStorage.getItem(key);
     if (!raw) return makeDefaultProgress(fallbackName, fallbackAvatar);
@@ -103,240 +127,434 @@ function loadProgressFromKey(key: string, fallbackName = 'Bé Lớp 5', fallback
   }
 }
 
-function hasMeaningfulProgress(p: UserProgress): boolean {
+function makeUserId(): string {
+  return `u-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
+}
+
+function slugifyFileName(name: string): string {
   return (
-    p.stars > 0 ||
-    p.completedDocIds.length > 0 ||
-    Object.values(p.completedTopicProblems).some((arr) => arr.length > 0) ||
-    Object.keys(p.completedQuizSets).length > 0 ||
-    Object.keys(p.completedExamIds).length > 0 ||
-    p.examHistory.length > 0
+    name
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '') || 'hoc-sinh'
   );
 }
 
-function checkGuestLocalData(): boolean {
+function loadInitialUsersState(): { usersState: StoredUsersState; initialProgress: UserProgress } {
+  const nowIso = new Date().toISOString();
   try {
-    const raw = localStorage.getItem(GUEST_STORAGE_KEY);
-    if (!raw) return false;
-    const p = normalizeProgress(JSON.parse(raw) as Partial<UserProgress>);
-    return hasMeaningfulProgress(p);
+    const raw = localStorage.getItem(USERS_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw) as Partial<StoredUsersState>;
+      if (Array.isArray(parsed.users) && parsed.users.length > 0) {
+        const activeId =
+          parsed.activeUserId && parsed.users.some((u) => u.id === parsed.activeUserId)
+            ? parsed.activeUserId
+            : parsed.users[0].id;
+        const activeMeta = parsed.users.find((u) => u.id === activeId) || parsed.users[0];
+        const prog = loadProgressRaw(profileKey(activeMeta.id), activeMeta.name, activeMeta.avatar);
+        return {
+          usersState: { activeUserId: activeMeta.id, users: parsed.users },
+          initialProgress: prog,
+        };
+      }
+    }
   } catch {
-    return false;
+    // Fallback to legacy migration below
   }
+
+  // First-time migration from legacy single-user localStorage key (never loses existing progress!)
+  const migrated = loadProgressRaw(LEGACY_STORAGE_KEY, 'Bé Lớp 5', '🦊');
+  const defaultMeta: UserProfileMeta = {
+    id: 'default',
+    name: migrated.studentName || 'Bé Lớp 5',
+    avatar: migrated.avatar || '🦊',
+    stars: migrated.stars,
+    streak: migrated.streak,
+    createdAt: nowIso,
+    lastActiveAt: nowIso,
+  };
+  try {
+    localStorage.setItem(profileKey('default'), JSON.stringify(migrated));
+    localStorage.setItem(
+      USERS_STORAGE_KEY,
+      JSON.stringify({ activeUserId: 'default', users: [defaultMeta] })
+    );
+  } catch {
+    // Ignore storage quota errors
+  }
+  return {
+    usersState: { activeUserId: 'default', users: [defaultMeta] },
+    initialProgress: migrated,
+  };
 }
 
-export function useProgress(user: User | null = null) {
-  const userId = user?.id ?? null;
-  const metaName =
-    (user?.user_metadata?.student_name as string | undefined)?.trim() ||
-    (user?.email ? formatAccountHandle(user.email).replace(/^@/, '') : '') ||
-    'Bé Lớp 5';
-  const metaAvatar = (user?.user_metadata?.avatar as string | undefined)?.trim() || '🦊';
+function triggerJsonDownload(filename: string, payload: ExportPayload): void {
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
 
-  const [progress, setProgress] = useState<UserProgress>(() =>
-    loadProgressFromKey(storageKeyForUser(userId), metaName, metaAvatar)
-  );
-  const [syncStatus, setSyncStatus] = useState<SyncStatus>(userId ? 'syncing' : 'local');
-  const [syncError, setSyncError] = useState<string | null>(null);
-  const [lastSyncedAt, setLastSyncedAt] = useState<string | null>(null);
-  const [hasGuestLocalData, setHasGuestLocalData] = useState<boolean>(() => checkGuestLocalData());
+export function useProgress() {
+  const initRef = useRef<{ usersState: StoredUsersState; initialProgress: UserProgress } | null>(null);
+  if (!initRef.current) {
+    initRef.current = loadInitialUsersState();
+  }
 
-  const activeUserIdRef = useRef<string | null>(userId);
-  const skipNextCloudSaveRef = useRef<boolean>(true);
-  const cloudReadyRef = useRef<boolean>(false);
-  const debounceTimerRef = useRef<number | null>(null);
-  const latestProgressRef = useRef<UserProgress>(progress);
-  latestProgressRef.current = progress;
+  const [usersState, setUsersState] = useState<StoredUsersState>(initRef.current.usersState);
+  const [progress, setProgress] = useState<UserProgress>(initRef.current.initialProgress);
 
-  const pushToCloud = useCallback(async (targetUser: User, dataToSave: UserProgress) => {
-    const client = getSupabaseClient();
-    if (!client) return false;
-    setSyncStatus('syncing');
-    setSyncError(null);
-    const { error } = await client.from('student_progress').upsert(
-      {
-        user_id: targetUser.id,
-        username: formatAccountHandle(targetUser.email).replace(/^@/, '') || null,
-        student_name: dataToSave.studentName,
-        avatar: dataToSave.avatar || '🦊',
-        progress: dataToSave,
-      },
-      { onConflict: 'user_id' }
-    );
-    if (activeUserIdRef.current !== targetUser.id) return false;
-    if (error) {
-      setSyncStatus('error');
-      setSyncError(
-        error.message.includes('relation') && error.message.includes('student_progress')
-          ? 'Chưa chạy lệnh SQL tạo bảng student_progress trong Supabase.'
-          : error.message
-      );
-      return false;
+  const activeUser =
+    usersState.users.find((u) => u.id === usersState.activeUserId) || usersState.users[0];
+  const activeUserIdRef = useRef<string>(activeUser.id);
+  activeUserIdRef.current = activeUser.id;
+
+  // Save users list whenever it changes
+  useEffect(() => {
+    try {
+      localStorage.setItem(USERS_STORAGE_KEY, JSON.stringify(usersState));
+    } catch {
+      // Ignore quota errors
     }
-    setSyncStatus('synced');
-    setLastSyncedAt(new Date().toISOString());
-    return true;
+  }, [usersState]);
+
+  // Persist current user's progress & keep metadata (name, avatar, stars, streak) in sync
+  useEffect(() => {
+    const uid = activeUserIdRef.current;
+    try {
+      localStorage.setItem(profileKey(uid), JSON.stringify(progress));
+      // Also mirror default user into legacy key? No — keep profiles strictly isolated!
+    } catch {
+      // Ignore quota errors
+    }
+
+    setUsersState((prev) => {
+      const idx = prev.users.findIndex((u) => u.id === uid);
+      if (idx === -1) return prev;
+      const cur = prev.users[idx];
+      const nextName = progress.studentName || cur.name;
+      const nextAvatar = progress.avatar || cur.avatar || '🦊';
+      if (
+        cur.name === nextName &&
+        cur.avatar === nextAvatar &&
+        cur.stars === progress.stars &&
+        cur.streak === progress.streak
+      ) {
+        return prev;
+      }
+      const nextUsers = [...prev.users];
+      nextUsers[idx] = {
+        ...cur,
+        name: nextName,
+        avatar: nextAvatar,
+        stars: progress.stars,
+        streak: progress.streak,
+        lastActiveAt: new Date().toISOString(),
+      };
+      return { ...prev, users: nextUsers };
+    });
+  }, [progress]);
+
+  const createUser = useCallback((name: string, avatar: string, pin?: string): UserProfileMeta => {
+    const cleanName = name.trim() || 'Học sinh mới';
+    const cleanAvatar = avatar.trim() || '🦊';
+    const cleanPin = pin?.trim() ? pin.trim().slice(0, 4) : undefined;
+    const id = makeUserId();
+    const nowIso = new Date().toISOString();
+    const freshProgress = makeDefaultProgress(cleanName, cleanAvatar);
+    const meta: UserProfileMeta = {
+      id,
+      name: cleanName,
+      avatar: cleanAvatar,
+      pin: cleanPin,
+      stars: 0,
+      streak: 1,
+      createdAt: nowIso,
+      lastActiveAt: nowIso,
+    };
+
+    try {
+      localStorage.setItem(profileKey(id), JSON.stringify(freshProgress));
+    } catch {
+      // Ignore quota errors
+    }
+
+    activeUserIdRef.current = id;
+    setUsersState((prev) => ({
+      activeUserId: id,
+      users: [...prev.users, meta],
+    }));
+    setProgress(freshProgress);
+    return meta;
   }, []);
 
-  // Hydrate when switching between guest and logged-in user (or between accounts)
-  useEffect(() => {
-    activeUserIdRef.current = userId;
-    cloudReadyRef.current = false;
-    if (debounceTimerRef.current !== null) {
-      window.clearTimeout(debounceTimerRef.current);
-      debounceTimerRef.current = null;
-    }
+  const switchUser = useCallback(
+    (userId: string, pinAttempt?: string): { ok: boolean; error?: string } => {
+      const target = usersState.users.find((u) => u.id === userId);
+      if (!target) {
+        return { ok: false, error: 'Không tìm thấy hồ sơ học sinh.' };
+      }
+      if (target.pin && target.pin !== (pinAttempt || '').trim()) {
+        return { ok: false, error: 'Mã PIN chưa đúng. Bé kiểm tra lại nhé!' };
+      }
 
-    setHasGuestLocalData(checkGuestLocalData());
-    const localKey = storageKeyForUser(userId);
-    const localCached = loadProgressFromKey(localKey, metaName, metaAvatar);
-    skipNextCloudSaveRef.current = true;
-    setProgress(localCached);
+      const loaded = loadProgressRaw(profileKey(target.id), target.name, target.avatar);
+      activeUserIdRef.current = target.id;
+      setUsersState((prev) => ({
+        activeUserId: target.id,
+        users: prev.users.map((u) =>
+          u.id === target.id ? { ...u, lastActiveAt: new Date().toISOString() } : u
+        ),
+      }));
+      setProgress(loaded);
+      return { ok: true };
+    },
+    [usersState.users]
+  );
 
-    if (!user) {
-      setSyncStatus('local');
-      setSyncError(null);
-      return;
-    }
+  const updateActiveProfile = useCallback(
+    (patch: { name?: string; avatar?: string; pin?: string | null }) => {
+      const uid = activeUserIdRef.current;
+      if (patch.name !== undefined || patch.avatar !== undefined) {
+        setProgress((prev) => ({
+          ...prev,
+          studentName: patch.name !== undefined ? patch.name.trim() || 'Bé Lớp 5' : prev.studentName,
+          avatar: patch.avatar !== undefined ? patch.avatar || '🦊' : prev.avatar,
+          lastActiveDate: todayKey(),
+        }));
+      }
+      if (patch.pin !== undefined) {
+        setUsersState((prev) => ({
+          ...prev,
+          users: prev.users.map((u) =>
+            u.id === uid
+              ? {
+                  ...u,
+                  pin: patch.pin && patch.pin.trim() ? patch.pin.trim().slice(0, 4) : undefined,
+                }
+              : u
+          ),
+        }));
+      }
+    },
+    []
+  );
 
-    const client = getSupabaseClient();
-    if (!client) {
-      setSyncStatus('local');
-      return;
-    }
-
-    let cancelled = false;
-    setSyncStatus('syncing');
-    setSyncError(null);
-
-    (async () => {
+  const deleteUser = useCallback(
+    (userId: string) => {
       try {
-        const { data, error } = await client
-          .from('student_progress')
-          .select('student_name, avatar, progress, updated_at')
-          .eq('user_id', user.id)
-          .maybeSingle();
-
-        if (cancelled || activeUserIdRef.current !== user.id) return;
-
-        if (error) {
-          setSyncStatus('error');
-          setSyncError(
-            error.message.includes('relation') && error.message.includes('student_progress')
-              ? 'Chưa chạy lệnh SQL tạo bảng student_progress trong Supabase.'
-              : error.message
-          );
-          cloudReadyRef.current = false;
-          return;
+        localStorage.removeItem(profileKey(userId));
+      } catch {
+        // Ignore errors
+      }
+      const remaining = usersState.users.filter((u) => u.id !== userId);
+      if (remaining.length === 0) {
+        const nowIso = new Date().toISOString();
+        const freshProg = makeDefaultProgress('Bé Lớp 5', '🦊');
+        const defaultMeta: UserProfileMeta = {
+          id: 'default',
+          name: 'Bé Lớp 5',
+          avatar: '🦊',
+          stars: 0,
+          streak: 1,
+          createdAt: nowIso,
+          lastActiveAt: nowIso,
+        };
+        try {
+          localStorage.setItem(profileKey('default'), JSON.stringify(freshProg));
+        } catch {
+          // Ignore
         }
+        activeUserIdRef.current = 'default';
+        setUsersState({ activeUserId: 'default', users: [defaultMeta] });
+        setProgress(freshProg);
+        return;
+      }
 
-        if (data && data.progress && typeof data.progress === 'object') {
-          const remote = normalizeProgress(
-            data.progress as Partial<UserProgress>,
-            (data.student_name as string | undefined) || metaName,
-            (data.avatar as string | undefined) || metaAvatar
+      if (usersState.activeUserId === userId) {
+        const nextActive = remaining[0];
+        const loaded = loadProgressRaw(profileKey(nextActive.id), nextActive.name, nextActive.avatar);
+        activeUserIdRef.current = nextActive.id;
+        setUsersState({ activeUserId: nextActive.id, users: remaining });
+        setProgress(loaded);
+      } else {
+        setUsersState((prev) => ({
+          ...prev,
+          users: prev.users.filter((u) => u.id !== userId),
+        }));
+      }
+    },
+    [usersState]
+  );
+
+  const exportProfileData = useCallback(
+    (mode: 'current' | 'all') => {
+      const dateStr = todayKey();
+      if (mode === 'current') {
+        const payload: ExportPayloadSingle = {
+          version: 1,
+          kind: 'single_profile',
+          exportedAt: new Date().toISOString(),
+          profile: {
+            ...activeUser,
+            name: progress.studentName,
+            avatar: progress.avatar || activeUser.avatar,
+            stars: progress.stars,
+            streak: progress.streak,
+          },
+          progress,
+        };
+        triggerJsonDownload(`tien-do-${slugifyFileName(progress.studentName)}-${dateStr}.json`, payload);
+      } else {
+        const entries = usersState.users.map((u) => ({
+          profile: u,
+          progress:
+            u.id === activeUser.id
+              ? progress
+              : loadProgressRaw(profileKey(u.id), u.name, u.avatar),
+        }));
+        const payload: ExportPayloadAll = {
+          version: 1,
+          kind: 'all_profiles',
+          exportedAt: new Date().toISOString(),
+          entries,
+        };
+        triggerJsonDownload(`tat-ca-ho-so-on-tap-lop-5-${dateStr}.json`, payload);
+      }
+    },
+    [activeUser, progress, usersState.users]
+  );
+
+  const importProfileData = useCallback(
+    (jsonText: string, mode: 'new' | 'overwrite'): { ok: boolean; message: string } => {
+      try {
+        const raw = JSON.parse(jsonText) as Partial<ExportPayload> & {
+          studentName?: string;
+        };
+        const nowIso = new Date().toISOString();
+
+        // Support importing legacy raw progress JSON directly
+        const isAll = raw.kind === 'all_profiles' && Array.isArray((raw as ExportPayloadAll).entries);
+        const isSingle =
+          raw.kind === 'single_profile' &&
+          (raw as ExportPayloadSingle).progress &&
+          typeof (raw as ExportPayloadSingle).progress === 'object';
+
+        if (isAll) {
+          const entries = (raw as ExportPayloadAll).entries.filter(
+            (e) => e && e.profile && e.progress
           );
-          skipNextCloudSaveRef.current = true;
-          setProgress(remote);
-          try {
-            localStorage.setItem(localKey, JSON.stringify(remote));
-          } catch {
-            // Ignore quota errors
+          if (entries.length === 0) {
+            return { ok: false, message: 'File sao lưu không có dữ liệu học sinh nào.' };
           }
-          setLastSyncedAt((data.updated_at as string | undefined) || new Date().toISOString());
-          setSyncStatus('synced');
-          cloudReadyRef.current = true;
-        } else {
-          // Brand new account: initialize row on Supabase
-          cloudReadyRef.current = true;
-          await pushToCloud(user, localCached);
+          if (mode === 'overwrite') {
+            const first = entries[0];
+            const norm = normalizeProgress(first.progress, first.profile.name, first.profile.avatar);
+            setProgress((prev) => ({
+              ...norm,
+              studentName: norm.studentName || prev.studentName,
+              avatar: norm.avatar || prev.avatar || '🦊',
+            }));
+            return {
+              ok: true,
+              message: `Đã ghi đè tiến độ của "${first.profile.name}" vào hồ sơ hiện tại!`,
+            };
+          }
+          const createdMetas: UserProfileMeta[] = [];
+          let lastProg: UserProgress | null = null;
+          for (const e of entries) {
+            const id = makeUserId();
+            const norm = normalizeProgress(e.progress, e.profile.name, e.profile.avatar);
+            const meta: UserProfileMeta = {
+              id,
+              name: norm.studentName || e.profile.name || 'Học sinh nhập',
+              avatar: norm.avatar || e.profile.avatar || '🦊',
+              pin: e.profile.pin,
+              stars: norm.stars,
+              streak: norm.streak,
+              createdAt: e.profile.createdAt || nowIso,
+              lastActiveAt: nowIso,
+            };
+            localStorage.setItem(profileKey(id), JSON.stringify(norm));
+            createdMetas.push(meta);
+            lastProg = norm;
+          }
+          const lastMeta = createdMetas[createdMetas.length - 1];
+          activeUserIdRef.current = lastMeta.id;
+          setUsersState((prev) => ({
+            activeUserId: lastMeta.id,
+            users: [...prev.users, ...createdMetas],
+          }));
+          if (lastProg) setProgress(lastProg);
+          return {
+            ok: true,
+            message: `Đã nhập thành công ${createdMetas.length} hồ sơ học sinh mới!`,
+          };
         }
-      } catch (err) {
-        if (cancelled) return;
-        setSyncStatus('error');
-        setSyncError(err instanceof Error ? err.message : 'Không tải được tiến độ đám mây.');
+
+        const sourceProgress = isSingle
+          ? (raw as ExportPayloadSingle).progress
+          : (raw as Partial<UserProgress>);
+        const sourceProfile = isSingle ? (raw as ExportPayloadSingle).profile : undefined;
+        const norm = normalizeProgress(
+          sourceProgress,
+          sourceProfile?.name || sourceProgress?.studentName || 'Học sinh nhập',
+          sourceProfile?.avatar || sourceProgress?.avatar || '🦊'
+        );
+
+        if (mode === 'overwrite') {
+          setProgress(norm);
+          return {
+            ok: true,
+            message: `Đã ghi đè tiến độ từ file vào hồ sơ "${activeUser.name}"!`,
+          };
+        }
+
+        const newId = makeUserId();
+        const meta: UserProfileMeta = {
+          id: newId,
+          name: norm.studentName,
+          avatar: norm.avatar || '🦊',
+          pin: sourceProfile?.pin,
+          stars: norm.stars,
+          streak: norm.streak,
+          createdAt: nowIso,
+          lastActiveAt: nowIso,
+        };
+        localStorage.setItem(profileKey(newId), JSON.stringify(norm));
+        activeUserIdRef.current = newId;
+        setUsersState((prev) => ({
+          activeUserId: newId,
+          users: [...prev.users, meta],
+        }));
+        setProgress(norm);
+        return {
+          ok: true,
+          message: `Đã tạo hồ sơ mới "${meta.name}" với toàn bộ tiến độ từ file!`,
+        };
+      } catch {
+        return {
+          ok: false,
+          message: 'File không đúng định dạng JSON của ứng dụng Ôn Thi Lớp 5.',
+        };
       }
-    })();
-
-    return () => {
-      cancelled = true;
-    };
-  }, [userId, metaName, metaAvatar, user, pushToCloud]);
-
-  // Persist to per-user localStorage & debounced cloud upsert
-  useEffect(() => {
-    const key = storageKeyForUser(userId);
-    try {
-      localStorage.setItem(key, JSON.stringify(progress));
-    } catch {
-      // Ignore storage quota errors
-    }
-
-    if (!userId) {
-      setHasGuestLocalData(hasMeaningfulProgress(progress));
-      return;
-    }
-
-    if (skipNextCloudSaveRef.current) {
-      skipNextCloudSaveRef.current = false;
-      return;
-    }
-
-    if (!user || !cloudReadyRef.current) return;
-
-    if (debounceTimerRef.current !== null) {
-      window.clearTimeout(debounceTimerRef.current);
-    }
-    setSyncStatus('syncing');
-    debounceTimerRef.current = window.setTimeout(() => {
-      debounceTimerRef.current = null;
-      void pushToCloud(user, latestProgressRef.current);
-    }, 800);
-
-    return () => {
-      if (debounceTimerRef.current !== null) {
-        window.clearTimeout(debounceTimerRef.current);
-        debounceTimerRef.current = null;
-      }
-    };
-  }, [progress, userId, user, pushToCloud]);
-
-  const syncNow = useCallback(async () => {
-    if (!user) return false;
-    if (debounceTimerRef.current !== null) {
-      window.clearTimeout(debounceTimerRef.current);
-      debounceTimerRef.current = null;
-    }
-    cloudReadyRef.current = true;
-    return pushToCloud(user, latestProgressRef.current);
-  }, [user, pushToCloud]);
-
-  const importGuestProgressToAccount = useCallback(async () => {
-    if (!user) return false;
-    const guest = loadProgressFromKey(GUEST_STORAGE_KEY, metaName, metaAvatar);
-    const merged: UserProgress = {
-      ...guest,
-      studentName: latestProgressRef.current.studentName || guest.studentName,
-      avatar: latestProgressRef.current.avatar || guest.avatar || '🦊',
-      lastActiveDate: todayKey(),
-    };
-    setProgress(merged);
-    cloudReadyRef.current = true;
-    return pushToCloud(user, merged);
-  }, [user, metaName, metaAvatar, pushToCloud]);
+    },
+    [activeUser.name]
+  );
 
   const setStudentName = useCallback((name: string) => {
     setProgress((prev) => ({
       ...prev,
       studentName: name.trim() || 'Bé Lớp 5',
-      lastActiveDate: todayKey(),
-    }));
-  }, []);
-
-  const setAvatar = useCallback((avatar: string) => {
-    setProgress((prev) => ({
-      ...prev,
-      avatar: avatar || '🦊',
       lastActiveDate: todayKey(),
     }));
   }, []);
@@ -507,15 +725,16 @@ export function useProgress(user: User | null = null) {
   }, []);
 
   return {
+    users: usersState.users,
+    activeUser,
     progress,
-    syncStatus,
-    syncError,
-    lastSyncedAt,
-    hasGuestLocalData,
-    syncNow,
-    importGuestProgressToAccount,
+    createUser,
+    switchUser,
+    updateActiveProfile,
+    deleteUser,
+    exportProfileData,
+    importProfileData,
     setStudentName,
-    setAvatar,
     toggleDocCompleted,
     toggleTopicProblemDone,
     markTopicProblemDone,

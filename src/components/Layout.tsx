@@ -3,27 +3,23 @@ import {
   BookOpen,
   Check,
   ClipboardCheck,
-  Cloud,
   Flame,
   GraduationCap,
   Home,
   Library,
-  Loader2,
   Pencil,
   Sparkles,
   Star,
-  UserCircle2,
+  Users,
 } from 'lucide-react';
-import type { AppTab, SyncStatus, UserProgress } from '../types';
+import type { AppTab, UserProgress } from '../types';
 
 interface LayoutProps {
   activeTab: AppTab;
   onChangeTab: (tab: AppTab) => void;
   progress: UserProgress;
   onUpdateName: (name: string) => void;
-  accountLabel?: string;
-  isSignedIn: boolean;
-  syncStatus: SyncStatus;
+  userCount: number;
   onOpenAccount: () => void;
   children: React.ReactNode;
 }
@@ -41,9 +37,7 @@ export function Layout({
   onChangeTab,
   progress,
   onUpdateName,
-  accountLabel,
-  isSignedIn,
-  syncStatus,
+  userCount,
   onOpenAccount,
   children,
 }: LayoutProps) {
@@ -105,24 +99,8 @@ export function Layout({
                     <div className="truncate text-sm font-bold text-slate-900">
                       {progress.studentName}
                     </div>
-                    <div className="flex items-center gap-1 text-[10px] font-bold">
-                      {isSignedIn ? (
-                        syncStatus === 'syncing' ? (
-                          <span className="inline-flex items-center gap-1 text-[#2563EB]">
-                            <Loader2 className="h-2.5 w-2.5 animate-spin" />
-                            Đang đồng bộ...
-                          </span>
-                        ) : syncStatus === 'error' ? (
-                          <span className="text-rose-600">Lỗi đồng bộ</span>
-                        ) : (
-                          <span className="inline-flex items-center gap-1 text-emerald-700">
-                            <Cloud className="h-2.5 w-2.5" />
-                            {accountLabel || 'Đám mây'}
-                          </span>
-                        )
-                      ) : (
-                        <span className="text-slate-500">Đang lưu trên máy</span>
-                      )}
+                    <div className="text-[10px] font-bold text-slate-500">
+                      Hồ sơ riêng • {userCount} người học
                     </div>
                   </div>
                 </div>
@@ -153,14 +131,10 @@ export function Layout({
           <button
             type="button"
             onClick={onOpenAccount}
-            className={`w-full rounded-xl border px-3 py-1.5 text-xs font-bold inline-flex items-center justify-center gap-1.5 transition ${
-              isSignedIn
-                ? 'border-blue-200 bg-white text-[#2563EB] hover:bg-blue-50'
-                : 'border-[#2563EB] bg-[#2563EB] text-white hover:bg-blue-700'
-            }`}
+            className="w-full rounded-xl border border-[#2563EB] bg-[#2563EB] px-3 py-1.5 text-xs font-bold text-white inline-flex items-center justify-center gap-1.5 hover:bg-blue-700 transition"
           >
-            <UserCircle2 className="h-3.5 w-3.5" />
-            {isSignedIn ? 'Tài khoản & Đổi học sinh' : 'Đăng nhập / Đồng bộ'}
+            <Users className="h-3.5 w-3.5" />
+            Đổi người học / Quản lý
           </button>
         </div>
 
@@ -188,9 +162,7 @@ export function Layout({
         </nav>
 
         <div className="mt-4 rounded-2xl border border-blue-100 bg-blue-50/70 p-3 text-xs text-slate-600">
-          {isSignedIn
-            ? 'Tiến độ đang đồng bộ tự động lên đám mây theo tài khoản học sinh.'
-            : 'Hiện đang lưu trên trình duyệt này. Bấm "Đăng nhập / Đồng bộ" để lưu đám mây cho nhiều bé.'}
+          Mỗi người học được lưu tiến độ riêng biệt. Có thể xuất file để chuyển sang máy khác.
         </div>
       </aside>
 

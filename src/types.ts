@@ -206,7 +206,16 @@ export interface TopicsContentData {
   topics: Record<string, TopicContentEntry>;
 }
 
-export type SyncStatus = 'local' | 'syncing' | 'synced' | 'error';
+export interface UserProfileMeta {
+  id: string;
+  name: string;
+  avatar: string;
+  pin?: string;
+  stars: number;
+  streak: number;
+  createdAt: string;
+  lastActiveAt: string;
+}
 
 export interface UserProgress {
   studentName: string;

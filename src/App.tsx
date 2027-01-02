@@ -3,9 +3,7 @@ import { AlertTriangle, Loader2 } from 'lucide-react';
 import { AccountModal } from './components/AccountModal';
 import { Layout } from './components/Layout';
 import { useAppData } from './hooks/useAppData';
-import { useAuth } from './hooks/useAuth';
 import { useProgress } from './hooks/useProgress';
-import { formatAccountHandle } from './lib/supabase';
 import { Dashboard } from './pages/Dashboard';
 import { ExamRoomPage } from './pages/ExamRoomPage';
 import { LibraryPage } from './pages/LibraryPage';
@@ -22,18 +20,19 @@ export function App() {
     undefined
   );
   const [accountModalOpen, setAccountModalOpen] = useState(false);
+
   const { catalog, searchMap, quizzes, topicsContentMap, loading, error, byId } = useAppData();
-  const auth = useAuth();
   const {
+    users,
+    activeUser,
     progress,
-    syncStatus,
-    syncError,
-    lastSyncedAt,
-    hasGuestLocalData,
-    syncNow,
-    importGuestProgressToAccount,
+    createUser,
+    switchUser,
+    updateActiveProfile,
+    deleteUser,
+    exportProfileData,
+    importProfileData,
     setStudentName,
-    setAvatar,
     toggleDocCompleted,
     toggleTopicProblemDone,
     markTopicProblemDone,
@@ -42,7 +41,7 @@ export function App() {
     saveNote,
     savePageBookmark,
     resetProgress,
-  } = useProgress(auth.user);
+  } = useProgress();
 
   if (loading) {
     return (
@@ -73,16 +72,12 @@ export function App() {
       onChangeTab={setActiveTab}
       progress={progress}
       onUpdateName={setStudentName}
-      accountLabel={auth.user ? formatAccountHandle(auth.user.email) : undefined}
-      isSignedIn={Boolean(auth.user)}
-      syncStatus={syncStatus}
-      onOpenAccount={() => {
-        auth.clearAuthError();
-        setAccountModalOpen(true);
-      }}
+      userCount={users.length}
+      onOpenAccount={() => setAccountModalOpen(true)}
     >
       {activeTab === 'dashboard' && (
         <Dashboard
+          key={activeUser.id}
           catalog={catalog}
           quizzes={quizzes}
           progress={progress}
@@ -106,6 +101,7 @@ export function App() {
 
       {activeTab === 'quiz' && (
         <QuizPage
+          key={activeUser.id}
           quizzes={quizzes}
           byId={byId}
           progress={progress}
@@ -153,6 +149,7 @@ export function App() {
 
       {activeTab === 'topics' && (
         <TopicsPage
+          key={activeUser.id}
           catalog={catalog}
           byId={byId}
           topicsContentMap={topicsContentMap}
@@ -170,6 +167,7 @@ export function App() {
 
       {activeTab === 'exam' && (
         <ExamRoomPage
+          key={activeUser.id}
           catalog={catalog}
           byId={byId}
           progress={progress}
@@ -192,6 +190,7 @@ export function App() {
 
       {activeTab === 'library' && (
         <LibraryPage
+          key={activeUser.id}
           catalog={catalog}
           byId={byId}
           searchMap={searchMap}
@@ -199,30 +198,19 @@ export function App() {
           onSavePageBookmark={savePageBookmark}
         />
       )}
+
       <AccountModal
         open={accountModalOpen}
         onClose={() => setAccountModalOpen(false)}
-        user={auth.user}
-        authLoading={auth.loading}
-        configured={auth.configured}
-        configSource={auth.configSource}
-        configUrl={auth.configUrl}
-        authError={auth.authError}
-        clearAuthError={auth.clearAuthError}
+        users={users}
+        activeUser={activeUser}
         progress={progress}
-        syncStatus={syncStatus}
-        syncError={syncError}
-        lastSyncedAt={lastSyncedAt}
-        hasGuestLocalData={hasGuestLocalData}
-        onSignIn={auth.signIn}
-        onSignUp={auth.signUp}
-        onSignOut={auth.signOut}
-        onSaveConfig={auth.saveConfig}
-        onClearConfig={auth.clearConfig}
-        onSyncNow={syncNow}
-        onImportGuestData={importGuestProgressToAccount}
-        onUpdateName={setStudentName}
-        onUpdateAvatar={setAvatar}
+        onCreateUser={createUser}
+        onSwitchUser={switchUser}
+        onUpdateActiveProfile={updateActiveProfile}
+        onDeleteUser={deleteUser}
+        onExportData={exportProfileData}
+        onImportData={importProfileData}
       />
     </Layout>
   );
